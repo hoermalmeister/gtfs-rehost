@@ -1,0 +1,19 @@
+# Linija 10A – Vaganac - Plitvička Jezera
+# zdroj: 10_10a.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Vaganac - Plitvička Jezera dir=0]
+days               | R
+VAGANAC            | 7:00
+ŽELJAVA            | 7:15
+LIČKO PETROVO SELO | 7:19
+PRIJEBOJ           | 7:26
+PLITVIČKA JEZERA   | 7:35
+
+[Plitvička Jezera - Vaganac dir=1]
+days               | R
+PLITVIČKA JEZERA   | 12:05
+PRIJEBOJ           | 12:11
+LIČKO PETROVO SELO | 12:18
+ŽELJAVA            | 12:22
+VAGANAC            | 12:37

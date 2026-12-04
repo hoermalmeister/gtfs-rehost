@@ -1,0 +1,37 @@
+# Linija 23 – Gospić - Lovinac - Udbina
+# zdroj: 23.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Gospić - Udbina dir=0]
+days              | R     | 2345  | 1
+GOSPIĆ            | 11:00 | 14:15 | 14:15
+GOSPIĆ (želj.st.) | 11:05 | 14:20 | 14:20
+NOVOSELO BILAJSKO | 11:08 | 14:23 | 14:23
+LIČKI RIBNIK      | 11:13 | 14:28 | 14:28
+MEDAK             | 11:18 | 14:33 | 14:33
+PAPUČA            | 11:22 | 14:37 | 14:37
+RADUČ 2           | 11:25 | 14:40 | 14:40
+RADUČ 1           | 11:26 | 14:41 | 14:41
+SVETI ROK         | 11:34 | 14:49 | 14:49
+LOVINAC 1         | 11:38 | 14:53 | 14:53
+LOVINAC (naselje) | 11:40 | 14:55 | 14:55
+PARČIĆI           | 11:43 | 14:58 | 14:58
+PODLAPAČA         | -     | -     | -
+UDBINA            | 12:00 | 15:15 | 15:15
+
+[Udbina - Gospić dir=1]
+days              | 2345  | 1     | R
+UDBINA            | 6:45  | 6:45  | 13:00
+PODLAPAČA         | -     | 7:05  | -
+PARČIĆI           | 7:02  | 7:25  | 13:17
+LOVINAC( naselje) | 7:05  | 7:28  | 13:20
+LOVINAC 1         | 7:07  | 7:30  | 13:22
+SVETI ROK         | 7:11  | 7:34  | 13:26
+RADUČ 1           | 7:19  | 7:42  | 13:34
+RADUČ 2           | 7:20  | 7:43  | 13:35
+PAPUČA            | 7:23  | 7:46  | 13:38
+MEDAK             | 7:27  | 7:50  | 13:42
+LIČKI RIBNIK      | 7:32  | 7:55  | 13:47
+NOVOSELO BILAJSKO | 7:37  | 8:00  | 13:52
+GOSPIĆ ( želj.st) | 7:40  | 8:03  | 13:55
+GOSPIĆ            | 7:45  | 8:08  | 14:00
