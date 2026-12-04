@@ -1,0 +1,28 @@
+{
+ "_comment": "Ceník likaline.hr (platí od 14.05.2025). Cena podle počtu projetých zón; 3 a více zón = cena 'za sve zone'. zones_between = počet zón na cestě mezi dvěma zónami (po linkách).",
+ "zones": {
+  "OTOCAC": "Zona Otočac - Senj - Brinje - Vrhovine",
+  "GOSPIC": "Zona Gospić - Perušić - Karlobag - Lovinac",
+  "KORENICA": "Zona Plitvička Jezera - Korenica - Udbina - Donji Lapac",
+  "NOVALJA": "Zona Novalja (Pag)"
+ },
+ "zones_between": {
+  "OTOCAC-GOSPIC": 2,
+  "OTOCAC-KORENICA": 2,
+  "GOSPIC-KORENICA": 2,
+  "NOVALJA-OTOCAC": 2,
+  "NOVALJA-GOSPIC": 3,
+  "NOVALJA-KORENICA": 4
+ },
+ "all_zones_from": 3,
+ "single_ticket": {
+  "jednokratna_1z": {"name": "Jednokratna karta - 1 zona", "price": 1},
+  "jednokratna_2z": {"name": "Jednokratna karta - 2 zone", "price": 3},
+  "jednokratna_sve": {"name": "Jednokratna karta - sve zone", "price": 5}
+ },
+ "passes_info": {
+  "_comment": "Pouze informativně, do GTFS se nepromítá (mjesečna/godišnja karta).",
+  "mjesecna": {"radnicka": [10, 30, 50], "ucenicka_studentska": [3, 9, 15], "umirovljenicka": [5, 15, 25]},
+  "godisnja": {"radnicka": [80, 240, 400], "ucenicka_studentska": [24, 72, 120], "umirovljenicka": [40, 120, 200]}
+ }
+}

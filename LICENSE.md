@@ -15,6 +15,7 @@ CC BY-NC-SA 4.0. Each folder and each zip contains a `LICENSE.txt`.
 | `buk/` | BUK Bystrzyca Kłodzka |
 | `cfm/` | CFM – Calea Ferată din Moldova |
 | `crikvenica/` | Crikvenica |
+| `likaline/` | Lika Line (Ličko-senjska županija) |
 | `manikar/` | Manikar (Stronie Śląskie) |
 | `mzi/` | MŽI – Makedonski železnici |
 | `opatija/` | Opatija |

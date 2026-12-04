@@ -1,0 +1,21 @@
+# Linija 17 – Otočac - Ličko Lešće - Ramljani
+# zdroj: 17.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Otočac - Ramljani dir=0]
+days                        | R     | R
+OTOČAC                      | 8:00  | 12:00
+ŠPILNIK                     | 8:04  | 12:04
+ČOVIĆI 1 (zadruga)          | 8:07  | 12:07
+ČOVIĆI 2 (kod kružnog toka) | 8:09  | 12:09
+LIČKO LEŠĆE 1 (ptt)         | 8:11  | 12:11
+RAMLJANI                    | 8:25  | 12:25
+
+[Ramljani - Otočac dir=1]
+days                        | R     | R
+RAMLJANI                    | 8:30  | 12:30
+LIČKO LEŠĆE 1 (ptt)         | 8:44  | 12:44
+ČOVIĆI 2 (kod kružnog toka) | 8:46  | 12:46
+ČOVIĆI 1 (zadruga)          | 8:48  | 12:48
+ŠPILNIK                     | 8:51  | 12:51
+OTOČAC                      | 8:55  | 12:55

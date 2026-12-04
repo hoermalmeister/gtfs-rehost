@@ -1,0 +1,129 @@
+# Linija 5 – Novalja - Karlobag - Gospić
+# zdroj: 5.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Novalja - Gospić (vansezonski) dir=0]
+period                    | 01.01.-28.05./28.09.-31.12. | 01.01.-28.05./28.09.-31.12.
+days                      | R                           | N
+NOVALJA                   | 5:45                        | 7:15
+ŽIGLJEN ( TRAJEKTNA LUKA) | 6:00                        | 7:30
+PRIZNA ( TRAJEKTNA LUKA)  | 6:15                        | 7:45
+CESARICA                  | 6:30                        | 8:00
+RIBARICA                  | 6:34                        | 8:04
+KARLOBAG                  | 6:45                        | 8:10
+VIDOVAC CESARIČKI         | 6:48                        | 8:13
+LEDENIK CESARIČKI         | 7:05                        | -
+SUŠANJ CESARIČKI          | 7:11                        | 8:22
+BAŠKE OŠTARIJE            | 7:21                        | 8:32
+BRUŠANE                   | 7:30                        | 8:41
+NOVOSELO TRNOVAČKO        | -                           | 8:46
+PODOŠTRA 2                | -                           | 8:48
+PODOŠTRA 1                | -                           | 8:50
+LIČKI NOVI                | 7:37                        | -
+KANIŽA GOSPIČKA           | 7:42                        | 8:52
+GOSPIĆ                    | 7:45                        | 8:55
+
+[Gospić - Novalja (vansezonski) dir=1]
+period                    | 01.01.-28.05./28.09.-31.12. | 01.01.-28.05./28.09.-31.12.
+days                      | R                           | N
+GOSPIĆ                    | 14:00                       | 14:00
+KANIŽA GOSPIČKA           | 14:03                       | 14:03
+LIČKI NOVI                | -                           | -
+PODOŠTRA 1                | 14:05                       | 14:05
+PODOŠTRA 2                | 14:07                       | 14:07
+NOVOSELO TRNOVAČKO        | 14:09                       | 14:09
+BRUŠANE                   | 14:14                       | 14:14
+BAŠKE OŠTARIJE            | 14:23                       | 14:23
+SUŠANJ CESARIČKI          | 14:33                       | 14:33
+LEDENIK CESARIČKI         | -                           | -
+VIDOVAC CESARIČKI         | 14:42                       | 14:42
+KARLOBAG                  | 14:45                       | 14:45
+RIBARICA                  | 14:51                       | 14:51
+CESARICA                  | 14:55                       | 14:55
+PRIZNA ( TRAJEKTNA LUKA)  | 15:10                       | 15:10
+ŽIGLJEN ( TRAJEKTNA LUKA) | 15:25                       | 15:25
+NOVALJA                   | 15:40                       | 15:40
+
+[Novalja - Gospić (predsezonski) dir=0]
+period                    | 29.05.-02.07./31.08.-27.09. | 29.05.-02.07./31.08.-27.09. | 29.05.-02.07./31.08.-27.09.
+days                      | R                           | S                           | N
+NOVALJA                   | 5:45                        | 7:00                        | 7:00
+ŽIGLJEN ( TRAJEKTNA LUKA) | 6:00                        | 7:15                        | 7:15
+PRIZNA ( TRAJEKTNA LUKA)  | 6:15                        | 7:30                        | 7:30
+CESARICA                  | 6:30                        | 7:45                        | 7:45
+RIBARICA                  | 6:34                        | 7:49                        | 7:49
+KARLOBAG                  | 6:45                        | 8:00                        | 8:00
+VIDOVAC CESARIČKI         | 6:48                        | 8:03                        | 8:03
+LEDENIK CESARIČKI         | 7:05                        | -                           | -
+SUŠANJ CESARIČKI          | 7:11                        | 8:12                        | 8:12
+BAŠKE OŠTARIJE            | 7:21                        | 8:22                        | 8:22
+BRUŠANE                   | 7:30                        | 8:31                        | 8:31
+NOVOSELO TRNOVAČKO        | -                           | 8:36                        | 8:36
+PODOŠTRA 2                | -                           | 8:38                        | 8:38
+PODOŠTRA 1                | -                           | 8:40                        | 8:40
+LIČKI NOVI                | 7:37                        | -                           | -
+KANIŽA GOSPIČKA           | 7:42                        | 8:42                        | 8:42
+GOSPIĆ                    | 7:45                        | 8:45                        | 8:45
+
+[Gospić - Novalja (predsezonski) dir=1]
+period                    | 29.05.-02.07./31.08.-27.09. | 29.05.-02.07./31.08.-27.09. | 29.05.-02.07./31.08.-27.09.
+days                      | R                           | S                           | N
+GOSPIĆ                    | 13:50                       | 13:50                       | 13:50
+KANIŽA GOSPIČKA           | 13:53                       | 13:53                       | 13:53
+LIČKI NOVI                | -                           | -                           | -
+PODOŠTRA 1                | 13:55                       | 13:55                       | 13:55
+PODOŠTRA 2                | 13:57                       | 13:57                       | 13:57
+NOVOSELO TRNOVAČKO        | 13:59                       | 13:59                       | 13:59
+BRUŠANE                   | 14:04                       | 14:04                       | 14:04
+BAŠKE OŠTARIJE            | 14:13                       | 14:13                       | 14:13
+SUŠANJ CESARIČKI          | 14:23                       | 14:23                       | 14:23
+LEDENIK CESARIČKI         | -                           | -                           | -
+VIDOVAC CESARIČKI         | 14:32                       | 14:32                       | 14:32
+KARLOBAG                  | 14:35                       | 14:35                       | 14:35
+RIBARICA                  | 14:41                       | 14:41                       | 14:41
+CESARICA                  | 14:45                       | 14:45                       | 14:45
+PRIZNA ( TRAJEKTNA LUKA)  | 15:00                       | 15:00                       | 15:00
+ŽIGLJEN ( TRAJEKTNA LUKA) | 15:15                       | 15:15                       | 15:15
+NOVALJA                   | 15:30                       | 15:30                       | 15:30
+
+[Novalja - Gospić (sezonski) dir=0]
+period                    | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08.
+days                      | R             | R             | R             | SN            | SN            | SN
+NOVALJA                   | 5:45          | 11:30         | 17:30         | 5:45          | 11:30         | 17:30
+ŽIGLJEN ( TRAJEKTNA LUKA) | 6:00          | 12:00         | 18:00         | 6:00          | 12:00         | 18:00
+PRIZNA ( TRAJEKTNA LUKA)  | 6:15          | 12:15         | 18:15         | 6:15          | 12:15         | 18:15
+CESARICA                  | 6:30          | 12:30         | 18:30         | 6:30          | 12:30         | 18:30
+RIBARICA                  | 6:34          | 12:34         | 18:34         | 6:34          | 12:34         | 18:34
+KARLOBAG                  | 6:45          | 13:00         | 18:45         | 6:45          | 13:00         | 18:45
+VIDOVAC CESARIČKI         | 6:48          | 13:03         | 18:48         | 6:48          | 13:03         | 18:48
+LEDENIK CESARIČKI         | 7:05          | -             | -             | 7:05          | -             | -
+SUŠANJ CESARIČKI          | 7:11          | 13:12         | 18:57         | 7:11          | 13:12         | 18:57
+BAŠKE OŠTARIJE            | 7:21          | 13:22         | 19:07         | 7:21          | 13:22         | 19:07
+BRUŠANE                   | 7:30          | 13:31         | 19:16         | 7:30          | 13:31         | 19:16
+NOVOSELO TRNOVAČKO        | 7:35          | 13:36         | 19:21         | 7:35          | 13:36         | 19:21
+PODOŠTRA 2                | 7:37          | 13:38         | 19:23         | 7:37          | 13:38         | 19:23
+PODOŠTRA 1                | 7:39          | 13:40         | 19:25         | 7:39          | 13:40         | 19:25
+LIČKI NOVI                | -             | -             | -             | -             | -             | -
+KANIŽA GOSPIČKA           | 7:41          | 13:42         | 19:27         | 7:41          | 13:42         | 19:27
+GOSPIĆ                    | 7:44          | 13:45         | 19:30         | 7:44          | 13:45         | 19:30
+
+[Gospić - Novalja (sezonski) dir=1]
+period                    | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08. | 03.07.-30.08.
+days                      | R             | R             | R             | SN            | SN            | SN
+GOSPIĆ                    | 8:00          | 14:10         | 20:00         | 8:00          | 14:10         | 20:00
+KANIŽA GOSPIČKA           | 8:03          | 14:13         | 20:03         | 8:03          | 14:13         | 20:03
+LIČKI NOVI                | -             | -             | -             | -             | -             | -
+PODOŠTRA 1                | 8:05          | 14:15         | 20:05         | 8:05          | 14:15         | 20:05
+PODOŠTRA 2                | 8:07          | 14:17         | 20:07         | 8:07          | 14:17         | 20:07
+NOVOSELO TRNOVAČKO        | 8:09          | 14:19         | 20:09         | 8:09          | 14:19         | 20:09
+BRUŠANE                   | 8:14          | 14:24         | 20:14         | 8:14          | 14:24         | 20:14
+BAŠKE OŠTARIJE            | 8:23          | 14:33         | 20:23         | 8:23          | 14:33         | 20:23
+SUŠANJ CESARIČKI          | 8:33          | 14:43         | 20:33         | 8:33          | 14:43         | 20:33
+LEDENIK CESARIČKI         | -             | -             | -             | -             | -             | -
+VIDOVAC CESARIČKI         | 8:42          | 14:52         | 20:42         | 8:42          | 14:52         | 20:42
+KARLOBAG                  | 8:45          | 14:55         | 20:45         | 8:45          | 14:55         | 20:45
+RIBARICA                  | 8:51          | 15:01         | 20:51         | 8:51          | 15:01         | 20:51
+CESARICA                  | 8:55          | 15:05         | 20:55         | 8:55          | 15:05         | 20:55
+PRIZNA ( TRAJEKTNA LUKA)  | 9:30          | 15:30         | 21:30         | 9:30          | 15:30         | 21:30
+ŽIGLJEN ( TRAJEKTNA LUKA) | 9:45          | 15:45         | 21:45         | 9:45          | 15:45         | 21:45
+NOVALJA                   | 10:00         | 16:00         | 22:00         | 10:00         | 16:00         | 22:00

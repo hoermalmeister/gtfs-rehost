@@ -1,0 +1,277 @@
+route_id,service_id,trip_id,trip_headsign,direction_id
+1,R,1-0-0555,Gospić,0
+1,S,1-0-0555-2,Gospić,0
+1,N,1-0-0645,Gospić,0
+1,R,1-0-0645-2,Gospić,0
+1,S,1-0-0645-3,Gospić,0
+1,R,1-0-0945,Gospić,0
+1,R,1-0-1410,Gospić,0
+1,S,1-0-1410-2,Gospić,0
+1,R,1-0-1515,Gospić,0
+1,N,1-0-1800,Gospić,0
+1,R,1-0-1800-2,Gospić,0
+1,R,1-1-0655,Otočac AK,1
+1,S,1-1-0655-2,Otočac AK,1
+1,N,1-1-1000,Otočac AK,1
+1,R,1-1-1000-2,Otočac AK,1
+1,S,1-1-1000-3,Otočac AK,1
+1,R,1-1-1410,Otočac AK,1
+1,R,1-1-1515,Otočac AK,1
+1,S,1-1-1515-2,Otočac AK,1
+1,R,1-1-1705,Otočac AK,1
+1,N,1-1-1930,Otočac AK,1
+1,R,1-1-1930-2,Otočac AK,1
+10,N,10-0-0550,Grabovac,0
+10,R,10-0-0550-2,Grabovac,0
+10,S,10-0-0550-3,Grabovac,0
+10,RSK,10-0-0700,Grabovac,0
+10,NSK,10-1-1407,Plitvica Selo,1
+10,RSK,10-1-1407-2,Plitvica Selo,1
+10,SSK,10-1-1407-3,Plitvica Selo,1
+10,N,10-1-1512,Plitvica Selo,1
+10,R,10-1-1512-2,Plitvica Selo,1
+10,S,10-1-1512-3,Plitvica Selo,1
+10A,R,10A-0-0700,Plitvička Jezera,0
+10A,R,10A-1-1205,Vaganac,1
+11,R,11-0-0500,Korenica,0
+11,S,11-0-0500-2,Korenica,0
+11,R,11-0-1430,Korenica,0
+11,S,11-0-1430-2,Korenica,0
+11,R,11-1-0700,Donji Lapac,1
+11,S,11-1-0700-2,Donji Lapac,1
+11,R,11-1-1600,Donji Lapac,1
+11,S,11-1-1600-2,Donji Lapac,1
+12,RSN,12-0-0530,Rastovača,0
+12,RSN_05110904,12-0-0830,Korenica,0
+12,RSN_10040411,12-0-0830-2,Rastovača,0
+12,RSN,12-0-1408,Rastovača,0
+12,RSN,12-0-1700,Rastovača,0
+12,RSN,12-1-0640,Otočac AK,1
+12,RSN,12-1-1130,Otočac AK,1
+12,RSN,12-1-1510,Otočac AK,1
+12,RSN_10040411,12-1-1810,Otočac AK,1
+12,RSN_05110904,12-1-1830,Otočac AK,1
+13,RSN,13-0-0545,Korenica,0
+13,RSN,13-0-0705,Korenica,0
+13,RSN,13-0-0910,Jezerce,0
+13,RSN,13-0-1430,Jezerce,0
+13,RSN,13-0-1505,Korenica,0
+13,RSN,13-0-1810,Korenica,0
+13,RSN,13-0-1835,Mukinje,0
+13,RSN_10050311,13-0-2305,Korenica,0
+13,RSN,13-1-0630,Drežnik Grad,1
+13,RSN,13-1-0945,Drežnik Grad,1
+13,RSN,13-1-1402,Drežnik Grad,1
+13,RSN,13-1-1415,Ličko Petrovo Selo,1
+13,RSN,13-1-1502,Drežnik Grad,1
+13,RSN,13-1-1530,Ličko Petrovo Selo,1
+13,RSN_01102802,13-1-1800,Rastovača,1
+13,RSN,13-1-1805,Rakovica,1
+13,RSN_10050311,13-1-2315,Ličko Petrovo Selo,1
+14,R,14-0-0630,Otočac AK,0
+14,S,14-0-0630-2,Otočac AK,0
+14,15,14-0-0830,Otočac AK,0
+14,N,14-0-1030,Otočac AK,0
+14,R,14-0-1030-2,Otočac AK,0
+14,S,14-0-1030-3,Otočac AK,0
+14,N,14-0-1530,Senj,0
+14,R,14-0-1530-2,Senj,0
+14,S,14-0-1530-3,Senj,0
+14,N,14-0-1700,Otočac AK,0
+14,R,14-0-1700-2,Otočac AK,0
+14,S,14-0-1700-3,Otočac AK,0
+14,R,14-1-0610,Sveti Juraj,1
+14,S,14-1-0610-2,Sveti Juraj,1
+14,R,14-1-0800,Sveti Juraj,1
+14,S,14-1-0800-2,Sveti Juraj,1
+14,N,14-1-0915,Sveti Juraj,1
+14,15,14-1-1200,Senj,1
+14,N,14-1-1410,Sveti Juraj,1
+14,R,14-1-1410-2,Sveti Juraj,1
+14,S,14-1-1410-3,Sveti Juraj,1
+14,N,14-1-1800,Senj,1
+14,R,14-1-1800-2,Senj,1
+14,S,14-1-1800-3,Senj,1
+15,R,15-0-0540,Stajnica,0
+15,S,15-0-0540-2,Stajnica,0
+15,R,15-0-1410,Stajnica,0
+15,S,15-0-1410-2,Stajnica,0
+15,R,15-1-0640,Otočac AK,1
+15,S,15-1-0640-2,Otočac AK,1
+15,R,15-1-1510,Otočac AK,1
+15,S,15-1-1510-2,Otočac AK,1
+15B,R,15B-0-0535,Letinac (raskrižje Rajkovići-Vičići),0
+15B,R,15B-0-1315,Letinac (raskrižje Rajkovići-Vičići),0
+15B,R,15B-1-0740,Otočac AK,1
+15B,R,15B-1-1410,Otočac AK,1
+16,R,16-0-0545,Otočac AK,0
+16,R,16-0-1410,Otočac AK,0
+17,R,17-0-0800,Ramljani,0
+17,R,17-0-1200,Ramljani,0
+17,R,17-1-0830,Otočac AK,1
+17,R,17-1-1230,Otočac AK,1
+18,R,18-0-0545,Krasno Pilana,0
+18,S,18-0-0545-2,Krasno Pilana,0
+18,R,18-0-1410,Krasno Pilana,0
+18,S,18-0-1410-2,Krasno Pilana,0
+18,R,18-1-0630,Otočac AK,1
+18,S,18-1-0630-2,Otočac AK,1
+18,R,18-1-1505,Otočac AK,1
+18,S,18-1-1505-2,Otočac AK,1
+19,R,19-0-0730,Dabar,0
+19,R,19-0-1245,Dabar,0
+19,R,19-1-0805,Otočac AK,1
+19,R,19-1-1315,Otočac AK,1
+2,R,2-0-0505,Gračac,0
+2,S,2-0-0800,Gračac,0
+2,R,2-0-1410,Gračac,0
+2,S,2-0-1410-2,Gračac,0
+2,R,2-1-0615,Gospić,1
+2,S,2-1-1015,Gospić,1
+2,R,2-1-1600,Gospić,1
+2,S,2-1-1600-2,Gospić,1
+20,R,20-0-0545,Pag,0
+20,SNL,20-0-0545-2,Novalja AK,0
+20,RSK,20-0-1030,Kolan,0
+20,RSK,20-0-1130,Pag,0
+20,RP,20-0-1220,Pag,0
+20,R,20-0-1415,Novalja AK,0
+20,SNL,20-0-1415-2,Novalja AK,0
+20,RSK,20-0-1640,Kolan,0
+20,R,20-0-1725,Kolan,0
+20,SNL,20-0-1725-2,Novalja AK,0
+20,RSK,20-0-1820,Pag,0
+20,RSK,20-0-2010,Novalja AK,0
+20,R,20-1-0515,Metajna,1
+20,SNL,20-1-0515-2,Metajna,1
+20,R,20-1-0715,Novalja AK,1
+20,RSK,20-1-1045,Metajna,1
+20,R,20-1-1310,Metajna,1
+20,SNL,20-1-1350,Metajna,1
+20,RSK,20-1-1650,Novalja AK,1
+20,R,20-1-1700,Metajna,1
+20,SNL,20-1-1700-2,Metajna,1
+20,R,20-1-1800,Novalja AK,1
+20,RSK,20-1-1910,Metajna,1
+21,R,21-0-0600,Novi Vinodolski,0
+21,S,21-0-0600-2,Novi Vinodolski,0
+21,RG,21-0-0900,Novi Vinodolski,0
+21,R,21-0-1315,Novi Vinodolski,0
+21,SL,21-0-1315-2,Novi Vinodolski,0
+21,R,21-0-1415,Novi Vinodolski,0
+21,SL,21-0-1415-2,Novi Vinodolski,0
+21,NL,21-0-1700,Novi Vinodolski,0
+21,RL,21-0-1700-2,Novi Vinodolski,0
+21,SL,21-0-1700-3,Novi Vinodolski,0
+21,RG,21-1-0655,Senj,1
+21,RL,21-1-0735,Senj,1
+21,R,21-1-1225,Senj,1
+21,SL,21-1-1225-2,Senj,1
+21,7L,21-1-1450,Senj,1
+21,R,21-1-1610,Senj,1
+21,S,21-1-1610-2,Senj,1
+21,R,21-1-1855,Senj,1
+21,SL,21-1-1855-2,Senj,1
+22,R,22-0-0540,Devčići,0
+22,RL,22-0-0800,Babić Sića (ulaz u NP Sj. Velebit),0
+22,SNL,22-0-0800-2,Babić Sića (ulaz u NP Sj. Velebit),0
+22,R,22-0-1415,Devčići,0
+22,SNL,22-0-1415-2,Devčići,0
+22,R,22-1-0640,Senj,1
+22,RL,22-1-0900,Senj,1
+22,SNL,22-1-0900-2,Senj,1
+22,RG,22-1-1510,Senj,1
+22,RL,22-1-1510-2,Senj,1
+22,SNL,22-1-1510-3,Senj,1
+23,R,23-0-1100,Udbina,0
+23,1,23-0-1415,Udbina,0
+23,2345,23-0-1415-2,Udbina,0
+23,1,23-1-0645,Gospić,1
+23,2345,23-1-0645-2,Gospić,1
+23,R,23-1-1300,Gospić,1
+3,N,3-0-0500,Korenica,0
+3,R,3-0-0500-2,Korenica,0
+3,S,3-0-0500-3,Korenica,0
+3,R,3-0-0710,Lički Osik 1 (naselje),0
+3,R,3-0-1050,Korenica,0
+3,N,3-0-1500,Korenica,0
+3,R,3-0-1500-2,Korenica,0
+3,S,3-0-1500-3,Korenica,0
+3,N,3-1-0600,Gospić,1
+3,R,3-1-0600-2,Gospić,1
+3,S,3-1-0600-3,Gospić,1
+3,R,3-1-0728,Gospić,1
+3,R,3-1-1300,Gospić,1
+3,N,3-1-1605,Gospić,1
+3,R,3-1-1605-2,Gospić,1
+3,S,3-1-1605-3,Gospić,1
+4,N_01010207_31083112,4-0-0525,Sveta Marija Magdalena,0
+4,R_01010207_31083112,4-0-0525-2,Sveta Marija Magdalena,0
+4,S_01010207_31083112,4-0-0525-3,Sveta Marija Magdalena,0
+4,RSN_03073008,4-0-0640,Sveta Marija Magdalena,0
+4,RSN_03073008,4-0-0930,Karlobag,0
+4,N_01012805_28093112,4-0-1230,Karlobag,0
+4,SN_29050207_31082709,4-0-1230-2,Karlobag,0
+4,R_01010207_31083112,4-0-1410,Sveta Marija Magdalena,0
+4,S_01012805_28093112,4-0-1410-2,Karlobag,0
+4,R_03073008,4-0-1445,Karlobag,0
+4,N_01010207_31083112,4-0-1510,Sveta Marija Magdalena,0
+4,RSN_03073008,4-0-1510-2,Sveta Marija Magdalena,0
+4,S_01010207_31083112,4-0-1510-3,Sveta Marija Magdalena,0
+4,7SK_01010207_31083112,4-0-1800,Karlobag,0
+4,RSN_03073008,4-0-2000,Karlobag,0
+4,N_01010207_31083112,4-1-0605,Gospić,1
+4,R_01010207_31083112,4-1-0605-2,Gospić,1
+4,S_01010207_31083112,4-1-0605-3,Gospić,1
+4,RSN_03073008,4-1-0720,Gospić,1
+4,R_03073008,4-1-1425,Ledenik Cesarički - raskrižje,1
+4,N_01010207_31083112,4-1-1550,Karlobag,1
+4,RSN_03073008,4-1-1550-2,Karlobag,1
+4,R_01010207_31083112,4-1-1550-3,Karlobag,1
+4,S_01010207_31083112,4-1-1550-4,Karlobag,1
+4,7SK_01010207_31083112,4-1-1700,Gospić,1
+4,RSN_03073008,4-1-1845,Gospić,1
+4B,57SK,4B-0-1515,Stinica (trajektno pristanište),0
+4B,57SK,4B-1-1620,Karlobag,1
+5,R_01012805_28093112,5-0-0545,Gospić,0
+5,R_03073008,5-0-0545-2,Gospić,0
+5,R_29050207_31082709,5-0-0545-3,Gospić,0
+5,SN_03073008,5-0-0545-4,Gospić,0
+5,N_29050207_31082709,5-0-0700,Gospić,0
+5,S_29050207_31082709,5-0-0700-2,Gospić,0
+5,N_01012805_28093112,5-0-0715,Gospić,0
+5,R_03073008,5-0-1130,Gospić,0
+5,SN_03073008,5-0-1130-2,Gospić,0
+5,R_03073008,5-0-1730,Gospić,0
+5,SN_03073008,5-0-1730-2,Gospić,0
+5,R_03073008,5-1-0800,Novalja AK,1
+5,SN_03073008,5-1-0800-2,Novalja AK,1
+5,N_29050207_31082709,5-1-1350,Novalja AK,1
+5,R_29050207_31082709,5-1-1350-2,Novalja AK,1
+5,S_29050207_31082709,5-1-1350-3,Novalja AK,1
+5,N_01012805_28093112,5-1-1400,Novalja AK,1
+5,R_01012805_28093112,5-1-1400-2,Novalja AK,1
+5,R_03073008,5-1-1410,Novalja AK,1
+5,SN_03073008,5-1-1410-2,Novalja AK,1
+5,R_03073008,5-1-2000,Novalja AK,1
+5,SN_03073008,5-1-2000-2,Novalja AK,1
+6,R,6-0-0600,Velika Plana,0
+6,R,6-0-0800,Velika Plana,0
+6,R,6-0-1410,Velika Plana,0
+6,R,6-1-0645,Gospić,1
+6,R,6-1-0900,Gospić,1
+6,R,6-1-1455,Gospić,1
+7,R,7-0-1500,Vukelići,0
+7,R,7-1-0500,Gospić,1
+8,135,8-0-0750,Gornja Ploča,0
+8,135,8-0-1200,Gornja Ploča,0
+8,135,8-1-0835,Gospić,1
+8,135,8-1-1250,Gospić,1
+9,RS,9-0-0605,Udbina,0
+9,R,9-0-1100,Grabušić,0
+9,S,9-0-1205,Udbina,0
+9,R,9-0-1405,Udbina,0
+9,RS,9-1-0715,Korenica,1
+9,R,9-1-1109,Korenica,1
+9,S,9-1-1245,Korenica,1
+9,R,9-1-1515,Korenica,1

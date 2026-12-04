@@ -1,0 +1,29 @@
+# Linija 22 – Senj - Krasno - Devčići
+# zdroj: 22.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Senj - Krasno - Devčići dir=0]
+days                                                     | R     | RL    | R     | SNL   | SNL
+SENJ                                                     | 5:40  | 8:00  | 14:15 | 8:00  | 14:15
+SV.JURAJ                                                 | 5:55  | 8:15  | 14:30 | 8:15  | 14:30
+LOPCI                                                    | 6:07  | 8:27  | 14:42 | 8:27  | 14:42
+OLTARI                                                   | 6:15  | 8:35  | 14:50 | 8:35  | 14:50
+VOLARICE r                                               | 6:16  | 8:36  | 14:51 | 8:36  | 14:51
+VOLARICE (raskrižje za Babić Sića ulaz u NP Sj. Velebit) | -     | 8:40  | -     | 8:40  | -
+BABIĆ SIĆA (ulaz u NP Sj. Velebit)                       | -     | 8:50  | -     | 8:50  | -
+KRASNO PILANA                                            | 6:27  | -     | 15:02 | -     | 15:02
+KRASNO POLJE                                             | 6:30  | -     | 15:05 | -     | 15:05
+DEVČIĆI                                                  | 6:35  | -     | 15:10 | -     | 15:10
+
+[Devčići - Krasno - Senj dir=1]
+days                                                     | R     | RL    | RL    | RG    | SNL   | SNL
+DEVČIĆI                                                  | 6:40  | -     | 15:10 | 15:10 | -     | 15:10
+KRASNO POLJE                                             | 6:45  | -     | 15:15 | 15:15 | -     | 15:15
+KRASNO PILANA                                            | 6:48  | -     | 15:18 | 15:18 | -     | 15:18
+BABIĆ SIĆA (ulaz u NP Sj. Velebit)                       | -     | 9:00  | 15:35 | -     | 9:00  | 15:35
+VOLARICE (raskrižje za Babić Sića ulaz u NP Sj. Velebit) | -     | 9:10  | 15:45 | -     | 9:10  | 15:45
+VOLARICE r.                                              | 6:59  | 9:15  | 15:50 | 15:29 | 9:15  | 15:50
+OLTARI                                                   | 7:00  | 9:16  | 15:51 | 15:30 | 9:16  | 15:51
+LOPCI                                                    | 7:08  | 9:24  | 15:59 | 15:38 | 9:24  | 15:59
+SV.JURAJ                                                 | 7:20  | 9:36  | 16:11 | 15:50 | 9:36  | 16:11
+SENJ                                                     | 7:35  | 9:50  | 16:25 | 16:05 | 9:50  | 16:25

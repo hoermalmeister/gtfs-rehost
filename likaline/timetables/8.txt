@@ -1,0 +1,29 @@
+# Linija 8 – Gospić - Mogorić - Gornja Ploča
+# zdroj: 8.pdf (likaline.hr)
+# formát: viz .github/scripts/build_likaline.py
+
+[Gospić - Gornja Ploča dir=0]
+days               | 135   | 135
+GOSPIĆ             | 7:50  | 12:00
+GOSPIĆ (želj. st.) | 7:55  | 12:05
+NOVOSELO BILAJSKO  | 7:58  | 12:08
+BILAJ              | 8:01  | 12:11
+BARLETE            | 8:05  | 12:15
+VREBAC             | 8:10  | 12:20
+PAVLOVAC VREBAČKI  | 8:15  | 12:25
+MOGORIĆ            | 8:25  | 12:35
+DONJA PLOČA        | 8:32  | 12:42
+GORNJA PLOČA       | 8:35  | 12:45
+
+[Gornja Ploča - Gospić dir=1]
+days              | 135   | 135
+GORNJA PLOČA      | 8:35  | 12:50
+DONJA PLOČA       | 8:38  | 12:53
+MOGORIĆ           | 8:45  | 13:00
+PAVLOVAC VREBAČKI | 8:55  | 13:10
+VREBAC            | 9:00  | 13:15
+BARLETE           | 9:05  | 13:20
+BILAJ             | 9:09  | 13:24
+NOVOSELO BILAJSKO | 9:12  | 13:27
+GOSPIĆ (želj.st.) | 9:15  | 13:30
+GOSPIĆ            | 9:20  | 13:35
