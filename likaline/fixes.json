@@ -1,4 +1,35 @@
 {
- "_comment": "Opravy chyb v PDF. swap: {\"linka\": [[\"ZASTÁVKA X\", \"ZASTÁVKA Y\"]]} = kde v jízdním řádu řádek X hned následuje Y, prohodí se názvy zastávek (časy zůstanou v řádcích). Názvy jako v timetables/*.txt. Kandidáty vypíše .github/scripts/likaline_check.py.",
- "swap": {}
+ "_comment": "Opravy chyb v PDF. swap: {\"linka\": [pravidla]}; pravidlo [\"X\", \"Y\"] = kde řádek X hned následuje Y, prohodí se; nebo [[\"A\", \"X\", \"Y\"], [\"A\", \"Y\", \"X\"]] = po sobě jdoucí řádky A, X, Y se přeřadí na A, Y, X (sousedé zúží, kde se oprava použije). Mění se jen názvy zastávek, časy zůstávají v řádcích. Názvy jako v timetables/*.txt. Kandidáty vypíše .github/scripts/likaline_check.py.",
+ "swap": {
+  "6": [
+   [
+    [
+     "ČOVINI",
+     "KLANAC",
+     "BRIZOVO POLJE",
+     "OTEŠ"
+    ],
+    [
+     "ČOVINI",
+     "BRIZOVO POLJE",
+     "KLANAC",
+     "OTEŠ"
+    ]
+   ],
+   [
+    [
+     "OTEŠ",
+     "BRIZOVO POLJE",
+     "KLANAC",
+     "ČOVINI"
+    ],
+    [
+     "OTEŠ",
+     "KLANAC",
+     "BRIZOVO POLJE",
+     "ČOVINI"
+    ]
+   ]
+  ]
+ }
 }

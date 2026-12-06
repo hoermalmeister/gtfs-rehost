@@ -176,19 +176,29 @@ def format_timetable(line, info, tables):
     return "\n".join(out)
 
 
-def apply_swaps(tables, pairs, line=""):
-    """fixes.json "swap": stops printed in the wrong order in the PDF. ["X", "Y"] means: where row X
-    is directly followed by row Y, swap the two stop names (the times stay in their rows)."""
-    for x, y in pairs:
-        x, y, hit = norm_name(x), norm_name(y), 0
+def apply_swaps(tables, rules, line=""):
+    """fixes.json "swap": stops printed in the wrong order in the PDF; the stop names are reordered,
+    the times stay in their rows.
+      ["X", "Y"]                      where row X is directly followed by row Y -> Y, X
+      [["A", "X", "Y"], ["A", "Y", "X"]]  consecutive rows A, X, Y -> A, Y, X (neighbours make it specific)"""
+    for rule in rules:
+        if all(isinstance(r, str) for r in rule):
+            old, new = [rule[0], rule[1]], [rule[1], rule[0]]
+        else:
+            old, new = rule
+        old, new = [norm_name(x) for x in old], [norm_name(x) for x in new]
+        if sorted(old) != sorted(new):
+            raise ValueError(f"fixes.json, linka {line}: {old} a {new} nemají stejné zastávky")
+        hit, n = 0, len(old)
         for t in tables:
             st = t["stops"]
-            for i in range(len(st) - 1):
-                if norm_name(st[i][0]) == x and norm_name(st[i + 1][0]) == y:
-                    st[i], st[i + 1] = (st[i + 1][0], st[i][1]), (st[i][0], st[i + 1][1])
+            for i in range(len(st) - n + 1):
+                if [norm_name(x[0]) for x in st[i:i + n]] == old:
+                    names = {norm_name(x[0]): x[0] for x in st[i:i + n]}
+                    st[i:i + n] = [(names[nm], cells) for nm, (_, cells) in zip(new, st[i:i + n])]
                     hit += 1
         if not hit:
-            alerts.append(f"Linka {line}: oprava pořadí {x} -> {y} z fixes.json už v jízdním řádu nesedí "
+            alerts.append(f"Linka {line}: oprava pořadí {' - '.join(old)} z fixes.json už v jízdním řádu nesedí "
                           f"(změnilo se PDF?) – zkontroluj fixes.json.")
 
 
