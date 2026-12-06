@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lika Line – checks the timetables against the stop coordinates in stops.txt.
+"""Lika Line / AureaBus – checks the timetables against the stop coordinates in stops.txt.
 
 1. Possibly swapped stops: two neighbouring stops X, Y where the order Y, X would
    make the route (straight-line distances) clearly shorter.  Detours (závleky) also
@@ -10,7 +10,7 @@
 3. Stops without coordinates / outside the region.
 
 Swaps from fixes.json are applied first, so fixed places disappear from the list.
-Usage: likaline_check.py [likaline]  -> Markdown report on stdout
+Usage: hr_pdf_check.py <feed>  -> Markdown report on stdout
 """
 import collections
 import csv
@@ -20,13 +20,13 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import build_likaline as B  # noqa: E402
+import build_hr_pdf as B  # noqa: E402
 
 feed = sys.argv[1] if len(sys.argv) > 1 else "likaline"
 S = {r["stop_id"]: r for r in csv.DictReader(open(os.path.join(feed, "stops.txt"), encoding="utf-8-sig"))}
 smap = B.load_json(feed, "stops_map.json", {})
 fixes = B.load_json(feed, "fixes.json", {})
-BBOX = (44.0, 45.3, 14.5, 16.2)
+BBOX = B.load_json(feed, "feed.json", {}).get("bbox", [-90, 90, -180, 180])  # lat_min, lat_max, lon_min, lon_max
 
 coord, bad = {}, []
 for sid, r in S.items():
@@ -99,7 +99,7 @@ for f in sorted(glob.glob(os.path.join(feed, "timetables", "*.txt"))):
                 swaps[(line, t["title"], A[1] if A else "(začátek)", X[1], Y[1], E[1] if E else "(konec)")].append(
                     (k + 1, round(do, 1), round(ds, 1), verdict, ts))
 
-print("# Lika Line – kontrola pořadí zastávek a časů\n")
+print(f"# {os.path.basename(os.path.abspath(feed))} – kontrola pořadí zastávek a časů\n")
 print("## Možná prohozené zastávky\n")
 if not swaps:
     print("Nic.\n")

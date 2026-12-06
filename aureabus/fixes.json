@@ -1,0 +1,4 @@
+{
+ "_comment": "Opravy chyb v PDF. swap: {\"linka\": [pravidla]}; pravidlo [\"X\", \"Y\"] = kde řádek X hned následuje Y, prohodí se; nebo [[\"A\", \"X\", \"Y\"], [\"A\", \"Y\", \"X\"]] = po sobě jdoucí řádky A, X, Y se přeřadí na A, Y, X. Mění se jen názvy zastávek, časy zůstávají v řádcích.",
+ "swap": {}
+}

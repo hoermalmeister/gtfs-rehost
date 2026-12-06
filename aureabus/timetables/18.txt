@@ -1,0 +1,20 @@
+# Linija 18 – Čaglin - Latinovac - Kula
+# zdroj: 20260219_aurebus_vozni_red_linija_18.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Čaglin - Kula dir=0]
+days          | RŠ    | RŠ
+ČAGLIN        | 5:35  | 12:00
+LATINOVAC     | 5:39  | 12:04
+NOVA LIPOVICA | 5:43  | 12:08
+POREČ         | 5:44  | 12:09
+KULA          | 5:49  | 12:14
+
+[Kula - Čaglin dir=1]
+days          | RŠ    | RŠ
+KULA          | 14:00 | 20:00
+POREČ         | 14:05 | 20:05
+NOVA LIPOVICA | 14:06 | 20:06
+LATINOVAC     | 14:10 | 20:10
+ČAGLIN        | 14:14 | 20:14
+

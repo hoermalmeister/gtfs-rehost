@@ -1,0 +1,14 @@
+{
+ "_comment": "Ceník AureaBus (JU Požeško-slavonska, platí od 2.3.2026): jednosměrná jízdenka podle ujetých km. Vzdálenosti mezi sousedními zastávkami jsou v distances.json (OSRM z souřadnic ve stops.txt, \"src\": \"ručně\" = ruční hodnota, nepřepisuje se). km_rounding: round = zaokrouhlení na celé km (5,4 -> 5), ceil = každý započatý km.",
+ "type": "distance",
+ "km_rounding": "round",
+ "brackets": [
+  [0, 5, 1.10], [6, 10, 1.60], [11, 20, 2.10], [21, 30, 2.60], [31, 40, 3.20],
+  [41, 50, 3.70], [51, 60, 4.20], [61, 70, 4.80], [71, 80, 5.30], [81, 90, 5.80]
+ ],
+ "passes_info": {
+  "_comment": "Pouze informativně, do GTFS se nepromítá: měsíční karta podle km (radnici / učenici SŠ, studenti, umirovljenici 65+); izrada mjesečne karte 5 € jednokratno.",
+  "mjesecna_radnici": [48.40, 70.40, 92.40, 114.40, 140.80, 162.80, 184.80, 211.20, 233.20, 255.20],
+  "mjesecna_ucenici_umirovljenici": [4.84, 7.04, 9.24, 11.44, 14.08, 16.28, 18.48, 21.12, 23.32, 25.52]
+ }
+}

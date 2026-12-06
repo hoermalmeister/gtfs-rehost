@@ -1,0 +1,20 @@
+# Linija 28 – Čaglin - Imrijevci
+# zdroj: 20260701_aurebus_vozni_red_linija_28.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Čaglin - Imrijevci dir=0]
+days       | 14Š   | RŠ
+ČAGLIN     | 12:00 | 14:20
+MIGALOVCI  | 12:02 | 14:22
+SOVSKI DOL | 12:12 | 14:32
+PAKA       | 12:16 | 14:36
+IMRIJEVCI  | 12:23 | 14:43
+
+[Imrijevci - Čaglin dir=1]
+days       | RŠ    | 14Š   | RŠ
+IMRIJEVCI  | 6:15  | 12:25 | 14:43
+PAKA       | 6:22  | 12:32 | 14:50
+SOVSKI DOL | 6:26  | 12:36 | 14:54
+MIGALOVCI  | 6:36  | 12:46 | 15:04
+ČAGLIN     | 6:38  | 12:48 | 15:05
+

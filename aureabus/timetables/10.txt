@@ -1,0 +1,30 @@
+# Linija 10 – Požega - Šeovci - Ramanovci - Tekić
+# zdroj: 20260219_aurebus_vozni_red_linija_10.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Požega Ak - Tekić dir=0]
+days        | RŠ    | R     | RŠ    | SŠ
+POŽEGA AK   | 11:30 | 13:40 | 19:20 | 11:30
+ALAGINCI    | 11:36 | 13:46 | 19:26 | 11:36
+ŠEOVCI      | 11:39 | 13:49 | 19:29 | 11:39
+TREŠTANOVCI | 11:44 | 13:54 | 19:34 | 11:44
+RAMANOVCI   | 11:46 | 13:56 | 19:36 | 11:46
+TREŠTANOVCI | 11:49 | 13:59 | 19:39 | 11:49
+EMINOVCI    | 11:51 | 14:01 | 19:41 | 11:51
+SVETINJA R  | 11:53 | 14:03 | 19:43 | 11:53
+BERTELOVCI  | 11:56 | 14:06 | 19:46 | 11:56
+TEKIĆ       | 11:59 | 14:09 | 19:49 | 11:59
+
+[Tekić - Požega Ak dir=1]
+days        | RŠ    | R     | RŠ    | R     | SŠ
+TEKIĆ       | 6:15  | 7:00  | 12:15 | 14:15 | 7:00
+BERTELOVCI  | 6:18  | 7:03  | 12:18 | 14:18 | 7:03
+SVETINJA R  | 6:21  | 7:06  | 12:21 | 14:21 | 7:06
+EMINOVCI    | 6:23  | 7:08  | 12:23 | 14:23 | 7:08
+TREŠTANOVCI | 6:25  | 7:10  | 12:25 | 14:25 | 7:10
+RAMANOVCI   | 6:28  | 7:13  | 12:28 | 14:28 | 7:13
+TREŠTANOVCI | 6:30  | 7:15  | 12:30 | 14:30 | 7:15
+ŠEOVCI      | 6:35  | 7:20  | 12:35 | 14:35 | 7:20
+ALAGINCI    | 6:38  | 7:23  | 12:38 | 14:38 | 7:23
+POŽEGA AK   | 6:44  | 7:29  | 12:44 | 14:44 | 7:29
+

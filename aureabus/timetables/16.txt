@@ -1,0 +1,56 @@
+# Linija 16 – Požega - Kutjevo - Bektež - Gradište
+# zdroj: 20260219_aurebus_vozni_red_linija_16.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Požega Ak - Gradište dir=0]
+period                 | 01.09.-14.07. |
+days                   | R             | NŠ
+POŽEGA AK              | 5:15          | 18:00
+POŽEGA - SŠC           | 5:16          | 18:01
+POŽEGA - BOLNICA       | 5:17          | 18:02
+EMINOVCI I             | 5:20          | 18:05
+EMINOVCI II            | 5:21          | 18:06
+SVETINJA R             | 5:22          | 18:07
+BERTELOVCI R           | 5:23          | 18:08
+JAKŠIĆ I               | 5:24          | 18:09
+JAKŠIĆ II              | 5:25          | 18:10
+RADNOVAC               | 5:26          | 18:11
+RAJSAVAC               | 5:27          | 18:12
+CEROVAC                | 5:29          | 18:14
+ŠUMANOVCI              | 5:31          | 18:16
+TOMINOVAC              | 5:32          | 18:17
+BJELIŠEVAC             | 5:33          | 18:18
+FEROVAC                | 5:35          | 18:20
+KUTJEVO - GROBLJE      | 5:39          | 18:24
+KUTJEVO - CENTAR       | 5:40          | 18:25
+KUTJEVO - DVORAC       | 5:41          | 18:26
+KUTJEVO - UL. VINKOMIR | 5:45          | 18:30
+BEKTEŽ                 | 5:47          | 18:32
+GRADIŠTE               | 5:50          | 18:35
+
+[Gradište - Požega Ak dir=1]
+period                 | 01.09.-14.07. | 01.09.-14.07.
+days                   | R             | N
+GRADIŠTE               | 16:55         | 16:55
+BEKTEŽ                 | 16:58         | 16:58
+KUTJEVO - UL. VINKOMIR | 17:00         | 17:00
+KUTJEVO - DVORAC       | 17:04         | 17:04
+KUTJEVO - CENTAR       | 17:05         | 17:05
+KUTJEVO - GROBLJE      | 17:06         | 17:06
+FEROVAC                | 17:10         | 17:10
+BJELIŠEVAC             | 17:12         | 17:12
+TOMINOVAC              | 17:13         | 17:13
+ŠUMANOVCI              | 17:14         | 17:14
+CEROVAC                | 17:16         | 17:16
+RAJSAVAC               | 17:18         | 17:18
+RADNOVAC               | 17:19         | 17:19
+JAKŠIĆ II              | 17:20         | 17:20
+JAKŠIĆ I               | 17:21         | 17:21
+BERTELOVCI R           | 17:22         | 17:22
+SVETINJA R             | 17:23         | 17:23
+EMINOVCI II            | 17:24         | 17:24
+EMINOVCI I             | 17:25         | 17:25
+POŽEGA - BOLNICA       | 17:28         | 17:28
+POŽEGA - SŠC           | 17:29         | 17:29
+POŽEGA AK              | 17:30         | 17:30
+

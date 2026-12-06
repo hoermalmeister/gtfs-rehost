@@ -1,0 +1,42 @@
+# Linija 2 – Pakrac - Lipik - Marino Selo
+# zdroj: 20260219_aurebus_vozni_red_linija_2.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Pakrac - Marino Selo dir=0]
+days             | R     | R     | RŠ    | S
+PAKRAC           | 11:00 | 13:55 | 15:15 | 13:55
+FILIPOVAC        | 11:04 | 13:59 | 15:19 | 13:59
+LIPIK - CENTAR   | 11:06 | 14:01 | 15:21 | 14:01
+LIPIK - STUDENAC | 11:08 | 14:03 | 15:23 | 14:03
+DOBROVAC I       | 11:10 | 14:05 | 15:25 | 14:05
+DOBROVAC II      | 11:12 | 14:07 | 15:27 | 14:07
+KUKUNJEVAC I     | 11:14 | 14:09 | 15:29 | 14:09
+KUKUNJEVAC II    | 11:16 | 14:11 | 15:31 | 14:11
+KUKUNJEVAC III   | 11:19 | 14:14 | 15:34 | 14:14
+BREZINE          | 11:22 | 14:17 | 15:37 | 14:17
+GAJ              | 11:29 | 14:24 | 15:44 | 14:24
+POLJANA          | 11:34 | 14:29 | 15:49 | 14:29
+ANTUNOVAC I      | 11:38 | 14:33 | 15:53 | 14:33
+ANTUNOVAC II     | 11:39 | 14:34 | 15:54 | 14:34
+ANTUNOVAC I      | 11:40 | 14:35 | 15:55 | 14:35
+MARINO SELO      | 11:44 | 14:39 | 15:59 | 14:39
+
+[Marino Selo - Pakrac dir=1]
+days             | R     | RŠ    | R     | S
+MARINO SELO      | 6:00  | 6:50  | 12:00 | 6:00
+ANTUNOVAC I      | 6:04  | 6:54  | 12:04 | 6:04
+ANTUNOVAC II     | 6:05  | 6:55  | -     | 6:05
+ANTUNOVAC I      | 6:06  | 6:56  | -     | 6:06
+POLJANA          | 6:10  | 7:00  | 12:08 | 6:10
+GAJ              | 6:15  | 7:05  | 12:13 | 6:15
+BREZINE          | 6:22  | 7:12  | -     | 6:22
+KUKUNJEVAC III   | 6:25  | 7:15  | 12:16 | 6:25
+KUKUNJEVAC II    | 6:28  | 7:18  | 12:19 | 6:28
+KUKUNJEVAC I     | 6:30  | 7:20  | 12:21 | 6:30
+DOBROVAC II      | 6:32  | 7:22  | 12:23 | 6:32
+DOBROVAC I       | 6:34  | 7:24  | 12:25 | 6:34
+LIPIK - STUDENAC | 6:36  | 7:26  | 12:27 | 6:36
+LIPIK - CENTAR   | 6:38  | 7:28  | 12:29 | 6:38
+FILIPOVAC        | 6:40  | 7:30  | 12:31 | 6:40
+PAKRAC           | 6:44  | 7:34  | 12:35 | 6:44
+
