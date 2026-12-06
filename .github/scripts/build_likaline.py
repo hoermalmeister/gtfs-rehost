@@ -24,6 +24,7 @@ Hand-maintained in the feed folder:
   lines.json        per line: name, source PDF, auto rules
   timetables/*.txt  timetables (see format below)
   calendar.json     school calendar (Croatia)
+  fixes.json        corrections of the PDFs: "swap" = stops printed in the wrong order
   fares.json        zones and prices (cjenik)
   agency.txt, LICENSE.txt
 
@@ -173,6 +174,22 @@ def format_timetable(line, info, tables):
             out.append(row(s, [x or "-" for x in v]))
         out.append("")
     return "\n".join(out)
+
+
+def apply_swaps(tables, pairs, line=""):
+    """fixes.json "swap": stops printed in the wrong order in the PDF. ["X", "Y"] means: where row X
+    is directly followed by row Y, swap the two stop names (the times stay in their rows)."""
+    for x, y in pairs:
+        x, y, hit = norm_name(x), norm_name(y), 0
+        for t in tables:
+            st = t["stops"]
+            for i in range(len(st) - 1):
+                if norm_name(st[i][0]) == x and norm_name(st[i + 1][0]) == y:
+                    st[i], st[i + 1] = (st[i + 1][0], st[i][1]), (st[i][0], st[i + 1][1])
+                    hit += 1
+        if not hit:
+            alerts.append(f"Linka {line}: oprava pořadí {x} -> {y} z fixes.json už v jízdním řádu nesedí "
+                          f"(změnilo se PDF?) – zkontroluj fixes.json.")
 
 
 # --------------------------------------------------- draft -> timetable
@@ -387,6 +404,7 @@ def build(feed):
     smap = load_json(feed, "stops_map.json", {})
     cfg = load_json(feed, "calendar.json")
     fares = load_json(feed, "fares.json")
+    fixes = load_json(feed, "fixes.json", {})
 
     def stop_id(line, name):
         n = norm_name(name)
@@ -401,6 +419,7 @@ def build(feed):
             continue
         with open(path, encoding="utf-8") as f:
             tables = parse_timetable(f.read())
+        apply_swaps(tables, fixes.get("swap", {}).get(line, []), line)
         rid = line
         routes.append({"route_id": rid, "agency_id": "LIKALINE", "route_short_name": line,
                        "route_long_name": info.get("name", ""), "route_type": "3",

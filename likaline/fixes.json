@@ -1,0 +1,4 @@
+{
+ "_comment": "Opravy chyb v PDF. swap: {\"linka\": [[\"ZASTÁVKA X\", \"ZASTÁVKA Y\"]]} = kde v jízdním řádu řádek X hned následuje Y, prohodí se názvy zastávek (časy zůstanou v řádcích). Názvy jako v timetables/*.txt. Kandidáty vypíše .github/scripts/likaline_check.py.",
+ "swap": {}
+}
