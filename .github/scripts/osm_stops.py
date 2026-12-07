@@ -26,7 +26,8 @@ import xml.sax.saxutils as su
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_hr_pdf as B  # noqa: E402
 
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 MATCH_M = 50      # any existing bus stop this close is reused
 MATCH_NAMED_M = 100  # up to this distance only if its name fits (empty, same, or same without the number)
 UA = {"User-Agent": "gtfs-rehost (+https://github.com/hoermalmeister/gtfs-rehost)"}
