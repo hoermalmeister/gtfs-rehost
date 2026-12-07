@@ -1018,6 +1018,12 @@ def main():
             return
         if cmd == "update":
             update(feed)
+            if CFG.get("osm_network"):  # stop positions are maintained in OpenStreetMap
+                import osm_stops
+                try:
+                    osm_stops.sync(feed, log=log)
+                except (Exception, SystemExit) as e:  # noqa: BLE001
+                    log(f"osm sync failed: {e}")
         build(feed, compute=cmd in ("update", "distances"))
     finally:
         if cmd != "draft":
