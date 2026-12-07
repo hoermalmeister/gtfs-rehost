@@ -1,0 +1,3461 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' generator='gtfs-rehost osm_stops.py' upload='true'>
+  <node id='-1' lat='44.6395783' lon='15.2496322'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Aleksinica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ALEKSINICA" />
+  </node>
+  <node id='-2' lat='44.8397589' lon='14.9656836'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Babić Sića (ulaz u NP Sj. Velebit)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BABIC_SICA_ULAZ_U_NP_SJ_VELEBIT" />
+  </node>
+  <node id='-3' lat='44.3766467' lon='15.2678633'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Barić Draga" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BARIC_DRAGA" />
+  </node>
+  <node id='-4' lat='44.5347547' lon='15.4695319'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Barlete" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BARLETE" />
+  </node>
+  <node id='-5' lat='44.5261708' lon='15.1761075'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Baške Oštarije" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BASKE_OSTARIJE" />
+  </node>
+  <node id='-6' lat='44.5183386' lon='15.4356650'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bilaj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BILAJ" />
+  </node>
+  <node id='-7' lat='44.7045619' lon='15.7485372'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bjelopolje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BJELOPOLJE" />
+  </node>
+  <node id='4973580070' lat='44.9988628' lon='15.1298528' version='8' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brinje 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRINJE_1" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='4972505103' lat='45.0006297' lon='15.1338736' version='4' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brinje 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRINJE_2" />
+  </node>
+  <node id='-8' lat='44.5984911' lon='15.3111031'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brizovo Polje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRIZOVO_POLJE" />
+  </node>
+  <node id='-9' lat='44.9480103' lon='15.1257408'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlog 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLOG_1" />
+  </node>
+  <node id='-10' lat='44.9384589' lon='15.1265267'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlog 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLOG_2" />
+  </node>
+  <node id='-11' lat='44.5007408' lon='15.2702325'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brušane" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRUSANE" />
+  </node>
+  <node id='12745421021' lat='44.5826576' lon='15.3952777' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Budak" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BUDAK" />
+  </node>
+  <node id='-12' lat='44.6709328' lon='15.6108400'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bunić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BUNIC" />
+  </node>
+  <node id='-13' lat='45.0258819' lon='14.8875453'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bunica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BUNICA" />
+  </node>
+  <node id='-14' lat='44.5508781' lon='14.9185522'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Caska" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CASKA" />
+  </node>
+  <node id='-15' lat='44.9524761' lon='15.6400589'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čatrnja" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CATRNJA" />
+  </node>
+  <node id='2167095281' lat='44.5655446' lon='15.0217336' version='7' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cesarica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CESARICA" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='12745360470' lat='44.8284014' lon='15.2998002' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čovići 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="COVICI_1_ZADRUGA" />
+  </node>
+  <node id='-16' lat='44.8182847' lon='15.3105764'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čovići 2 (kod kružnog toka)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="COVICI_2_KOD_KRUZNOG_TOKA" />
+  </node>
+  <node id='-17' lat='44.8559008' lon='15.2723964'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čovići (kružni tok)/Staro Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="COVICI_KRUZNI_TOK_STARO_SELO" />
+  </node>
+  <node id='-18' lat='44.5869958' lon='15.3151700'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čovini" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="COVINI" />
+  </node>
+  <node id='12745507727' lat='44.9537608' lon='15.3118904' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dabar" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DABAR" />
+  </node>
+  <node id='-19' lat='44.6526783' lon='15.7185636'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Debelo Brdo - raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DEBELO_BRDO_R" />
+  </node>
+  <node id='-20' lat='44.8198122' lon='15.0911831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Devčići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DEVCICI" />
+  </node>
+  <node id='-21' lat='44.3957575' lon='15.2441131'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Devčić Draga" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DEVCIC_DRAGA" />
+  </node>
+  <node id='-22' lat='44.5797486' lon='15.9207975'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dnopolje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DNOPOLJE" />
+  </node>
+  <node id='-23' lat='44.4584775' lon='15.6482917'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Ploča" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJA_PLOCA" />
+  </node>
+  <node id='-24' lat='44.6458264' lon='15.1944672'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Pazarište" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJE_PAZARISTE" />
+  </node>
+  <node id='-25' lat='44.8446928' lon='15.4957464'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Babin Potok" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_BABIN_POTOK" />
+  </node>
+  <node id='-26' lat='44.6247572' lon='15.2498158'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Filipovići (?)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_FILIPOVICI" />
+  </node>
+  <node id='-27' lat='44.7652661' lon='15.2187372'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Kosinj (Selište brana)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_KOSINJ_SELISTE_BRANA" />
+  </node>
+  <node id='-28' lat='44.7599714' lon='15.2469650'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Kosinj (Selište crkva)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_KOSINJ_SELISTE_CRKVA" />
+  </node>
+  <node id='-29' lat='44.5510917' lon='15.9599708'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Lapac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_LAPAC" />
+  </node>
+  <node id='-30' lat='44.9709006' lon='14.9721328'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Lopci" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_LOPCI" />
+  </node>
+  <node id='4460791375' lat='44.9484668' lon='15.6736570' version='4' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Drežnik Grad" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DREZNIK_GRAD" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='12745507728' lat='44.8757315' lon='15.2487456' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubrava" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DUBRAVA" />
+  </node>
+  <node id='-31' lat='44.8177269' lon='15.1846358'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dulibe" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DULIBE" />
+  </node>
+  <node id='-32' lat='44.6838700' lon='14.9348986'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dušikrava (magistrala)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DUSIKRAVA_MAGISTRALA" />
+  </node>
+  <node id='-33' lat='44.6939950' lon='15.8053494'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Frkašić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="FRKASIC" />
+  </node>
+  <node id='12745507732' lat='44.9107781' lon='15.2768647' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Glavace" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GLAVACE" />
+  </node>
+  <node id='-34' lat='44.8709797' lon='15.2032703'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gomerčići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GOMERCICI" />
+  </node>
+  <node id='-35' lat='44.8565517' lon='15.1593544'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gorići (Lipovlje - raskrižje)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORICI_LIPOVLJE_R" />
+  </node>
+  <node id='-36' lat='44.4451236' lon='15.6649714'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornja Ploča" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJA_PLOCA" />
+  </node>
+  <node id='-37' lat='44.8396803' lon='15.4470242'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Vrhovine" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_VRHOVINE" />
+  </node>
+  <node id='-38' lat='44.8332303' lon='15.5399922'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornji Babin Potok" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJI_BABIN_POTOK" />
+  </node>
+  <node id='-39' lat='44.7156633' lon='15.2751572'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornji Kosinj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJI_KOSINJ" />
+  </node>
+  <node id='-40' lat='44.9731286' lon='14.9689981'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornji Lopci" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJI_LOPCI" />
+  </node>
+  <node id='-41' lat='44.5483094' lon='15.3681403'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GOSPIC" />
+  </node>
+  <node id='-42' lat='44.5513600' lon='15.3774133'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gospić 1 (kod Gimnazije - Budačka cesta)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GOSPIC_1_KOD_GIMNAZIJE_BUDACKA_CESTA" />
+  </node>
+  <node id='12745421024' lat='44.5703206' lon='15.3885426' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gospić 2 - Servis Orešković" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GOSPIC_2_KOD_SERVISA_ORESKOVIC_BUDACKA_CESTA" />
+  </node>
+  <node id='-43' lat='44.5355422' lon='15.3935317'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gospić - Željeznička stanica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GOSPIC_ZELJ_ST" />
+  </node>
+  <node id='-44' lat='44.9734400' lon='15.6480744'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Grabovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRABOVAC" />
+  </node>
+  <node id='-45' lat='44.6821194' lon='15.7362378'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Grabušić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRABUSIC" />
+  </node>
+  <node id='4275445291' lat='44.2959854' lon='15.8451180' version='3' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gračac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRACAC" />
+  </node>
+  <node id='-46' lat='44.7231144' lon='15.7364558'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gradina Korenička" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRADINA_KORENICKA" />
+  </node>
+  <node id='-47' lat='44.7718247' lon='15.6066219'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Homoljac 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="HOMOLJAC_1" />
+  </node>
+  <node id='-48' lat='44.7694286' lon='15.6383789'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Homoljac 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="HOMOLJAC_2" />
+  </node>
+  <node id='-49' lat='44.9103367' lon='15.1427019'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Hrvatsko Polje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="HRVATSKO_POLJE" />
+  </node>
+  <node id='-50' lat='44.8713828' lon='15.2203536'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ino" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="INO" />
+  </node>
+  <node id='11380538037' lat='44.9645759' lon='15.6537044' version='7' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Irinovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="IRINOVAC" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-51' lat='45.0454208' lon='15.1811992'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jelvica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JELVICA" />
+  </node>
+  <node id='-52' lat='45.0532636' lon='15.2070883'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jezerane" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JEZERANE" />
+  </node>
+  <node id='2150756050' lat='44.8560107' lon='15.6495021' version='7' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jezerce" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JEZERCE" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2598692210' lat='44.5745028' lon='15.7505316' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jošani" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JOSANI" />
+  </node>
+  <node id='-53' lat='44.6263278' lon='15.2044178'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kalinovača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KALINOVACA" />
+  </node>
+  <node id='-54' lat='44.5399781' lon='15.3498700'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kaniža Gospička" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KANIZA_GOSPICKA" />
+  </node>
+  <node id='-55' lat='44.8117169' lon='15.6816300'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kapela Korenička" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KAPELA_KORENICKA" />
+  </node>
+  <node id='4404694845' lat='44.5267030' lon='15.0713840' version='7' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Karlobag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KARLOBAG" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-56' lat='44.6321500' lon='15.2953639'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Klanac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KLANAC" />
+  </node>
+  <node id='-57' lat='45.0970428' lon='14.8502261'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Klenovica (magistrala)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KLENOVICA_MAGISTRALA" />
+  </node>
+  <node id='-58' lat='44.4912664' lon='14.9623092'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kolan" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOLAN" />
+  </node>
+  <node id='-59' lat='44.9151850' lon='15.1574117'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kompolje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOMPOLJE" />
+  </node>
+  <node id='-60' lat='44.9237292' lon='15.1389478'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kompolje 1 (ulaz na Hrvatsko Polje)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOMPOLJE_1_ULAZ_NA_HRV_POLJE" />
+  </node>
+  <node id='-61' lat='44.9053669' lon='15.1719903'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kompolje 2 (izlaz na Hrvatsko Polje)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOMPOLJE_2_IZLAZ_NA_HRV_POLJE" />
+  </node>
+  <node id='4438898033' lat='44.9237980' lon='15.6195467' version='3' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Korana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KORANA" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='-62' lat='44.7440833' lon='15.7063636'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KORENICA" />
+  </node>
+  <node id='-63' lat='44.7107058' lon='15.2121722'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kosinjski Bakovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOSINJSKI_BAKOVAC" />
+  </node>
+  <node id='-64' lat='44.7356592' lon='15.2742797'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kosinj (most)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOSINJ_MOST" />
+  </node>
+  <node id='12745360478' lat='44.6997778' lon='15.3725865' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kosinj - Raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOSINJ_R" />
+  </node>
+  <node id='-65' lat='44.8213806' lon='15.0516069'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krasno Pilana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASNO_PILANA" />
+  </node>
+  <node id='-66' lat='44.8200764' lon='15.0707928'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krasno Polje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASNO_POLJE" />
+  </node>
+  <node id='-67' lat='44.6775853' lon='15.6335744'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krbavica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRBAVICA" />
+  </node>
+  <node id='8785012255' lat='45.0270535' lon='15.1656778' version='1' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Križpolje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRIZPOLJE" />
+  </node>
+  <node id='-68' lat='45.0339358' lon='15.1349408'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Križ Kamenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRIZ_KAMENICA" />
+  </node>
+  <node id='-69' lat='45.0275100' lon='15.1657597'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Križ Kamenica - raskrižje (Križpolje)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRIZ_KAMENICA_R_KRIZPOLJE" />
+  </node>
+  <node id='-70' lat='44.7294144' lon='15.3185356'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krš" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRS" />
+  </node>
+  <node id='12745360475' lat='44.7376398' lon='15.3640745' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krš - Raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRS_R" />
+  </node>
+  <node id='-71' lat='44.7710392' lon='15.1675933'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kučišta" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KUCISTA" />
+  </node>
+  <node id='-72' lat='44.5312619' lon='14.9629994'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kustići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KUSTICI" />
+  </node>
+  <node id='-73' lat='44.8248953' lon='15.1422831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kuterevo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KUTEREVO" />
+  </node>
+  <node id='-74' lat='44.8443706' lon='15.1200950'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kuterevo - raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KUTEREVO_R" />
+  </node>
+  <node id='12745360479' lat='44.6777648' lon='15.3831996' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kvarte" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KVARTE" />
+  </node>
+  <node id='-75' lat='44.5431325' lon='15.1033150'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ledenik Cesarički (?)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LEDENIK_CESARICKI" />
+  </node>
+  <node id='-76' lat='44.5250281' lon='15.1172625'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ledenik Cesarički - raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LEDENIK_CESARICKI_R" />
+  </node>
+  <node id='-77' lat='44.9819136' lon='15.2237339'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Letinac (crkva)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LETINAC_CRKVA" />
+  </node>
+  <node id='-78' lat='44.9735956' lon='15.2408442'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Letinac (raskrižje Rajkovići-Vičići)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LETINAC_R_RAJKOVICI_VICICI" />
+  </node>
+  <node id='-79' lat='44.5186636' lon='15.3390544'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lički Novi" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKI_NOVI" />
+  </node>
+  <node id='12745421014' lat='44.6041030' lon='15.4241662' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lički Osik 1 - Naselje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKI_OSIK_1_NASELJE" />
+  </node>
+  <node id='12745421018' lat='44.6021312' lon='15.4101080' version='4' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lički Osik 2 - Crkva" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKI_OSIK_2_CRKVA" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='12745421020' lat='44.5967158' lon='15.4049301' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lički Osik 3 - Stari Lički Osik" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKI_OSIK_3_STARI_LICKI_OSIK" />
+  </node>
+  <node id='-80' lat='44.4914069' lon='15.4608967'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lički Ribnik" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKI_RIBNIK" />
+  </node>
+  <node id='-81' lat='44.3605292' lon='15.6899050'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ličko Cerje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKO_CERJE" />
+  </node>
+  <node id='12745360471' lat='44.8065960' lon='15.3215129' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ličko lešče 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKO_LESCE_1_PTT" />
+  </node>
+  <node id='12745360473' lat='44.7735228' lon='15.3584532' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ličko Lešće 2 - Željeznička stanica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKO_LESCE_2_ZELJ_ST" />
+  </node>
+  <node id='-82' lat='44.8801594' lon='15.7121697'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ličko Petrovo Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LICKO_PETROVO_SELO" />
+  </node>
+  <node id='-83' lat='45.0063403' lon='15.2680511'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipice" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPICE" />
+  </node>
+  <node id='-84' lat='44.8338953' lon='15.1880711'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipovlje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPOVLJE" />
+  </node>
+  <node id='-85' lat='44.7508897' lon='15.2154744'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipovo Polje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPOVO_POLJE" />
+  </node>
+  <node id='-86' lat='44.6674456' lon='15.5690883'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ljubovo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LJUBOVO" />
+  </node>
+  <node id='-87' lat='44.9066747' lon='14.9480228'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lopci" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LOPCI" />
+  </node>
+  <node id='-88' lat='44.3729569' lon='15.6661028'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lovinac 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LOVINAC_1" />
+  </node>
+  <node id='-89' lat='44.3917861' lon='15.6865031'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lovinac (naselje)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LOVINAC_NASELJE" />
+  </node>
+  <node id='3828344591' lat='44.4405041' lon='15.1909500' version='8' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Lukovo Šugarje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUKOVO_SUGARJE" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-90' lat='44.9812589' lon='14.9803506'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Majorija" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MAJORIJA" />
+  </node>
+  <node id='-91' lat='44.6473636' lon='15.1717758'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Plana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MALA_PLANA" />
+  </node>
+  <node id='-92' lat='44.4784136' lon='14.9203617'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mandre" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MANDRE" />
+  </node>
+  <node id='-93' lat='44.8708436' lon='15.1920103'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Marković Gaj (?)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MARKOVIC_GAJ" />
+  </node>
+  <node id='-94' lat='44.4555322' lon='15.5081919'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Medak" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MEDAK" />
+  </node>
+  <node id='-95' lat='44.9688325' lon='15.0123878'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Melnice" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MELNICE" />
+  </node>
+  <node id='11251836268' lat='44.5084400' lon='15.0102763' version='4' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Metajna" />
+    <tag k="name:signed" v="no" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="METAJNA" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-96' lat='44.8708136' lon='15.2127911'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mlinarići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MLINARICI" />
+  </node>
+  <node id='-97' lat='44.4892308' lon='15.5913378'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mogorić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MOGORIC" />
+  </node>
+  <node id='-98' lat='44.8708033' lon='15.6328956'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mukinje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MUKINJE" />
+  </node>
+  <node id='-99' lat='44.5471169' lon='14.8928514'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novalja AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVALJA" />
+  </node>
+  <node id='-100' lat='45.1258231' lon='14.7918533'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novi Vinodolski" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVI_VINODOLSKI" />
+  </node>
+  <node id='-101' lat='44.5153797' lon='15.4211114'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novoselo Bilajsko" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVOSELO_BILAJSKO" />
+  </node>
+  <node id='-102' lat='44.5193369' lon='15.3088903'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novoselo Trnovačko" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVOSELO_TRNOVACKO" />
+  </node>
+  <node id='-103' lat='44.8738097' lon='14.9837958'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Oltari" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OLTARI" />
+  </node>
+  <node id='-104' lat='44.6203878' lon='15.2710569'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Oteš (?)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OTES" />
+  </node>
+  <node id='-105' lat='44.8681069' lon='15.2328853'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OTOCAC" />
+  </node>
+  <node id='-106' lat='44.8769794' lon='15.2042628'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Otočac - Brezik" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OTOCAC_BREZIK" />
+  </node>
+  <node id='2392675623' lat='44.4470768' lon='15.0524579' version='12' action='modify'>
+    <tag k="addr:city" v="Pag" />
+    <tag k="addr:street" v="Šetalište Carbonera" />
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Pag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="operator" v="Antonio Tours" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PAG" />
+    <tag k="shelter" v="yes" />
+    <tag k="source" v="survey" />
+    <tag k="tactile_paving" v="no" />
+    <tag k="website" v="https://antoniotours.hr/" />
+  </node>
+  <node id='-107' lat='44.4284711' lon='15.5432906'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Papuča" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PAPUCA" />
+  </node>
+  <node id='1951382680' lat='44.4195214' lon='15.6606048' version='4' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Parčići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PARCICI" />
+  </node>
+  <node id='-108' lat='44.5112497' lon='15.5387789'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Pavlovac Vrebački" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PAVLOVAC_VREBACKI" />
+  </node>
+  <node id='-109' lat='44.6415747' lon='15.7206094'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Pećane" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PECANE" />
+  </node>
+  <node id='-110' lat='44.9706878' lon='14.9826017'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Perdasi" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PERDASI" />
+  </node>
+  <node id='1886680815' lat='44.6493220' lon='15.3840123' version='5' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Perušić A" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PERUSIC" />
+  </node>
+  <node id='-111' lat='44.8969494' lon='15.6048528'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Plitvica Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PLITVICA_SELO" />
+  </node>
+  <node id='-112' lat='44.8818589' lon='15.6234197'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Plitvička Jezera" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PLITVICKA_JEZERA" />
+  </node>
+  <node id='-113' lat='44.5840019' lon='15.6310831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podlapača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODLAPACA" />
+  </node>
+  <node id='-114' lat='44.5290436' lon='15.3386228'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podoštra 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODOSTRA_1" />
+  </node>
+  <node id='-115' lat='44.5258503' lon='15.3309219'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podoštra 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODOSTRA_2" />
+  </node>
+  <node id='12745507733' lat='44.8897164' lon='15.2700951' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podum-Raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODUM_R" />
+  </node>
+  <node id='-116' lat='44.9218619' lon='15.6016803'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Poljanak" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="POLJANAK" />
+  </node>
+  <node id='-117' lat='45.1164672' lon='14.8201528'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Povile" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="POVILE" />
+  </node>
+  <node id='4438986803' lat='44.8361143' lon='15.6694177' version='5' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Prijeboj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRIJEBOJ" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='-118' lat='44.6018997' lon='14.9705797'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Prizna (trajektna luka)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRIZNA_TRAJEKTNA_LUKA" />
+  </node>
+  <node id='-119' lat='44.9859411' lon='15.0688486'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Prokike" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PROKIKE" />
+  </node>
+  <node id='-120' lat='44.8457339' lon='15.2700383'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Prozor" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PROZOR" />
+  </node>
+  <node id='12745421013' lat='44.6325963' lon='15.3972765' version='2' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Prvan Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRVAN_SELO" />
+  </node>
+  <node id='-121' lat='44.3939794' lon='15.5911511'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Raduč 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RADUC_1" />
+  </node>
+  <node id='-122' lat='44.4023306' lon='15.5788172'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Raduč 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RADUC_2" />
+  </node>
+  <node id='6613056088' lat='44.9923546' lon='15.6486726' version='5' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rakovica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RAKOVICA" />
+    <tag k="shelter" v="yes" />
+    <tag k="source" v="Mapillary" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-123' lat='44.7682481' lon='15.4108019'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ramljani" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RAMLJANI" />
+  </node>
+  <node id='-124' lat='44.9592472' lon='15.0933606'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rapain Klanac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RAPAIN_KLANAC" />
+  </node>
+  <node id='4319237950' lat='44.9054951' lon='15.6117158' version='7' action='modify'>
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2026-04-30" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rastovača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RASTOVACA" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='4406998757' lat='44.5527917' lon='15.0403297' version='9' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Ribarica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RIBARICA" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-125' lat='44.3370167' lon='15.7445369'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ričice" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RICICE" />
+  </node>
+  <node id='-126' lat='44.7708258' lon='15.6908631'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rudanovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RUDANOVAC" />
+  </node>
+  <node id='-127' lat='44.7701844' lon='15.1959775'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rudinka" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RUDINKA" />
+  </node>
+  <node id='-128' lat='44.8438703' lon='15.4641611'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rudopolje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RUDOPOLJE" />
+  </node>
+  <node id='2150756137' lat='44.9432409' lon='15.6326889' version='7' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Selište Drežničko" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SELISTE_DREZNICKO" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='4403328954' lat='44.9897487' lon='14.9001329' version='6' action='modify'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Senj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SENJ" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-129' lat='45.0064181' lon='14.8960906'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Senj (3. Draga)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SENJ_3_DRAGA" />
+  </node>
+  <node id='-130' lat='45.0442783' lon='14.8782133'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sibinj Krmpotski" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SIBINJ_KRMPOTSKI" />
+  </node>
+  <node id='-131' lat='44.4657994' lon='14.9676767'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Šimuni" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SIMUNI" />
+  </node>
+  <node id='-132' lat='44.9464750' lon='15.1579836'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Šimunići (?)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SIMUNICI" />
+  </node>
+  <node id='-133' lat='44.8289072' lon='15.3316369'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sinac 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SINAC_1" />
+  </node>
+  <node id='-134' lat='44.8401019' lon='15.3240831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sinac 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SINAC_2" />
+  </node>
+  <node id='-135' lat='44.8611850' lon='15.3050794'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mramol" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SINAC_DABAR_R_PODUM_R" />
+  </node>
+  <node id='-136' lat='44.6159242' lon='15.4559606'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Široka Kula" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SIROKA_KULA" />
+  </node>
+  <node id='-137' lat='44.5645358' lon='15.3179342'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Smiljan" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SMILJAN" />
+  </node>
+  <node id='-138' lat='45.0888081' lon='14.8539050'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Smokvica (magistrala)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SMOKVICA_MAGISTRALA" />
+  </node>
+  <node id='-139' lat='44.9416969' lon='15.6519469'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Smoljanac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SMOLJANAC" />
+  </node>
+  <node id='-140' lat='44.8560814' lon='15.2716972'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Špilnik" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SPILNIK" />
+  </node>
+  <node id='-141' lat='45.0404294' lon='15.2411722'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Stajnica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STAJNICA" />
+  </node>
+  <node id='-142' lat='44.5748814' lon='14.8904203'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Stara Novalja" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STARA_NOVALJA" />
+  </node>
+  <node id='-143' lat='44.3163189' lon='15.7953817'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Štikada" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STIKADA" />
+  </node>
+  <node id='-144' lat='44.3184311' lon='15.7720881'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Štikada 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STIKADA_1" />
+  </node>
+  <node id='-145' lat='44.3240533' lon='15.7630608'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Štikada 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STIKADA_2" />
+  </node>
+  <node id='-146' lat='44.7201186' lon='14.8918253'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Stinica (trajektno pristanište)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STINICA_TRAJEKTNO_PRISTANISTE" />
+  </node>
+  <node id='-147' lat='44.7083536' lon='15.3508694'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Studenci" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STUDENCI" />
+  </node>
+  <node id='-148' lat='44.5255192' lon='15.1262697'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sušanj Cesarički" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SUSANJ_CESARICKI" />
+  </node>
+  <node id='-149' lat='45.0146214' lon='14.8915142'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveta Jelena" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SVETA_JELENA" />
+  </node>
+  <node id='-150' lat='44.6725208' lon='15.3607750'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveti Marko" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SVETI_MARKO" />
+  </node>
+  <node id='-151' lat='44.3614508' lon='15.6536336'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveti Rok" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SVETI_ROK" />
+  </node>
+  <node id='-152' lat='44.8715433' lon='15.1750986'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Švica 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SVICA_1" />
+  </node>
+  <node id='-153' lat='44.8682508' lon='15.1703939'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Švica 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SVICA_2" />
+  </node>
+  <node id='-154' lat='44.6275650' lon='14.9701167'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sv. Ivan Lomivrat (magistrala)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SV_IVAN_LOMIVRAT_MAGISTRALA" />
+  </node>
+  <node id='-155' lat='44.9290667' lon='14.9213269'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveti Juraj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SV_JURAJ" />
+  </node>
+  <node id='-156' lat='44.9733025' lon='14.9574514'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveti Križ" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SV_KRIZ" />
+  </node>
+  <node id='1902904121' lat='44.3625112' lon='15.2839429' version='9' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sveta Marija Magdalena" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SV_MARIJA_MAGDALENA" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='-157' lat='44.9739044' lon='14.9794564'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tukanići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="TUKANICI" />
+  </node>
+  <node id='-158' lat='44.7837458' lon='15.5179464'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Turjanski" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="TURJANSKI" />
+  </node>
+  <node id='5477949839' lat='44.5325561' lon='15.7621488' version='3' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Udbina" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="UDBINA" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='6121501985' lat='44.9061656' lon='15.7211592' version='5' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vaganac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="note:ar" v="لاري تاع لبوس ،ندير." />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VAGANAC" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='-159' lat='44.6657483' lon='15.3817433'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Varoš" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VAROS" />
+  </node>
+  <node id='-160' lat='44.6507000' lon='15.1642781'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Velika Plana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VELIKA_PLANA" />
+  </node>
+  <node id='-161' lat='44.5260808' lon='15.0896889'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vidovac Cesarički" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VIDOVAC_CESARICKI" />
+  </node>
+  <node id='-162' lat='45.0435019' lon='15.0854022'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vodoteč" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VODOTEC" />
+  </node>
+  <node id='-163' lat='44.8715981' lon='14.9845575'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Volarice - raskrižje" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VOLARICE_R" />
+  </node>
+  <node id='-164' lat='44.8451175' lon='14.9959717'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Volarice (raskrižje za Babić Siću - ulaz u NP Sj. Velebit)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VOLARICE_RASKRIZJE_ZA_BABIC_SICA_ULAZ_U_NP_SJ_VELEBIT" />
+  </node>
+  <node id='4439551793' lat='44.7558833' lon='15.6990693' version='5' action='modify'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vranovača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRANOVACA" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='-165' lat='44.6346694' lon='15.2641378'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vranovine" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRANOVINE" />
+  </node>
+  <node id='-166' lat='44.9761342' lon='14.9958478'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vratnik" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRATNIK" />
+  </node>
+  <node id='-167' lat='44.5247717' lon='15.5038306'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrebac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VREBAC" />
+  </node>
+  <node id='-168' lat='44.7683125' lon='15.6713264'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrelo Koreničko" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRELO_KORENICKO" />
+  </node>
+  <node id='-169' lat='44.8517794' lon='15.4234914'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrhovine 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRHOVINE_1" />
+  </node>
+  <node id='-170' lat='44.8487128' lon='15.4377000'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrhovine 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRHOVINE_2" />
+  </node>
+  <node id='-171' lat='44.7883619' lon='15.3680283'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrilo Gacke" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRILO_GACKE" />
+  </node>
+  <node id='-172' lat='44.7145131' lon='15.6836136'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrpile" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRPILE" />
+  </node>
+  <node id='-173' lat='44.6245825' lon='15.4744267'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukava" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VUKAVA" />
+  </node>
+  <node id='-174' lat='44.7471978' lon='15.2680008'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukelići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VUKELICI" />
+  </node>
+  <node id='-175' lat='44.6113125' lon='15.4124375'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukšić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VUKSIC" />
+  </node>
+  <node id='-176' lat='44.8551964' lon='15.3356242'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zalužnica 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZALUZNICA_1" />
+  </node>
+  <node id='-177' lat='44.8542714' lon='15.3587419'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zalužnica 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZALUZNICA_2" />
+  </node>
+  <node id='-178' lat='44.8588983' lon='15.7318614'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Željava" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZELJAVA" />
+  </node>
+  <node id='-179' lat='44.5792969' lon='14.9476264'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žigljen (trajektna luka)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZIGLJEN_TRAJEKTNA_LUKA" />
+  </node>
+  <node id='-180' lat='44.5233950' lon='14.9809486'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zubovići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZUBOVICI" />
+  </node>
+  <node id='-181' lat='44.9674439' lon='15.0627158'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žuta Lokva 1" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZUTA_LOKVA_1" />
+  </node>
+  <node id='-182' lat='44.9644950' lon='15.0757556'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žuta Lokva 2" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZUTA_LOKVA_2" />
+  </node>
+  <relation id='-183'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-140' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='12745360473' role='platform' />
+    <member type='node' ref='12745360475' role='platform' />
+    <member type='node' ref='12745360478' role='platform' />
+    <member type='node' ref='12745360479' role='platform' />
+    <member type='node' ref='-159' role='platform' />
+    <member type='node' ref='1886680815' role='platform' />
+    <member type='node' ref='12745421013' role='platform' />
+    <member type='node' ref='-175' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421020' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 1: Otočac AK =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="1" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-184'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421020' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='-175' role='platform' />
+    <member type='node' ref='12745421013' role='platform' />
+    <member type='node' ref='1886680815' role='platform' />
+    <member type='node' ref='-159' role='platform' />
+    <member type='node' ref='12745360479' role='platform' />
+    <member type='node' ref='12745360478' role='platform' />
+    <member type='node' ref='12745360475' role='platform' />
+    <member type='node' ref='12745360473' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-140' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 1: Gospić =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="1" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-185'>
+    <member type='relation' ref='-183' role='' />
+    <member type='relation' ref='-184' role='' />
+    <tag k="name" v="Bus 1: Otočac - Lički Osik - Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="1" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-186'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-80' role='platform' />
+    <member type='node' ref='-94' role='platform' />
+    <member type='node' ref='-107' role='platform' />
+    <member type='node' ref='-122' role='platform' />
+    <member type='node' ref='-121' role='platform' />
+    <member type='node' ref='-151' role='platform' />
+    <member type='node' ref='-88' role='platform' />
+    <member type='node' ref='-89' role='platform' />
+    <member type='node' ref='-81' role='platform' />
+    <member type='node' ref='-125' role='platform' />
+    <member type='node' ref='-145' role='platform' />
+    <member type='node' ref='-144' role='platform' />
+    <member type='node' ref='-143' role='platform' />
+    <member type='node' ref='4275445291' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 2: Gospić =&gt; Gračac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="2" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gračac" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-187'>
+    <member type='node' ref='4275445291' role='platform' />
+    <member type='node' ref='-143' role='platform' />
+    <member type='node' ref='-144' role='platform' />
+    <member type='node' ref='-145' role='platform' />
+    <member type='node' ref='-125' role='platform' />
+    <member type='node' ref='-81' role='platform' />
+    <member type='node' ref='-89' role='platform' />
+    <member type='node' ref='-88' role='platform' />
+    <member type='node' ref='-151' role='platform' />
+    <member type='node' ref='-121' role='platform' />
+    <member type='node' ref='-122' role='platform' />
+    <member type='node' ref='-107' role='platform' />
+    <member type='node' ref='-94' role='platform' />
+    <member type='node' ref='-80' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Gračac" />
+    <tag k="name" v="Bus 2: Gračac =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="2" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-188'>
+    <member type='relation' ref='-186' role='' />
+    <member type='relation' ref='-187' role='' />
+    <tag k="name" v="Bus 2: Gospić - Lovinac - Štikada - Gračac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="2" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-189'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421020' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='-136' role='platform' />
+    <member type='node' ref='-173' role='platform' />
+    <member type='node' ref='-86' role='platform' />
+    <member type='node' ref='-12' role='platform' />
+    <member type='node' ref='-67' role='platform' />
+    <member type='node' ref='-172' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 3: Gospić =&gt; Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="3" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Korenica" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-190'>
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='-172' role='platform' />
+    <member type='node' ref='-67' role='platform' />
+    <member type='node' ref='-12' role='platform' />
+    <member type='node' ref='-86' role='platform' />
+    <member type='node' ref='-173' role='platform' />
+    <member type='node' ref='-136' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421020' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Korenica" />
+    <tag k="name" v="Bus 3: Korenica =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="3" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-191'>
+    <member type='relation' ref='-189' role='' />
+    <member type='relation' ref='-190' role='' />
+    <tag k="name" v="Bus 3: Gospić - Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="3" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-192'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-79' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-76' role='platform' />
+    <member type='node' ref='-75' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='3828344591' role='platform' />
+    <member type='node' ref='-21' role='platform' />
+    <member type='node' ref='-3' role='platform' />
+    <member type='node' ref='1902904121' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 4: Gospić =&gt; Sveta Marija Magdalena" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Sveta Marija Magdalena" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-193'>
+    <member type='node' ref='1902904121' role='platform' />
+    <member type='node' ref='-3' role='platform' />
+    <member type='node' ref='-21' role='platform' />
+    <member type='node' ref='3828344591' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Sveta Marija Magdalena" />
+    <tag k="name" v="Bus 4: Sveta Marija Magdalena =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-194'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 4: Gospić =&gt; Karlobag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Karlobag" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-195'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-76' role='platform' />
+    <member type='node' ref='-75' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='3828344591' role='platform' />
+    <member type='node' ref='-21' role='platform' />
+    <member type='node' ref='-3' role='platform' />
+    <member type='node' ref='1902904121' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 4: Gospić =&gt; Sveta Marija Magdalena" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Sveta Marija Magdalena" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-196'>
+    <member type='node' ref='1902904121' role='platform' />
+    <member type='node' ref='-3' role='platform' />
+    <member type='node' ref='-21' role='platform' />
+    <member type='node' ref='3828344591' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='-76' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Sveta Marija Magdalena" />
+    <tag k="name" v="Bus 4: Sveta Marija Magdalena =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-197'>
+    <member type='relation' ref='-192' role='' />
+    <member type='relation' ref='-193' role='' />
+    <member type='relation' ref='-194' role='' />
+    <member type='relation' ref='-195' role='' />
+    <member type='relation' ref='-196' role='' />
+    <tag k="name" v="Bus 4: Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="4" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-198'>
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='4406998757' role='platform' />
+    <member type='node' ref='2167095281' role='platform' />
+    <member type='node' ref='-154' role='platform' />
+    <member type='node' ref='-32' role='platform' />
+    <member type='node' ref='-146' role='platform' />
+    <tag k="from" v="Karlobag" />
+    <tag k="name" v="Bus 4B: Karlobag =&gt; Stinica (trajektno pristanište)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4B" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Stinica (trajektno pristanište)" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-199'>
+    <member type='node' ref='-146' role='platform' />
+    <member type='node' ref='-32' role='platform' />
+    <member type='node' ref='-154' role='platform' />
+    <member type='node' ref='2167095281' role='platform' />
+    <member type='node' ref='4406998757' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <tag k="from" v="Stinica (trajektno pristanište)" />
+    <tag k="name" v="Bus 4B: Stinica (trajektno pristanište) =&gt; Karlobag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="4B" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Karlobag" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-200'>
+    <member type='relation' ref='-198' role='' />
+    <member type='relation' ref='-199' role='' />
+    <tag k="name" v="Bus 4B: Karlobag - Stinica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="4B" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-201'>
+    <member type='node' ref='-99' role='platform' />
+    <member type='node' ref='-179' role='platform' />
+    <member type='node' ref='-118' role='platform' />
+    <member type='node' ref='2167095281' role='platform' />
+    <member type='node' ref='4406998757' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='-75' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-79' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Novalja AK" />
+    <tag k="name" v="Bus 5: Novalja AK =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="5" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-202'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='4406998757' role='platform' />
+    <member type='node' ref='2167095281' role='platform' />
+    <member type='node' ref='-118' role='platform' />
+    <member type='node' ref='-179' role='platform' />
+    <member type='node' ref='-99' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 5: Gospić =&gt; Novalja AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="5" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Novalja AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-203'>
+    <member type='node' ref='-99' role='platform' />
+    <member type='node' ref='-179' role='platform' />
+    <member type='node' ref='-118' role='platform' />
+    <member type='node' ref='2167095281' role='platform' />
+    <member type='node' ref='4406998757' role='platform' />
+    <member type='node' ref='4404694845' role='platform' />
+    <member type='node' ref='-161' role='platform' />
+    <member type='node' ref='-75' role='platform' />
+    <member type='node' ref='-148' role='platform' />
+    <member type='node' ref='-5' role='platform' />
+    <member type='node' ref='-11' role='platform' />
+    <member type='node' ref='-102' role='platform' />
+    <member type='node' ref='-115' role='platform' />
+    <member type='node' ref='-114' role='platform' />
+    <member type='node' ref='-54' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Novalja AK" />
+    <tag k="name" v="Bus 5: Novalja AK =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="5" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-204'>
+    <member type='relation' ref='-201' role='' />
+    <member type='relation' ref='-202' role='' />
+    <member type='relation' ref='-203' role='' />
+    <tag k="name" v="Bus 5: Novalja - Karlobag - Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="5" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-205'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-137' role='platform' />
+    <member type='node' ref='-18' role='platform' />
+    <member type='node' ref='-8' role='platform' />
+    <member type='node' ref='-56' role='platform' />
+    <member type='node' ref='-165' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-53' role='platform' />
+    <member type='node' ref='-24' role='platform' />
+    <member type='node' ref='-91' role='platform' />
+    <member type='node' ref='-160' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 6: Gospić =&gt; Velika Plana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="6" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Velika Plana" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-206'>
+    <member type='node' ref='-160' role='platform' />
+    <member type='node' ref='-91' role='platform' />
+    <member type='node' ref='-24' role='platform' />
+    <member type='node' ref='-53' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-165' role='platform' />
+    <member type='node' ref='-56' role='platform' />
+    <member type='node' ref='-8' role='platform' />
+    <member type='node' ref='-18' role='platform' />
+    <member type='node' ref='-137' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Velika Plana" />
+    <tag k="name" v="Bus 6: Velika Plana =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="6" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-207'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-137' role='platform' />
+    <member type='node' ref='-18' role='platform' />
+    <member type='node' ref='-8' role='platform' />
+    <member type='node' ref='-56' role='platform' />
+    <member type='node' ref='-104' role='platform' />
+    <member type='node' ref='-165' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-26' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-91' role='platform' />
+    <member type='node' ref='-160' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 6: Gospić =&gt; Velika Plana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="6" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Velika Plana" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-208'>
+    <member type='node' ref='-160' role='platform' />
+    <member type='node' ref='-91' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-26' role='platform' />
+    <member type='node' ref='-1' role='platform' />
+    <member type='node' ref='-165' role='platform' />
+    <member type='node' ref='-104' role='platform' />
+    <member type='node' ref='-56' role='platform' />
+    <member type='node' ref='-8' role='platform' />
+    <member type='node' ref='-18' role='platform' />
+    <member type='node' ref='-137' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Velika Plana" />
+    <tag k="name" v="Bus 6: Velika Plana =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="6" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-209'>
+    <member type='relation' ref='-205' role='' />
+    <member type='relation' ref='-206' role='' />
+    <member type='relation' ref='-207' role='' />
+    <member type='relation' ref='-208' role='' />
+    <tag k="name" v="Bus 6: Gospić - Kalinovača - Oteš - Velika Plana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="6" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-210'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='-175' role='platform' />
+    <member type='node' ref='12745421013' role='platform' />
+    <member type='node' ref='1886680815' role='platform' />
+    <member type='node' ref='-150' role='platform' />
+    <member type='node' ref='-147' role='platform' />
+    <member type='node' ref='-70' role='platform' />
+    <member type='node' ref='-64' role='platform' />
+    <member type='node' ref='-39' role='platform' />
+    <member type='node' ref='-63' role='platform' />
+    <member type='node' ref='-85' role='platform' />
+    <member type='node' ref='-71' role='platform' />
+    <member type='node' ref='-127' role='platform' />
+    <member type='node' ref='-27' role='platform' />
+    <member type='node' ref='-28' role='platform' />
+    <member type='node' ref='-174' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 7: Gospić =&gt; Vukelići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="7" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Vukelići" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-211'>
+    <member type='node' ref='-174' role='platform' />
+    <member type='node' ref='-28' role='platform' />
+    <member type='node' ref='-27' role='platform' />
+    <member type='node' ref='-127' role='platform' />
+    <member type='node' ref='-71' role='platform' />
+    <member type='node' ref='-85' role='platform' />
+    <member type='node' ref='-63' role='platform' />
+    <member type='node' ref='-39' role='platform' />
+    <member type='node' ref='-64' role='platform' />
+    <member type='node' ref='-70' role='platform' />
+    <member type='node' ref='-147' role='platform' />
+    <member type='node' ref='-150' role='platform' />
+    <member type='node' ref='1886680815' role='platform' />
+    <member type='node' ref='12745421013' role='platform' />
+    <member type='node' ref='-175' role='platform' />
+    <member type='node' ref='12745421014' role='platform' />
+    <member type='node' ref='12745421018' role='platform' />
+    <member type='node' ref='12745421021' role='platform' />
+    <member type='node' ref='12745421024' role='platform' />
+    <member type='node' ref='-42' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Vukelići" />
+    <tag k="name" v="Bus 7: Vukelići =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="7" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-212'>
+    <member type='relation' ref='-210' role='' />
+    <member type='relation' ref='-211' role='' />
+    <tag k="name" v="Bus 7: Gospić - Kosinj - Rudinka - Vukelići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="7" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-213'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-6' role='platform' />
+    <member type='node' ref='-4' role='platform' />
+    <member type='node' ref='-167' role='platform' />
+    <member type='node' ref='-108' role='platform' />
+    <member type='node' ref='-97' role='platform' />
+    <member type='node' ref='-23' role='platform' />
+    <member type='node' ref='-36' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 8: Gospić =&gt; Gornja Ploča" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="8" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gornja Ploča" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-214'>
+    <member type='node' ref='-36' role='platform' />
+    <member type='node' ref='-23' role='platform' />
+    <member type='node' ref='-97' role='platform' />
+    <member type='node' ref='-108' role='platform' />
+    <member type='node' ref='-167' role='platform' />
+    <member type='node' ref='-4' role='platform' />
+    <member type='node' ref='-6' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Gornja Ploča" />
+    <tag k="name" v="Bus 8: Gornja Ploča =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="8" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-215'>
+    <member type='relation' ref='-213' role='' />
+    <member type='relation' ref='-214' role='' />
+    <tag k="name" v="Bus 8: Gospić - Mogorić - Gornja Ploča" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="8" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-216'>
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='-46' role='platform' />
+    <member type='node' ref='-7' role='platform' />
+    <member type='node' ref='-45' role='platform' />
+    <member type='node' ref='-19' role='platform' />
+    <member type='node' ref='-109' role='platform' />
+    <member type='node' ref='2598692210' role='platform' />
+    <member type='node' ref='5477949839' role='platform' />
+    <tag k="from" v="Korenica" />
+    <tag k="name" v="Bus 9: Korenica =&gt; Udbina" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="9" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Udbina" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-217'>
+    <member type='node' ref='5477949839' role='platform' />
+    <member type='node' ref='2598692210' role='platform' />
+    <member type='node' ref='-109' role='platform' />
+    <member type='node' ref='-19' role='platform' />
+    <member type='node' ref='-45' role='platform' />
+    <member type='node' ref='-7' role='platform' />
+    <member type='node' ref='-46' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <tag k="from" v="Udbina" />
+    <tag k="name" v="Bus 9: Udbina =&gt; Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="9" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Korenica" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-218'>
+    <member type='relation' ref='-216' role='' />
+    <member type='relation' ref='-217' role='' />
+    <tag k="name" v="Bus 9: Korenica - Udbina" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="9" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-219'>
+    <member type='node' ref='-111' role='platform' />
+    <member type='node' ref='-116' role='platform' />
+    <member type='node' ref='-139' role='platform' />
+    <member type='node' ref='4438898033' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='2150756050' role='platform' />
+    <member type='node' ref='-98' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='4438898033' role='platform' />
+    <member type='node' ref='2150756137' role='platform' />
+    <member type='node' ref='-15' role='platform' />
+    <member type='node' ref='-44' role='platform' />
+    <tag k="from" v="Plitvica Selo" />
+    <tag k="name" v="Bus 10: Plitvica Selo =&gt; Grabovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="10" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Grabovac" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-220'>
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='-98' role='platform' />
+    <member type='node' ref='2150756050' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='4438898033' role='platform' />
+    <member type='node' ref='-139' role='platform' />
+    <member type='node' ref='-116' role='platform' />
+    <member type='node' ref='-111' role='platform' />
+    <tag k="from" v="Rastovača" />
+    <tag k="name" v="Bus 10: Rastovača =&gt; Plitvica Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="10" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Plitvica Selo" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-221'>
+    <member type='relation' ref='-219' role='' />
+    <member type='relation' ref='-220' role='' />
+    <tag k="name" v="Bus 10: Plitvica Selo - Grabovac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="10" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-222'>
+    <member type='node' ref='6121501985' role='platform' />
+    <member type='node' ref='-178' role='platform' />
+    <member type='node' ref='-82' role='platform' />
+    <member type='node' ref='4438986803' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <tag k="from" v="Vaganac" />
+    <tag k="name" v="Bus 10A: Vaganac =&gt; Plitvička Jezera" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="10A" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Plitvička Jezera" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-223'>
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='4438986803' role='platform' />
+    <member type='node' ref='-82' role='platform' />
+    <member type='node' ref='-178' role='platform' />
+    <member type='node' ref='6121501985' role='platform' />
+    <tag k="from" v="Plitvička Jezera" />
+    <tag k="name" v="Bus 10A: Plitvička Jezera =&gt; Vaganac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="10A" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Vaganac" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-224'>
+    <member type='relation' ref='-222' role='' />
+    <member type='relation' ref='-223' role='' />
+    <tag k="name" v="Bus 10A: Vaganac - Plitvička Jezera" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="10A" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-225'>
+    <member type='node' ref='-29' role='platform' />
+    <member type='node' ref='-22' role='platform' />
+    <member type='node' ref='-33' role='platform' />
+    <member type='node' ref='-7' role='platform' />
+    <member type='node' ref='-46' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <tag k="from" v="Donji Lapac" />
+    <tag k="name" v="Bus 11: Donji Lapac =&gt; Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="11" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Korenica" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-226'>
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='-46' role='platform' />
+    <member type='node' ref='-7' role='platform' />
+    <member type='node' ref='-33' role='platform' />
+    <member type='node' ref='-22' role='platform' />
+    <member type='node' ref='-29' role='platform' />
+    <tag k="from" v="Korenica" />
+    <tag k="name" v="Bus 11: Korenica =&gt; Donji Lapac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="11" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Donji Lapac" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-227'>
+    <member type='relation' ref='-225' role='' />
+    <member type='relation' ref='-226' role='' />
+    <tag k="name" v="Bus 11: Donji Lapac - Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="11" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-228'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-17' role='platform' />
+    <member type='node' ref='-135' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-25' role='platform' />
+    <member type='node' ref='-38' role='platform' />
+    <member type='node' ref='-47' role='platform' />
+    <member type='node' ref='-48' role='platform' />
+    <member type='node' ref='-168' role='platform' />
+    <member type='node' ref='4439551793' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 12: Otočac AK =&gt; Rastovača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="12" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Rastovača" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-229'>
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='4439551793' role='platform' />
+    <member type='node' ref='-168' role='platform' />
+    <member type='node' ref='-48' role='platform' />
+    <member type='node' ref='-47' role='platform' />
+    <member type='node' ref='-38' role='platform' />
+    <member type='node' ref='-25' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-135' role='platform' />
+    <member type='node' ref='-17' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Rastovača" />
+    <tag k="name" v="Bus 12: Rastovača =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="12" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-230'>
+    <member type='relation' ref='-228' role='' />
+    <member type='relation' ref='-229' role='' />
+    <tag k="name" v="Bus 12: Otočac - Korenica - Plitvička Jezera - Rastovača" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="12" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-231'>
+    <member type='node' ref='-82' role='platform' />
+    <member type='node' ref='6121501985' role='platform' />
+    <member type='node' ref='4460791375' role='platform' />
+    <member type='node' ref='11380538037' role='platform' />
+    <member type='node' ref='-44' role='platform' />
+    <member type='node' ref='6613056088' role='platform' />
+    <member type='node' ref='-44' role='platform' />
+    <member type='node' ref='-15' role='platform' />
+    <member type='node' ref='2150756137' role='platform' />
+    <member type='node' ref='4438898033' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='-98' role='platform' />
+    <member type='node' ref='2150756050' role='platform' />
+    <member type='node' ref='4438986803' role='platform' />
+    <member type='node' ref='-55' role='platform' />
+    <member type='node' ref='-126' role='platform' />
+    <member type='node' ref='4439551793' role='platform' />
+    <member type='node' ref='-62' role='platform' />
+    <tag k="from" v="Ličko Petrovo Selo" />
+    <tag k="name" v="Bus 13: Ličko Petrovo Selo =&gt; Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="13" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Korenica" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-232'>
+    <member type='node' ref='-62' role='platform' />
+    <member type='node' ref='4439551793' role='platform' />
+    <member type='node' ref='-126' role='platform' />
+    <member type='node' ref='-55' role='platform' />
+    <member type='node' ref='4438986803' role='platform' />
+    <member type='node' ref='2150756050' role='platform' />
+    <member type='node' ref='-98' role='platform' />
+    <member type='node' ref='-112' role='platform' />
+    <member type='node' ref='4319237950' role='platform' />
+    <member type='node' ref='4438898033' role='platform' />
+    <member type='node' ref='2150756137' role='platform' />
+    <member type='node' ref='-15' role='platform' />
+    <member type='node' ref='-44' role='platform' />
+    <member type='node' ref='6613056088' role='platform' />
+    <member type='node' ref='-44' role='platform' />
+    <member type='node' ref='11380538037' role='platform' />
+    <member type='node' ref='4460791375' role='platform' />
+    <member type='node' ref='6121501985' role='platform' />
+    <member type='node' ref='-82' role='platform' />
+    <tag k="from" v="Korenica" />
+    <tag k="name" v="Bus 13: Korenica =&gt; Ličko Petrovo Selo" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="13" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Ličko Petrovo Selo" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-233'>
+    <member type='relation' ref='-231' role='' />
+    <member type='relation' ref='-232' role='' />
+    <tag k="name" v="Bus 13: Ličko Petrovo Selo - Korenica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="13" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-234'>
+    <member type='node' ref='-155' role='platform' />
+    <member type='node' ref='4403328954' role='platform' />
+    <member type='node' ref='-156' role='platform' />
+    <member type='node' ref='-30' role='platform' />
+    <member type='node' ref='-40' role='platform' />
+    <member type='node' ref='-157' role='platform' />
+    <member type='node' ref='-110' role='platform' />
+    <member type='node' ref='-90' role='platform' />
+    <member type='node' ref='-166' role='platform' />
+    <member type='node' ref='-95' role='platform' />
+    <member type='node' ref='-181' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-60' role='platform' />
+    <member type='node' ref='-49' role='platform' />
+    <member type='node' ref='-61' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Sveti Juraj" />
+    <tag k="name" v="Bus 14: Sveti Juraj =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="14" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-235'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-61' role='platform' />
+    <member type='node' ref='-49' role='platform' />
+    <member type='node' ref='-60' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-181' role='platform' />
+    <member type='node' ref='-95' role='platform' />
+    <member type='node' ref='-166' role='platform' />
+    <member type='node' ref='-90' role='platform' />
+    <member type='node' ref='-110' role='platform' />
+    <member type='node' ref='-157' role='platform' />
+    <member type='node' ref='-40' role='platform' />
+    <member type='node' ref='-30' role='platform' />
+    <member type='node' ref='-156' role='platform' />
+    <member type='node' ref='4403328954' role='platform' />
+    <member type='node' ref='-155' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 14: Otočac AK =&gt; Sveti Juraj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="14" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Sveti Juraj" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-236'>
+    <member type='relation' ref='-234' role='' />
+    <member type='relation' ref='-235' role='' />
+    <tag k="name" v="Bus 14: Sveti Juraj - Senj - Otočac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="14" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-237'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-59' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-132' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-119' role='platform' />
+    <member type='node' ref='4973580070' role='platform' />
+    <member type='node' ref='4972505103' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='-69' role='platform' />
+    <member type='node' ref='-52' role='platform' />
+    <member type='node' ref='-141' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 15: Otočac AK =&gt; Stajnica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="15" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Stajnica" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-238'>
+    <member type='node' ref='-141' role='platform' />
+    <member type='node' ref='-52' role='platform' />
+    <member type='node' ref='-69' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='4972505103' role='platform' />
+    <member type='node' ref='4973580070' role='platform' />
+    <member type='node' ref='-119' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-132' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-59' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Stajnica" />
+    <tag k="name" v="Bus 15: Stajnica =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="15" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-239'>
+    <member type='relation' ref='-237' role='' />
+    <member type='relation' ref='-238' role='' />
+    <tag k="name" v="Bus 15: Otočac - Jezerane - Stajnica" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="15" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-240'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-59' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-132' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-119' role='platform' />
+    <member type='node' ref='4973580070' role='platform' />
+    <member type='node' ref='-162' role='platform' />
+    <member type='node' ref='-68' role='platform' />
+    <member type='node' ref='-69' role='platform' />
+    <member type='node' ref='-51' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='-83' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='4972505103' role='platform' />
+    <member type='node' ref='-77' role='platform' />
+    <member type='node' ref='-78' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 15B: Otočac AK =&gt; Letinac (raskrižje Rajkovići-Vičići)" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="15B" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Letinac (raskrižje Rajkovići-Vičići)" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-241'>
+    <member type='node' ref='-78' role='platform' />
+    <member type='node' ref='-77' role='platform' />
+    <member type='node' ref='4972505103' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='-83' role='platform' />
+    <member type='node' ref='8785012255' role='platform' />
+    <member type='node' ref='-51' role='platform' />
+    <member type='node' ref='-69' role='platform' />
+    <member type='node' ref='-68' role='platform' />
+    <member type='node' ref='-162' role='platform' />
+    <member type='node' ref='4973580070' role='platform' />
+    <member type='node' ref='-119' role='platform' />
+    <member type='node' ref='-182' role='platform' />
+    <member type='node' ref='-124' role='platform' />
+    <member type='node' ref='-9' role='platform' />
+    <member type='node' ref='-132' role='platform' />
+    <member type='node' ref='-10' role='platform' />
+    <member type='node' ref='-59' role='platform' />
+    <member type='node' ref='-106' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Letinac (raskrižje Rajkovići-Vičići)" />
+    <tag k="name" v="Bus 15B: Letinac (raskrižje Rajkovići-Vičići) =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="15B" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-242'>
+    <member type='relation' ref='-240' role='' />
+    <member type='relation' ref='-241' role='' />
+    <tag k="name" v="Bus 15B: Otočac - Vodoteč - Lipice - Letinac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="15B" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-243'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-128' role='platform' />
+    <member type='node' ref='-37' role='platform' />
+    <member type='node' ref='-158' role='platform' />
+    <member type='node' ref='-37' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-134' role='platform' />
+    <member type='node' ref='-133' role='platform' />
+    <member type='node' ref='-171' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-120' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 16: Otočac AK =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="16" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-244'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-120' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='-171' role='platform' />
+    <member type='node' ref='-133' role='platform' />
+    <member type='node' ref='-134' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-37' role='platform' />
+    <member type='node' ref='-158' role='platform' />
+    <member type='node' ref='-37' role='platform' />
+    <member type='node' ref='-128' role='platform' />
+    <member type='node' ref='-170' role='platform' />
+    <member type='node' ref='-169' role='platform' />
+    <member type='node' ref='-177' role='platform' />
+    <member type='node' ref='-176' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 16: Otočac AK =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="16" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-245'>
+    <member type='relation' ref='-243' role='' />
+    <member type='relation' ref='-244' role='' />
+    <tag k="name" v="Bus 16: Otočac - Turjanski - Sinac - Otočac" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="16" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-246'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-140' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='-123' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 17: Otočac AK =&gt; Ramljani" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="17" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Ramljani" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-247'>
+    <member type='node' ref='-123' role='platform' />
+    <member type='node' ref='12745360471' role='platform' />
+    <member type='node' ref='-16' role='platform' />
+    <member type='node' ref='12745360470' role='platform' />
+    <member type='node' ref='-140' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Ramljani" />
+    <tag k="name" v="Bus 17: Ramljani =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="17" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-248'>
+    <member type='relation' ref='-246' role='' />
+    <member type='relation' ref='-247' role='' />
+    <tag k="name" v="Bus 17: Otočac - Ličko Lešće - Ramljani" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="17" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-249'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='-50' role='platform' />
+    <member type='node' ref='-96' role='platform' />
+    <member type='node' ref='-34' role='platform' />
+    <member type='node' ref='-93' role='platform' />
+    <member type='node' ref='-152' role='platform' />
+    <member type='node' ref='-153' role='platform' />
+    <member type='node' ref='-35' role='platform' />
+    <member type='node' ref='-84' role='platform' />
+    <member type='node' ref='-31' role='platform' />
+    <member type='node' ref='-73' role='platform' />
+    <member type='node' ref='-74' role='platform' />
+    <member type='node' ref='-20' role='platform' />
+    <member type='node' ref='-66' role='platform' />
+    <member type='node' ref='-65' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 18: Otočac AK =&gt; Krasno Pilana" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="18" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Krasno Pilana" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-250'>
+    <member type='node' ref='-65' role='platform' />
+    <member type='node' ref='-66' role='platform' />
+    <member type='node' ref='-20' role='platform' />
+    <member type='node' ref='-74' role='platform' />
+    <member type='node' ref='-73' role='platform' />
+    <member type='node' ref='-31' role='platform' />
+    <member type='node' ref='-84' role='platform' />
+    <member type='node' ref='-35' role='platform' />
+    <member type='node' ref='-153' role='platform' />
+    <member type='node' ref='-152' role='platform' />
+    <member type='node' ref='-93' role='platform' />
+    <member type='node' ref='-34' role='platform' />
+    <member type='node' ref='-96' role='platform' />
+    <member type='node' ref='-50' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Krasno Pilana" />
+    <tag k="name" v="Bus 18: Krasno Pilana =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="18" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-251'>
+    <member type='relation' ref='-249' role='' />
+    <member type='relation' ref='-250' role='' />
+    <tag k="name" v="Bus 18: Otočac - Kuterevo - Krasno" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="18" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-252'>
+    <member type='node' ref='-105' role='platform' />
+    <member type='node' ref='12745507728' role='platform' />
+    <member type='node' ref='12745507733' role='platform' />
+    <member type='node' ref='12745507732' role='platform' />
+    <member type='node' ref='12745507727' role='platform' />
+    <tag k="from" v="Otočac AK" />
+    <tag k="name" v="Bus 19: Otočac AK =&gt; Dabar" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="19" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Dabar" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-253'>
+    <member type='node' ref='12745507727' role='platform' />
+    <member type='node' ref='12745507732' role='platform' />
+    <member type='node' ref='12745507733' role='platform' />
+    <member type='node' ref='12745507728' role='platform' />
+    <member type='node' ref='-105' role='platform' />
+    <tag k="from" v="Dabar" />
+    <tag k="name" v="Bus 19: Dabar =&gt; Otočac AK" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="19" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Otočac AK" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-254'>
+    <member type='relation' ref='-252' role='' />
+    <member type='relation' ref='-253' role='' />
+    <tag k="name" v="Bus 19: Otočac - Glavac - Dabar" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="19" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-255'>
+    <member type='node' ref='11251836268' role='platform' />
+    <member type='node' ref='-180' role='platform' />
+    <member type='node' ref='-72' role='platform' />
+    <member type='node' ref='-14' role='platform' />
+    <member type='node' ref='-142' role='platform' />
+    <member type='node' ref='-99' role='platform' />
+    <member type='node' ref='-58' role='platform' />
+    <member type='node' ref='-92' role='platform' />
+    <member type='node' ref='-131' role='platform' />
+    <member type='node' ref='2392675623' role='platform' />
+    <tag k="from" v="Metajna" />
+    <tag k="name" v="Bus 20: Metajna =&gt; Pag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="20" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Pag" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-256'>
+    <member type='node' ref='2392675623' role='platform' />
+    <member type='node' ref='-131' role='platform' />
+    <member type='node' ref='-92' role='platform' />
+    <member type='node' ref='-58' role='platform' />
+    <member type='node' ref='-99' role='platform' />
+    <member type='node' ref='-14' role='platform' />
+    <member type='node' ref='-72' role='platform' />
+    <member type='node' ref='-180' role='platform' />
+    <member type='node' ref='11251836268' role='platform' />
+    <tag k="from" v="Pag" />
+    <tag k="name" v="Bus 20: Pag =&gt; Metajna" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="20" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Metajna" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-257'>
+    <member type='relation' ref='-255' role='' />
+    <member type='relation' ref='-256' role='' />
+    <tag k="name" v="Bus 20: Metajna - Novalja - Kolan - Pag" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="20" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-258'>
+    <member type='node' ref='4403328954' role='platform' />
+    <member type='node' ref='-129' role='platform' />
+    <member type='node' ref='-149' role='platform' />
+    <member type='node' ref='-13' role='platform' />
+    <member type='node' ref='-130' role='platform' />
+    <member type='node' ref='-138' role='platform' />
+    <member type='node' ref='-57' role='platform' />
+    <member type='node' ref='-117' role='platform' />
+    <member type='node' ref='-100' role='platform' />
+    <tag k="from" v="Senj" />
+    <tag k="name" v="Bus 21: Senj =&gt; Novi Vinodolski" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="21" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Novi Vinodolski" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-259'>
+    <member type='node' ref='-100' role='platform' />
+    <member type='node' ref='-117' role='platform' />
+    <member type='node' ref='-57' role='platform' />
+    <member type='node' ref='-138' role='platform' />
+    <member type='node' ref='-130' role='platform' />
+    <member type='node' ref='-13' role='platform' />
+    <member type='node' ref='-149' role='platform' />
+    <member type='node' ref='-129' role='platform' />
+    <member type='node' ref='4403328954' role='platform' />
+    <tag k="from" v="Novi Vinodolski" />
+    <tag k="name" v="Bus 21: Novi Vinodolski =&gt; Senj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="21" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Senj" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-260'>
+    <member type='relation' ref='-258' role='' />
+    <member type='relation' ref='-259' role='' />
+    <tag k="name" v="Bus 21: Senj - Novi Vinodolski" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="21" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-261'>
+    <member type='node' ref='4403328954' role='platform' />
+    <member type='node' ref='-155' role='platform' />
+    <member type='node' ref='-87' role='platform' />
+    <member type='node' ref='-103' role='platform' />
+    <member type='node' ref='-163' role='platform' />
+    <member type='node' ref='-164' role='platform' />
+    <member type='node' ref='-2' role='platform' />
+    <member type='node' ref='-65' role='platform' />
+    <member type='node' ref='-66' role='platform' />
+    <member type='node' ref='-20' role='platform' />
+    <tag k="from" v="Senj" />
+    <tag k="name" v="Bus 22: Senj =&gt; Devčići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="22" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Devčići" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-262'>
+    <member type='node' ref='-20' role='platform' />
+    <member type='node' ref='-66' role='platform' />
+    <member type='node' ref='-65' role='platform' />
+    <member type='node' ref='-2' role='platform' />
+    <member type='node' ref='-164' role='platform' />
+    <member type='node' ref='-163' role='platform' />
+    <member type='node' ref='-103' role='platform' />
+    <member type='node' ref='-87' role='platform' />
+    <member type='node' ref='-155' role='platform' />
+    <member type='node' ref='4403328954' role='platform' />
+    <tag k="from" v="Devčići" />
+    <tag k="name" v="Bus 22: Devčići =&gt; Senj" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="22" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Senj" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-263'>
+    <member type='relation' ref='-261' role='' />
+    <member type='relation' ref='-262' role='' />
+    <tag k="name" v="Bus 22: Senj - Krasno - Devčići" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="22" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+  <relation id='-264'>
+    <member type='node' ref='-41' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-80' role='platform' />
+    <member type='node' ref='-94' role='platform' />
+    <member type='node' ref='-107' role='platform' />
+    <member type='node' ref='-122' role='platform' />
+    <member type='node' ref='-121' role='platform' />
+    <member type='node' ref='-151' role='platform' />
+    <member type='node' ref='-88' role='platform' />
+    <member type='node' ref='-89' role='platform' />
+    <member type='node' ref='1951382680' role='platform' />
+    <member type='node' ref='5477949839' role='platform' />
+    <tag k="from" v="Gospić" />
+    <tag k="name" v="Bus 23: Gospić =&gt; Udbina" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="23" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Udbina" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-265'>
+    <member type='node' ref='5477949839' role='platform' />
+    <member type='node' ref='-113' role='platform' />
+    <member type='node' ref='1951382680' role='platform' />
+    <member type='node' ref='-89' role='platform' />
+    <member type='node' ref='-88' role='platform' />
+    <member type='node' ref='-151' role='platform' />
+    <member type='node' ref='-121' role='platform' />
+    <member type='node' ref='-122' role='platform' />
+    <member type='node' ref='-107' role='platform' />
+    <member type='node' ref='-94' role='platform' />
+    <member type='node' ref='-80' role='platform' />
+    <member type='node' ref='-101' role='platform' />
+    <member type='node' ref='-43' role='platform' />
+    <member type='node' ref='-41' role='platform' />
+    <tag k="from" v="Udbina" />
+    <tag k="name" v="Bus 23: Udbina =&gt; Gospić" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="public_transport:version" v="2" />
+    <tag k="ref" v="23" />
+    <tag k="route" v="bus" />
+    <tag k="to" v="Gospić" />
+    <tag k="type" v="route" />
+  </relation>
+  <relation id='-266'>
+    <member type='relation' ref='-264' role='' />
+    <member type='relation' ref='-265' role='' />
+    <tag k="name" v="Bus 23: Gospić - Lovinac - Udbina" />
+    <tag k="network" v="hr:Likaline" />
+    <tag k="ref" v="23" />
+    <tag k="route_master" v="bus" />
+    <tag k="type" v="route_master" />
+  </relation>
+</osm>
