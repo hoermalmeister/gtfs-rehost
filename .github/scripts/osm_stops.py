@@ -37,16 +37,19 @@ def dist_m(a, b):
 
 
 def overpass(query):
+    import time
     import requests
     last = None
-    for url in OVERPASS:
-        try:
-            r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
-            r.raise_for_status()
-            return r.json()
-        except Exception as e:  # noqa: BLE001
-            last = e
-            print(f"overpass {url}: {e}", flush=True)
+    for attempt in range(4):  # Overpass servers are often busy: retry with a pause
+        for url in OVERPASS:
+            try:
+                r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
+                r.raise_for_status()
+                return r.json()
+            except Exception as e:  # noqa: BLE001
+                last = e
+                print(f"overpass {url}: {e}", flush=True)
+        time.sleep(30 * (attempt + 1))
     raise SystemExit(f"Overpass failed: {last}")
 
 
