@@ -253,6 +253,22 @@ out meta;""")
         report.append("| stop_id | OSM node | tag | v OSM | z GTFS |\n|---|---|---|---|---|")
         for sid, nid, k, old, v in conflicts:
             report.append(f"| {sid} | [{nid}](https://www.openstreetmap.org/node/{nid}) | {k} | {old} | {v} |")
+    near = []
+    for n in out_nodes:
+        if n["id"] > 0:
+            continue
+        p = (n["lat"], n["lon"])
+        for c in cands:
+            if c["id"] in used:
+                continue
+            d = dist_m(p, (c["lat"], c["lon"]))
+            if MATCH_M < d <= 100:
+                near.append((n["sid"], c["id"], d, c.get("tags", {}).get("name", "")))
+    if near:
+        report.append("\n## Nové zastávky s existující zastávkou v OSM 50–100 m (zvaž sloučení v JOSM)\n")
+        report.append("| stop_id | jméno | OSM node | vzdálenost | jméno v OSM |\n|---|---|---|---|---|")
+        for sid, nid, d, nm in sorted(near, key=lambda x: x[2]):
+            report.append(f"| {sid} | {name[sid]} | [{nid}](https://www.openstreetmap.org/node/{nid}) | {d:.0f} m | {nm} |")
     report.append("\n## Spárované zastávky\n")
     report.append("| stop_id | jméno | OSM node | vzdálenost | jméno v OSM |\n|---|---|---|---|---|")
     for n in sorted(reused, key=lambda n: -n["dist"]):
