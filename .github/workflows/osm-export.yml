@@ -14,6 +14,8 @@ on:
 jobs:
   export:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,3 +28,10 @@ jobs:
         with:
           name: osm-${{ github.event.inputs.feed || 'likaline' }}
           path: ${{ github.event.inputs.feed || 'likaline' }}/osm/
+      - name: Commit the JOSM file to an osm-* branch
+        if: startsWith(github.ref_name, 'osm-')
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add ${{ github.event.inputs.feed || 'likaline' }}/osm
+          git diff --staged --quiet || (git commit -m "OSM export" && git push)
