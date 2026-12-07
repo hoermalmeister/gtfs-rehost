@@ -1,0 +1,37 @@
+name: OSM export of stops (JOSM file)
+
+# Builds <feed>/osm/<feed>_josm.osm (existing OSM bus stops within 50 m reused) and
+# uploads it as an artifact. Run manually, or by pushing to an osm-* branch.
+on:
+  workflow_dispatch:
+    inputs:
+      feed:
+        description: 'Feed folder (likaline, aureabus)'
+        default: 'likaline'
+  push:
+    branches: ['osm-*']
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: pip install requests
+      - name: Export
+        run: python .github/scripts/osm_stops.py export ${{ github.event.inputs.feed || 'likaline' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-${{ github.event.inputs.feed || 'likaline' }}
+          path: ${{ github.event.inputs.feed || 'likaline' }}/osm/
+      - name: Commit the JOSM file to an osm-* branch
+        if: startsWith(github.ref_name, 'osm-')
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add ${{ github.event.inputs.feed || 'likaline' }}/osm
+          git diff --staged --quiet || (git commit -m "OSM export" && git push)
