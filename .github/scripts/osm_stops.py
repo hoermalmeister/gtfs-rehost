@@ -27,7 +27,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_hr_pdf as B  # noqa: E402
 
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-MATCH_M = 50
+MATCH_M = 50      # any existing bus stop this close is reused
+MATCH_NAMED_M = 100  # up to this distance only if its name fits (empty, same, or same without the number)
 UA = {"User-Agent": "gtfs-rehost (+https://github.com/hoermalmeister/gtfs-rehost)"}
 
 
@@ -133,7 +134,10 @@ out meta;""")
             if n["id"] in used:
                 continue
             d = dist_m(p, (n["lat"], n["lon"]))
-            if d <= MATCH_M:
+            on = norm(n.get("tags", {}).get("name", ""))
+            mine = norm(s["stop_name"])
+            fits = not on or mine.startswith(on) or on.startswith(mine)
+            if d <= MATCH_M or (d <= MATCH_NAMED_M and fits):
                 # same name breaks ties
                 bonus = -15 if norm(n.get("tags", {}).get("name", "")) == norm(s["stop_name"]) else 0
                 pairs.append((d + bonus, d, s["stop_id"], n["id"]))
@@ -155,6 +159,11 @@ out meta;""")
             n = match[sid]
             tags = dict(n.get("tags", {}))
             changed = False
+            addr = [k for k in tags if k.startswith("addr:")]
+            if addr:  # JOSM: "highway together with addr:*"
+                for k in addr:
+                    conflicts.append((sid, n["id"], k, tags.pop(k), "(odstraněno)"))
+                changed = True
             for k, v in want.items():
                 old = tags.get(k)
                 if old is None:
@@ -249,7 +258,7 @@ out meta;""")
     if missing_coord:
         report.append(f"- zastávky bez souřadnic (vynechány z relací): {', '.join(sorted(map(str, missing_coord)))}")
     if conflicts:
-        report.append("\n## Rozdíly u existujících zastávek (ponechána hodnota z OSM)\n")
+        report.append("\n## Rozdíly u existujících zastávek (ponechána hodnota z OSM, addr:* odstraněno)\n")
         report.append("| stop_id | OSM node | tag | v OSM | z GTFS |\n|---|---|---|---|---|")
         for sid, nid, k, old, v in conflicts:
             report.append(f"| {sid} | [{nid}](https://www.openstreetmap.org/node/{nid}) | {k} | {old} | {v} |")
@@ -262,10 +271,10 @@ out meta;""")
             if c["id"] in used:
                 continue
             d = dist_m(p, (c["lat"], c["lon"]))
-            if MATCH_M < d <= 100:
+            if MATCH_M < d <= 150:
                 near.append((n["sid"], c["id"], d, c.get("tags", {}).get("name", "")))
     if near:
-        report.append("\n## Nové zastávky s existující zastávkou v OSM 50–100 m (zvaž sloučení v JOSM)\n")
+        report.append("\n## Nové zastávky s jinou existující zastávkou v OSM 50–150 m (nesloučeno: jiné jméno nebo dál)\n")
         report.append("| stop_id | jméno | OSM node | vzdálenost | jméno v OSM |\n|---|---|---|---|---|")
         for sid, nid, d, nm in sorted(near, key=lambda x: x[2]):
             report.append(f"| {sid} | {name[sid]} | [{nid}](https://www.openstreetmap.org/node/{nid}) | {d:.0f} m | {nm} |")
