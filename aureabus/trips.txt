@@ -1,0 +1,349 @@
+route_id,service_id,trip_id,trip_headsign,direction_id
+1,R,1-0-1115,Brekinska,0
+1,R,1-0-1330,Brekinska,0
+1,S,1-0-1330-2,Brekinska,0
+1,RSK,1-0-1450,Brekinska,0
+1,R,1-1-0635,Pakrac,1
+1,S,1-1-0635-2,Pakrac,1
+1,R,1-1-1200,Pakrac,1
+1,RSK,1-1-1415,Pakrac,1
+10,RSK,10-0-1130,Tekić,0
+10,SSK,10-0-1130-2,Tekić,0
+10,R,10-0-1340,Tekić,0
+10,RSK,10-0-1920,Tekić,0
+10,RSK,10-1-0615,Požega AK,1
+10,R,10-1-0700,Požega AK,1
+10,SSK,10-1-0700-2,Požega AK,1
+10,RSK,10-1-1215,Požega AK,1
+10,R,10-1-1415,Požega AK,1
+11,R,11-0-1100,Toranj,0
+11,SSK,11-0-1100-2,Toranj,0
+11,RSK,11-0-1345,Toranj,0
+11,R,11-0-1520,Toranj,0
+11,RSK,11-0-1920,Toranj,0
+11,R,11-1-0600,Požega AK,1
+11,SSK,11-1-0700,Požega AK,1
+11,R,11-1-1200,Požega AK,1
+11,SSK,11-1-1200-2,Požega AK,1
+11,RSK,11-1-1430,Požega AK,1
+11,RSK,11-1-1600,Požega AK,1
+12,R,12-0-1120,Poljanska,0
+12,SSK,12-0-1120-2,Poljanska,0
+12,RSK,12-0-1340,Poljanska,0
+12,S,12-0-1340-2,Poljanska,0
+12,R,12-0-1520,Biškupci,0
+12,RSK,12-0-1920,Poljanska,0
+12,R,12-1-0600,Požega AK,1
+12,SSK,12-1-0600-2,Požega AK,1
+12,R,12-1-0700,Požega AK,1
+12,S,12-1-0700-2,Požega AK,1
+12,R,12-1-1200,Požega AK,1
+12,SSK,12-1-1200-2,Požega AK,1
+12,RSK,12-1-1420,Požega AK,1
+12,RSK,12-1-1600,Požega AK,1
+13,R,13-0-1100,Golo Brdo,0
+13,SSK,13-0-1100-2,Golo Brdo,0
+13,RSK,13-0-1330,Golo Brdo,0
+13,S,13-0-1330-2,Golo Brdo,0
+13,RSK,13-0-1420,Golo Brdo,0
+13,R,13-0-1520,Golo Brdo,0
+13,RSK,13-0-1920,Golo Brdo,0
+13,R,13-1-0550,Požega AK,1
+13,SSK,13-1-0550-2,Požega AK,1
+13,R,13-1-0645,Požega AK,1
+13,S,13-1-0645-2,Požega AK,1
+13,RSK,13-1-0815,Požega AK,1
+13,R,13-1-1205,Požega AK,1
+13,SSK,13-1-1205-2,Požega AK,1
+13,RSK,13-1-1500,Požega AK,1
+13,RSK,13-1-1600,Požega AK,1
+14,R,14-0-1115,Vetovo - crkva,0
+14,SSK,14-0-1115-2,Vetovo - crkva,0
+14,7,14-0-1200,Vetovo - crkva,0
+14,RSK,14-0-1330,Vetovo - crkva,0
+14,S,14-0-1330-2,Vetovo - crkva,0
+14,R,14-0-1520,Vetovo - crkva,0
+14,RSK,14-0-1920,Vetovo - crkva,0
+14,R,14-1-0605,Požega AK,1
+14,SSK,14-1-0605-2,Požega AK,1
+14,R,14-1-0655,Požega AK,1
+14,S,14-1-0655-2,Požega AK,1
+14,7,14-1-0800,Požega AK,1
+14,R,14-1-1200,Požega AK,1
+14,SSK,14-1-1200-2,Požega AK,1
+14,RSK,14-1-1415,Požega AK,1
+14,RSK,14-1-1700,Požega AK,1
+15,R,15-0-0625,Kutjevo - dvorac,0
+15,S,15-0-0625-2,Kutjevo - dvorac,0
+15,RSK,15-0-0930,Kutjevo - dvorac,0
+15,R,15-0-1100,Kutjevo - ul. Vinkomir,0
+15,S,15-0-1100-2,Kutjevo - ul. Vinkomir,0
+15,7,15-0-1200,Kutjevo - dvorac,0
+15,R,15-0-1520,Kutjevo - dvorac,0
+15,RSK,15-1-0645,Požega AK,1
+15,RP,15-1-0700,Požega AK,1
+15,S,15-1-0700-2,Požega AK,1
+15,7,15-1-0800,Požega AK,1
+15,R,15-1-0800-2,Požega AK,1
+15,RSK,15-1-1450,Požega AK,1
+15,RSK,15-1-1610,Požega AK,1
+15A,R,15A-0-1330,Kutjevo - ul. Vinkomir,0
+15A,S,15A-0-1330-2,Kutjevo - ul. Vinkomir,0
+15A,RSK,15A-0-1920,Kutjevo - ul. Vinkomir,0
+15A,R,15A-1-0535,Požega AK,1
+15A,S,15A-1-0535-2,Požega AK,1
+15A,R,15A-1-1145,Požega AK,1
+15A,S,15A-1-1145-2,Požega AK,1
+16,R_01091407,16-0-0515,Gradište,0
+16,NSK,16-0-1800,Gradište,0
+16,N_01091407,16-1-1655,Požega AK,1
+16,R_01091407,16-1-1655-2,Požega AK,1
+17,RSK,17-0-1000,Nova Ljeskovica,0
+17,R,17-0-1100,Čaglin,0
+17,SSK,17-0-1100-2,Čaglin,0
+17,RSK,17-0-1320,Nova Ljeskovica,0
+17,S,17-0-1320-2,Nova Ljeskovica,0
+17,RSK,17-0-1420,Čaglin,0
+17,R,17-0-1515,Čaglin,0
+17,RSK,17-0-1920,Nova Ljeskovica,0
+17,R,17-1-0525,Požega AK,1
+17,SSK,17-1-0525-2,Požega AK,1
+17,RSK,17-1-0620,Požega AK,1
+17,RP,17-1-0635,Požega AK,1
+17,RSK,17-1-0635-2,Požega AK,1
+17,S,17-1-0635-3,Požega AK,1
+17,RSK,17-1-0710,Požega AK,1
+17,RSK,17-1-0815,Požega AK,1
+17,RSK,17-1-1150,Požega AK,1
+17,RSK,17-1-1225,Požega AK,1
+17,RSK,17-1-1700,Požega AK,1
+18,RSK,18-0-0535,Kula,0
+18,RSK,18-0-1200,Kula,0
+18,RSK,18-1-1400,Čaglin,1
+18,RSK,18-1-2000,Čaglin,1
+19,RSK,19-0-1100,Stari Zdenkovac,0
+19,RSK,19-0-1420,Stari Zdenkovac,0
+19,RSK,19-0-2020,Stari Zdenkovac,0
+19,RSK,19-1-0510,Čaglin,1
+19,RSK,19-1-1135,Čaglin,1
+2,R,2-0-1100,Marino Selo,0
+2,R,2-0-1355,Marino Selo,0
+2,S,2-0-1355-2,Marino Selo,0
+2,RSK,2-0-1515,Marino Selo,0
+2,R,2-1-0600,Pakrac,1
+2,S,2-1-0600-2,Pakrac,1
+2,RSK,2-1-0650,Pakrac,1
+2,R,2-1-1200,Pakrac,1
+20,R,20-0-0605,Čaglin,0
+20,R,20-0-1050,Čaglin,0
+20,RSK,20-0-1350,Čaglin,0
+20,S,20-0-1350-2,Čaglin,0
+20,R,20-0-1540,Čaglin,0
+20,RSK,20-0-1940,Čaglin,0
+20,R,20-1-0535,Pleternica,1
+20,R,20-1-0635,Pleternica,1
+20,S,20-1-0635-2,Pleternica,1
+20,R,20-1-1150,Pleternica,1
+20,RSK,20-1-1505,Pleternica,1
+20,RSK,20-1-1620,Pleternica,1
+21,R,21-0-0625,Kutjevo - dvorac,0
+21,R,21-1-1515,Pleternica,1
+22,R,22-0-1050,Ciglenik,0
+22,SSK,22-0-1050-2,Ciglenik,0
+22,RSK,22-0-1350,Ciglenik,0
+22,S,22-0-1350-2,Ciglenik,0
+22,R,22-0-1540,Ciglenik,0
+22,RSK,22-0-1940,Ciglenik,0
+22,R,22-1-0535,Pleternica,1
+22,SSK,22-1-0535-2,Pleternica,1
+22,R,22-1-0645,Pleternica,1
+22,S,22-1-0645-2,Pleternica,1
+22,R,22-1-1150,Pleternica,1
+22,SSK,22-1-1150-2,Pleternica,1
+22,RSK,22-1-1425,Pleternica,1
+22,RSK,22-1-1620,Pleternica,1
+23,R,23-0-0930,Pleternica II,0
+23,S,23-0-0930-2,Pleternica II,0
+23,RSK,23-0-1250,Pleternica II,0
+23,RSK,23-0-1700,Pleternica II,0
+23,R,23-1-0515,Požega AK,1
+23,R,23-1-1025,Požega AK,1
+23,S,23-1-1025-2,Požega AK,1
+23,RSK,23-1-1355,Požega AK,1
+23,RSK,23-1-1900,Požega AK,1
+24,R_01093006,24-0-0525,Bilice,0
+24,RSK,24-0-1125,Bilice,0
+24,RSK,24-0-1420,Bilice,0
+24,RSK,24-1-0700,Požega AK,1
+24,R_01093006,24-1-1452,Požega AK,1
+24,RSK,24-1-1952,Požega AK,1
+25,RSK,25-0-0730,Brodski Drenovac IV,0
+25,R,25-0-1025,Brodski Drenovac IV,0
+25,SSK,25-0-1025-2,Brodski Drenovac IV,0
+25,7,25-0-1300,Brodski Drenovac IV,0
+25,RP,25-0-1300-2,Pleternica II,0
+25,RSK,25-0-1300-3,Brodski Drenovac IV,0
+25,S,25-0-1300-4,Brodski Drenovac IV,0
+25,R,25-0-1520,Brodski Drenovac IV,0
+25,RSK,25-0-1900,Brodski Drenovac IV,0
+25,R,25-1-0545,Požega - bolnica,1
+25,SSK,25-1-0545-2,Požega - bolnica,1
+25,RP,25-1-0700,Požega - bolnica,1
+25,RSK,25-1-0700-2,Požega AK,1
+25,S,25-1-0700-3,Požega - bolnica,1
+25,7,25-1-0815,Požega AK,1
+25,RSK,25-1-0815-2,Požega AK,1
+25,R,25-1-1200,Požega - bolnica,1
+25,SSK,25-1-1200-2,Požega - bolnica,1
+25,RSK,25-1-1435,Pleternica II,1
+25,RP,25-1-1455,Požega AK,1
+25,RSK,25-1-1630,Požega AK,1
+26,R,26-0-1050,Ratkovica,0
+26,RSK,26-0-1350,Ratkovica,0
+26,S,26-0-1350-2,Ratkovica,0
+26,R,26-0-1540,Ratkovica,0
+26,RSK,26-0-1940,Ratkovica,0
+26,R,26-1-0545,Pleternica,1
+26,R,26-1-0645,Pleternica,1
+26,S,26-1-0645-2,Pleternica,1
+26,R,26-1-1200,Pleternica,1
+26,RSK,26-1-1435,Pleternica,1
+27,R,27-0-1130,Ašikovci,0
+27,SSK,27-0-1300,Ašikovci,0
+27,RSK,27-0-1345,Ašikovci,0
+27,R,27-0-1520,Ašikovci,0
+27,RSK,27-0-1920,Ašikovci,0
+27,R,27-1-0605,Požega AK,1
+27,R,27-1-0655,Požega AK,1
+27,SSK,27-1-0715,Požega AK,1
+27,R,27-1-1200,Požega AK,1
+27,RSK,27-1-1415,Požega AK,1
+28,14SK,28-0-1200,Imrijevci,0
+28,RSK,28-0-1420,Imrijevci,0
+28,RSK,28-1-0615,Čaglin,1
+28,14SK,28-1-1225,Čaglin,1
+28,RSK,28-1-1443,Čaglin,1
+29,RSK,29-0-0640,Antunovac - raskrižje,0
+29,RSK,29-1-1450,Brekinska,1
+3,RSK,3-0-0745,Okučani,0
+3,RSK,3-0-1400,Okučani,0
+3,N_20063108,3-0-1900,Okučani,0
+3,S_20063108,3-0-1900-2,Okučani,0
+3,RSK,3-0-1915,Okučani,0
+3,RSK,3-1-0700,Pakrac,1
+3,N_20063108,3-1-0900,Pakrac,1
+3,S_20063108,3-1-0900-2,Pakrac,1
+3,RSK,3-1-1300,Pakrac,1
+3,RSK,3-1-1840,Pakrac,1
+30,RSK,30-0-1400,Korita,0
+30,RSK,30-1-0730,Pakrac,1
+4,R,4-0-0650,Novska,0
+4,N_20063108,4-0-0815,Novska,0
+4,S_20063108,4-0-0815-2,Novska,0
+4,R,4-0-1500,Novska,0
+4,5_01091506,4-0-1855,Novska,0
+4,7_01091506,4-0-1855-2,Novska,0
+4,N_20063108,4-0-1855-3,Novska,0
+4,S_20063108,4-0-1855-4,Novska,0
+4,R,4-1-0755,Pakrac,1
+4,N_20063108,4-1-0900,Pakrac,1
+4,S_20063108,4-1-0900-2,Pakrac,1
+4,R,4-1-1745,Pakrac,1
+4,5_01091506,4-1-1945,Pakrac,1
+4,7_01091506,4-1-1945-2,Pakrac,1
+4,N_20063108,4-1-1945-3,Pakrac,1
+4,S_20063108,4-1-1945-4,Pakrac,1
+5,R,5-0-0650,Badljevina,0
+5,S,5-0-0650-2,Badljevina,0
+5,RSK,5-0-0710,Badljevina,0
+5,RSK,5-0-0720,Badljevina,0
+5,R,5-0-1210,Badljevina,0
+5,S,5-0-1210-2,Badljevina,0
+5,RSK,5-0-1310,Badljevina,0
+5,RSK,5-0-1340,Badljevina,0
+5,RSK,5-0-1450,Badljevina,0
+5,R,5-1-0735,Pakrac,1
+5,S,5-1-0735-2,Pakrac,1
+5,RSK,5-1-1215,Pakrac,1
+5,R,5-1-1340,Pakrac,1
+5,S,5-1-1340-2,Pakrac,1
+5,RSK,5-1-1430,Pakrac,1
+5,RSK,5-1-1600,Pakrac,1
+5,RSK,5-1-1930,Pakrac,1
+6,R,6-0-0630,Donji Čaglić II,0
+6,S,6-0-0630-2,Donji Čaglić II,0
+6,N_20063108,6-0-0745,Lipik - centar,0
+6,RP,6-0-0745-2,Lipik - centar,0
+6,S,6-0-0745-3,Lipik - centar,0
+6,RSK,6-0-0900,Lipik - centar,0
+6,SSK,6-0-0900-2,Lipik - centar,0
+6,N_20063108,6-0-1000,Lipik - centar,0
+6,R,6-0-1000-2,Lipik - centar,0
+6,S,6-0-1000-3,Lipik - centar,0
+6,N_20063108,6-0-1200,Lipik - centar,0
+6,R,6-0-1200-2,Lipik - centar,0
+6,S,6-0-1200-3,Lipik - centar,0
+6,N_20063108,6-0-1450,Lipik - centar,0
+6,R,6-0-1450-2,Donji Čaglić II,0
+6,S,6-0-1450-3,Donji Čaglić II,0
+6,R,6-0-1645,Lipik - centar,0
+6,S_20063108,6-0-1645-2,Lipik - centar,0
+6,R,6-1-0645,Pakrac,1
+6,S,6-1-0645-2,Pakrac,1
+6,N_20063108,6-1-0815,Pakrac,1
+6,RP,6-1-0815-2,Pakrac,1
+6,S,6-1-0815-3,Pakrac,1
+6,RSK,6-1-0915,Pakrac,1
+6,SSK,6-1-0915-2,Pakrac,1
+6,N_20063108,6-1-1015,Pakrac,1
+6,R,6-1-1015-2,Pakrac,1
+6,S,6-1-1015-3,Pakrac,1
+6,RSK,6-1-1115,Pakrac,1
+6,N_20063108,6-1-1215,Pakrac,1
+6,RP,6-1-1215-2,Pakrac,1
+6,S,6-1-1215-3,Pakrac,1
+6,R,6-1-1550,Pakrac,1
+6,S,6-1-1550-2,Pakrac,1
+6,RSK,6-1-1715,Pakrac,1
+6,N_20063108,6-1-1930,Pakrac,1
+6,S_20063108,6-1-1930-2,Pakrac,1
+7,RSK,7-0-0600,Pakrac,0
+7,RSK,7-0-1140,Lipik - centar,0
+7,R,7-0-1340,Lipik - centar,0
+7,SSK,7-0-1340-2,Lipik - centar,0
+7,5SK,7-0-1920,Lipik - centar,0
+7,7SK,7-0-2015,Pakrac,0
+7,R,7-1-0530,Požega AK,1
+7,SSK,7-1-0530-2,Požega AK,1
+7,RSK,7-1-1350,Požega AK,1
+7,5SK,7-1-1445,Požega AK,1
+7,7SK,7-1-1845,Požega AK,1
+7,RSK,7-1-1920,Požega AK,1
+8,RSK,8-0-0910,Oblakovac,0
+8,7,8-0-1215,Brestovac,0
+8,S,8-0-1215-2,Oblakovac,0
+8,RSK,8-0-1315,Oblakovac,0
+8,R,8-0-1415,Oblakovac,0
+8,S,8-0-1415-2,Oblakovac,0
+8,R,8-0-1520,Oblakovac,0
+8,RSK,8-0-1920,Oblakovac,0
+8,R,8-1-0610,Požega AK,1
+8,S,8-1-0610-2,Požega AK,1
+8,RSK,8-1-0710,Požega AK,1
+8,R,8-1-0800,Požega AK,1
+8,S,8-1-0800-2,Požega AK,1
+8,7,8-1-0845,Požega AK,1
+8,RSK,8-1-1225,Požega AK,1
+8,R,8-1-1445,Požega AK,1
+8,S,8-1-1445-2,Požega AK,1
+8,RSK,8-1-1830,Požega AK,1
+9,R,9-0-1015,Orljavac,0
+9,SSK,9-0-1015-2,Orljavac,0
+9,SP,9-0-1320,Orljavac,0
+9,R,9-0-1520,Orljavac,0
+9,1234SK,9-0-1920,Orljavac,0
+9,R,9-1-0655,Požega AK,1
+9,S,9-1-0655-2,Požega AK,1
+9,R,9-1-1200,Požega AK,1
+9,SSK,9-1-1200-2,Požega AK,1
+9,RSK,9-1-1600,Požega AK,1

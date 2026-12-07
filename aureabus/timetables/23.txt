@@ -1,0 +1,38 @@
+# Linija 23 – Požega - Pleternica
+# zdroj: 20260219_aurebus_vozni_red_linija_23.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Požega Ak - Pleternica Ii dir=0]
+days          | R     | RŠ    | RŠ    | S
+POŽEGA AK     | 9:30  | 12:50 | 17:00 | 9:30
+VIDOVCI I     | 9:34  | 12:54 | 17:04 | 9:34
+VIDOVCI II    | 9:35  | 12:55 | 17:05 | 9:35
+VIDOVCI III   | 9:36  | 12:56 | 17:06 | 9:36
+DERVIŠAGA I   | 9:37  | 12:57 | 17:07 | 9:37
+DERVIŠAGA II  | 9:38  | 12:58 | 17:08 | 9:38
+KUZMICA I     | 9:39  | 12:59 | 17:09 | 9:39
+KUZMICA II    | 9:40  | 13:00 | 17:10 | 9:40
+SREDNJE SELO  | 9:41  | 13:01 | 17:11 | 9:41
+VIŠKOVCI      | 9:42  | 13:02 | 17:12 | 9:42
+BLACKO        | 9:44  | 13:04 | 17:14 | 9:44
+VESELA        | 9:46  | 13:06 | 17:16 | 9:46
+PLETERNICA I  | 9:47  | 13:07 | 17:17 | 9:47
+PLETERNICA II | 9:50  | 13:10 | 17:20 | 9:50
+
+[Pleternica Ii - Požega Ak dir=1]
+days          | R     | R     | RŠ    | RŠ    | S
+PLETERNICA II | 5:15  | 10:25 | 13:55 | 19:00 | 10:25
+PLETERNICA I  | 5:18  | 10:28 | 13:58 | 19:03 | 10:28
+VESELA        | 5:19  | 10:29 | 13:59 | 19:04 | 10:29
+BLACKO        | 5:21  | 10:31 | 14:01 | 19:06 | 10:31
+VIŠKOVCI      | 5:23  | 10:33 | 14:03 | 19:08 | 10:33
+SREDNJE SELO  | 5:24  | 10:34 | 14:04 | 19:09 | 10:34
+KUZMICA II    | 5:25  | 10:35 | 14:05 | 19:10 | 10:35
+KUZMICA I     | 5:26  | 10:36 | 14:06 | 19:11 | 10:36
+DERVIŠAGA II  | 5:27  | 10:37 | 14:07 | 19:12 | 10:37
+DERVIŠAGA I   | 5:28  | 10:38 | 14:08 | 19:13 | 10:38
+VIDOVCI III   | 5:29  | 10:39 | 14:09 | 19:14 | 10:39
+VIDOVCI II    | 5:30  | 10:40 | 14:10 | 19:15 | 10:40
+VIDOVCI I     | 5:31  | 10:41 | 14:11 | 19:16 | 10:41
+POŽEGA AK     | 5:35  | 10:45 | 14:15 | 19:20 | 10:45
+

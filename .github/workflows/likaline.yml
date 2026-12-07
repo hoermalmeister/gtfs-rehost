@@ -32,7 +32,7 @@ jobs:
       - name: Download timetables from likaline.hr and build feed
         id: build
         continue-on-error: true
-        run: python .github/scripts/build_likaline.py update ${{ env.FEED_FOLDER }}
+        run: python .github/scripts/build_hr_pdf.py update ${{ env.FEED_FOLDER }}
 
       - name: Notify via GitHub Issue (changes / problems)
         if: steps.build.outcome != 'success' || hashFiles('likaline_alert.txt') != ''

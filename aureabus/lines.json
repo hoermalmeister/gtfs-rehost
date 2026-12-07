@@ -1,0 +1,390 @@
+{
+ "1": {
+  "name": "Pakrac - Obrijež - Brekinska",
+  "pdf": "20260219_aurebus_vozni_red_linija_1.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 1 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "2": {
+  "name": "Pakrac - Lipik - Marino Selo",
+  "pdf": "20260219_aurebus_vozni_red_linija_2.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 2 ne prometuje nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "3": {
+  "name": "Pakrac - Lipik - Okučani",
+  "pdf": "20260701_aurebus_vozni_red_linija_3.pdf",
+  "auto": true,
+  "marks": {
+   "**": "@20.06.-31.08."
+  },
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "**Prometuje u periodu od 20.6. do 31.8.",
+   "Linija 3 ne prometuje blagdanom i praznikom, osim polazaka koji prometuju subotom i nedjeljom"
+  ]
+ },
+ "4": {
+  "name": "Pakrac - Korita - Novska",
+  "pdf": "20260701_aurebus_vozni_red_linija_4.pdf",
+  "auto": true,
+  "marks": {
+   "*|R": "=5@01.09.-15.06.",
+   "*|N": "=7@01.09.-15.06.",
+   "**": "@20.06.-31.08."
+  },
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje petkom i nedjeljom u periodu od 01.09. do 15.06.",
+   "**Prometuje subotom i nedjeljom u periodu od 20.06. do 31.08."
+  ]
+ },
+ "5": {
+  "name": "Pakrac - Badljevina",
+  "pdf": "20260219_aurebus_vozni_red_linija_5.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 5 ne prometuje nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "6": {
+  "name": "Pakrac - Lipik - Donji Čaglić",
+  "pdf": "20260701_aurebus_vozni_red_linija_6.pdf",
+  "auto": true,
+  "marks": {
+   "**": "@20.06.-31.08.",
+   "***": "P",
+   "****": "@20.06.-31.08."
+  },
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "**Prometuje od 20.06. - 31.08.",
+   "***Prometuje kada nema nastave u školi",
+   "Blagdanom i praznikom linija ne prometuje, osim polazaka koji prometuju u razdoblju od 20.06. do 31.08."
+  ]
+ },
+ "7": {
+  "name": "Požega - Pakrac - Lipik",
+  "pdf": "20260219_aurebus_vozni_red_linija_7.pdf",
+  "auto": true,
+  "marks": {
+   "**": "=5Š"
+  },
+  "sunday": "7",
+  "notes": [
+   "Prometuje cijelu godinu **Prometuje petkom za vrijeme trajanja nastave u školi",
+   "*Prometuje za vrijeme trajanja nastave u školi Linija 7 ne prometuje blagdanom i praznikom, osim polaska iz Lipika u 18:45h i iz Požege u"
+  ]
+ },
+ "8": {
+  "name": "Požega - Oblakovac",
+  "pdf": "20260219_aurebus_vozni_red_linija_8.pdf",
+  "auto": true,
+  "marks": {},
+  "sunday": "7",
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 8 ne prometuje blagdanom i praznikom"
+  ]
+ },
+ "9": {
+  "name": "Požega - Orljavac",
+  "pdf": "20260701_aurebus_vozni_red_linija_9.pdf",
+  "auto": true,
+  "marks": {
+   "**": "P",
+   "***": "=1234Š"
+  },
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "**Prometuje kada nema nastave u školi",
+   "***Prometuje za vrijeme trajanja nastave u školi od",
+   "Linija 9 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "10": {
+  "name": "Požega - Šeovci - Ramanovci - Tekić",
+  "pdf": "20260219_aurebus_vozni_red_linija_10.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u",
+   "Linija 10 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "11": {
+  "name": "Požega - Nova Lipa - Toranj",
+  "pdf": "20260219_aurebus_vozni_red_linija_11.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 11 ne prometuje nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "12": {
+  "name": "Požega - Biškupci - Poljanska",
+  "pdf": "20260219_aurebus_vozni_red_linija_12.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 12 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "13": {
+  "name": "Požega - Velika - Golo Brdo",
+  "pdf": "20260219_aurebus_vozni_red_linija_13.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 13 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "14": {
+  "name": "Požega - Kaptol - Vetovo",
+  "pdf": "20260219_aurebus_vozni_red_linija_14.pdf",
+  "auto": true,
+  "marks": {},
+  "sunday": "7",
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 14 ne prometuje blagdanom i praznikom"
+  ]
+ },
+ "15": {
+  "name": "Požega - Vetovo - Kutjevo",
+  "pdf": "20260219_aurebus_vozni_red_linija_15.pdf",
+  "auto": false,
+  "marks": {
+   "**": ""
+  },
+  "sunday": "7",
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "** Prometuje cijelu godinu; kada nema nastave u školi prometuje od 7:00",
+   "Linija 15 ne prometuje blagdanom i praznikom"
+  ]
+ },
+ "15A": {
+  "name": "Požega - Vetovo - Kutjevo",
+  "pdf": "20260219_aurebus_vozni_red_linija_15a.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 15A ne prometuje nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "16": {
+  "name": "Požega - Kutjevo - Bektež - Gradište",
+  "pdf": "20260219_aurebus_vozni_red_linija_16.pdf",
+  "auto": true,
+  "marks": {
+   "**": "@01.09.-14.07."
+  },
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "**Ne prometuje u periodu 15.07. - 31.08."
+  ]
+ },
+ "17": {
+  "name": "Požega - Kutjevo - Čaglin - Nova Ljeskovica",
+  "pdf": "20260219_aurebus_vozni_red_linija_17.pdf",
+  "auto": false,
+  "marks": {
+   "***": "",
+   "****": "Š"
+  },
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja",
+   "***Prometuje cijelu godinu, za",
+   "prometuje iz",
+   "Prometuje za vrijeme trajanja",
+   "prometuje iz",
+   "Linija 17 ne prometuje nedjeljom,",
+   "blagdanom i praznikom"
+  ]
+ },
+ "18": {
+  "name": "Čaglin - Latinovac - Kula",
+  "pdf": "20260219_aurebus_vozni_red_linija_18.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 18 ne prometuje subotom, nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "19": {
+  "name": "Čaglin - Stari Zdenkovac",
+  "pdf": "20260219_aurebus_vozni_red_linija_19.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje za vrijeme trajanja nastave u",
+   "Linija 19 ne prometuje subotom, nedjeljom,",
+   "blagdanom i praznikom"
+  ]
+ },
+ "20": {
+  "name": "Pleternica - Djedina Rijeka - Čaglin",
+  "pdf": "20260701_aurebus_vozni_red_linija_20.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 20 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "21": {
+  "name": "Pleternica - Kutjevo",
+  "pdf": "20260219_aurebus_vozni_red_linija_21.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "Linija 21 ne prometuje subotom, nedjeljom,",
+   "blagdanom i praznikom"
+  ]
+ },
+ "22": {
+  "name": "Pleternica - Grabarje - Ciglenik",
+  "pdf": "20260219_aurebus_vozni_red_linija_22.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja",
+   "Linija 22 ne prometuje nedjeljom,",
+   "blagdanom i praznikom"
+  ]
+ },
+ "23": {
+  "name": "Požega - Pleternica",
+  "pdf": "20260219_aurebus_vozni_red_linija_23.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 23 ne prometuje nedjeljom, blagdanom i"
+  ]
+ },
+ "24": {
+  "name": "Požega - Pleternica - Bilice",
+  "pdf": "20260219_aurebus_vozni_red_linija_24.pdf",
+  "auto": true,
+  "marks": {
+   "**": "@01.09.-30.06."
+  },
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "** Ne prometuje u periodu od 01.07 do 31.08.",
+   "Linija 24 ne prometuje subotom, nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "25": {
+  "name": "Požega - Pleternica - Brodski Drenovac",
+  "pdf": "20260219_aurebus_vozni_red_linija_25.pdf",
+  "auto": false,
+  "marks": {
+   "**": "P",
+   "***": "",
+   "****": "Š"
+  },
+  "sunday": "7",
+  "notes": [
+   "Prometuje cijelu godinu ***Prometuje cijelu godinu; radnim danom kada nema nastave prometuje do Pleternice II Linija 25 ne prometuje blagdanom i praznikom",
+   "*Prometuje za vrijeme trajanja nastave u školi ****Prometuje za vrijeme trajanja nastave u školi od Brodskog Drenovca do Pleternica II., a",
+   "prometuje od Pleternica II do Požege",
+   "**Prometuje kada nema nastave u školi"
+  ]
+ },
+ "26": {
+  "name": "Pleternica - Ratkovica",
+  "pdf": "20260219_aurebus_vozni_red_linija_26.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "*Prometuje za vrijeme trajanja",
+   "Linija 26 ne prometuje nedjeljom,",
+   "blagdanom i praznikom"
+  ]
+ },
+ "27": {
+  "name": "Požega - Novoselci - Ašikovci",
+  "pdf": "20260219_aurebus_vozni_red_linija_27.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "Prometuje cijelu godinu",
+   "* Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 27 ne prometuje nedjeljom, blagdanom i praznik"
+  ]
+ },
+ "28": {
+  "name": "Čaglin - Imrijevci",
+  "pdf": "20260701_aurebus_vozni_red_linija_28.pdf",
+  "auto": true,
+  "marks": {
+   "**": "=14Š"
+  },
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "**Prometuje ponedjeljkom i četvrtkom za vrijeme trajanja nastave u školi",
+   "Linija 28 ne prometuje subotom, nedjeljom, blagdanom i praznikom"
+  ]
+ },
+ "29": {
+  "name": "Brekinska - Antunovac R",
+  "pdf": "20260701_aurebus_vozni_red_linija_29.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "*Prometuje za vrijeme trajanja nastave u školi",
+   "Linija 29 ne prometuje subotom, nedjeljom, blagdanom i praznikom"
+  ],
+  "split": {
+   "0.0": 6
+  }
+ },
+ "30": {
+  "name": "Pakrac - Korita",
+  "pdf": "20260701_aurebus_vozni_red_linija_30.pdf",
+  "auto": true,
+  "marks": {},
+  "notes": [
+   "*Prometuje za vrijeme trajanja",
+   "Linija 30 ne prometuje",
+   "blagdanom i praznikom"
+  ]
+ }
+}

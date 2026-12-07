@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Lika Line (Ličko-senjska županija) – GTFS from https://likaline.hr/
+"""GTFS from the PDF timetables of Croatian county bus operators on the Arriva web
+platform: Lika Line (likaline.hr, Ličko-senjska županija), AureaBus (aureabus.hr,
+Požeško-slavonska županija).  Everything feed-specific is in <feed>/feed.json.
 
-The operator publishes only PDF timetables (made in Canva, each one laid out
-differently, service rules often given by colours and footnotes).  So the feed
-is built in two steps:
+The operators publish only PDF timetables (each one laid out a bit differently,
+service rules given by colours, asterisks and footnotes).  So the feed is built in
+two steps:
 
-1. update – downloads index.html, finds the timetable PDF of every line, the
+1. update – downloads the index page, finds the timetable PDF of every line, the
    price list and the route map, and compares their SHA-256 with sources.json.
    A changed PDF of a line marked "auto" in lines.json is re-read with
-   likaline_pdf.py and turned into likaline/timetables/<line>.txt using the
-   line's rules; if anything is unclear (unknown colour, unknown stop, stop
+   hr_pdf_timetable.py and turned into <feed>/timetables/<line>.txt using the
+   line's rules; if anything is unclear (unknown colour or footnote, unknown stop,
    times going backwards ...) the old timetable is kept and an alert is raised.
    Changes of "manual" lines, new/removed lines and a new price list only raise
    an alert (with the draft extracted from the new PDF attached).
+   With distance fares, missing road distances between stops are computed (OSRM).
 
 2. build – timetables/*.txt + stops.txt + calendar.json + fares.json -> GTFS.
    The timetables are year-independent (periods like 03.07.-30.08.), so the
@@ -25,7 +28,9 @@ Hand-maintained in the feed folder:
   timetables/*.txt  timetables (see format below)
   calendar.json     school calendar (Croatia)
   fixes.json        corrections of the PDFs: "swap" = stops printed in the wrong order
-  fares.json        zones and prices (cjenik)
+  feed.json         operator: web, agency, zip name, colours
+  fares.json        prices: "type": "zones" (zones + zone counts) or "distance" (km brackets)
+  distances.json    distance fares: road km between neighbouring stops ("src": "ručně" = keep)
   agency.txt, LICENSE.txt
 
 Timetable format (one file per line, '|' separated, '#' comments):
@@ -41,24 +46,30 @@ P outside school term, L summer holidays (ljetni odmor učenika), G school year
 (not summer).  '+' joins alternatives: "R+SL" = workdays, and Saturdays in summer.
 
 Usage:
-  build_likaline.py update <feed>          download + refresh timetables, then build
-  build_likaline.py build <feed>           build only
-  build_likaline.py draft <feed> file.pdf  print the draft of a PDF (with the line's rules)
+  build_hr_pdf.py update <feed>          download + refresh timetables, then build
+  build_hr_pdf.py build <feed>           build only
+  build_hr_pdf.py draft <feed> file.pdf  print the draft of a PDF (with the line's rules)
+  build_hr_pdf.py distances <feed>       only compute missing road distances
 """
 import csv
 import hashlib
 import io
 import json
+import math
 import os
 import re
 import sys
 import zipfile
+from urllib.parse import urljoin
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-BASE = "https://likaline.hr/"
-INDEX = BASE + "index.html"
+CFG = {}  # <feed>/feed.json
+
+
+def site():
+    return CFG["base"]
 UA = {"User-Agent": "Mozilla/5.0 (gtfs-rehost; +https://github.com/hoermalmeister/gtfs-rehost)"}
 TZ = "Europe/Zagreb"
 report, alerts = [], []
@@ -154,8 +165,8 @@ def parse_timetable(text):
 
 def format_timetable(line, info, tables):
     out = [f"# Linija {line} – {info.get('name', '')}",
-           f"# zdroj: {info.get('pdf', '')} (likaline.hr)",
-           "# formát: viz .github/scripts/build_likaline.py", ""]
+           f"# zdroj: {info.get('pdf', '')} ({CFG.get('base', '')})",
+           "# formát: viz .github/scripts/build_hr_pdf.py", ""]
     for t in tables:
         stops = t["stops"]
         width = max([len(s) for s, _ in stops] + [6])
@@ -232,19 +243,45 @@ def draft_to_tables(draft, rules):
     problems = []
     tables = []
     keep = rules.get("tables")  # optional list of "panel.block" to use
+    split = rules.get("split", {})  # "panel.block": row – two tables printed without a gap
+    parts = []
     for tb in draft:
+        key = f"{tb['panel']}.{tb['block']}"
+        if key in split:
+            n = split[key]
+            for rows in (slice(0, n), slice(n, None)):
+                parts.append(dict(tb, stops=tb["stops"][rows],
+                                  columns=[dict(c, times=c["times"][rows]) for c in tb["columns"]]))
+        else:
+            parts.append(tb)
+    for tb in parts:
         key = f"{tb['panel']}.{tb['block']}"
         if keep and key not in keep:
             continue
         days, period = [], []
+        use_marks = "marks" in rules or CFG.get("marks")
         for k, col in enumerate(tb["columns"]):
             base = header_code(col.get("header", ""))
-            colr = col["color"].lower()
-            crules = rules.get("colors", {})
-            rule = crules.get(f"{colr}|{base}", crules.get(colr))
-            if rule is None and colr != "000000":
-                problems.append(f"neznámá barva #{colr} (sloupec {k + 1}, tabulka {key})")
-                rule = ""
+            if base == "N" and rules.get("sunday"):
+                base = rules["sunday"]  # "7": the line does not run on public holidays
+            if use_marks:
+                # footnote asterisks (AureaBus); colours only repeat them
+                mark = col.get("mark", "")
+                mrules = {"*": "Š", **rules.get("marks", {})}
+                rule = mrules.get(f"{mark}|{base}", mrules.get(mark))
+                if mark.endswith("?"):
+                    problems.append(f"sloupec {k + 1}, tabulka {key}: časy mají různé hvězdičky")
+                    rule = ""
+                elif mark and rule is None:
+                    problems.append(f"neznámá poznámka {mark} (sloupec {k + 1}, tabulka {key})")
+                    rule = ""
+            else:
+                colr = col["color"].lower()
+                crules = rules.get("colors", {})
+                rule = crules.get(f"{colr}|{base}", crules.get(colr))
+                if rule is None and colr != "000000":
+                    problems.append(f"neznámá barva #{colr} (sloupec {k + 1}, tabulka {key})")
+                    rule = ""
             # rule: "=CODE" replaces the heading's code, otherwise flags are appended;
             # "@dd.mm.-dd.mm." sets the period
             rule, _, rper = (rule or "").partition("@")
@@ -407,7 +444,7 @@ def service_id(code, period):
 
 # ---------------------------------------------------------------- build
 
-def build(feed):
+def build(feed, compute=False):
     lines = load_json(feed, "lines.json")
     stops = read_csv(os.path.join(feed, "stops.txt"))
     sname = {s["stop_id"]: s["stop_name"] for s in stops}
@@ -431,10 +468,11 @@ def build(feed):
             tables = parse_timetable(f.read())
         apply_swaps(tables, fixes.get("swap", {}).get(line, []), line)
         rid = line
-        routes.append({"route_id": rid, "agency_id": "LIKALINE", "route_short_name": line,
+        routes.append({"route_id": rid, "agency_id": CFG["agency_id"], "route_short_name": line,
                        "route_long_name": info.get("name", ""), "route_type": "3",
-                       "route_color": info.get("color", "1E8FCE"), "route_text_color": info.get("text_color", "FFFFFF"),
-                       "route_url": BASE})
+                       "route_color": info.get("color", CFG.get("route_color", "")),
+                       "route_text_color": info.get("text_color", CFG.get("route_text_color", "")),
+                       "route_url": site()})
         first = None
         tcount = 0
         for ti, t in enumerate(tables):
@@ -460,8 +498,9 @@ def build(feed):
                         split = True
                     elif v:
                         seq.append((v[0], v[1], sid, name))
-                if split:
-                    seq.sort(key=lambda x: x[0])
+                if split or any(x[2] == y[2] for x, y in zip(seq, seq[1:])):
+                    if split:
+                        seq.sort(key=lambda x: x[0])
                     merged = []
                     for x in seq:  # the two visits stay together if nothing lies between them
                         if merged and merged[-1][2] == x[2]:
@@ -496,7 +535,7 @@ def build(feed):
                                "stop_id": sid or "", "stop_sequence": str(n), "timepoint": "1"})
     if missing or bad:
         if missing:
-            alerts.append("Neznámé zastávky – doplň do likaline/stops_map.json (a stops.txt):\n" +
+            alerts.append(f"Neznámé zastávky – doplň do {feed}/stops_map.json (a stops.txt):\n" +
                           "\n".join(f"- `{n}`" for n in sorted(missing)))
         if bad:
             alerts.append("stop_id ze stops_map.json chybí ve stops.txt: " + ", ".join(sorted(bad)))
@@ -522,7 +561,7 @@ def build(feed):
     years = sorted(iso(b) for a, b in cfg["school_years"])
     end = date(years[-1].year, 8, 31)
     if end - start < timedelta(days=60):
-        alerts.append("Školní kalendář v likaline/calendar.json končí "
+        alerts.append(f"Školní kalendář v {feed}/calendar.json končí "
                       f"{years[-1]} – doplň další školní rok (feed je zatím jen do {end}).")
     if end <= start:
         end = start + timedelta(days=60)
@@ -546,7 +585,48 @@ def build(feed):
                 cdates.append({"service_id": svc, "date": d.strftime("%Y%m%d"),
                                "exception_type": "1" if d in on else "2"})
 
-    # ---- fares (v2 areas + v1 zones, both from stops.txt zone_id)
+    # ---- fares
+    used = {r["stop_id"] for r in st}
+    if fares.get("type", "zones") == "distance":
+        if compute:
+            compute_distances(feed, stops, st)
+        fare_files = fares_distance(feed, fares, stops, routes, trips, st)
+    else:
+        fare_files = fares_zones(feed, fares, stops, st)
+
+    # ---- write
+    write_csv(feed, "routes.txt", list(routes[0]), sorted(routes, key=lambda r: (
+        int(re.match(r'\d+', r["route_id"]).group()), r["route_id"])))
+    write_csv(feed, "trips.txt", ["route_id", "service_id", "trip_id", "trip_headsign", "direction_id"], trips)
+    write_csv(feed, "stop_times.txt", list(st[0]), st)
+    write_csv(feed, "calendar.txt", list(calendar[0]), calendar)
+    write_csv(feed, "calendar_dates.txt", ["service_id", "date", "exception_type"], cdates)
+    write_csv(feed, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_version",
+                                      "feed_start_date", "feed_end_date", "feed_contact_email"],
+              [{"feed_publisher_name": "Petr Novak", "feed_publisher_url": "https://github.com/hoermalmeister/gtfs-rehost",
+                "feed_lang": CFG.get("lang", "hr"), "feed_version": today.isoformat(), "feed_start_date": start.strftime("%Y%m%d"),
+                "feed_end_date": end.strftime("%Y%m%d"), "feed_contact_email": "novakp@wo.cz"}])
+    files = ["agency.txt", "stops.txt", "routes.txt", "trips.txt", "stop_times.txt", "calendar.txt",
+             "calendar_dates.txt", "feed_info.txt"] + fare_files + ["LICENSE.txt"]
+    with zipfile.ZipFile(os.path.join(feed, CFG["zip"]), "w", zipfile.ZIP_DEFLATED) as z:
+        for n in files:
+            p = os.path.join(feed, n)
+            if os.path.exists(p):
+                zi = zipfile.ZipInfo(n, date_time=(2020, 1, 1, 0, 0, 0))  # stable zip -> no empty commits
+                zi.compress_type = zipfile.ZIP_DEFLATED
+                with open(p, "rb") as f:
+                    z.writestr(zi, f.read())
+    nocoord = [s["stop_id"] for s in stops if s["stop_id"] in used and not s.get("stop_lat")]
+    log(f"{len(routes)} routes, {len(trips)} trips, {len(st)} stop_times, {len(used)} stops, {start}..{end}")
+    if nocoord:
+        log(f"{len(nocoord)} stops without coordinates")
+    unused = sorted(set(sname) - used)
+    if unused:
+        log("stops without service:", ", ".join(unused))
+
+
+def fares_zones(feed, fares, stops, st):
+    """Zone fares (Lika Line): price by number of zones; fares v2 areas + v1 zones from stops.txt zone_id."""
     zones = fares["zones"]
     used = {r["stop_id"] for r in st}
     nozone = sorted(s["stop_id"] for s in stops if s["stop_id"] in used and s.get("zone_id") not in zones)
@@ -577,41 +657,186 @@ def build(feed):
     write_csv(feed, "fare_leg_rules.txt", ["leg_group_id", "from_area_id", "to_area_id", "fare_product_id"], flr)
     for pid, p in prods.items():
         fa.append({"fare_id": pid, "price": f"{p['price']:.2f}", "currency_type": "EUR", "payment_method": "0",
-                   "transfers": "0", "agency_id": "LIKALINE"})
+                   "transfers": "0", "agency_id": CFG["agency_id"]})
     write_csv(feed, "fare_attributes.txt", ["fare_id", "price", "currency_type", "payment_method", "transfers",
                                             "agency_id"], fa)
     write_csv(feed, "fare_rules.txt", ["fare_id", "origin_id", "destination_id"], fr)
 
-    # ---- write
-    write_csv(feed, "routes.txt", list(routes[0]), sorted(routes, key=lambda r: (
-        int(re.match(r'\d+', r["route_id"]).group()), r["route_id"])))
-    write_csv(feed, "trips.txt", ["route_id", "service_id", "trip_id", "trip_headsign", "direction_id"], trips)
-    write_csv(feed, "stop_times.txt", list(st[0]), st)
-    write_csv(feed, "calendar.txt", list(calendar[0]), calendar)
-    write_csv(feed, "calendar_dates.txt", ["service_id", "date", "exception_type"], cdates)
-    write_csv(feed, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_version",
-                                      "feed_start_date", "feed_end_date", "feed_contact_email"],
-              [{"feed_publisher_name": "Petr Novak", "feed_publisher_url": "https://github.com/hoermalmeister/gtfs-rehost",
-                "feed_lang": "hr", "feed_version": today.isoformat(), "feed_start_date": start.strftime("%Y%m%d"),
-                "feed_end_date": end.strftime("%Y%m%d"), "feed_contact_email": "novakp@wo.cz"}])
-    files = ["agency.txt", "stops.txt", "routes.txt", "trips.txt", "stop_times.txt", "calendar.txt",
-             "calendar_dates.txt", "feed_info.txt", "areas.txt", "stop_areas.txt", "fare_media.txt",
-             "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt", "fare_rules.txt", "LICENSE.txt"]
-    with zipfile.ZipFile(os.path.join(feed, "likaline.zip"), "w", zipfile.ZIP_DEFLATED) as z:
-        for n in files:
-            p = os.path.join(feed, n)
-            if os.path.exists(p):
-                zi = zipfile.ZipInfo(n, date_time=(2020, 1, 1, 0, 0, 0))  # stable zip -> no empty commits
-                zi.compress_type = zipfile.ZIP_DEFLATED
-                with open(p, "rb") as f:
-                    z.writestr(zi, f.read())
-    nocoord = [s["stop_id"] for s in stops if s["stop_id"] in used and not s.get("stop_lat")]
-    log(f"{len(routes)} routes, {len(trips)} trips, {len(st)} stop_times, {len(used)} stops, {start}..{end}")
-    if nocoord:
-        log(f"{len(nocoord)} stops without coordinates")
-    unused = sorted(set(sname) - used)
-    if unused:
-        log("stops without service:", ", ".join(unused))
+    return ["areas.txt", "stop_areas.txt", "fare_media.txt", "fare_products.txt", "fare_leg_rules.txt",
+            "fare_attributes.txt", "fare_rules.txt"]
+
+
+def stop_sequences(st):
+    seqs = {}
+    for r in st:
+        seqs.setdefault(r["trip_id"], []).append(r["stop_id"])
+    return seqs
+
+
+def seg_key(a, b):
+    return f"{a}|{b}"
+
+
+def coord_of(stops):
+    out = {}
+    for s in stops:
+        try:
+            out[s["stop_id"]] = (float(s["stop_lat"]), float(s["stop_lon"]))
+        except (ValueError, KeyError):
+            pass
+    return out
+
+
+def compute_distances(feed, stops, st):
+    """Road distances between neighbouring stops (OSRM), cached in distances.json.
+    Entries with "src": "ručně" are never touched; others are recomputed when a coordinate changes."""
+    import time
+    import requests
+    dist = load_json(feed, "distances.json", {})
+    xy = coord_of(stops)
+    url = CFG.get("osrm", "https://router.project-osrm.org/route/v1/driving/")
+
+    def cfp(a, b):
+        return ";".join(f"{xy[x][0]:.5f},{xy[x][1]:.5f}" for x in (a, b))
+    need = []  # patterns (stop sequences) containing a missing / outdated segment
+    seen = set()
+    for seq in stop_sequences(st).values():
+        segs = [(a, b) for a, b in zip(seq, seq[1:]) if a != b]
+        bad = False
+        for a, b in segs:
+            e = dist.get(seg_key(a, b))
+            if e and e.get("src") == "ručně":
+                continue
+            if a not in xy or b not in xy:
+                continue
+            if not e or e.get("c") != cfp(a, b):
+                bad = True
+        key = tuple(seq)
+        if bad and key not in seen:
+            seen.add(key)
+            need.append(seq)
+    if not need:
+        return
+    log(f"distances: {len(need)} stop patterns to route")
+    s = requests.Session()
+    s.headers.update(UA)
+    done = 0
+    for seq in need:
+        # route consecutive runs of stops that have coordinates, max 25 points per request
+        runs, cur = [], []
+        for x in seq:
+            if x in xy:
+                if not cur or cur[-1] != x:
+                    cur.append(x)
+            else:
+                if len(cur) > 1:
+                    runs.append(cur)
+                cur = []
+        if len(cur) > 1:
+            runs.append(cur)
+        for run in runs:
+            for i in range(0, len(run) - 1, 24):
+                part = run[i:i + 25]
+                coords = ";".join(f"{xy[x][1]:.6f},{xy[x][0]:.6f}" for x in part)
+                try:
+                    r = s.get(url + coords, params={"overview": "false"}, timeout=60)
+                    r.raise_for_status()
+                    legs = r.json()["routes"][0]["legs"]
+                except Exception as e:  # noqa: BLE001
+                    log(f"distances: OSRM failed ({e}); missing segments stay without a fare")
+                    save_json(feed, "distances.json", dict(sorted(dist.items())))
+                    return
+                for (a, b), leg in zip(zip(part, part[1:]), legs):
+                    e = dist.get(seg_key(a, b))
+                    if e and e.get("src") == "ručně":
+                        continue
+                    dist[seg_key(a, b)] = {"km": round(leg["distance"] / 1000, 2), "src": "osrm", "c": cfp(a, b)}
+                    done += 1
+                time.sleep(1.1)
+    log(f"distances: {done} segments from OSRM")
+    save_json(feed, "distances.json", dict(sorted(dist.items())))
+
+
+def fares_distance(feed, fares, stops, routes, trips, st):
+    """Distance fares (AureaBus): price by km travelled.  Fares v2 has no adopted way to express
+    distance brackets yet, so the price table is written per pair of stops: every stop is its own
+    area / zone, and each route its own network (the same pair can be further on another route)."""
+    dist = load_json(feed, "distances.json", {})
+    brackets = fares["brackets"]  # [[from_km, to_km, price], ...]
+    rounding = fares.get("km_rounding", "round")
+    route_of = {t["trip_id"]: t["route_id"] for t in trips}
+    pairs, missing = {}, set()
+    for tid, seq in stop_sequences(st).items():
+        cum, ok = [0.0], True
+        for a, b in zip(seq, seq[1:]):
+            if a == b:
+                cum.append(cum[-1])
+                continue
+            e = dist.get(seg_key(a, b))
+            if not e:
+                missing.add((a, b))
+                ok = False
+                continue
+            cum.append(cum[-1] + e["km"])
+        if not ok:
+            continue
+        rid = route_of[tid]
+        for i in range(len(seq)):
+            for j in range(i + 1, len(seq)):
+                if seq[i] == seq[j]:
+                    continue
+                km = cum[j] - cum[i]
+                k = (rid, seq[i], seq[j])
+                pairs[k] = min(km, pairs.get(k, km))
+    if missing:
+        ex = ", ".join(f"{a}–{b}" for a, b in sorted(missing)[:8])
+        alerts.append(f"Kilometrické jízdné: chybí vzdálenost pro {len(missing)} úseků mezi zastávkami "
+                      f"(doplň souřadnice do {feed}/stops.txt, vzdálenosti dopočítá workflow), např. {ex}.")
+    if not pairs:
+        log("fares: no complete distances yet, no fare files")
+        return []
+
+    def product(km):
+        t = math.ceil(km - 1e-9) if rounding == "ceil" else int(km + 0.5)
+        for lo, hi, price in brackets:
+            if lo <= t <= hi:
+                return f"km_{lo}_{hi}"
+        lo, hi, _ = brackets[-1]
+        return f"km_{lo}_{hi}"
+    used = sorted({x for _, a, b in pairs for x in (a, b)})
+    name = {s["stop_id"]: s["stop_name"] for s in stops}
+    if any(s.get("zone_id") != s["stop_id"] for s in stops):  # fares v1: every stop is its own zone
+        for s in stops:
+            s["zone_id"] = s["stop_id"]
+        fields = list(stops[0].keys())
+        write_csv(feed, "stops.txt", fields, stops)
+    write_csv(feed, "areas.txt", ["area_id", "area_name"], [{"area_id": x, "area_name": name.get(x, x)} for x in used])
+    write_csv(feed, "stop_areas.txt", ["area_id", "stop_id"], [{"area_id": x, "stop_id": x} for x in used])
+    rids = sorted({r for r, _, _ in pairs}, key=lambda r: (int(re.match(r'\d+', r).group()), r))
+    write_csv(feed, "networks.txt", ["network_id", "network_name"],
+              [{"network_id": f"L{r}", "network_name": f"Linija {r}"} for r in rids])
+    write_csv(feed, "route_networks.txt", ["network_id", "route_id"], [{"network_id": f"L{r}", "route_id": r} for r in rids])
+    write_csv(feed, "fare_media.txt", ["fare_media_id", "fare_media_name", "fare_media_type"],
+              [{"fare_media_id": "papirna", "fare_media_name": "Papirnata karta (kod vozača)", "fare_media_type": "1"}])
+    write_csv(feed, "fare_products.txt", ["fare_product_id", "fare_product_name", "fare_media_id", "amount", "currency"],
+              [{"fare_product_id": f"km_{lo}_{hi}", "fare_product_name": f"Jednosmjerna karta {lo}–{hi} km",
+                "fare_media_id": "papirna", "amount": f"{price:.2f}", "currency": "EUR"} for lo, hi, price in brackets])
+    flr, fr = [], []
+    for (r, a, b), km in sorted(pairs.items()):
+        pid = product(km)
+        flr.append({"leg_group_id": f"L{r}:{a}>{b}", "network_id": f"L{r}", "from_area_id": a, "to_area_id": b,
+                    "fare_product_id": pid})
+        fr.append({"fare_id": pid, "route_id": r, "origin_id": a, "destination_id": b})
+    write_csv(feed, "fare_leg_rules.txt", ["leg_group_id", "network_id", "from_area_id", "to_area_id",
+                                           "fare_product_id"], flr)
+    write_csv(feed, "fare_attributes.txt", ["fare_id", "price", "currency_type", "payment_method", "transfers",
+                                            "agency_id"],
+              [{"fare_id": f"km_{lo}_{hi}", "price": f"{price:.2f}", "currency_type": "EUR", "payment_method": "0",
+                "transfers": "0", "agency_id": CFG["agency_id"]} for lo, hi, price in brackets])
+    write_csv(feed, "fare_rules.txt", ["fare_id", "route_id", "origin_id", "destination_id"], fr)
+    log(f"fares: {len(pairs)} stop pairs priced, {len(missing)} segments without distance")
+    return ["areas.txt", "stop_areas.txt", "networks.txt", "route_networks.txt", "fare_media.txt",
+            "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt", "fare_rules.txt"]
 
 
 # --------------------------------------------------------------- update
@@ -622,7 +847,7 @@ def sha(b):
 
 def fetch_index(session):
     """-> (html, [(line, name, pdf_url)], other_urls{kind: url})"""
-    r = session.get(INDEX, timeout=60)
+    r = session.get(urljoin(site(), CFG.get("index", "index.html")), timeout=60)
     r.raise_for_status()
     html = r.text
     secs_ = []
@@ -630,32 +855,32 @@ def fetch_index(session):
                          html, re.S):
         pdf = re.search(r'href="([^"]+?\.pdf)(?:\?[^"]*)?"', m.group(3))
         if pdf:
-            secs_.append((m.group(1).upper(), re.sub(r'\s*-\s*', ' - ', m.group(2).strip()), pdf.group(1)))
+            secs_.append((m.group(1).upper(), re.sub(r'\s*[-–]\s*', ' - ', m.group(2).strip()), urljoin(site(), pdf.group(1))))
     other = {}
     for kind, rx in (("cjenik", r'content/price_list/pdf/[^"?]+\.pdf'), ("mapa", r'content/route_map/pdf/[^"?]+\.pdf')):
         m = re.search(rx, html)
         if m:
-            other[kind] = BASE + m.group(0)
+            other[kind] = urljoin(site(), m.group(0))
     return html, secs_, other
 
 
 def update(feed):
     import requests
-    import likaline_pdf
+    import hr_pdf_timetable
     s = requests.Session()
     s.headers.update(UA)
     lines = load_json(feed, "lines.json")
     sources = load_json(feed, "sources.json", {"pdf": {}, "other": {}})
     html, secs_, other = fetch_index(s)
     if not secs_:
-        raise SystemExit("no timetables found on " + INDEX)
+        raise SystemExit("no timetables found on " + site())
     log(f"index: {len(secs_)} lines")
     import tempfile
-    tmp = tempfile.mkdtemp(prefix="likaline-")
+    tmp = tempfile.mkdtemp(prefix="hrpdf-")
 
     online = {line for line, _, _ in secs_}
     for line in sorted(set(lines) - online):
-        alerts.append(f"Linka {line} už na likaline.hr není – zvaž odstranění z lines.json a timetables/.")
+        alerts.append(f"Linka {line} už na {site()} není – zvaž odstranění z lines.json a timetables/.")
     pdf_lines = {}
     for line, name, url in secs_:
         pdf_lines.setdefault(url, []).append((line, name))
@@ -684,11 +909,11 @@ def update(feed):
         changed_any = True
         log(f"{fname} ({key}): changed")
         try:
-            draft = likaline_pdf.extract(path)
+            draft = hr_pdf_timetable.extract(path)
         except Exception as e:  # noqa: BLE001
             draft = []
             log(f"{fname}: extraction failed: {e}")
-        draft_txt = likaline_pdf.to_text(draft, fname)
+        draft_txt = hr_pdf_timetable.to_text(draft, fname)
         sources["pdf"][key] = {"file": fname, "sha256": h, "status": "manual"}
         if new_lines:
             alerts.append(f"Nová linka {', '.join(new_lines)} ({fname}) – doplň do lines.json a timetables/. "
@@ -699,6 +924,10 @@ def update(feed):
             l = lns[0][0]
             tables, problems = draft_to_tables(draft, lines[l])
             problems += check_tables(feed, l, tables)
+            if "notes" in lines[l]:
+                new_notes = hr_pdf_timetable.notes(path)
+                if new_notes != lines[l]["notes"]:
+                    problems.append("změnily se poznámky pod jízdním řádem: " + " | ".join(new_notes))
             if problems:
                 alerts.append(f"Linka {l}: nový jízdní řád ({fname}) se nepodařilo převzít automaticky – "
                               f"ponechán starý.\n" + "\n".join(f"- {p}" for p in problems) +
@@ -708,7 +937,9 @@ def update(feed):
             tpath = os.path.join(feed, "timetables", f"{l}.txt")
             new_txt = format_timetable(l, lines[l], tables)
             old_txt = open(tpath, encoding="utf-8").read() if os.path.exists(tpath) else ""
-            if new_txt.strip() == old_txt.strip():
+            def body(t):  # compare without comments
+                return [x for x in t.strip().splitlines() if not x.startswith("#")]
+            if body(new_txt) == body(old_txt):
                 log(f"line {l}: new PDF, same timetable")
             else:
                 with open(tpath, "w", encoding="utf-8") as f:
@@ -726,7 +957,7 @@ def update(feed):
         if sources["other"].get(kind, {}).get("sha256") != h:
             sources["other"][kind] = {"file": url.rsplit("/", 1)[-1], "sha256": h}
             if kind == "cjenik":
-                alerts.append(f"Nový ceník na likaline.hr ({url}) – zkontroluj likaline/fares.json.")
+                alerts.append(f"Nový ceník ({url}) – zkontroluj {feed}/fares.json.")
             else:
                 alerts.append(f"Nová mapa linek ({url}) – zkontroluj zóny/zastávky.")
     save_json(feed, "lines.json", lines)
@@ -767,31 +998,33 @@ def check_tables(feed, line, tables):
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "build"
-    feed = sys.argv[2] if len(sys.argv) > 2 else "likaline"
+    feed = (sys.argv[2] if len(sys.argv) > 2 else "likaline").rstrip("/")
+    CFG.update(load_json(feed, "feed.json"))
+    name = os.path.basename(os.path.abspath(feed))
     try:
         if cmd == "draft":
-            import likaline_pdf
+            import hr_pdf_timetable
             lines = load_json(feed, "lines.json", {})
             pdf = sys.argv[3]
             line = next((l for l, v in lines.items() if v.get("pdf") == os.path.basename(pdf)), None)
-            draft = likaline_pdf.extract(pdf)
+            draft = hr_pdf_timetable.extract(pdf)
             if line and lines[line].get("auto"):
                 tables, problems = draft_to_tables(draft, lines[line])
                 print(format_timetable(line, lines[line], tables))
                 for p in problems + check_tables(feed, line, tables):
                     print("PROBLEM:", p)
             else:
-                print(likaline_pdf.to_text(draft, pdf))
+                print(hr_pdf_timetable.to_text(draft, pdf))
             return
         if cmd == "update":
             update(feed)
-        build(feed)
+        build(feed, compute=cmd in ("update", "distances"))
     finally:
         if cmd != "draft":
-            with open("likaline_report.txt", "w", encoding="utf-8") as f:
+            with open(f"{name}_report.txt", "w", encoding="utf-8") as f:
                 f.write("\n".join(report[-60:]))
             if alerts:
-                with open("likaline_alert.txt", "w", encoding="utf-8") as f:
+                with open(f"{name}_alert.txt", "w", encoding="utf-8") as f:
                     f.write("\n\n".join(alerts))
 
 

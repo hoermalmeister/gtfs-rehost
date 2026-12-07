@@ -1,0 +1,26 @@
+# Linija 26 – Pleternica - Ratkovica
+# zdroj: 20260219_aurebus_vozni_red_linija_26.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Pleternica - Ratkovica dir=0]
+days               | R     | RŠ    | R     | RŠ    | S
+PLETERNICA         | 10:50 | 13:50 | 15:40 | 19:40 | 13:50
+BRESNICA           | 10:53 | 13:53 | 15:43 | 19:43 | 13:53
+SULKOVCI I         | 10:54 | 13:54 | 15:44 | 19:44 | 13:54
+SULKOVCI II        | 10:55 | 13:55 | 15:45 | 19:45 | 13:55
+POLOJE             | 10:58 | 13:58 | 15:48 | 19:48 | 13:58
+POŽEŠKA KOPRIVNICA | 11:02 | 14:02 | 15:52 | 19:52 | 14:02
+KOMORICA           | 11:08 | 14:08 | 15:58 | 19:58 | 14:08
+RATKOVICA          | 11:11 | 14:11 | 16:01 | 20:01 | 14:11
+
+[Ratkovica - Pleternica dir=1]
+days               | R     | R     | R     | RŠ    | S
+RATKOVICA          | 5:45  | 6:45  | 12:00 | 14:35 | 6:45
+KOMORICA           | 5:48  | 6:48  | 12:03 | 14:38 | 6:48
+POŽEŠKA KOPRIVNICA | 5:54  | 6:54  | 12:09 | 14:44 | 6:54
+POLOJE             | 5:58  | 6:58  | 12:13 | 14:48 | 6:58
+SULKOVCI II        | 6:01  | 7:01  | 12:16 | 14:51 | 7:01
+SULKOVCI I         | 6:02  | 7:02  | 12:17 | 14:52 | 7:02
+BRESNICA           | 6:03  | 7:03  | 12:18 | 14:53 | 7:03
+PLETERNICA         | 6:06  | 7:06  | 12:21 | 14:56 | 7:06
+

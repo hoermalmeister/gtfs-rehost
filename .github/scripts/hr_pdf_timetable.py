@@ -16,7 +16,8 @@ import re
 import sys
 from collections import Counter
 
-TIME = re.compile(r'^(\d{1,2})[:.](\d{2})$')
+# a time, optionally with footnote asterisks (AureaBus: *14:50, **19:00); "*1452" = typo for *14:52
+TIME = re.compile(r'^(\*{0,4})(\d{1,2})[:.](\d{2})$|^(\*{1,4})(\d{1,2})(\d{2})$')
 DASH = re.compile(r'^[-–—]+$')
 DAYWORDS = re.compile(r'RADNI|SUBOT|NEDJELJ|BLAGDAN|SVAKODNEV|PETK|PONEDJ|UTOR|SRIJED|ČETVRT|DANOM|DNEVNO', re.I)
 PERIOD = re.compile(r'\d{1,2}\.\s?\d{1,2}\.?\s*[-–]\s*\d{1,2}\.\s?\d{1,2}\.')
@@ -42,9 +43,16 @@ def is_dark(h):
     return max(r, g, b) < 70
 
 
+def time_mark(t):
+    m = TIME.match(t)
+    return (m.group(1) or m.group(4) or "") if m else ""
+
+
 def norm_time(t):
     m = TIME.match(t)
-    return f"{int(m.group(1))}:{m.group(2)}"
+    if m.group(5):
+        return f"{int(m.group(5))}:{m.group(6)}"
+    return f"{int(m.group(2))}:{m.group(3)}"
 
 
 class Cell:
@@ -121,9 +129,28 @@ def extract(path):
     return tables
 
 
+def notes(path):
+    """Footnote lines under the timetable (they define what the asterisks / colours mean)."""
+    import pdfplumber
+    out = []
+    with pdfplumber.open(path) as pdf:
+        for page in pdf.pages:
+            text = page.extract_text() or ""
+            for ln in text.splitlines():
+                m = re.search(r'(\*{0,4}\s*(?:Prometuje|Ne prometuje|Linija \S+ ne prometuje|Blagdanom)[^\n]*)', ln, re.I)
+                if m:
+                    out.append(re.sub(r'\s+', ' ', m.group(1)).strip())
+    return out
+
+
 def extract_page(page):
     cells = cells_of(page)
-    times = [c for c in cells if c.kind in ("time", "dash")]
+    prose = [c for c in cells if c.kind == "text" and any(ch.islower() for ch in c.text)]
+
+    def in_prose(t):  # "... osim na polascima 08:00, 08:45, 14:45 i 18:30 sati"
+        return any(abs(p.top - t.top) < 1.5 and (0 <= p.x0 - t.x1 < t.size * 1.2 or 0 <= t.x0 - p.x1 < t.size * 1.2)
+                   for p in prose)
+    times = [c for c in cells if c.kind in ("time", "dash") and not in_prose(c)]
     if not times:
         return []
     # candidate stop names: upper-case text with a time/dash somewhere to the right on the same line
@@ -142,6 +169,17 @@ def extract_page(page):
         px1 = max(c.x1 for c in panel)
         nxt = min((min(c.x0 for c in q) for q in panels[pi + 1:]), default=page.width)
         panel.sort(key=lambda c: c.top)
+        # stop names printed on two lines ("NOVI" / "MIHALJEVCI") -> one row
+        merged = []
+        for c in panel:
+            p = merged[-1] if merged else None
+            if p and 0 <= c.top - p.bottom < size * 0.35 and abs(c.xc - p.xc) < size * 4:
+                p.text += " " + c.text
+                p.bottom = c.bottom
+                p.x0, p.x1 = min(p.x0, c.x0), max(p.x1, c.x1)
+            else:
+                merged.append(c)
+        panel[:] = merged
         gaps = [b.top - a.top for a, b in zip(panel, panel[1:])]
         pitch = sorted(gaps)[len(gaps) // 2] if gaps else size * 2
         blocks, cur = [], [panel[0]]
@@ -173,7 +211,11 @@ def extract_page(page):
                 xs = [t.xc for t in col]
                 colors = Counter(t.color for t in col if t.kind == "time")
                 color = next((c for c, _ in colors.most_common() if not is_dark(c)), "000000")
-                grid.append({"x": sum(xs) / len(xs), "times": cell, "color": color})
+                marks = Counter(time_mark(t.text) for t in col if t.kind == "time")
+                mark = marks.most_common(1)[0][0] if marks else ""
+                mixed = bool(marks) and marks[mark] < sum(marks.values()) * 0.8  # a single typo is fine
+                grid.append({"x": sum(xs) / len(xs), "times": cell, "color": color,
+                             "mark": mark + ("?" if mixed else "")})
             result.append({"panel": pi, "block": bi, "top": rows[0].top, "x0": min(c.x0 for c in panel),
                            "x1": max(g["x"] for g in grid) if grid else px1,
                            "stops": [r.text for r in rows], "columns": grid})
@@ -253,6 +295,8 @@ def to_text(tables, title=""):
             out.append(row("period", [c.get("period") or "" for c in cols]))
         out.append(row("header", [c.get("header") or "" for c in cols]))
         out.append(row("color", [c["color"] for c in cols]))
+        if any(c.get("mark") for c in cols):
+            out.append(row("mark", [c.get("mark", "") for c in cols]))
         for i, s in enumerate(tb["stops"]):
             out.append(row(s, [c["times"][i] or "" for c in cols]))
     return "\n".join(out).rstrip() + "\n"

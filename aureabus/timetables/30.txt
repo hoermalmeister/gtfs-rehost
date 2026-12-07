@@ -1,0 +1,24 @@
+# Linija 30 – Pakrac - Korita
+# zdroj: 20260701_aurebus_vozni_red_linija_30.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Pakrac - Korita dir=0]
+days             | RŠ
+PAKRAC           | 14:00
+FILIPOVAC        | 14:04
+LIPIK - CENTAR   | 14:05
+LIPIK - STUDENAC | 14:06
+DOBRAOVAC        | 14:08
+JAGMA            | 14:11
+KORITA           | 14:13
+
+[Korita - Pakrac dir=1]
+days             | RŠ
+KORITA           | 7:30
+JAGMA            | 7:32
+DOBRAOVAC        | 7:35
+LIPIK - STUDENAC | 7:37
+LIPIK - CENTAR   | 7:38
+FILIPOVAC        | 7:39
+PAKRAC           | 7:43
+

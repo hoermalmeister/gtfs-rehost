@@ -1,0 +1,22 @@
+# Linija 29 – Brekinska - Antunovac R
+# zdroj: 20260701_aurebus_vozni_red_linija_29.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Brekinska - Antunovac R dir=0]
+days        | RŠ
+BREKINSKA   | 6:40
+GAJ         | 6:45
+POLJANA     | 6:50
+MARINO SELO | 7:00
+ANTUNOVAC R | 7:05
+ANTUNOVAC R | 7:10
+
+[Antunovac R - Brekinska dir=1]
+days        | RŠ
+ANTUNOVAC R | 14:50
+ANTUNOVAC R | 14:55
+MARINO SELO | 15:00
+POLJANA     | 15:10
+GAJ         | 15:15
+BREKINSKA   | 15:20
+

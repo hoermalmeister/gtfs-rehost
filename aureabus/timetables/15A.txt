@@ -1,0 +1,52 @@
+# Linija 15A – Požega - Vetovo - Kutjevo
+# zdroj: 20260219_aurebus_vozni_red_linija_15a.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Požega Ak - Kutjevo - Ul. Vinkomir dir=0]
+days                   | R     | RŠ    | S
+POŽEGA AK              | 13:30 | 19:20 | 13:30
+POŽEGA - SŠC           | 13:32 | 19:22 | 13:32
+POŽEGA - BOLNICA       | 13:33 | 19:23 | 13:33
+EMINOVCI I             | 13:36 | 19:26 | 13:36
+EMINOVCI II            | 13:37 | 19:27 | 13:37
+SVETINJA R             | 13:38 | 19:28 | 13:38
+BERTELOVCI R           | 13:39 | 19:29 | 13:39
+JAKŠIĆ                 | 13:41 | 19:31 | 13:41
+OVČARE                 | 13:48 | 19:38 | 13:48
+VETOVO                 | 13:51 | 19:41 | 13:51
+VETOVO - CRKVA         | 13:53 | 19:43 | 13:53
+LUKAČ R                | 13:55 | 19:45 | 13:55
+LUKAČ                  | 13:58 | 19:48 | 13:58
+HRNJEVAC R             | 14:02 | 19:52 | 14:02
+HRNJEVAC               | 14:04 | 19:54 | 14:04
+VENJE                  | 14:07 | 19:57 | 14:07
+VENJE R                | 14:09 | 19:59 | 14:09
+MITROVAC R             | 14:11 | 20:01 | 14:11
+MITROVAC               | 14:14 | 20:04 | 14:14
+KUTJEVO - GORBLJE      | 14:18 | 20:08 | 14:18
+KUTJEVO - UL. VINKOMIR | 14:20 | 20:10 | 14:20
+
+[Kutjevo - Ul. Vinkomir - Požega Ak dir=1]
+days                   | R     | R     | S     | S
+KUTJEVO - UL. VINKOMIR | 5:35  | 11:45 | 5:35  | 11:45
+KUTJEVO - GROBLJE      | 5:37  | 11:47 | 5:37  | 11:47
+MITROVAC               | 5:41  | 11:51 | 5:41  | 11:51
+MITROVAC R             | 5:44  | 11:54 | 5:44  | 11:54
+VENJE R                | 5:46  | 11:56 | 5:46  | 11:56
+VENJE                  | 5:48  | 11:58 | 5:48  | 11:58
+HRNJEVAC               | 5:51  | 12:01 | 5:51  | 12:01
+HRNJEVAC R             | 5:53  | 12:03 | 5:53  | 12:03
+LUKAČ                  | 5:57  | 12:07 | 5:57  | 12:07
+LUKAČ R                | 6:00  | 12:10 | 6:00  | 12:10
+VETOVO - CRKVA         | 6:02  | 12:12 | 6:02  | 12:12
+VETOVO                 | 6:04  | 12:14 | 6:04  | 12:14
+OVČARE                 | 6:07  | 12:17 | 6:07  | 12:17
+JAKŠIĆ                 | 6:14  | 12:24 | 6:14  | 12:24
+BERTELOVCI R           | 6:16  | 12:26 | 6:16  | 12:26
+SVETINJA R             | 6:17  | 12:27 | 6:17  | 12:27
+EMINOVCI II            | 6:18  | 12:28 | 6:18  | 12:28
+EMINOVCI I             | 6:19  | 12:29 | 6:19  | 12:29
+POŽEGA - BOLNICA       | 6:22  | 12:32 | 6:22  | 12:32
+POŽEGA - SŠC           | 6:23  | 12:33 | 6:23  | 12:33
+POŽEGA AK              | 6:25  | 12:35 | 6:25  | 12:35
+

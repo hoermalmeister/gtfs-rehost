@@ -1,0 +1,30 @@
+# Linija 20 – Pleternica - Djedina Rijeka - Čaglin
+# zdroj: 20260701_aurebus_vozni_red_linija_20.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Pleternica - Čaglin dir=0]
+days                           | R     | R     | RŠ    | R     | RŠ    | S
+PLETERNICA                     | 6:05  | 10:50 | 13:50 | 15:40 | 19:40 | 13:50
+PLETERNICA - IVANINDVORSKA UL. | 6:08  | 10:53 | 13:53 | 15:43 | 19:43 | 13:53
+RESNIK                         | 6:09  | 10:54 | 13:54 | 15:44 | 19:44 | 13:54
+SVILNA                         | 6:11  | 10:56 | 13:56 | 15:46 | 19:46 | 13:56
+BUK                            | 6:12  | 10:57 | 13:57 | 15:47 | 19:47 | 13:57
+KALINIĆ                        | 6:14  | 10:59 | 13:59 | 15:49 | 19:49 | 13:59
+DIJEDINA RIJEKA                | 6:23  | 11:08 | 14:08 | 15:58 | 19:58 | 14:08
+RUŠEVO                         | 6:28  | 11:13 | 14:13 | 16:03 | 20:03 | 14:13
+MIGALOVCI                      | 6:33  | 11:18 | 14:18 | 16:08 | 20:08 | 14:18
+ČAGLIN                         | 6:35  | 11:20 | 14:20 | 16:10 | 20:10 | 14:20
+
+[Čaglin - Pleternica dir=1]
+days                           | R     | R     | R     | RŠ    | RŠ    | S
+ČAGLIN                         | 5:35  | 6:35  | 11:50 | 15:05 | 16:20 | 6:35
+MIGALOVCI                      | 5:37  | 6:37  | 11:52 | 15:07 | 16:22 | 6:37
+RUŠEVO                         | 5:42  | 6:42  | 11:57 | 15:12 | 16:27 | 6:42
+DIJEDINA RIJEKA                | 5:47  | 6:47  | 12:02 | 15:17 | 16:32 | 6:47
+KALINIĆ                        | 5:56  | 6:56  | 12:11 | 15:26 | 16:41 | 6:56
+BUK                            | 5:58  | 6:58  | 12:13 | 15:28 | 16:43 | 6:58
+SVILNA                         | 5:59  | 6:59  | 12:14 | 15:29 | 16:44 | 6:59
+RESNIK                         | 6:01  | 7:01  | 12:16 | 15:31 | 16:46 | 7:01
+PLETERNICA - IVANINDVORSKA UL. | 6:02  | 7:02  | 12:17 | 15:32 | 16:47 | 7:02
+PLETERNICA                     | 6:05  | 7:05  | 12:20 | 15:35 | 16:50 | 7:05
+

@@ -1,0 +1,26 @@
+# Linija 3 – Pakrac - Lipik - Okučani
+# zdroj: 20260701_aurebus_vozni_red_linija_3.pdf (https://www.aureabus.hr/)
+# formát: viz .github/scripts/build_hr_pdf.py
+
+[Pakrac - Okučani dir=0]
+period           |       |       |       | 20.06.-31.08. | 20.06.-31.08.
+days             | RŠ    | RŠ    | RŠ    | S             | N
+PAKRAC           | 7:45  | 14:00 | 19:15 | 19:00         | 19:00
+FILIPOVAC        | 7:49  | 14:04 | 19:19 | 19:04         | 19:04
+LIPIK            | 7:51  | 14:06 | 19:21 | 19:06         | 19:06
+DONJI ČAGLIĆ I   | 7:55  | 14:10 | 19:25 | 19:10         | 19:10
+DONJI ČAGLJIĆ II | 7:56  | 14:11 | 19:26 | 19:11         | 19:11
+BJELANOVAC       | 7:59  | 14:14 | 19:29 | 19:14         | 19:14
+OKUČANI          | 8:14  | 14:29 | 19:44 | 19:29         | 19:29
+
+[Okučani - Pakrac dir=1]
+period           |       |       |       | 20.06.-31.08. | 20.06.-31.08.
+days             | RŠ    | RŠ    | RŠ    | S             | N
+OKUČANI          | 7:00  | 13:00 | 18:40 | 9:00          | 9:00
+BJELANOVAC       | 7:15  | 13:15 | 18:55 | 9:15          | 9:15
+DONJI ČAGLJIĆ II | 7:18  | 13:18 | 18:58 | 9:18          | 9:18
+DONJI ČAGLIĆ I   | 7:19  | 13:19 | 18:59 | 9:19          | 9:19
+LIPIK            | 7:23  | 13:23 | 19:03 | 9:23          | 9:23
+FILIPOVAC        | 7:25  | 13:25 | 19:05 | 9:25          | 9:25
+PAKRAC           | 7:29  | 13:29 | 19:09 | 9:29          | 9:29
+
