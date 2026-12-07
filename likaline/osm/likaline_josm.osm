@@ -499,17 +499,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="INO" />
   </node>
-  <node id='11380538037' lat='44.9645759' lon='15.6537044' version='7' action='modify'>
-    <tag k="bench" v="yes" />
-    <tag k="bin" v="yes" />
+  <node id='11380538037' lat='44.9645759' lon='15.6537044' version='3' action='modify'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Irinovac" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="IRINOVAC" />
-    <tag k="shelter" v="yes" />
-    <tag k="tactile_paving" v="no" />
   </node>
   <node id='-51' lat='45.0454208' lon='15.1811992'>
     <tag k="bus" v="yes" />
@@ -527,9 +523,8 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="JEZERANE" />
   </node>
-  <node id='2150756050' lat='44.8560107' lon='15.6495021' version='7' action='modify'>
+  <node id='2150756050' lat='44.8560107' lon='15.6495021' version='6' action='modify'>
     <tag k="bench" v="yes" />
-    <tag k="bin" v="no" />
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Jezerce" />
@@ -825,15 +820,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="LICKI_OSIK_1_NASELJE" />
   </node>
-  <node id='12745421018' lat='44.6021312' lon='15.4101080' version='4' action='modify'>
-    <tag k="bench" v="yes" />
+  <node id='12745421018' lat='44.6021312' lon='15.4101080' version='2' action='modify'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Lički Osik 2 - Crkva" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="LICKI_OSIK_2_CRKVA" />
-    <tag k="shelter" v="yes" />
   </node>
   <node id='12745421020' lat='44.5967158' lon='15.4049301' version='2' action='modify'>
     <tag k="bus" v="yes" />
@@ -1000,19 +993,16 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="MELNICE" />
   </node>
-  <node id='11251836268' lat='44.5084400' lon='15.0102763' version='4' action='modify'>
+  <node id='11251836268' lat='44.5084400' lon='15.0102763' version='1' action='modify'>
     <tag k="bench" v="yes" />
-    <tag k="bin" v="yes" />
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="lit" v="yes" />
     <tag k="name" v="Metajna" />
-    <tag k="name:signed" v="no" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="METAJNA" />
     <tag k="shelter" v="yes" />
-    <tag k="tactile_paving" v="no" />
   </node>
   <node id='-96' lat='44.8708136' lon='15.2127911'>
     <tag k="bus" v="yes" />
@@ -1232,9 +1222,8 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="POVILE" />
   </node>
-  <node id='4438986803' lat='44.8361143' lon='15.6694177' version='5' action='modify'>
+  <node id='4438986803' lat='44.8361143' lon='15.6694177' version='4' action='modify'>
     <tag k="bench" v="no" />
-    <tag k="bin" v="no" />
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Prijeboj" />
@@ -1661,9 +1650,7 @@
     <tag k="ref" v="UDBINA" />
     <tag k="shelter" v="yes" />
   </node>
-  <node id='6121501985' lat='44.9061656' lon='15.7211592' version='5' action='modify'>
-    <tag k="bench" v="yes" />
-    <tag k="bin" v="yes" />
+  <node id='6121501985' lat='44.9061656' lon='15.7211592' version='2' action='modify'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Vaganac" />
@@ -1671,7 +1658,6 @@
     <tag k="note:ar" v="لاري تاع لبوس ،ندير." />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="VAGANAC" />
-    <tag k="shelter" v="yes" />
   </node>
   <node id='-159' lat='44.6657483' lon='15.3817433'>
     <tag k="bus" v="yes" />
@@ -1721,16 +1707,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="VOLARICE_RASKRIZJE_ZA_BABIC_SICA_ULAZ_U_NP_SJ_VELEBIT" />
   </node>
-  <node id='4439551793' lat='44.7558833' lon='15.6990693' version='5' action='modify'>
-    <tag k="bench" v="yes" />
-    <tag k="bin" v="yes" />
+  <node id='4439551793' lat='44.7558833' lon='15.6990693' version='2' action='modify'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Vranovača" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="VRANOVACA" />
-    <tag k="shelter" v="yes" />
   </node>
   <node id='-165' lat='44.6346694' lon='15.2641378'>
     <tag k="bus" v="yes" />

@@ -1,6 +1,6 @@
 # Lika Line – zastávky do OSM
 
-Overpass: 239 existujících zastávek v okolí, 0 relací se sítí `hr:Likaline`.
+Overpass: 224 existujících zastávek v okolí, 0 relací se sítí `hr:Likaline`.
 
 
 - použité existující zastávky: **42** (z toho upravené 42)
@@ -22,6 +22,38 @@ Overpass: 239 existujících zastávek v okolí, 0 relací se sítí `hr:Likalin
 | LICKO_LESCE_1_PTT | [12745360471](https://www.openstreetmap.org/node/12745360471) | name | Ličko lešče 1 | Ličko Lešće 1 (pošta) |
 | PERUSIC | [1886680815](https://www.openstreetmap.org/node/1886680815) | name | Perušić A | Perušić |
 | PODUM_R | [12745507733](https://www.openstreetmap.org/node/12745507733) | name | Podum-Raskrižje | Podum - raskrižje |
+
+## Nové zastávky s existující zastávkou v OSM 50–100 m (zvaž sloučení v JOSM)
+
+| stop_id | jméno | OSM node | vzdálenost | jméno v OSM |
+|---|---|---|---|---|
+| KORENICA | Korenica | [5656745624](https://www.openstreetmap.org/node/5656745624) | 51 m | Korenica |
+| SINAC_DABAR_R_PODUM_R | Mramol | [2368276442](https://www.openstreetmap.org/node/2368276442) | 51 m |  |
+| SINAC_DABAR_R_PODUM_R | Mramol | [2368276449](https://www.openstreetmap.org/node/2368276449) | 51 m |  |
+| VAROS | Varoš | [12745370753](https://www.openstreetmap.org/node/12745370753) | 54 m | Varoš |
+| VAROS | Varoš | [12745370751](https://www.openstreetmap.org/node/12745370751) | 54 m | Varoš |
+| KAPELA_KORENICKA | Kapela Korenička | [1583676019](https://www.openstreetmap.org/node/1583676019) | 55 m |  |
+| KAPELA_KORENICKA | Kapela Korenička | [2291210377](https://www.openstreetmap.org/node/2291210377) | 55 m |  |
+| MUKINJE | Mukinje | [1800728008](https://www.openstreetmap.org/node/1800728008) | 64 m | Mukinje |
+| MUKINJE | Mukinje | [2165669104](https://www.openstreetmap.org/node/2165669104) | 64 m | Mukinje |
+| KLENOVICA_MAGISTRALA | Klenovica (magistrala) | [10155686179](https://www.openstreetmap.org/node/10155686179) | 74 m |  |
+| GRABUSIC | Grabušić | [1583683506](https://www.openstreetmap.org/node/1583683506) | 84 m |  |
+| VRHOVINE_1 | Vrhovine 1 | [13886994502](https://www.openstreetmap.org/node/13886994502) | 86 m | Vrhovine |
+| KORENICA | Korenica | [6584356700](https://www.openstreetmap.org/node/6584356700) | 87 m | Korenica |
+| SV_JURAJ | Sveti Juraj | [1824554631](https://www.openstreetmap.org/node/1824554631) | 87 m |  |
+| ZALUZNICA_1 | Zalužnica 1 | [1828152041](https://www.openstreetmap.org/node/1828152041) | 88 m |  |
+| VRHOVINE_1 | Vrhovine 1 | [13887008901](https://www.openstreetmap.org/node/13887008901) | 89 m | Vrhovine |
+| SIMUNI | Šimuni | [5153332721](https://www.openstreetmap.org/node/5153332721) | 91 m |  |
+| GRABUSIC | Grabušić | [4439597195](https://www.openstreetmap.org/node/4439597195) | 94 m |  |
+| GRABOVAC | Grabovac | [3001995662](https://www.openstreetmap.org/node/3001995662) | 94 m |  |
+| GRABOVAC | Grabovac | [3286746043](https://www.openstreetmap.org/node/3286746043) | 94 m |  |
+| STIKADA | Štikada | [5907810963](https://www.openstreetmap.org/node/5907810963) | 94 m |  |
+| HOMOLJAC_1 | Homoljac 1 | [13161453717](https://www.openstreetmap.org/node/13161453717) | 95 m |  |
+| SV_JURAJ | Sveti Juraj | [253928573](https://www.openstreetmap.org/node/253928573) | 97 m |  |
+| ZALUZNICA_1 | Zalužnica 1 | [2514940807](https://www.openstreetmap.org/node/2514940807) | 97 m |  |
+| CATRNJA | Čatrnja | [3286746042](https://www.openstreetmap.org/node/3286746042) | 98 m | Selište Drežničko |
+| DEBELO_BRDO_R | Debelo Brdo - raskrižje | [1380385190](https://www.openstreetmap.org/node/1380385190) | 99 m |  |
+| DEBELO_BRDO_R | Debelo Brdo - raskrižje | [1978263103](https://www.openstreetmap.org/node/1978263103) | 99 m |  |
 
 ## Spárované zastávky
 
