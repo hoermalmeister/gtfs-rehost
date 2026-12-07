@@ -849,11 +849,11 @@ def fetch_index(session):
     """-> (html, [(line, name, pdf_url)], other_urls{kind: url})"""
     r = session.get(urljoin(site(), CFG.get("index", "index.html")), timeout=60)
     r.raise_for_status()
-    html = r.text
+    html = r.content.decode("utf-8", errors="replace")  # the server sends no charset (requests would guess Latin-1)
     secs_ = []
     for m in re.finditer(r'class="toggle-title">\s*Linija\s+([0-9]+[A-Za-z]?)\s*:\s*([^<]*)</a>(.*?)</section>',
                          html, re.S):
-        pdf = re.search(r'href="([^"]+?\.pdf)(?:\?[^"]*)?"', m.group(3))
+        pdf = re.search(r'href="([^"]+?\.pdf(?:\?[^"]*)?)"', m.group(3))  # keep ?v=... (cache busting)
         if pdf:
             secs_.append((m.group(1).upper(), re.sub(r'\s*[-–]\s*', ' - ', m.group(2).strip()), urljoin(site(), pdf.group(1))))
     other = {}
@@ -887,14 +887,25 @@ def update(feed):
 
     changed_any = False
     for url, lns in pdf_lines.items():
-        fname = url.rsplit("/", 1)[-1]
+        fname = url.split("?")[0].rsplit("/", 1)[-1]
+        key = ",".join(l for l, _ in lns)
         r = s.get(url, timeout=120)
-        r.raise_for_status()
+        if r.status_code != 200:
+            # broken link on the operator's site: keep the current timetable, alert once
+            log(f"{fname} ({key}): HTTP {r.status_code}, keeping the current timetable")
+            entry = sources["pdf"].setdefault(key, {"file": fname})
+            if entry.get("status") != "unavailable":
+                alerts.append(f"Linka {key}: PDF jízdního řádu na webu není dostupné (HTTP {r.status_code}, {url}) – "
+                              f"ponechán dosavadní jízdní řád.")
+                entry["prev_status"] = entry.get("status")
+                entry["status"] = "unavailable"
+            continue
+        if sources["pdf"].get(key, {}).get("status") == "unavailable":
+            sources["pdf"][key]["status"] = sources["pdf"][key].pop("prev_status", None) or "auto"
         h = sha(r.content)
         path = os.path.join(tmp, fname)
         with open(path, "wb") as f:
             f.write(r.content)
-        key = ",".join(l for l, _ in lns)
         old = sources["pdf"].get(key, {})
         new_lines = [l for l, _ in lns if l not in lines]
         for l, name in lns:
@@ -952,7 +963,9 @@ def update(feed):
                           f"(timetables/{lns[0][0]}.txt). Návrh z PDF:\n```\n{draft_txt}```")
     for kind, url in other.items():
         r = s.get(url, timeout=120)
-        r.raise_for_status()
+        if r.status_code != 200:
+            log(f"{kind}: HTTP {r.status_code} ({url})")
+            continue
         h = sha(r.content)
         if sources["other"].get(kind, {}).get("sha256") != h:
             sources["other"][kind] = {"file": url.rsplit("/", 1)[-1], "sha256": h}
