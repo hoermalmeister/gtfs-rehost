@@ -108,7 +108,8 @@ def export(feed):
   node["network"~"{re.escape(net)}"]({bb});
 );
 out meta;
-relation["network"~"{re.escape(net)}"]({bb});
+relation["network"~"{re.escape(net)}"]({bb})->.r;
+(.r; rel(br.r)["network"~"{re.escape(net)}"];);
 out meta;""")
     osm_nodes = {el["id"]: el for el in data["elements"] if el["type"] == "node"}
     osm_rels = [el for el in data["elements"] if el["type"] == "relation"]
