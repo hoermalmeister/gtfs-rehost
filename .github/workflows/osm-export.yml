@@ -8,6 +8,9 @@ on:
       feed:
         description: 'Feed folder (likaline, aureabus)'
         default: 'likaline'
+      command:
+        description: 'export (JOSM file) or dump (network objects from OSM as JSON)'
+        default: 'export'
   push:
     branches: ['osm-*']
 
@@ -23,7 +26,7 @@ jobs:
           python-version: '3.10'
       - run: pip install requests
       - name: Export
-        run: python .github/scripts/osm_stops.py export ${{ github.event.inputs.feed || 'likaline' }}
+        run: python .github/scripts/osm_stops.py ${{ github.event.inputs.command || 'export' }} ${{ github.event.inputs.feed || 'likaline' }}
       - uses: actions/upload-artifact@v4
         with:
           name: osm-${{ github.event.inputs.feed || 'likaline' }}
@@ -34,4 +37,4 @@ jobs:
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add ${{ github.event.inputs.feed || 'likaline' }}/osm
-          git diff --staged --quiet || (git commit -m "OSM export" && git push)
+          git diff --staged --quiet || (git commit -m "OSM ${{ github.event.inputs.command || 'export' }} ${{ github.event.inputs.feed || 'likaline' }}" && git push)

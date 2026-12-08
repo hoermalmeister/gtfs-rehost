@@ -9,6 +9,10 @@ export <feed>   JOSM file for uploading the stops and route relations to OSM:
                 - one route relation (PTv2, stops only, ways to be added in JOSM) per
                   timetable table (= direction / variant) and a route_master per line
                 Writes <feed>/osm/<feed>_josm.osm and <feed>/osm/report.md.
+                Route relations get colour=#<route color> from lines.json; relations
+                already in OSM (network + ref) only get a missing/changed colour.
+dump <feed>     all nodes and relations with network=<osm_network> (with members) to
+                <feed>/osm/osm_dump.json, for matching stops created in OSM by hand.
 sync <feed>     stop coordinates from OSM: nodes with network=<osm_network> and
                 ref=<stop_id> move the stop in stops.txt (so a stop is corrected in OSM).
 
@@ -178,6 +182,21 @@ out meta;""")
     # route relations: one per timetable table, route_master per line
     rels = []
     existing_refs = {r.get("tags", {}).get("ref") for r in osm_rels}
+
+    def colour(info):
+        c = info.get("color") or cfg.get("route_color")
+        return {"colour": "#" + c.upper()} if c else {}
+    recoloured = []
+    for r in osm_rels:  # relations already uploaded: only the colour tag
+        t = dict(r.get("tags", {}))
+        info = lines.get(t.get("ref"))
+        if info is None or t.get("type") not in ("route", "route_master") or not colour(info):
+            continue
+        if t.get("colour", "").upper() != colour(info)["colour"]:
+            t.update(colour(info))
+            rels.append({"id": r["id"], "version": r["version"], "tags": t,
+                         "members": [(m["type"], m["ref"], m.get("role", "")) for m in r.get("members", [])]})
+            recoloured.append(f"{t.get('ref')} ({r['id']})")
     name = {s["stop_id"]: s["stop_name"] for s in stops}
     missing_coord = set()
     for line, info in lines.items():
@@ -208,12 +227,12 @@ out meta;""")
             rels.append({"id": rid, "members": [("node", node_id[x], "platform") for x in ids],
                          "tags": {"type": "route", "route": "bus", "public_transport:version": "2",
                                   "ref": line, "network": net, "name": f"Bus {line}: {frm} => {to}",
-                                  "from": frm, "to": to}})
+                                  "from": frm, "to": to, **colour(info)}})
             routes.append(rid)
         if routes:
             rels.append({"id": new_id, "members": [("relation", r, "") for r in routes],
                          "tags": {"type": "route_master", "route_master": "bus", "ref": line, "network": net,
-                                  "name": f"Bus {line}: {info.get('name', '')}"}})
+                                  "name": f"Bus {line}: {info.get('name', '')}", **colour(info)}})
             new_id -= 1
 
     # write JOSM file
@@ -229,7 +248,8 @@ out meta;""")
             attrs += f" version='{n['version']}'" + (" action='modify'" if n["modify"] else "")
         out.write(f"  <node {attrs}>\n{tagxml(n['tags'])}  </node>\n")
     for r in rels:
-        out.write(f"  <relation id='{r['id']}'>\n")
+        attrs = f"id='{r['id']}'" + (f" version='{r['version']}' action='modify'" if r["id"] > 0 else "")
+        out.write(f"  <relation {attrs}>\n")
         for typ, ref, role in r["members"]:
             out.write(f"    <member type='{typ}' ref='{ref}' role='{role}' />\n")
         out.write(tagxml(r["tags"]) + "  </relation>\n")
@@ -242,8 +262,10 @@ out meta;""")
     reused = [n for n in out_nodes if n["id"] > 0]
     report.append(f"\n- použité existující zastávky: **{len(reused)}** (z toho upravené {sum(n['modify'] for n in reused)})")
     report.append(f"- nové zastávky: **{sum(1 for n in out_nodes if n['id'] < 0)}**")
-    report.append(f"- relace: **{sum(1 for r in rels if r['tags']['type'] == 'route')}** route + "
-                  f"**{sum(1 for r in rels if r['tags']['type'] == 'route_master')}** route_master")
+    report.append(f"- nové relace: **{sum(1 for r in rels if r['id'] < 0 and r['tags']['type'] == 'route')}** route + "
+                  f"**{sum(1 for r in rels if r['id'] < 0 and r['tags']['type'] == 'route_master')}** route_master")
+    if recoloured:
+        report.append(f"- existující relace s doplněnou/změněnou barvou (colour): {len(recoloured)} – {', '.join(recoloured)}")
     if unserved:
         report.append(f"- zastávky bez linky (do OSM nejdou): {', '.join(unserved)}")
     if missing_coord:
@@ -277,6 +299,32 @@ out meta;""")
     with open(os.path.join(feed, "osm", "report.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(report) + "\n")
     print("\n".join(report[:9]))
+
+
+# -------------------------------------------------------------------- dump
+
+def dump(feed):
+    cfg = B.load_json(feed, "feed.json")
+    net = cfg.get("osm_network") or "hr:" + cfg["name"]  # matched case-insensitively
+    la0, la1, lo0, lo1 = cfg["bbox"]
+    data = overpass(f"""[out:json][timeout:240];
+(
+  node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+  relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+);
+(._; >;);
+out meta;""")
+    keep = []
+    for el in data["elements"]:
+        if el["type"] == "way":  # route ways: only their ids are needed
+            continue
+        if el["type"] == "node" and not el.get("tags"):
+            continue
+        keep.append(el)
+    os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
+    with open(os.path.join(feed, "osm", "osm_dump.json"), "w", encoding="utf-8") as f:
+        json.dump({"osm3s": data.get("osm3s", {}), "elements": keep}, f, ensure_ascii=False, indent=0)
+    print(f"dump: {sum(e['type'] == 'node' for e in keep)} nodes, {sum(e['type'] == 'relation' for e in keep)} relations")
 
 
 # -------------------------------------------------------------------- sync
@@ -328,5 +376,7 @@ if __name__ == "__main__":
         export(feed)
     elif cmd == "sync":
         sync(feed)
+    elif cmd == "dump":
+        dump(feed)
     else:
         raise SystemExit(__doc__)

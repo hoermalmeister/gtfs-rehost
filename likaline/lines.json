@@ -3,25 +3,33 @@
   "name": "Otočac - Lički Osik - Gospić",
   "pdf": "1.pdf",
   "auto": true,
-  "site_name": "Otočac - Lički Osik - Gospić"
+  "site_name": "Otočac - Lički Osik - Gospić",
+  "color": "4090D4",
+  "text_color": "FFFFFF"
  },
  "2": {
   "name": "Gospić - Lovinac - Štikada - Gračac",
   "pdf": "2.pdf",
   "auto": true,
-  "site_name": "Gospić - Lovinac - Štikada - Gračac"
+  "site_name": "Gospić - Lovinac - Štikada - Gračac",
+  "color": "292E7B",
+  "text_color": "FFFFFF"
  },
  "3": {
   "name": "Gospić - Korenica",
   "pdf": "3.pdf",
   "auto": true,
-  "site_name": "Gospić - Korenica"
+  "site_name": "Gospić - Korenica",
+  "color": "81CC29",
+  "text_color": "000000"
  },
  "4": {
   "name": "Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena",
   "pdf": "4.pdf",
   "auto": false,
-  "site_name": "Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena"
+  "site_name": "Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena",
+  "color": "1F6634",
+  "text_color": "FFFFFF"
  },
  "4B": {
   "name": "Karlobag - Stinica",
@@ -31,31 +39,41 @@
    "0c90ce": "=57Š",
    "911d8b": "=57Š"
   },
-  "site_name": "Karlobag - Stinica"
+  "site_name": "Karlobag - Stinica",
+  "color": "1F6634",
+  "text_color": "FFFFFF"
  },
  "5": {
   "name": "Novalja - Karlobag - Gospić",
   "pdf": "5.pdf",
   "auto": false,
-  "site_name": "Novalja - Karlobag - Gospić"
+  "site_name": "Novalja - Karlobag - Gospić",
+  "color": "F24DAF",
+  "text_color": "FFFFFF"
  },
  "6": {
   "name": "Gospić - Kalinovača - Oteš - Velika Plana",
   "pdf": "6.pdf",
   "auto": true,
-  "site_name": "Gospić - Kalinovača - Oteš - Velika Plana"
+  "site_name": "Gospić - Kalinovača - Oteš - Velika Plana",
+  "color": "BE1C2D",
+  "text_color": "FFFFFF"
  },
  "7": {
   "name": "Gospić - Kosinj - Rudinka - Vukelići",
   "pdf": "7.pdf",
   "auto": true,
-  "site_name": "Gospić - Kosinj - Rudinka - Vukelići"
+  "site_name": "Gospić - Kosinj - Rudinka - Vukelići",
+  "color": "F1471F",
+  "text_color": "FFFFFF"
  },
  "8": {
   "name": "Gospić - Mogorić - Gornja Ploča",
   "pdf": "8.pdf",
   "auto": true,
-  "site_name": "Gospić - Mogorić - Gornja Ploča"
+  "site_name": "Gospić - Mogorić - Gornja Ploča",
+  "color": "E5EA08",
+  "text_color": "000000"
  },
  "9": {
   "name": "Korenica - Udbina",
@@ -66,31 +84,41 @@
    "3aaa36": "=R",
    "ff751f": "=S"
   },
-  "site_name": "Korenica - Udbina"
+  "site_name": "Korenica - Udbina",
+  "color": "F68814",
+  "text_color": "000000"
  },
  "10": {
   "name": "Plitvica Selo - Grabovac",
   "pdf": "10_10a.pdf",
   "auto": false,
-  "site_name": "Plitvica Selo - Grabovac"
+  "site_name": "Plitvica Selo - Grabovac",
+  "color": "5E2791",
+  "text_color": "FFFFFF"
  },
  "10A": {
   "name": "Vaganac - Plitvička Jezera",
   "pdf": "10_10a.pdf",
   "auto": false,
-  "site_name": "Vaganac - Plitvička Jezera"
+  "site_name": "Vaganac - Plitvička Jezera",
+  "color": "A0158D",
+  "text_color": "FFFFFF"
  },
  "11": {
   "name": "Donji Lapac - Korenica",
   "pdf": "11.pdf",
   "auto": true,
-  "site_name": "Donji Lapac - Korenica"
+  "site_name": "Donji Lapac - Korenica",
+  "color": "B03F20",
+  "text_color": "FFFFFF"
  },
  "12": {
   "name": "Otočac - Korenica - Plitvička Jezera - Rastovača",
   "pdf": "12.pdf",
   "auto": false,
-  "site_name": "Otočac - Korenica - Plitvička Jezera - Rastovača"
+  "site_name": "Otočac - Korenica - Plitvička Jezera - Rastovača",
+  "color": "37A83F",
+  "text_color": "FFFFFF"
  },
  "13": {
   "name": "Ličko Petrovo Selo - Korenica",
@@ -100,7 +128,9 @@
    "3aaa36": "@10.05.-03.11.",
    "e75798": "@01.10.-28.02."
   },
-  "site_name": "Ličko Petrovo Selo - Korenica"
+  "site_name": "Ličko Petrovo Selo - Korenica",
+  "color": "6DCDBD",
+  "text_color": "000000"
  },
  "14": {
   "name": "Sveti Juraj - Senj - Otočac",
@@ -109,49 +139,65 @@
   "colors": {
    "ff751f": "=15"
   },
-  "site_name": "Sveti Juraj - Senj - Otočac"
+  "site_name": "Sveti Juraj - Senj - Otočac",
+  "color": "CA8071",
+  "text_color": "FFFFFF"
  },
  "15": {
   "name": "Otočac - Jezerane - Stajnica",
   "pdf": "15.pdf",
   "auto": true,
-  "site_name": "Otočac - Jezerane - Stajnica"
+  "site_name": "Otočac - Jezerane - Stajnica",
+  "color": "9AC9D9",
+  "text_color": "000000"
  },
  "15B": {
   "name": "Otočac - Vodoteč - Lipice - Letinac",
   "pdf": "15b.pdf",
   "auto": true,
-  "site_name": "Otočac - Vodoteč - Lipice - Letinac"
+  "site_name": "Otočac - Vodoteč - Lipice - Letinac",
+  "color": "557F89",
+  "text_color": "FFFFFF"
  },
  "16": {
   "name": "Otočac - Turjanski - Sinac - Otočac",
   "pdf": "16.pdf",
   "auto": true,
-  "site_name": "Otočac - Turjanski - Sinac - Otočac"
+  "site_name": "Otočac - Turjanski - Sinac - Otočac",
+  "color": "7FD6F7",
+  "text_color": "000000"
  },
  "17": {
   "name": "Otočac - Ličko Lešće - Ramljani",
   "pdf": "17.pdf",
   "auto": true,
-  "site_name": "Otočac - Ličko Lešće - Ramljani"
+  "site_name": "Otočac - Ličko Lešće - Ramljani",
+  "color": "DB115B",
+  "text_color": "FFFFFF"
  },
  "18": {
   "name": "Otočac - Kuterevo - Krasno",
   "pdf": "18.pdf",
   "auto": true,
-  "site_name": "Otočac - Kuterevo - Krasno"
+  "site_name": "Otočac - Kuterevo - Krasno",
+  "color": "7C7D27",
+  "text_color": "FFFFFF"
  },
  "19": {
   "name": "Otočac - Glavac - Dabar",
   "pdf": "19.pdf",
   "auto": true,
-  "site_name": "Otočac - Glavac - Dabar"
+  "site_name": "Otočac - Glavac - Dabar",
+  "color": "F46C67",
+  "text_color": "FFFFFF"
  },
  "20": {
   "name": "Metajna - Novalja - Kolan - Pag",
   "pdf": "20.pdf",
   "auto": false,
-  "site_name": "Metajna - Novalja - Kolan - Pag"
+  "site_name": "Metajna - Novalja - Kolan - Pag",
+  "color": "9C1662",
+  "text_color": "FFFFFF"
  },
  "21": {
   "name": "Senj - Novi Vinodolski",
@@ -166,13 +212,17 @@
    "911d8b|S": "=SL",
    "e75798": "=7L"
   },
-  "site_name": "Senj - Novi Vinodolski"
+  "site_name": "Senj - Novi Vinodolski",
+  "color": "3971C1",
+  "text_color": "FFFFFF"
  },
  "22": {
   "name": "Senj - Krasno - Devčići",
   "pdf": "22.pdf",
   "auto": false,
-  "site_name": "Senj - Krasno - Devčići"
+  "site_name": "Senj - Krasno - Devčići",
+  "color": "F68738",
+  "text_color": "000000"
  },
  "23": {
   "name": "Gospić - Lovinac - Udbina",
@@ -183,6 +233,8 @@
    "359e85": "=2345",
    "0cc0df": "=1"
   },
-  "site_name": "Gospić - Lovinac - Udbina"
+  "site_name": "Gospić - Lovinac - Udbina",
+  "color": "EB038D",
+  "text_color": "FFFFFF"
  }
 }
