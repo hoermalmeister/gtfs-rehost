@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-08T21:07:29Z",
+"timestamp_osm_base": "2026-12-08T21:17:31Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -21,6 +21,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUZMICA_II"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8505,
+"ty": 0.5259,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -40,6 +47,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "JAGUPLIJE_R"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6161,
+"ty": -0.7877,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -59,6 +73,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KAMENSKA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4702,
+"ty": 0.8826,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -78,6 +99,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MIJACI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5186,
+"ty": -0.855,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -97,6 +125,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SPANOVICA_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9964,
+"ty": 0.0853,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -117,6 +152,13 @@
 "public_transport": "platform",
 "ref": "MIHALJEVCI_II",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9952,
+"ty": 0.0977,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -137,6 +179,13 @@
 "public_transport": "platform",
 "ref": "VETOVO",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9935,
+"ty": -0.114,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -156,6 +205,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POREC_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6714,
+"ty": -0.7411,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -175,6 +231,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POLJANA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0134,
+"ty": -0.9999,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -195,6 +258,13 @@
 "public_transport": "platform",
 "ref": "BISKUPCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6227,
+"ty": -0.7824,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -214,6 +284,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PERENCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3826,
+"ty": -0.9239,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -233,6 +310,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PASIKOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8474,
+"ty": -0.5309,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -253,6 +337,13 @@
 "public_transport": "platform",
 "ref": "VUKOJEVICA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1477,
+"ty": -0.989,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -272,6 +363,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BREZINE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0869,
+"ty": -0.9962,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -291,6 +389,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUKUNJEVAC_III"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8502,
+"ty": 0.5265,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -310,6 +415,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GORNJI_GUCANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9875,
+"ty": -0.1576,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -329,6 +441,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DONJI_GUCANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.024,
+"ty": 0.9997,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -348,6 +467,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAKORENJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7833,
+"ty": -0.6217,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -369,6 +495,13 @@
 "ref": "JAGMA",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7939,
+"ty": 0.608,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -388,6 +521,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUKUNJEVAC_I"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.591,
+"ty": -0.8066,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -408,6 +548,13 @@
 "public_transport": "platform",
 "ref": "CESLJAKOVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9903,
+"ty": 0.139,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -427,6 +574,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "JURKOVAC_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0165,
+"ty": 0.9999,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -446,6 +600,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POLJANSKA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4553,
+"ty": 0.8904,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -465,6 +626,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SKENDEROVCI_R"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6046,
+"ty": -0.7966,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -484,6 +652,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "JAGUPLIJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9771,
+"ty": -0.213,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -504,6 +679,13 @@
 "public_transport": "platform",
 "ref": "GOLO_BRDO",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9886,
+"ty": 0.1507,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -524,6 +706,13 @@
 "public_transport": "platform",
 "ref": "HRNJEVAC_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1201,
+"ty": 0.9928,
+"off": -0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -543,6 +732,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "LUKAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9726,
+"ty": -0.2324,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -563,6 +759,13 @@
 "public_transport": "platform",
 "ref": "LUKAC_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1034,
+"ty": -0.9946,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -583,6 +786,13 @@
 "public_transport": "platform",
 "ref": "MITROVAC_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2236,
+"ty": -0.9747,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -602,6 +812,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ASIKOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0238,
+"ty": 0.9997,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -621,6 +838,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TRAPARI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1654,
+"ty": 0.9862,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -640,6 +864,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZARILAC_I"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1789,
+"ty": 0.9839,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -659,6 +890,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVOSELCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1403,
+"ty": 0.9901,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -678,6 +916,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRADAC_II"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4949,
+"ty": -0.869,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -697,6 +942,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ASIKOVCI_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9995,
+"ty": -0.0303,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -716,6 +968,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "STRIZICEVAC_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7282,
+"ty": 0.6854,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -736,6 +995,13 @@
 "public_transport": "platform",
 "ref": "VETOVO_CRKVA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.277,
+"ty": -0.9609,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -755,6 +1021,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "OLJASI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8354,
+"ty": 0.5497,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -775,6 +1048,13 @@
 "public_transport": "platform",
 "ref": "DOLJANCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3541,
+"ty": -0.9352,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -795,6 +1075,13 @@
 "public_transport": "platform",
 "ref": "STRAZEMAN_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.032,
+"ty": -0.9995,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -814,6 +1101,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BATINJANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0189,
+"ty": 0.9998,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -833,6 +1127,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SAPNA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5404,
+"ty": 0.8414,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -853,6 +1154,13 @@
 "public_transport": "platform",
 "ref": "TRENKOVO",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4409,
+"ty": 0.8976,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -872,6 +1180,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRESNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9938,
+"ty": 0.1111,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -891,6 +1206,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "LAKUSIJA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.91,
+"ty": 0.4146,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -910,6 +1232,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRABARJE_II"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2047,
+"ty": 0.9788,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -929,6 +1258,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVA_LIPA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5007,
+"ty": 0.8656,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -948,6 +1284,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BESINCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9917,
+"ty": 0.1289,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -967,6 +1310,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DOLJANOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.061,
+"ty": -0.9981,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -986,6 +1336,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "STARA_LIPA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9102,
+"ty": -0.4142,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1005,6 +1362,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VENJE_R"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9996,
+"ty": -0.027,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1024,6 +1388,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "HRNJAVEC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9732,
+"ty": 0.23,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1043,6 +1414,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VENJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4168,
+"ty": -0.909,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1063,6 +1441,13 @@
 "public_transport": "platform",
 "ref": "DJEDINA_RIJEKA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6603,
+"ty": -0.751,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1082,6 +1467,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POZESKA_KOPRIVNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 1.0,
+"ty": 0.0023,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1101,6 +1493,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "FEROVAC_TAM"
+},
+"_road": {
+"d": 5.5,
+"tx": -0.6351,
+"ty": -0.7724,
+"off": 5.5,
+"highway": "primary"
 }
 },
 {
@@ -1120,6 +1519,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVSKA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4739,
+"ty": 0.8806,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -1140,6 +1546,13 @@
 "public_transport": "platform",
 "ref": "BEKTEZ",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0894,
+"ty": 0.996,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -1159,6 +1572,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SULKOVCI_II"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.955,
+"ty": 0.2967,
+"off": -0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1178,6 +1598,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BORICEVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8149,
+"ty": 0.5796,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1197,6 +1624,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRANESCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3939,
+"ty": 0.9192,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1217,6 +1651,13 @@
 "public_transport": "platform",
 "ref": "MIHALJEVCI_III",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1152,
+"ty": 0.9933,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1235,6 +1676,13 @@
 "name": "Nova Ljeskovica",
 "public_transport": "platform",
 "ref": "NOVA_LJESKOVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6146,
+"ty": 0.7888,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1254,6 +1702,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MIHALJEVCI_I"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5492,
+"ty": 0.8357,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1273,6 +1728,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "IMRIJEVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.207,
+"ty": 0.9783,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1292,6 +1754,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SIBOKOVAC_R"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9786,
+"ty": -0.2056,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1311,6 +1780,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3268,
+"ty": 0.9451,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1331,6 +1807,13 @@
 "public_transport": "platform",
 "ref": "VLATKOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9457,
+"ty": -0.3251,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1350,6 +1833,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAVLOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4671,
+"ty": -0.8842,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1369,6 +1859,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BUCJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8215,
+"ty": -0.5703,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -1388,6 +1885,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "OZEGOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0104,
+"ty": 0.9999,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -1408,6 +1912,13 @@
 "public_transport": "platform",
 "ref": "KOMORICA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9859,
+"ty": 0.1674,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1427,6 +1938,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GLAVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8755,
+"ty": -0.4832,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1446,6 +1964,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BENKOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1561,
+"ty": -0.9877,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1465,6 +1990,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TORANJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9994,
+"ty": -0.0349,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1485,6 +2017,13 @@
 "public_transport": "platform",
 "ref": "RADNOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9545,
+"ty": -0.2981,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1505,6 +2044,13 @@
 "public_transport": "platform",
 "ref": "RAJSAVAC_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 8.1,
+"tx": -0.9935,
+"ty": -0.1137,
+"off": -8.1,
+"highway": "primary"
 }
 },
 {
@@ -1525,6 +2071,13 @@
 "public_transport": "platform",
 "ref": "BJELISEVAC_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.3,
+"tx": -0.9923,
+"ty": 0.1236,
+"off": -4.3,
+"highway": "primary"
 }
 },
 {
@@ -1545,6 +2098,13 @@
 "public_transport": "platform",
 "ref": "FEROVAC_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.7,
+"tx": -0.6765,
+"ty": -0.7365,
+"off": -5.7,
+"highway": "primary"
 }
 },
 {
@@ -1564,6 +2124,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KRIVAJ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4846,
+"ty": -0.8747,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1586,6 +2153,13 @@
 "ref": "FILIPOVAC",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7058,
+"ty": -0.7084,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1605,6 +2179,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC_IVANA_GUNDULICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4759,
+"ty": 0.8795,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1624,6 +2205,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KORITA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5173,
+"ty": -0.8558,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1648,6 +2236,13 @@
 "ref": "LIPNIK",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9437,
+"ty": -0.3307,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1668,6 +2263,13 @@
 "public_transport": "platform",
 "ref": "CIGLENIK",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4485,
+"ty": -0.8938,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1687,6 +2289,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "OKUCANI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.673,
+"ty": -0.7397,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1706,6 +2315,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "RUSEVO_ZPET"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.7928,
+"ty": 0.6095,
+"off": 5.2,
+"highway": "primary"
 }
 },
 {
@@ -1725,6 +2341,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "RUSEVO_TAM"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.7908,
+"ty": 0.6121,
+"off": -5.5,
+"highway": "primary"
 }
 },
 {
@@ -1749,6 +2372,13 @@
 "ref": "FILIPOVAC_II_TAM",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 2.6,
+"tx": -0.5166,
+"ty": -0.8562,
+"off": -2.6,
+"highway": "service"
 }
 },
 {
@@ -1768,6 +2398,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "LIPNIK_BOLNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2247,
+"ty": -0.9744,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -1788,6 +2425,13 @@
 "public_transport": "platform",
 "ref": "RADOVANCI_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.9847,
+"ty": -0.174,
+"off": -5.5,
+"highway": "secondary"
 }
 },
 {
@@ -1808,6 +2452,13 @@
 "public_transport": "platform",
 "ref": "RADOVANCI_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.9999,
+"ty": -0.0132,
+"off": 3.6,
+"highway": "secondary"
 }
 },
 {
@@ -1828,6 +2479,13 @@
 "public_transport": "platform",
 "ref": "VELIKA_III",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1888,
+"ty": -0.982,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1848,6 +2506,13 @@
 "public_transport": "platform",
 "ref": "VELIKA_II",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4427,
+"ty": -0.8967,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1867,6 +2532,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BOLNICA_ZPET"
+},
+"_road": {
+"d": 7.4,
+"tx": 0.9435,
+"ty": -0.3315,
+"off": 7.4,
+"highway": "primary"
 }
 },
 {
@@ -1886,6 +2558,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BOLNICA_TAM"
+},
+"_road": {
+"d": 3.7,
+"tx": 0.9436,
+"ty": -0.3312,
+"off": -3.7,
+"highway": "primary"
 }
 },
 {
@@ -1905,6 +2584,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVI_STITNJAK_ZPET"
+},
+"_road": {
+"d": 2.9,
+"tx": 0.5142,
+"ty": -0.8577,
+"off": -2.9,
+"highway": "secondary"
 }
 },
 {
@@ -1924,6 +2610,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BANKOVCI_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7257,
+"ty": -0.688,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -1944,6 +2637,13 @@
 "public_transport": "platform",
 "ref": "NOVI_STITNJAK_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.5098,
+"ty": -0.8603,
+"off": 4.6,
+"highway": "secondary"
 }
 },
 {
@@ -1968,6 +2668,13 @@
 "ref": "BERTELOVCI",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1043,
+"ty": -0.9945,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -1992,6 +2699,13 @@
 "ref": "BERTELOVCI_R",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9944,
+"ty": 0.106,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2011,6 +2725,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "EMOVACKI_LUG"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2961,
+"ty": -0.9552,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2030,6 +2751,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "JAKSIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0976,
+"ty": -0.9952,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -2052,6 +2780,13 @@
 "public_transport": "platform",
 "ref": "DOBROVAC_I_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 8.8,
+"tx": -0.7736,
+"ty": 0.6337,
+"off": 8.8,
+"highway": "primary"
 }
 },
 {
@@ -2072,6 +2807,13 @@
 "public_transport": "platform",
 "ref": "KUZMICA_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9972,
+"ty": 0.0741,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2091,6 +2833,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PLETERNICA_I_TAM"
+},
+"_road": {
+"d": 8.5,
+"tx": -0.5348,
+"ty": 0.845,
+"off": 8.5,
+"highway": "primary"
 }
 },
 {
@@ -2110,6 +2859,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PLETERNICA_I_ZPET"
+},
+"_road": {
+"d": 5.7,
+"tx": -0.4033,
+"ty": 0.9151,
+"off": -5.7,
+"highway": "primary"
 }
 },
 {
@@ -2129,6 +2885,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "IVANODVORSKA_ULICA_ZPET"
+},
+"_road": {
+"d": 6.9,
+"tx": 0.9462,
+"ty": 0.3235,
+"off": 6.9,
+"highway": "primary"
 }
 },
 {
@@ -2148,6 +2911,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "IVANODVORSKA_ULICA_TAM"
+},
+"_road": {
+"d": 7.9,
+"tx": 0.9503,
+"ty": 0.3114,
+"off": -7.9,
+"highway": "primary"
 }
 },
 {
@@ -2168,6 +2938,13 @@
 "public_transport": "platform",
 "ref": "EMINOVCI_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6773,
+"ty": 0.7357,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2187,6 +2964,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TURNIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1186,
+"ty": 0.9929,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -2207,6 +2991,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DERVISAGA_I_ZPET"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.999,
+"ty": -0.0455,
+"off": -5.6,
+"highway": "primary"
 }
 },
 {
@@ -2227,6 +3018,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DERVISAGA_II_ZPET"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.9989,
+"ty": 0.0474,
+"off": -4.9,
+"highway": "primary"
 }
 },
 {
@@ -2247,6 +3045,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DERVISAGA_I_TAM"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.9528,
+"ty": 0.3037,
+"off": 5.8,
+"highway": "primary"
 }
 },
 {
@@ -2267,6 +3072,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VIDOVCI_III"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.3896,
+"ty": -0.921,
+"off": 3.6,
+"highway": "residential"
 }
 },
 {
@@ -2287,6 +3099,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VIDOVCI_II_TAM"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.9722,
+"ty": 0.2343,
+"off": 5.6,
+"highway": "primary"
 }
 },
 {
@@ -2307,6 +3126,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VIDOVCI_II_ZPET"
+},
+"_road": {
+"d": 6.4,
+"tx": -0.9594,
+"ty": 0.2821,
+"off": -6.4,
+"highway": "primary"
 }
 },
 {
@@ -2327,6 +3153,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VIDOVCI_I_ZPET"
+},
+"_road": {
+"d": 6.8,
+"tx": -0.994,
+"ty": 0.1097,
+"off": -6.8,
+"highway": "secondary"
 }
 },
 {
@@ -2347,6 +3180,13 @@
 "public_transport": "platform",
 "ref": "SEOVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3125,
+"ty": 0.9499,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2366,6 +3206,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SSC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9949,
+"ty": -0.1006,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -2385,6 +3232,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KNEZCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9944,
+"ty": -0.106,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2405,6 +3259,13 @@
 "public_transport": "platform",
 "ref": "TOMINOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.01,
+"ty": 1.0,
+"off": -0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2425,6 +3286,13 @@
 "public_transport": "platform",
 "ref": "POREC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2749,
+"ty": -0.9615,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -2445,6 +3313,13 @@
 "public_transport": "platform",
 "ref": "LATINOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0371,
+"ty": 0.9993,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2464,6 +3339,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MITROVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9996,
+"ty": 0.0274,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2483,6 +3365,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BADLJEVINA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1207,
+"ty": -0.9927,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2502,6 +3391,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "STITNJAK_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.786,
+"ty": 0.6182,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2522,6 +3418,13 @@
 "public_transport": "platform",
 "ref": "KUNOVCI_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5987,
+"ty": -0.801,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -2541,6 +3444,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MARINDVOR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.714,
+"ty": -0.7002,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -2561,6 +3471,13 @@
 "public_transport": "platform",
 "ref": "KULA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9826,
+"ty": 0.1857,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2580,6 +3497,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MARINO_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7206,
+"ty": -0.6934,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -2600,6 +3524,13 @@
 "public_transport": "platform",
 "ref": "SIJACKA_CESTA_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 10.3,
+"tx": -0.0661,
+"ty": -0.9978,
+"off": 10.3,
+"highway": "primary"
 }
 },
 {
@@ -2620,6 +3551,13 @@
 "public_transport": "platform",
 "ref": "SIJACKA_CESTA_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 9.9,
+"tx": -0.0661,
+"ty": -0.9978,
+"off": -9.9,
+"highway": "primary"
 }
 },
 {
@@ -2640,6 +3578,13 @@
 "public_transport": "platform",
 "ref": "CAGLIN",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7577,
+"ty": 0.6526,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -2659,6 +3604,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC_I_TAM"
+},
+"_road": {
+"d": 4.8,
+"tx": 0.8954,
+"ty": -0.4453,
+"off": 4.8,
+"highway": "service"
 }
 },
 {
@@ -2678,6 +3630,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC_I_ZPET"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.2703,
+"ty": -0.9628,
+"off": -5.9,
+"highway": "primary"
 }
 },
 {
@@ -2697,6 +3656,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC_BOLNICA_TAM"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.4185,
+"ty": -0.9082,
+"off": -6.0,
+"highway": "primary"
 }
 },
 {
@@ -2716,6 +3682,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BUK_ZPET"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.089,
+"ty": 0.996,
+"off": -4.6,
+"highway": "service"
 }
 },
 {
@@ -2735,6 +3708,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRADE_III"
+},
+"_road": {
+"d": 2.3,
+"tx": 0.9486,
+"ty": 0.3166,
+"off": 2.3,
+"highway": "secondary"
 }
 },
 {
@@ -2754,6 +3734,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRADE_III"
+},
+"_road": {
+"d": 2.7,
+"tx": 0.9606,
+"ty": 0.2781,
+"off": -2.7,
+"highway": "secondary"
 }
 },
 {
@@ -2773,6 +3760,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRAE_II"
+},
+"_road": {
+"d": 2.6,
+"tx": 0.944,
+"ty": 0.3298,
+"off": 2.6,
+"highway": "secondary"
 }
 },
 {
@@ -2792,6 +3786,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRAE_II"
+},
+"_road": {
+"d": 5.4,
+"tx": 0.9459,
+"ty": 0.3244,
+"off": -5.4,
+"highway": "secondary"
 }
 },
 {
@@ -2811,6 +3812,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRADE_I"
+},
+"_road": {
+"d": 2.2,
+"tx": 0.9996,
+"ty": -0.0268,
+"off": 2.2,
+"highway": "secondary"
 }
 },
 {
@@ -2830,6 +3838,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAGRADE_I"
+},
+"_road": {
+"d": 2.7,
+"tx": 0.9997,
+"ty": -0.0241,
+"off": -2.7,
+"highway": "secondary"
 }
 },
 {
@@ -2850,6 +3865,13 @@
 "public_transport": "platform",
 "ref": "KUTJEVO_DVORAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2854,
+"ty": 0.9584,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -2869,6 +3891,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DRAGOVIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9983,
+"ty": -0.0591,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2889,6 +3918,13 @@
 "public_transport": "platform",
 "ref": "Eminovci_II_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 7.5,
+"tx": 0.9996,
+"ty": 0.0272,
+"off": 7.5,
+"highway": "primary"
 }
 },
 {
@@ -2909,6 +3945,13 @@
 "public_transport": "platform",
 "ref": "VESELA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9011,
+"ty": 0.4336,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -2928,6 +3971,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "UGARCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0726,
+"ty": 0.9974,
+"off": -0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -2947,6 +3997,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SREDNJE_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8379,
+"ty": 0.5458,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2966,6 +4023,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VISKOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9002,
+"ty": 0.4356,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -2986,6 +4050,13 @@
 "public_transport": "platform",
 "ref": "JAKSIC_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 1.0,
+"ty": 0.0078,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3005,6 +4076,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SUMANOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4952,
+"ty": -0.8688,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3024,6 +4102,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRESTOVAC_II_ZPET"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.9499,
+"ty": -0.3125,
+"off": -4.9,
+"highway": "primary"
 }
 },
 {
@@ -3043,6 +4128,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRESTOVAC_TAM"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.9923,
+"ty": -0.1238,
+"off": 4.7,
+"highway": "primary"
 }
 },
 {
@@ -3062,6 +4154,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRESTOVAC_ZPET"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.9738,
+"ty": -0.2275,
+"off": -4.9,
+"highway": "primary"
 }
 },
 {
@@ -3082,6 +4181,13 @@
 "public_transport": "platform",
 "ref": "GRABARJE_III",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8416,
+"ty": -0.54,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3101,6 +4207,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TORANJ_R"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9898,
+"ty": 0.1425,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3120,6 +4233,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PARKAC_II_TAM"
+},
+"_road": {
+"d": 7.3,
+"tx": -0.1971,
+"ty": -0.9804,
+"off": 7.3,
+"highway": "primary"
 }
 },
 {
@@ -3139,6 +4259,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "LIPIK_STUDENAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9978,
+"ty": -0.0667,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3163,6 +4290,13 @@
 "ref": "BEJLANOVAC_TAM",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 9.3,
+"tx": 0.0944,
+"ty": -0.9955,
+"off": -9.3,
+"highway": "primary"
 }
 },
 {
@@ -3187,6 +4321,13 @@
 "ref": "BEJLANOVAC_ZPET",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 9.8,
+"tx": 0.8097,
+"ty": -0.5868,
+"off": 9.8,
+"highway": "primary"
 }
 },
 {
@@ -3212,6 +4353,13 @@
 "ref": "RADENOVCI_ZPET",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 10.2,
+"tx": 0.852,
+"ty": -0.5235,
+"off": 10.2,
+"highway": "primary"
 }
 },
 {
@@ -3237,6 +4385,13 @@
 "ref": "RADENOVCI_TAM",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 8.5,
+"tx": 0.4895,
+"ty": -0.872,
+"off": -8.5,
+"highway": "primary"
 }
 },
 {
@@ -3262,6 +4417,13 @@
 "ref": "TRNAKOVAC",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1415,
+"ty": -0.9899,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3286,6 +4448,13 @@
 "ref": "DONJI_CAGLIC_II_ZPET",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 8.5,
+"tx": -0.6956,
+"ty": -0.7184,
+"off": 8.5,
+"highway": "primary"
 }
 },
 {
@@ -3310,6 +4479,13 @@
 "ref": "DONJI_CAGLIC_II_TAM",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 9.0,
+"tx": -0.7169,
+"ty": -0.6972,
+"off": -9.0,
+"highway": "primary"
 }
 },
 {
@@ -3334,6 +4510,13 @@
 "ref": "DONJI_CAGLIC_I_ZPET",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 8.0,
+"tx": -0.4366,
+"ty": -0.8996,
+"off": 8.0,
+"highway": "unclassified"
 }
 },
 {
@@ -3358,6 +4541,13 @@
 "ref": "DONJI_CAGLIC_I_TAM",
 "shelter": "no",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 7.9,
+"tx": -0.62,
+"ty": -0.7846,
+"off": -7.9,
+"highway": "primary"
 }
 },
 {
@@ -3382,6 +4572,13 @@
 "ref": "CAGE",
 "shelter": "yes",
 "tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1212,
+"ty": -0.9926,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3401,6 +4598,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DEZEVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4597,
+"ty": -0.8881,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3420,6 +4624,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC"
+},
+"_road": {
+"d": 24.6,
+"tx": -0.2689,
+"ty": -0.9632,
+"off": -24.6,
+"highway": "primary"
 }
 },
 {
@@ -3439,6 +4650,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PREKOPAKRA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9189,
+"ty": 0.3944,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3458,6 +4676,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BATINJANI_2"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9311,
+"ty": 0.3648,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3477,6 +4702,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MALI_BANOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7339,
+"ty": -0.6792,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3496,6 +4728,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TOKANJ_2"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.984,
+"ty": 0.1784,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3515,6 +4754,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TOKANJ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9711,
+"ty": -0.2387,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3534,6 +4780,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GORNJA_OBRIJEZ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6681,
+"ty": 0.744,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3553,6 +4806,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VELIKI_BANOVAC_2"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8143,
+"ty": 0.5804,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3572,6 +4832,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VELIKI_BANOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9622,
+"ty": 0.2723,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3591,6 +4858,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DONJA_OBRIJEZ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6771,
+"ty": 0.7359,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3610,6 +4884,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PLOSTINE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9608,
+"ty": -0.2772,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3629,6 +4910,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DONJA_OBRIJEZ_2"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7089,
+"ty": 0.7054,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3648,6 +4936,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KAPETANOVO_POLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7488,
+"ty": 0.6628,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3667,6 +4962,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BREKINSKA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5589,
+"ty": 0.8292,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3686,6 +4988,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PAKRAC_BOLNICA_ZPET"
+},
+"_road": {
+"d": 3.4,
+"tx": -0.4805,
+"ty": -0.877,
+"off": 3.4,
+"highway": "primary"
 }
 },
 {
@@ -3705,6 +5014,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DOBROVAC_I_TAM1"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.84,
+"ty": -0.5426,
+"off": 5.1,
+"highway": "secondary"
 }
 },
 {
@@ -3724,6 +5040,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DOBROVAC_I_TAM2"
+},
+"_road": {
+"d": 5.0,
+"tx": -0.5459,
+"ty": -0.8379,
+"off": -5.0,
+"highway": "primary"
 }
 },
 {
@@ -3743,6 +5066,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "Dobrovac_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8014,
+"ty": -0.5981,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3762,6 +5092,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUKUNJEVAC_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7291,
+"ty": -0.6844,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3781,6 +5118,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GAJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6412,
+"ty": -0.7674,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3800,6 +5144,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ANTUNOVAC_III"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4492,
+"ty": 0.8934,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -3819,6 +5170,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ANTUNOVAC_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6145,
+"ty": 0.7889,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3838,6 +5196,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ANTUNOVAC_1"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0622,
+"ty": 0.9981,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -3857,6 +5222,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUSONJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4642,
+"ty": 0.8857,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3876,6 +5248,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PARKAC_II_ZPET"
+},
+"_road": {
+"d": 3.7,
+"tx": -0.2507,
+"ty": -0.9681,
+"off": -3.7,
+"highway": "primary"
 }
 },
 {
@@ -3895,6 +5274,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "OMANOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7641,
+"ty": -0.6451,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3914,6 +5300,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BIJELA_STIJENA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.455,
+"ty": -0.8905,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3933,6 +5326,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GORNJA_SUMETLICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3416,
+"ty": -0.9399,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -3952,6 +5352,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SPANOVICA_I"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9948,
+"ty": 0.1016,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3971,6 +5378,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ORLJAVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4202,
+"ty": -0.9074,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -3990,6 +5404,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUJNIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2904,
+"ty": -0.9569,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4009,6 +5430,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VILIC_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8153,
+"ty": -0.579,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4028,6 +5456,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NURKOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9915,
+"ty": -0.1298,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4047,6 +5482,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAVRSJE_TAM"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.9808,
+"ty": -0.1951,
+"off": 6.1,
+"highway": "primary"
 }
 },
 {
@@ -4066,6 +5508,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZAVRSJE_ZPET"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.9437,
+"ty": -0.3309,
+"off": -5.7,
+"highway": "primary"
 }
 },
 {
@@ -4085,6 +5534,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVO_SELO_ZPET"
+},
+"_road": {
+"d": 6.2,
+"tx": 0.9252,
+"ty": 0.3796,
+"off": -6.2,
+"highway": "primary"
 }
 },
 {
@@ -4104,6 +5560,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVO_SELO_TAM"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.9549,
+"ty": 0.2968,
+"off": 4.7,
+"highway": "primary"
 }
 },
 {
@@ -4123,6 +5586,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POZEGA_AK"
+},
+"_road": {
+"d": 3.2,
+"tx": 0.9798,
+"ty": -0.2002,
+"off": -3.2,
+"highway": "service"
 }
 },
 {
@@ -4142,6 +5612,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DARANOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9632,
+"ty": -0.2688,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4161,6 +5638,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BUSNOVI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9889,
+"ty": -0.1488,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4180,6 +5664,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "IVANDOL"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9919,
+"ty": -0.1273,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4199,6 +5690,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "OBLAKOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9968,
+"ty": -0.0803,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4218,6 +5716,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DONJI_EMOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8211,
+"ty": -0.5709,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4237,6 +5742,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SKENDEROVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9344,
+"ty": 0.3563,
+"off": 0.0,
+"highway": "unclassified"
 }
 },
 {
@@ -4256,6 +5768,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POZESKI_BRDANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4802,
+"ty": -0.8772,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4275,6 +5794,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRATULJEVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0689,
+"ty": -0.9976,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4294,6 +5820,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "LUCINCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0689,
+"ty": -0.9976,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4313,6 +5846,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KANTROVCI_R_TAM"
+},
+"_road": {
+"d": 8.9,
+"tx": 0.5383,
+"ty": 0.8427,
+"off": 8.9,
+"highway": "secondary"
 }
 },
 {
@@ -4333,6 +5873,13 @@
 "public_transport": "platform",
 "ref": "KANTROVCI_R_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.5199,
+"ty": 0.8542,
+"off": -4.5,
+"highway": "secondary"
 }
 },
 {
@@ -4352,6 +5899,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "POZEGA_PAVLA_RADICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4881,
+"ty": -0.8728,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4372,6 +5926,13 @@
 "public_transport": "platform",
 "ref": "NOVI_MIHALJEVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4958,
+"ty": 0.8684,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4392,6 +5953,13 @@
 "public_transport": "platform",
 "ref": "TRNOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5458,
+"ty": 0.8379,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4412,6 +5980,13 @@
 "public_transport": "platform",
 "ref": "DRAGA",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9706,
+"ty": 0.2408,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4432,6 +6007,13 @@
 "public_transport": "platform",
 "ref": "POTOČANI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9982,
+"ty": -0.0606,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4452,6 +6034,13 @@
 "public_transport": "platform",
 "ref": "VELIKA_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2812,
+"ty": -0.9597,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4472,6 +6061,13 @@
 "public_transport": "platform",
 "ref": "ALILOVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4427,
+"ty": -0.8967,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4492,6 +6088,13 @@
 "public_transport": "platform",
 "ref": "KAPTO_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.8616,
+"ty": 0.5075,
+"off": 4.2,
+"highway": "secondary"
 }
 },
 {
@@ -4512,6 +6115,13 @@
 "public_transport": "platform",
 "ref": "KAPTOL_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.2793,
+"ty": -0.9602,
+"off": -4.9,
+"highway": "secondary"
 }
 },
 {
@@ -4552,6 +6162,13 @@
 "public_transport": "platform",
 "ref": "PODGORJE",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.14,
+"ty": -0.9902,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4572,6 +6189,13 @@
 "public_transport": "platform",
 "ref": "ALAGINCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9988,
+"ty": -0.0489,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4591,6 +6215,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "TRESTANOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3515,
+"ty": 0.9362,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4611,6 +6242,13 @@
 "public_transport": "platform",
 "ref": "RAMANOVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0954,
+"ty": 0.9954,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4630,6 +6268,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "EMINOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0623,
+"ty": 0.9981,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4650,6 +6295,13 @@
 "public_transport": "platform",
 "ref": "EMINOVCI_II_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 3.4,
+"tx": 0.9637,
+"ty": 0.267,
+"off": -3.4,
+"highway": "primary"
 }
 },
 {
@@ -4670,6 +6322,13 @@
 "public_transport": "platform",
 "ref": "SVETINJA_R",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8492,
+"ty": -0.528,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4690,6 +6349,13 @@
 "public_transport": "platform",
 "ref": "TEKIC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0497,
+"ty": -0.9988,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -4710,6 +6376,13 @@
 "public_transport": "platform",
 "ref": "JAKSIC_II_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.8909,
+"ty": -0.4542,
+"off": -4.2,
+"highway": "primary"
 }
 },
 {
@@ -4729,6 +6402,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "JAKSIC_II_TAM"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.891,
+"ty": -0.454,
+"off": 3.9,
+"highway": "primary"
 }
 },
 {
@@ -4749,6 +6429,13 @@
 "public_transport": "platform",
 "ref": "OVCARE",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1724,
+"ty": 0.985,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -4769,6 +6456,13 @@
 "public_transport": "platform",
 "ref": "KUTJEVO_GROBLJE_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.3461,
+"ty": -0.9382,
+"off": -5.2,
+"highway": "secondary"
 }
 },
 {
@@ -4788,6 +6482,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUTJEVO_GROBLJE_TAM"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3686,
+"ty": 0.9296,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -4808,6 +6509,13 @@
 "public_transport": "platform",
 "ref": "KUTJEVO_VINKOMIR",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7922,
+"ty": -0.6102,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -4828,6 +6536,13 @@
 "public_transport": "platform",
 "ref": "KUTJEVO_CENTAR_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.3,
+"tx": -0.3512,
+"ty": -0.9363,
+"off": -5.3,
+"highway": "secondary"
 }
 },
 {
@@ -4847,6 +6562,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KUTJEVO_CENTAR_TAM"
+},
+"_road": {
+"d": 6.1,
+"tx": -0.3919,
+"ty": -0.92,
+"off": 6.1,
+"highway": "secondary"
 }
 },
 {
@@ -4867,6 +6589,13 @@
 "public_transport": "platform",
 "ref": "GRADISTE",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8975,
+"ty": 0.4411,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4886,6 +6615,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BJELISEVAC_TAM"
+},
+"_road": {
+"d": 5.0,
+"tx": -0.984,
+"ty": 0.1782,
+"off": 5.0,
+"highway": "primary"
 }
 },
 {
@@ -4906,6 +6642,13 @@
 "public_transport": "platform",
 "ref": "CEROVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5057,
+"ty": -0.8627,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4926,6 +6669,13 @@
 "public_transport": "platform",
 "ref": "RAJSAVAC_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.9947,
+"ty": -0.1032,
+"off": 5.8,
+"highway": "primary"
 }
 },
 {
@@ -4946,6 +6696,13 @@
 "public_transport": "platform",
 "ref": "MILANLUG",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6667,
+"ty": -0.7453,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -4966,6 +6723,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "DERVISAGA_II_TAM"
+},
+"_road": {
+"d": 4.3,
+"tx": -0.9965,
+"ty": -0.0835,
+"off": 4.3,
+"highway": "primary"
 }
 },
 {
@@ -4986,6 +6750,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "VIDOVCI_I_TAM"
+},
+"_road": {
+"d": 5.3,
+"tx": -0.9134,
+"ty": 0.407,
+"off": 5.3,
+"highway": "primary"
 }
 },
 {
@@ -5005,6 +6776,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRADAC_I"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2662,
+"ty": -0.9639,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5024,6 +6802,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BLACKO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.584,
+"ty": 0.8117,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -5044,6 +6829,13 @@
 "public_transport": "platform",
 "ref": "PLETERNICA_II",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9979,
+"ty": 0.0653,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -5063,6 +6855,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PLETERNICA_III_ZPET"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.3892,
+"ty": -0.9212,
+"off": 4.5,
+"highway": "primary"
 }
 },
 {
@@ -5082,6 +6881,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "PLETERNICA_III_TAM"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.3604,
+"ty": -0.9328,
+"off": -3.8,
+"highway": "primary"
 }
 },
 {
@@ -5101,6 +6907,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "FRKLJEVCI_ZPET"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.7824,
+"ty": -0.6227,
+"off": 4.0,
+"highway": "primary"
 }
 },
 {
@@ -5120,6 +6933,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "FRKLJEVCI_TAM"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.873,
+"ty": -0.4877,
+"off": -5.2,
+"highway": "primary"
 }
 },
 {
@@ -5139,6 +6959,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KADANOVCI_ZPET"
+},
+"_road": {
+"d": 4.3,
+"tx": 0.7282,
+"ty": -0.6854,
+"off": 4.3,
+"highway": "primary"
 }
 },
 {
@@ -5158,6 +6985,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KADANOVCI_TAM"
+},
+"_road": {
+"d": 4.2,
+"tx": 0.7282,
+"ty": -0.6854,
+"off": -4.2,
+"highway": "primary"
 }
 },
 {
@@ -5178,6 +7012,13 @@
 "public_transport": "platform",
 "ref": "BILICE_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.3241,
+"ty": -0.946,
+"off": 6.1,
+"highway": "primary"
 }
 },
 {
@@ -5197,6 +7038,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BILICE_TAM"
+},
+"_road": {
+"d": 6.3,
+"tx": 0.3241,
+"ty": -0.946,
+"off": -6.3,
+"highway": "primary"
 }
 },
 {
@@ -5217,6 +7065,13 @@
 "public_transport": "platform",
 "ref": "BUCJE",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9775,
+"ty": -0.2109,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5237,6 +7092,13 @@
 "public_transport": "platform",
 "ref": "BRODSKI_DRENOVAC_II",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8222,
+"ty": 0.5692,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5257,6 +7119,13 @@
 "public_transport": "platform",
 "ref": "BRODSKI_DRENOVAC_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8865,
+"ty": 0.4627,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5277,6 +7146,13 @@
 "public_transport": "platform",
 "ref": "BRODSKI_DRENOVAC_III",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8403,
+"ty": 0.5421,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5296,6 +7172,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BRODSKI_DRENOVAC_IV"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8244,
+"ty": 0.566,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5315,6 +7198,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SESVETE_CESTA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5544,
+"ty": -0.8323,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5334,6 +7224,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "COSINAC_CESTA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3488,
+"ty": -0.9372,
+"off": 0.0,
+"highway": "secondary"
 }
 },
 {
@@ -5353,6 +7250,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRABARJE_I_ZPET"
+},
+"_road": {
+"d": 4.1,
+"tx": -0.3561,
+"ty": -0.9344,
+"off": -4.1,
+"highway": "secondary"
 }
 },
 {
@@ -5372,6 +7276,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRABARJE_I_TAM_I"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.9999,
+"ty": 0.0137,
+"off": 4.2,
+"highway": "secondary"
 }
 },
 {
@@ -5391,6 +7302,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "GRABARJE_I_TAM_II"
+},
+"_road": {
+"d": 4.3,
+"tx": -0.355,
+"ty": -0.9349,
+"off": 4.3,
+"highway": "secondary"
 }
 },
 {
@@ -5410,6 +7328,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "ZARILAC_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2749,
+"ty": 0.9615,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -5430,6 +7355,13 @@
 "public_transport": "platform",
 "ref": "SULKOVCI_I",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9481,
+"ty": -0.3181,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -5450,6 +7382,13 @@
 "public_transport": "platform",
 "ref": "POLOJE_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 7.2,
+"tx": -0.3859,
+"ty": -0.9225,
+"off": 7.2,
+"highway": "primary"
 }
 },
 {
@@ -5470,6 +7409,13 @@
 "public_transport": "platform",
 "ref": "POLOJE_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 7.4,
+"tx": -0.3795,
+"ty": -0.9252,
+"off": -7.4,
+"highway": "primary"
 }
 },
 {
@@ -5490,6 +7436,13 @@
 "public_transport": "platform",
 "ref": "RAKTOVICA_TAM",
 "shelter": "yes"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.9882,
+"ty": -0.1531,
+"off": -5.1,
+"highway": "primary"
 }
 },
 {
@@ -5510,6 +7463,13 @@
 "public_transport": "platform",
 "ref": "RAKTOVICA_ZPET",
 "shelter": "yes"
+},
+"_road": {
+"d": 4.0,
+"tx": -0.9888,
+"ty": -0.149,
+"off": 4.0,
+"highway": "primary"
 }
 },
 {
@@ -5529,6 +7489,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "RESNIK_ZPET"
+},
+"_road": {
+"d": 4.1,
+"tx": 0.9974,
+"ty": 0.0726,
+"off": 4.1,
+"highway": "primary"
 }
 },
 {
@@ -5548,6 +7515,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "RESNIK_TAM"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.9974,
+"ty": 0.0726,
+"off": -4.4,
+"highway": "primary"
 }
 },
 {
@@ -5567,6 +7541,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SVILNA_ZPET"
+},
+"_road": {
+"d": 2.9,
+"tx": 0.9947,
+"ty": 0.103,
+"off": 2.9,
+"highway": "primary"
 }
 },
 {
@@ -5586,6 +7567,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "SVILNA_TAM"
+},
+"_road": {
+"d": 6.9,
+"tx": 0.9947,
+"ty": 0.103,
+"off": -6.9,
+"highway": "primary"
 }
 },
 {
@@ -5605,6 +7593,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BUK_TAM"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.9952,
+"ty": 0.0976,
+"off": -4.9,
+"highway": "primary"
 }
 },
 {
@@ -5624,6 +7619,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KALINIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7401,
+"ty": -0.6725,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -5643,6 +7645,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MIGALOVCI_ZPET"
+},
+"_road": {
+"d": 2.9,
+"tx": -0.4745,
+"ty": 0.8803,
+"off": 2.9,
+"highway": "primary"
 }
 },
 {
@@ -5662,6 +7671,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MIGALOVCI_TAM"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.6968,
+"ty": 0.7173,
+"off": -4.4,
+"highway": "primary"
 }
 },
 {
@@ -5682,6 +7698,13 @@
 "public_transport": "platform",
 "ref": "SOVSKI_DOL",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9029,
+"ty": -0.4298,
+"off": 0.0,
+"highway": "primary"
 }
 },
 {
@@ -5701,6 +7724,13 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVA_LIPOVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5201,
+"ty": -0.8541,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -5721,6 +7751,13 @@
 "public_transport": "platform",
 "ref": "KNEZEVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7915,
+"ty": 0.6111,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -5741,6 +7778,13 @@
 "public_transport": "platform",
 "ref": "STARI_ZDENKOVAC",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8496,
+"ty": -0.5275,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
