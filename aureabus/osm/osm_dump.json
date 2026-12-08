@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-08T21:17:31Z",
+"timestamp_osm_base": "2026-12-08T22:00:44Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -1376,18 +1376,18 @@
 "id": 1497270469,
 "lat": 45.4251885,
 "lon": 17.8295527,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Hrnjavec",
+"name": "Hrnjevac",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "HRNJAVEC"
+"ref": "HRNJEVAC"
 },
 "_road": {
 "d": 0.0,
@@ -1665,24 +1665,25 @@
 "id": 2653582101,
 "lat": 45.3800245,
 "lon": 18.0176314,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Nova Ljeskovica",
+"network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "NOVA_LJESKOVICA"
 },
 "_road": {
 "d": 0.0,
-"tx": 0.6146,
-"ty": 0.7888,
+"tx": 0.6651,
+"ty": -0.7468,
 "off": 0.0,
-"highway": "secondary"
+"highway": "unclassified"
 }
 },
 {
@@ -2219,9 +2220,9 @@
 "id": 5372663011,
 "lat": 45.4145647,
 "lon": 17.1608864,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 10,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 11,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -2230,10 +2231,10 @@
 "bus": "yes",
 "highway": "bus_stop",
 "lit": "no",
-"name": "Lipnik",
+"name": "Lipik",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "LIPNIK",
+"ref": "LIPIK",
 "shelter": "yes",
 "tactile_paving": "no"
 },
@@ -3696,9 +3697,9 @@
 "id": 11223296137,
 "lat": 45.2416532,
 "lon": 17.8038647,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3707,7 +3708,7 @@
 "name": "Zagrađe III",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRADE_III"
+"ref": "ZAGRADE_III_TAM"
 },
 "_road": {
 "d": 2.3,
@@ -3722,9 +3723,9 @@
 "id": 11223296142,
 "lat": 45.2418047,
 "lon": 17.8047998,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3733,7 +3734,7 @@
 "name": "Zagrađe III",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRADE_III"
+"ref": "ZAGRADE_III_ZPET"
 },
 "_road": {
 "d": 2.7,
@@ -3748,9 +3749,9 @@
 "id": 11223296161,
 "lat": 45.2428319,
 "lon": 17.8087518,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3759,7 +3760,7 @@
 "name": "Zagrađe II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRAE_II"
+"ref": "ZAGRADE_II_TAM"
 },
 "_road": {
 "d": 2.6,
@@ -3774,9 +3775,9 @@
 "id": 11223296164,
 "lat": 45.2429735,
 "lon": 17.8096396,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3785,7 +3786,7 @@
 "name": "Zagrađe II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRAE_II"
+"ref": "ZAGRADE_II_ZPET"
 },
 "_road": {
 "d": 5.4,
@@ -3800,9 +3801,9 @@
 "id": 11223296194,
 "lat": 45.2440934,
 "lon": 17.8175422,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3811,7 +3812,7 @@
 "name": "Zagrađe I",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRADE_I"
+"ref": "ZAGRADE_I_TAM"
 },
 "_road": {
 "d": 2.2,
@@ -3826,9 +3827,9 @@
 "id": 11223296196,
 "lat": 45.2440336,
 "lon": 17.8184319,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3837,7 +3838,7 @@
 "name": "Zagrađe I",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "ZAGRADE_I"
+"ref": "ZAGRADE_I_ZPET"
 },
 "_road": {
 "d": 2.7,
@@ -3905,9 +3906,9 @@
 "id": 11739136068,
 "lat": 45.3575949,
 "lon": 17.7363593,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 2,
-"changeset": 192982212,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3916,7 +3917,7 @@
 "name": "Eminovci II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "Eminovci_II_ZPET",
+"ref": "EMINOVCI_II_ZPET",
 "shelter": "yes"
 },
 "_road": {
@@ -4221,9 +4222,9 @@
 "id": 14363795818,
 "lat": 45.4576974,
 "lon": 17.199661,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 2,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -4232,7 +4233,7 @@
 "name": "Pakrac II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "PARKAC_II_TAM"
+"ref": "PAKRAC_II_TAM"
 },
 "_road": {
 "d": 7.3,
@@ -4273,9 +4274,9 @@
 "id": 14365822616,
 "lat": 45.3635813,
 "lon": 17.1729321,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 2,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -4287,7 +4288,7 @@
 "name": "Bjelanovac",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "BEJLANOVAC_TAM",
+"ref": "BJELANOVAC_TAM",
 "shelter": "no",
 "tactile_paving": "no"
 },
@@ -4304,9 +4305,9 @@
 "id": 14365822617,
 "lat": 45.3653823,
 "lon": 17.1716592,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 2,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -4318,7 +4319,7 @@
 "name": "Bjelanovac",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "BEJLANOVAC_ZPET",
+"ref": "BJELANOVAC_ZPET",
 "shelter": "no",
 "tactile_paving": "no"
 },
@@ -4742,18 +4743,18 @@
 "id": 14461311577,
 "lat": 45.4841041,
 "lon": 17.1076873,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 1,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Tokanj",
+"name": "Toranj",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "TOKANJ"
+"ref": "TORANJ_PAKRAC"
 },
 "_road": {
 "d": 0.0,
@@ -5054,9 +5055,9 @@
 "id": 14461311589,
 "lat": 45.4281328,
 "lon": 17.1193395,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 1,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -5065,7 +5066,7 @@
 "name": "Dobrovac II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "Dobrovac_II"
+"ref": "DOBROVAC_II"
 },
 "_road": {
 "d": 0.0,
@@ -5236,9 +5237,9 @@
 "id": 14461311596,
 "lat": 45.4567813,
 "lon": 17.1991809,
-"timestamp": "2026-12-07T17:02:30Z",
-"version": 1,
-"changeset": 192973587,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -5247,7 +5248,7 @@
 "name": "Pakrac II",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "PARKAC_II_ZPET"
+"ref": "PAKRAC_II_ZPET"
 },
 "_road": {
 "d": 3.7,
@@ -5994,9 +5995,9 @@
 "id": 14461792368,
 "lat": 45.4398583,
 "lon": 17.6374494,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 1,
-"changeset": 192982212,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -6005,7 +6006,7 @@
 "name": "Potočani",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "POTOČANI",
+"ref": "POTOCANI",
 "shelter": "yes"
 },
 "_road": {
@@ -6075,9 +6076,9 @@
 "id": 14461792371,
 "lat": 45.4317346,
 "lon": 17.7247258,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 1,
-"changeset": 192982212,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -6086,7 +6087,7 @@
 "name": "Kaptol",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "KAPTO_TAM",
+"ref": "KAPTOL_TAM",
 "shelter": "yes"
 },
 "_road": {
@@ -6129,19 +6130,26 @@
 "id": 14461792373,
 "lat": 45.43508,
 "lon": 17.7316814,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 1,
-"changeset": 192982212,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Komarovci",
-"network": "hr:Aurabus",
+"network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "KOMAROVCI",
 "shelter": "yes"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.184,
+"ty": 0.9829,
+"off": 0.0,
+"highway": "tertiary"
 }
 },
 {
@@ -7423,9 +7431,9 @@
 "id": 14466017887,
 "lat": 45.2303922,
 "lon": 17.7271172,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 1,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -7434,7 +7442,7 @@
 "name": "Ratkovica",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "RAKTOVICA_TAM",
+"ref": "RATKOVICA_TAM",
 "shelter": "yes"
 },
 "_road": {
@@ -7450,9 +7458,9 @@
 "id": 14466017888,
 "lat": 45.2304437,
 "lon": 17.7283726,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 1,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -7461,7 +7469,7 @@
 "name": "Ratkovica",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "RAKTOVICA_ZPET",
+"ref": "RATKOVICA_ZPET",
 "shelter": "yes"
 },
 "_road": {
@@ -8220,9 +8228,9 @@
 {
 "type": "relation",
 "id": 22791497,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 3,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "members": [
@@ -8254,6 +8262,11 @@
 {
 "type": "node",
 "ref": 9847959645,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14461311593,
 "role": ""
 }
 ],
@@ -9776,9 +9789,9 @@
 {
 "type": "relation",
 "id": 22868858,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 1,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "members": [
@@ -9936,6 +9949,31 @@
 "type": "node",
 "ref": 14461341409,
 "role": ""
+},
+{
+"type": "node",
+"ref": 14466017831,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14466017832,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14466017843,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14466017844,
+"role": ""
+},
+{
+"type": "node",
+"ref": 11690485843,
+"role": ""
 }
 ],
 "tags": {
@@ -9951,9 +9989,9 @@
 {
 "type": "relation",
 "id": 22868859,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 1,
-"changeset": 193027886,
+"timestamp": "2026-12-08T21:57:16Z",
+"version": 2,
+"changeset": 193031789,
 "user": "Eith",
 "uid": 10304669,
 "members": [
@@ -10145,6 +10183,21 @@
 {
 "type": "node",
 "ref": 14461341409,
+"role": ""
+},
+{
+"type": "node",
+"ref": 9070127266,
+"role": ""
+},
+{
+"type": "node",
+"ref": 8285894225,
+"role": ""
+},
+{
+"type": "node",
+"ref": 8284498065,
 "role": ""
 }
 ],
