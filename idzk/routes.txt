@@ -36,6 +36,7 @@ BUS_MHD:773160_88_2022-03-06,1690,160,Kroměříž-Tlumačov-Otrokovice-Zlín,,3
 BUS_MHD:773165_88_2022-12-11,1690,165,Kroměříž-Otrokovice-Babice-Uherské Hradiště,,3,162D66,FFFFFF
 BUS_MHD:773250_88_2022-12-11,1690,250,Bystřice p.Host.-Holešov-Kroměříž,,3,162D66,FFFFFF
 BUS_MHD:773251_88_2023-12-10,1690,251,Holešov-Prusinovice-Brusné-Bystřice p.Host.,,3,162D66,FFFFFF
+BUS_MHD:773777_88_2025-06-15,1690,777,Holešov-Zlín-Luhačovice-Slavičín-Valašské Klobouky-Vsetín-Bystřička,,3,32746E,FFFFFF
 BUS_MHD:773942_88_2023-12-10,1690,942,Holešov-Kostelec u Holešova-Přerov,,3,162D66,FFFFFF
 BUS_MHD:775001,1690,1,Nádraží - Milíčovo náměstí - Nemocnice - Výzkumný ústav,,3,FFFFFF,E95000
 BUS_MHD:775002,1690,2,"Nádraží - Dolní Zahrady,Ovocná - Bílany,točna",,3,FFFFFF,E95000
@@ -91,8 +92,10 @@ BUS_MHD:802390_263_2019-12-15,1690,390,Uherský Brod-Rudice-Bojkovice,,3,162D66,
 BUS_MHD:802391_263_2019-12-15,1690,391,Bojkovice-Luhačovice,,3,162D66,FFFFFF
 BUS_MHD:802395_263_2019-12-15,1690,395,Bojkovice-Komňa-Vyškovec,,3,162D66,FFFFFF
 BUS_MHD:802397_263_2019-12-15,1690,397,Bojkovice-Žítková-Starý Hrozenkov-Vyškovec,,3,162D66,FFFFFF
+BUS_MHD:802770_263_2024-06-09,1690,770,Staré Město-Modrá,,3,32746E,FFFFFF
+BUS_MHD:802771_263_2024-06-09,1690,771,Staré Město-Velehrad,,3,32746E,FFFFFF
+BUS_MHD:802775_263_2024-06-09,1690,775,Uherské Hradiště-Modrá,,3,32746E,FFFFFF
 BUS_MHD:802956_263_2019-12-15,1690,956,Staré Město-Uherské Hradiště-Uherský Ostroh-Veselí nad Moravou,,3,162D66,FFFFFF
-BUS_MHD:802975_263_2021-01-01,1690,975,Uherský Brod-Vsetín-Ostrava,,3,ED1C24,FFFFFF
 BUS_MHD:803170_88_2022-12-11,1690,170,Uherské Hradiště-Babice-Zlín,,3,162D66,FFFFFF
 BUS_MHD:803180_88_2022-03-06,1690,180,Uherské Hradiště-Březolupy-Zlín,,3,162D66,FFFFFF
 BUS_MHD:804180_263_2021-01-01,1690,180,Uherské Hradiště-Březolupy-Zlín,,3,162D66,FFFFFF
@@ -206,6 +209,7 @@ BUS_MHD:825015_367_2026-09-01,367,15,"Zlín,Lesní Čtvrť - Zlín,Mladcová,Bar
 BUS_MHD:825031,367,31,"Zlín,Jaroslavice,točna - Zlín,Antonínova",,3,5DC1EF,FFFFFF
 BUS_MHD:825032,367,32,"Zlín,U Majáku,točna - Zlín,Kudlov,točna - Zlín,Antonínova",,3,5DC1EF,FFFFFF
 BUS_MHD:825033,367,33,"Zlín,Zlínské Paseky,točna - Zlín,Bartošova Čtvrť,zdrav.škola",,3,5DC1EF,FFFFFF
+BUS_MHD:825034,367,34,"Zlín,Antonínova- Zlín,Lešná,zoo - Zlín,Antonínova",,3,ffd200,
 BUS_MHD:825035,367,35,"Zlín,Velíková,točna - Zlín,Antonínova",,3,5DC1EF,FFFFFF
 BUS_MHD:825036,367,36,"Zlín,Velíková,točna - Zlín,Antonínova",,3,5DC1EF,FFFFFF
 BUS_MHD:825038,367,38,"Zlín,Příluky,Za Kapličkou - Zlín,J.A.Bati - Zlín,Příluky,Za Kapličkou",,3,5DC1EF,FFFFFF
@@ -216,9 +220,11 @@ BUS_MHD:825052,367,52,"Zlín,Malenovice,točna - Zlín,Chlum",,3,5DC1EF,FFFFFF
 BUS_MHD:825053,367,53,"Zlín,Malenovice,točna - Zlín,Salaš,točna",,3,5DC1EF,FFFFFF
 BUS_MHD:825070,367,70,"Zlín,Podvesná XVII - Otrokovice,Štěrkoviště",,3,5DC1EF,FFFFFF
 BUS_MHD:825090,367,90,"Zlín,Sportovní hala - Želechovice n.Dřev.,točna u školy",,3,5DC1EF,FFFFFF
+BUS_MHD:825091_367_2020-09-01,367,91,"Zlín,Příluky,Za Kapličkou - Zlín,Dřevnická,škola",,3,5DC1EF,FFFFFF
 BUS_MHD:825092_367_2020-09-01,367,92,"Zlín,Podhoří,škola - Zlín,Prštné,Náves - Zlín,Louky,točna",,3,5DC1EF,FFFFFF
 BUS_MHD:825099_367_2025-08-30,367,N,"Zlín,Jižní Svahy,Kocanda - Otrokovice,Štěrkoviště",,3,000000,FFFFFF
 BUS_MHD:825155_367_2022-07-01,367,55,"Otrokovice,Kvítkovice,hřbitov - Otrokovice,Štěrkoviště",,3,5DC1EF,FFFFFF
+BUS_MHD:825156_367_2023-12-24,367,56,"Otrokovice,žel.st. - Otrokovice,Štěrkoviště",,3,F6C309,162D66
 BUS_MHD:826055,367,55,"Otrokovice,Kvítkovice,hřbitov - Otrokovice,žel.st. - Otrokovice,Štěrkoviště",,3,5DC1EF,FFFFFF
 BUS_MHD:826056_367_2023-09-02,367,56,"Otrokovice,Kvítkovice,hřbitov - Otrokovice,žel.st. - Otrokovice,Baťov,Senior - Otrokovice,Štěrkoviště",,3,5DC1EF,FFFFFF
 BUS_MHD:826057_367_2023-09-02,367,57,"Otrokovice,žel.st. - Bělov,točna",,3,5DC1EF,FFFFFF
@@ -229,6 +235,7 @@ BUS_MHD:827152_1425_2023-12-10,1690,152,Zlín-Fryšták-Lukoveček-Přílepy-Hol
 BUS_MHD:827431_1425_2021-01-01,1690,431,Slušovice-Zádveřice-Raková-Vizovice,,3,162D66,FFFFFF
 BUS_MHD:827502_1425_2021-01-01,1690,502,Valašské Klobouky-Horní Lideč-Lačnov,,3,162D66,FFFFFF
 BUS_MHD:827971_1425_2021-01-01,1690,971,Zlín-Vsetín-Nový Jičín-Ostrava,,3,ED1C24,FFFFFF
+BUS_MHD:827976_1425_2026-03-01,1690,976,Luhačovice-Valašské Meziříčí-Rožnov p.Radh.-Ostrava-Havířov,,3,ed1c24,ffffff
 BUS_MHD:828130_1005_2021-01-01,1690,130,Zlín-Všemina-Vsetín,,3,162D66,FFFFFF
 BUS_MHD:829592_88_2026-02-16,1690,xS2,Horní Lideč-Brumov-Bylnice,,3,a69dcd,102d69
 BUS_MHD:863980_267_2023-09-30,1690,980,Ostrava-Paskov-Frýdek-Místek-Frenštát pod Radhoštěm-Rožnov pod Radhoštěm,,3,FFFFFF,162D66
@@ -287,6 +294,7 @@ BUS_MHD:947650_1425_2024-06-09,1690,650,"Rožnov p.Radh.,Dolní Paseky-Rožnov p
 BUS_MHD:947651_1425_2023-12-10,1690,651,Rožnov pod Radhoštěm-Vidče-Zašová-Valašské Meziříčí,,3,162D66,FFFFFF
 BUS_MHD:947661_1425_2021-01-01,1690,661,Rožnov pod Radhoštěm-Velké Karlovice,,3,162D66,FFFFFF
 BUS_MHD:947662_1425_2023-12-10,1690,662,"Rožnov pod Radhoštěm-Hutisko-Solanec-Prostřední Bečva,Pustevny",,3,162D66,FFFFFF
+BUS_MHD:947762_1425_2024-06-09,1690,762,"Rožnov pod Radhoštěm-Hutisko-Solanec-Dolní Bečva-Prostřední Bečva,Pustevny",,3,32746E,FFFFFF
 BUS_MHD:947941_1425_2021-01-01,1690,941,Vsetín-Bystřice p.Host.-Přerov,,3,162D66,FFFFFF
 BUS_MHD:947978_1425_2021-01-01,1690,978,"Velké Karlovice-Horní Bečva-Prostřední Bečva,Pustevny",,3,162D66,FFFFFF
 BUS_MHD:947979_1425_2022-12-11,1690,979,Rožnov pod Radhoštěm-Dolní Bečva-Horní Bečva-Bílá,,3,162D66,FFFFFF
@@ -309,6 +317,7 @@ BUS_MHD:948653_1005_2021-01-01,1690,653,Rožnov pod Radhoštěm-Zubří-Rožnov 
 BUS_MHD:948654_1005_2021-01-01,1690,654,Rožnov pod Radhoštěm-Střítež nad Bečvou-Rožnov pod Radhoštěm,,3,162D66,FFFFFF
 BUS_MHD:948662_1005_2021-01-01,1690,662,"Rožnov pod Radhoštěm-Hutisko-Solanec-Prostřední Bečva,Pustevny",,3,162D66,FFFFFF
 BUS_MHD:948663_1005_2021-01-01,1690,663,"Rožnov pod Radhoštěm-Hutisko-Solanec-Dolní Bečva,Rozpité-Rožnov pod Radhoštěm",,3,162D66,FFFFFF
+BUS_MHD:948762_1005_2024-06-09,1690,762,"Rožnov pod Radhoštěm-Hutisko-Solanec-Dolní Bečva-Prostřední Bečva,Pustevny",,3,32746E,FFFFFF
 BUS_MHD:948979_1005_2021-01-01,1690,979,Rožnov pod Radhoštěm-Dolní Bečva-Horní Bečva-Bílá,,3,162D66,FFFFFF
 Ex2,1690,Ex2,Praha - Olomouc - Vsetín - Horní Lideč,,2,,
 R13,1690,R13,Brno - Břeclav - Přerov - Olomouc,,2,,
@@ -328,9 +337,13 @@ S53,1690,S53,(Uherský Brod -) Újezdec u Luhačovic - Luhačovice,,2,,
 S6,1690,S6,Staré Město u Uherského Hradiště - Uherské Hradiště - Veselí nad Moravou,,2,,
 S9,1690,S9,Břeclav - Hodonín - Staré Město u Uh. Hradiště - Otrokovice - Hulín - Přerov,,2,,
 Sp1,1690,Sp1,Sp Přerov - Otrokovice - Zlín (- Vizovice),,2,,
+Sp4,1690,Sp4,Sp Kojetín - Hulín - Valašské Meziříčí - Rožnov pod Radhoštěm,,2,,
 Sp5,1690,Sp5,Sp Staré Město u Uherského Hradiště - Uherské Hradiště - Újezdec u Luhačovic - Bojkovice - Bylnice,,2,,
+Sp8,1690,Sp8,Sp Přerov - Hulín - Otrokovice - Uherské Hradiště,,2,,
 TRAIN:1425,1690,Sp 1425,Sp 1425,,2,,
 TRAIN:1426,1690,Sp 1426,Sp 1426,,2,,
+TRAIN:1427,1690,Sp 1427,Sp 1427,,2,,
+TRAIN:1428,1690,Sp 1428,Sp 1428,,2,,
 TRAIN:1429,1690,Sp 1429,Sp 1429,,2,,
 TRAIN:3200,1690,Os 3200,Os 3200,,2,,
 TRAIN:3201,1690,Os 3201,Os 3201,,2,,
@@ -341,6 +354,7 @@ TRAIN:3205,1690,Os 3205,Os 3205,,2,,
 TRAIN:3206,1690,Os 3206,Os 3206,,2,,
 TRAIN:3207,1690,Os 3207,Os 3207,,2,,
 TRAIN:3208,1690,Os 3208,Os 3208,,2,,
+TRAIN:3209,1690,Os 3209,Os 3209,,2,,
 TRAIN:3211,1690,Os 3211,Os 3211,,2,,
 TRAIN:3212,1690,Os 3212,Os 3212,,2,,
 TRAIN:3213,1690,Os 3213,Os 3213,,2,,

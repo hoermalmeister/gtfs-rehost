@@ -102,6 +102,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 10585,"Kunovice, rozc.k žel.st.0.5",49.05028918622677,17.46629067258016,0,Europe/Prague,0
 10593,"Chvalčov, Revír",49.37996130994934,17.72052422164875,0,Europe/Prague,0
 10594,"Kunovice, Na Bělince",49.04662724117861,17.452372455808856,0,Europe/Prague,0
+10596,"Uherské Hradiště, Východ, Větrná",49.0599327087,17.4785823822,0,Europe/Prague,0
 10605,"Zlín, Mladcová, hřiště",49.23584107931136,17.644672271282804,0,Europe/Prague,0
 10608,"Zlín, Podhoří, točna",49.2151172566,17.6300557072,0,Europe/Prague,0
 10612,"Uherské Hradiště, Mařatice, hor.konec",49.0620651245,17.482635498,0,Europe/Prague,0
@@ -579,6 +580,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 13234,Boršice u Blatnice,48.93485247668325,17.571587355581975,0,Europe/Prague,0
 13246,"Luhačovice, hřbitov",49.092796465502076,17.750498042031072,0,Europe/Prague,0
 13248,"Nivnice, ZD",48.9848936151298,17.638178575646993,0,Europe/Prague,0
+13251,"Pozlovice, přehrada",49.1204131470904,17.775034248836906,0,Europe/Prague,0
 13257,"Valašské Meziříčí, Juřinka, u mostu",49.483745575,17.9489364624,0,Europe/Prague,0
 13260,"Luhačovice, pošta",49.101968443881844,17.76020795105326,0,Europe/Prague,0
 13261,"Luhačovice, garáže",49.110115955655665,17.768225608734348,0,Europe/Prague,0
@@ -1046,6 +1048,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 15588,"Valašská Bystřice, Hlaváčky",49.42772753249103,18.123903240552774,0,Europe/Prague,0
 15591,"Rožnov p.Radh., 1.máje",49.46211788044606,18.131064439921353,0,Europe/Prague,0
 15595,"Lačnov, rozc.",49.174976262269176,18.018919619286816,0,Europe/Prague,0
+15596,"Příbor, u škol",49.6396255493,18.1397457123,0,Europe/Prague,0
 15607,"Příbor, u kostela",49.64108805227763,18.140665913142122,0,Europe/Prague,0
 15610,"Příbor, u pošty",49.64034695186492,18.141034048278975,0,Europe/Prague,0
 15613,"Žítková, Polany",48.986417526574144,17.86843921761267,0,Europe/Prague,0
@@ -1396,6 +1399,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 29670,Lubná,49.223875787681614,17.395276668137168,0,Europe/Prague,0
 3168,"Prostějov, Újezd",49.47153040856174,17.117662344110386,0,Europe/Prague,0
 3298,"Prostějov, aut.st.",49.4742660522,17.1280918121,0,Europe/Prague,0
+33419,"Chomutov, Průmyslová zóna II",50.4516334534,13.4349145889,0,Europe/Prague,0
 3389,"Prostějov, Železárny",49.46561566240251,17.13347798584172,0,Europe/Prague,0
 3508,"Vyškov, žel.st.",49.27809125271186,16.99223952394828,0,Europe/Prague,0
 3538,"Vyškov, aut.nádr.",49.2755088806,16.9914550781,0,Europe/Prague,0
@@ -1411,6 +1415,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 40158,"Zlín, Malenovice, Tyršova",49.2034581,17.5839511,0,Europe/Prague,0
 4048,"Ivanovice na Hané, aut.st.",49.3044891357,17.0885868073,0,Europe/Prague,0
 40614,"Rožnov p.Radh., Dolní Paseky, u Mikun",49.471851422285184,18.14351353184428,0,Europe/Prague,0
+4084,"Ivanovice na Hané, Žižkova",49.3068199158,17.0955963135,0,Europe/Prague,0
 41166,"Záriečie, Stred",49.1780128,18.2508125,0,Europe/Bratislava,0
 4163,"Ivanovice na Hané, Fischer",49.29496534836575,17.09578561783383,0,Europe/Prague,0
 4176,Rybníček,49.27579449892999,17.072574458895502,0,Europe/Prague,0
@@ -1508,6 +1513,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 56164,"Púchov, žel.st.",49.1138344,18.3282986,0,Europe/Bratislava,0
 56457,"Uherské Hradiště, Mařatice, hřbitov točna",49.0648718,17.4886327,0,Europe/Prague,0
 56584,Rakvice,48.86599,16.822422,0,Europe/Prague,0
+56603,Veselí nad Moravou-Zarazice,48.937008,17.359592,0,Europe/Prague,0
 56614,Bojkovice,49.0360564,17.7954558,0,Europe/Prague,0
 56638,Staré Město u Uherského Hradiště,49.0761756,17.422905,0,Europe/Prague,0
 56650,Luhačovice,49.0988503,17.7520047,0,Europe/Prague,0
@@ -1543,9 +1549,13 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 57002,Vizovice,49.2200508,17.843195,0,Europe/Prague,0
 57018,Zlín-Příluky,49.2209397,17.7155361,0,Europe/Prague,0
 57027,Bezměrov,49.3317756,17.3391342,0,Europe/Prague,0
+57029,Brno-Královo Pole,49.2308389,16.5968647,0,Europe/Prague,0
 5704,"Dřínov, rozc.Vlčí Doly",49.29108060592899,17.244119152422027,0,Europe/Prague,0
 57046,Stará Paka,50.51605630074579,15.487322230827317,0,Europe/Prague,0
 57058,Vlárský průsmyk,49.0332528,18.0529822,0,Europe/Bratislava,0
+57068,Jihlava,49.41447950071593,15.599002631213352,0,Europe/Prague,0
+57069,Havlíčkův Brod,49.5986947,15.5877361,0,Europe/Prague,0
+57086,Přibyslav,49.569508,15.744377,0,Europe/Prague,0
 57094,Praha-Libeň,50.10127221050351,14.50165650135807,0,Europe/Prague,0
 57099,Říkovice,49.3789633,17.4539469,0,Europe/Prague,0
 57102,Huslenky,49.3031272,18.09227,0,Europe/Prague,0
@@ -1560,12 +1570,14 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 57229,Karolinka,49.35042414513785,18.245404890670535,0,Europe/Prague,0
 5723,"Morkovice-Slížany, Morkovice, 1.máje",49.24130261921906,17.196781217459108,0,Europe/Prague,0
 57233,Poteč,49.1545717,18.0430258,0,Europe/Prague,0
+57244,Tišnov,49.34712196674183,16.418503948410034,0,Europe/Prague,0
 57246,Zlín-U mlýna,49.2076492,17.5846747,0,Europe/Prague,0
 57255,Uherské Hradiště,49.0667153,17.4573517,0,Europe/Prague,0
 57268,Osek nad Bečvou,49.516945,17.520452,0,Europe/Prague,0
 57280,Jablůnka,49.3768769,17.9473839,0,Europe/Prague,0
 57295,Šumice,49.0300217,17.7238103,0,Europe/Prague,0
 57308,Brodek u Přerova,49.478992,17.341951,0,Europe/Prague,0
+57309,Kuřim,49.301071,16.533907,0,Europe/Prague,0
 57314,Nový Hrozenkov zastávka,49.33451740148171,18.176867140780278,0,Europe/Prague,0
 5732,"Počenice-Tetětice, Počenice",49.26973346391194,17.22723111565868,0,Europe/Prague,0
 57334,Břest,49.3492814,17.4552403,0,Europe/Prague,0
@@ -1577,6 +1589,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 5745,"Morkovice-Slížany, Morkovice, nám.",49.24697644235841,17.206264138183457,0,Europe/Prague,0
 57456,Zborovice,49.253843888377624,17.28303625832329,0,Europe/Prague,0
 57489,Spytihněv,49.142384,17.495155,0,Europe/Prague,0
+57505,Žďár nad Sázavou,49.55411245403253,15.939528642852792,0,Europe/Prague,0
 57508,Uherský Brod,49.0218472,17.6436622,0,Europe/Prague,0
 57547,Veselí nad Moravou,48.948845,17.3826236,0,Europe/Prague,0
 57555,Uherský Ostroh,48.9819642,17.4035358,0,Europe/Prague,0
@@ -1595,12 +1608,15 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 5777,"Nesovice, čerp.st.",49.14949068049037,17.080173790436906,0,Europe/Prague,0
 57876,Zlín-Prštné,49.2199631,17.6407108,0,Europe/Prague,0
 57890,Tlumačov,49.2540169,17.5012303,0,Europe/Prague,0
+57896,Leskovec,49.2863769,18.0009633,0,Europe/Prague,0
+57918,Kutná Hora hlavní nádraží,49.96179293672021,15.300558644180228,0,Europe/Prague,0
 57922,Zlín střed,49.2264967,17.6583667,0,Europe/Prague,0
 5793,"Morkovice-Slížany, Skavsko",49.224926725574015,17.18813257563664,0,Europe/Prague,0
 57931,Podhradní Lhota,49.4318619,17.7974936,0,Europe/Prague,0
 57942,Kyjov,49.0160433,17.1227492,0,Europe/Prague,0
 57971,Hovězí,49.3048858,18.0598317,0,Europe/Prague,0
 58002,Huslenky zastávka,49.3093833,18.1196708,0,Europe/Prague,0
+58003,Golčův Jeníkov město,49.821026,15.473185,0,Europe/Prague,0
 58005,Kroměříž,49.3023186,17.4030106,0,Europe/Prague,0
 58007,Brno-Černovice,49.1889647,16.6312064,0,Europe/Prague,0
 58013,Vlkoš,48.9879036,17.1665019,0,Europe/Prague,0
@@ -1616,6 +1632,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58083,Milotice nad Bečvou,49.534332,17.834497,0,Europe/Prague,0
 58095,Břeclav,48.7536786,16.8927681,0,Europe/Prague,0
 58103,Záhlinice,49.2917708,17.4912414,0,Europe/Prague,0
+58115,Jihlava město,49.403545,15.584103,0,Europe/Prague,0
 58122,Velké Karlovice,49.3622853,18.3021869,0,Europe/Prague,0
 58125,Rokytnice u Přerova,49.460579,17.373924,0,Europe/Prague,0
 58131,Otrokovice,49.2026061,17.5312747,0,Europe/Prague,0
@@ -1624,6 +1641,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58143,Zlín-Malenovice zastávka,49.2055436,17.5738011,0,Europe/Prague,0
 58161,Hranice na Moravě město,49.548241,17.743628,0,Europe/Prague,0
 58183,Kunovice-Loučka,49.4398497,17.81847,0,Europe/Prague,0
+58194,Lužná u Vsetína,49.2429122,18.0202522,0,Europe/Prague,0
 58218,Zlín-Dlouhá,49.2292022,17.6727678,0,Europe/Prague,0
 58220,Hulín,49.3163944,17.476295,0,Europe/Prague,0
 5824,Nítkovice,49.20389004065322,17.16628509313521,0,Europe/Prague,0
@@ -1645,18 +1663,25 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58488,Dobrotice,49.3449019,17.6089019,0,Europe/Prague,0
 58510,Ústí u Vsetína zastávka,49.3097458,18.0033569,0,Europe/Prague,0
 58515,Olomouc hlavní nádraží,49.59255134947811,17.2778711349182,0,Europe/Prague,0
+58522,Lidečko ves,49.2096444,18.0529653,0,Europe/Prague,0
 58523,Lúky pod Makytou,49.190842,18.22858,0,Europe/Bratislava,0
 58526,Hustopeče nad Bečvou,49.523457,17.864088,0,Europe/Prague,0
 5854,"Kojetín, žel.st.",49.34591224194439,17.304412934512197,0,Europe/Prague,0
+58544,Strážnice,48.897582987540105,17.318416173294054,0,Europe/Prague,0
 58549,Košťálov,50.568596,15.403493,0,Europe/Prague,0
 58550,Havřice,49.0326461,17.6200619,0,Europe/Prague,0
 58569,Liberec,50.761638262016824,15.04666949073794,0,Europe/Prague,0
+58571,Sudoměřice nad Moravou,48.871147,17.242571,0,Europe/Prague,0
 58577,Bělá u Staré Paky,50.532291,15.442487,0,Europe/Prague,0
 58592,Lhotka nad Bečvou,49.5038069,17.9338933,0,Europe/Prague,0
 58593,Brankovice,49.1503906,17.1339625,0,Europe/Prague,0
 58596,Kyjov zastávka,49.0031281,17.1240464,0,Europe/Prague,0
+58597,Petrov u Strážnice,48.878815,17.272245,0,Europe/Prague,0
+58623,Čáslav,49.91498382112608,15.394942302902223,0,Europe/Prague,0
 58665,Ostrožská Nová Ves,49.0097619,17.4365597,0,Europe/Prague,0
+58668,Spálov,50.633785,15.301082,0,Europe/Prague,0
 58671,Jankovice,49.35606,17.6229381,0,Europe/Prague,0
+58677,Střelná,49.1762389,18.1002578,0,Europe/Prague,0
 58678,Bzenec přívoz,48.9369203,17.2894553,0,Europe/Prague,0
 58682,Zubří,49.4611017,18.0940647,0,Europe/Prague,0
 58695,Choceň,49.99375813779157,16.223939968174477,0,Europe/Prague,0
@@ -1678,10 +1703,11 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58807,Slavičín,49.0741194,17.8994483,0,Europe/Prague,0
 58822,Valašské Meziříčí,49.4744719,17.9607258,0,Europe/Prague,0
 58828,Libštát,50.555859,15.417322,0,Europe/Prague,0
-58829,Horné Srnie,48.997372,18.09972,0,Europe/Bratislava,0
+58845,Valašská Polanka,49.2581214,17.9995328,0,Europe/Prague,0
 58860,Hradčovice,49.044365,17.5752353,0,Europe/Prague,0
 58875,Bystřice pod Hostýnem,49.3930436,17.6655444,0,Europe/Prague,0
 58890,Popov,49.0803883,17.9686825,0,Europe/Prague,0
+58896,Světlá nad Sázavou,49.67011164594123,15.417192267181463,0,Europe/Prague,0
 58897,Drahotuše,49.552265,17.683588,0,Europe/Prague,0
 58899,Kojetín,49.3453628,17.3046039,0,Europe/Prague,0
 58912,Rohatec,48.8928567,17.1985797,0,Europe/Prague,0
@@ -1694,8 +1720,10 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58998,Brno hlavní nádraží,49.1905822,16.6128025,0,Europe/Prague,0
 59007,Lípa nad Dřevnicí,49.2160186,17.7699336,0,Europe/Prague,0
 59029,Křižanovice,49.14505,16.9347839,0,Europe/Prague,0
+59036,Vnorovy,48.930294,17.346521,0,Europe/Prague,0
 59050,Turnov,50.587168094744506,15.13945068105511,0,Europe/Prague,0
 59069,Třebětice,49.3174439,17.5194531,0,Europe/Prague,0
+59071,Sychrov,50.6293336,15.0784311,0,Europe/Prague,0
 59073,Grygov,49.532642,17.30654,0,Europe/Prague,0
 59105,Bzenec,48.9691544,17.2629567,0,Europe/Prague,0
 59146,Brňov,49.4371986,17.9669647,0,Europe/Prague,0
@@ -1714,6 +1742,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 59310,Hodonín,48.8564111,17.1220361,0,Europe/Prague,0
 59329,Otrokovice-Trávníky,49.2004167,17.5463981,0,Europe/Prague,0
 59333,Valašské Příkazy,49.1657981,18.063345,0,Europe/Prague,0
+59334,Hodkovice nad Mohelkou,50.666748,15.10157,0,Europe/Prague,0
 59345,Loukov,49.4103928,17.7153569,0,Europe/Prague,0
 59362,Krhová,49.4770278,17.9899025,0,Europe/Prague,0
 59397,Pitín zastávka,49.0374603,17.8430786,0,Europe/Prague,0
@@ -1834,6 +1863,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 6547,"Troubky-Zdislavice, Troubky, rest.",49.23005688792477,17.269330587236727,0,Europe/Prague,0
 6564,"Kroměříž, Hradisko",49.31965359283477,17.34770107264423,0,Europe/Prague,0
 65716,"Tupesy, k Břestku",49.0866736,17.3648108,0,Europe/Prague,0
+65717,"Tupesy, u hřiště",49.0899314,17.3756503,0,Europe/Prague,0
 65738,"Uherské Hradiště, Rybárny",49.0737824,17.4585159,0,Europe/Prague,0
 6579,"Lutopecny, Měrůtky, rozc.",49.302718310206494,17.33682645282148,0,Europe/Prague,0
 65834,"Stupava, rozc.Staré Hutě",49.1257097,17.2687511,0,Europe/Prague,0
@@ -2097,6 +2127,7 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 8613,"Buchlovice, Podvinohradí",49.09007096524672,17.337200341178676,0,Europe/Prague,0
 8616,"Tlumačov, hřebčinec",49.248311872755856,17.500171414397215,0,Europe/Prague,0
 8620,Košíky,49.156490827820434,17.417234486084663,0,Europe/Prague,0
+8634,"Buchlovice, Smraďavka",49.07649990047762,17.321247097447387,0,Europe/Prague,0
 8638,"Buchlovice, rozc.",49.08377376124193,17.33172863720736,0,Europe/Prague,0
 8642,"Břestek, hor.konec",49.09996165498287,17.35376433200406,0,Europe/Prague,0
 8645,Ludslavice,49.300577547916824,17.53879600762872,0,Europe/Prague,0
