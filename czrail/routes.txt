@@ -1,957 +1,963 @@
 agency_id,route_id,route_short_name,route_long_name,route_type,is_night,is_regional,is_substitute_transport,relations
-A93,R2409,S10,Kolín – Přelouč - Česká Třebová - Kolín,2,0,0,0,KADR:1010
-A93,R2404,S12,Kravaře ve Slezsku – Chuchelná,2,0,0,0,KADR:8012
-A93,R2405,V30,Starkoč - Náchod - Hronov - Teplice nad Metují - Broumov,2,0,0,0,KADR:5230
-A93,R2406,V3,Pardubice - Hradec Králové - Jaroměř - Náchod - Teplice nad Metují - Broumov,2,0,0,0,KADR:5203
-A93,R2407,V3 Krakonoš,Pardubice - Hradec Králové - Jaroměř - Náchod - Teplice nad Metují - Broumov,2,0,0,0,KADR:5203
-A93,R2401,S7,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov,2,0,0,0,KADR:8007
-A93,R2402,S6,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:8006|KADR:8007
-A93,R2403,S11,Opava východ – Kravaře ve Slezsku – Hlučín,2,0,0,0,KADR:8011
-A93,R2419,,Svitavy - Borová u Poličky,2,0,0,0,
-A93,R2415,V31,Starkoč - Václavice - Náchod,2,0,0,0,KADR:5231
-A93,R2416,,Rudoltice v Čechách - Česká Třebová,2,0,0,0,
-A93,R2417,Rychmburk,Svitavy - Žďárec u Skutče,2,0,0,0,
-A93,R2418,,Svitavy - Pustá Kamenice,2,0,0,0,
-A93,R2411,,Lanškroun - Česká Třebová,2,0,0,0,
-A93,R2412,V24,Trutnov - Teplice nad Metují - Hronov - Náchod - Týniště nad Orlicí - Choceň,2,0,0,0,KADR:5224
-A93,R2413,,Lanškroun - Rudoltice v Čechách,2,0,0,0,
-A93,R2414,V5,Hradec Králové – Jičín – Turnov,2,0,0,0,KADR:5205
-A93,R2410,,Česká Třebová - Pardubice hl. n.,2,0,0,0,
-A93,R2428,Rychmburk,Polička - Žďárec u Skutče,2,0,0,0,
-A93,R2422,,Svitavy - Žďárec u Skutče,2,0,0,0,
-A93,R2423,,Svitavy - Čachnov,2,0,0,0,
-A93,R2424,,Česká Třebová - Skuteč,2,0,0,0,
-A93,R2420,,Svitavy - Polička,2,0,0,0,
-A93,R2421,,Svitavy - Skuteč,2,0,0,0,
-A93,R2437,R19,Brno hl. n. - Česká Třebová - Brno – Březová nad Svitavou,2,0,0,0,KADR:6019
-A93,R2438,S22,Březová nad Svitavou – Letovice - Letovice - Ústí nad Orlicí,2,0,0,0,KADR:6022
-A93,R2439,,Žďárec u Skutče - Pardubice centrum,2,0,0,0,
-A93,R2433,,Česká Třebová - Litomyšl,2,0,0,0,
-A93,R2434,,Česká Třebová - Vysoké Mýto město,2,0,0,0,
-A93,R2435,,Česká Třebová - Choceň,2,0,0,0,
-A93,R2436,,Choceň - Vysoké Mýto,2,0,0,0,
-A93,R2430,,Skuteč - Žďárec u Skutče,2,0,0,0,
-A93,R2431,,Choceň - Litomyšl,2,0,0,0,
-A93,R2432,,Choceň - Vysoké Mýto město,2,0,0,0,
-A93,R2489,S4,"Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004|KADR:8008
-A93,R2484,S3,Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě,2,0,0,0,KADR:8003
-A93,R2485,S3,Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002|KADR:8003
-A93,R2486,S3,"Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice",2,0,0,0,KADR:8003|KADR:8008
-A93,R2481,S18,Kolín – Ledečko – Sázava,2,0,0,0,KADR:1018
-A93,R2483,S3/S4,"Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8003|KADR:8004
-A64,R1196,RB64,Hoyerswerda Bahnhof - Görlitz Bahnhof,2,0,0,0,IDOL_GTFS:253
-A93,R2499,,Cheb - Aš,2,0,0,0,
-A64,R1195,RB64,Hoyerswerda Bahnhof - Niesky Bahnhof,2,0,0,0,IDOL_GTFS:253
-A93,R2495,,Žlutice - Bečov nad Teplou,2,0,0,0,
-A64,R1199,RB65,Görlitz Bahnhof - Cottbus Hbf,2,0,0,0,IDOL_GTFS:254
-A93,R2496,L62,Raspenava – Bílý Potok pod Smrkem,2,0,0,0,KADR:5062
-A64,R1198,RB64,Görlitz Bahnhof - Hoyerswerda Bahnhof,2,0,0,0,IDOL_GTFS:253
-A93,R2497,S45,Kralupy nad Vltavou – Kladno,2,0,0,0,KADR:1045
-A64,R1197,RB64,Niesky Bahnhof - Hoyerswerda Bahnhof,2,0,0,0,IDOL_GTFS:253
-A93,R2498,,Cheb - Aš město,2,0,0,0,
-A93,R2491,S60/S75,Beroun – Rakovník - Beroun – Zdice – Březnice,2,0,0,0,KADR:1060|KADR:1075
-A93,R2492,U6,Lovosice – Teplice v Čechách,2,0,0,0,KADR:4006
-A93,R2490,S75,Beroun – Rakovník,2,0,0,0,KADR:1075
-A93,R2448,S34,Suchdol nad Odrou – Nový Jičín město,2,0,0,0,KADR:8034
-A93,R2449,S9,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009|KADR:8061
-A93,R2444,S1/S4,Kojetín – Kroměříž – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm - Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7201|KADR:7204
-A93,R2445,S1/S11,Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice) - Otrokovice – Vizovice,2,0,0,0,KADR:7201|KADR:7211
-A93,R2446,S1,Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001
-A93,R2447,S33,Bohumín  – Ostrava hl.n. – Ostrava–Svinov – Suchdol nad Odrou – Odry – Vítkov – Budišov nad Budišovkou,2,0,0,0,KADR:8033
-A93,R2440,S42,Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7242
-A93,R2441,S11,Otrokovice – Vizovice,2,0,0,0,KADR:7211
-A93,R2442,S11/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Otrokovice – Vizovice,2,0,0,0,KADR:6009|KADR:7211
-A93,R2443,S1,Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7201
-A93,R2459,S10,Brandýs nad Orlicí - Kolín - Kolín – Přelouč,2,0,0,0,KADR:1010
-A93,R2455,S10,Kolín – Přelouč - Svitavy - Kolín,2,0,0,0,KADR:1010
-A93,R2457,,Svitavy - Ústí nad Orlicí,2,0,0,0,
-A93,R2458,,Česká Třebová - Ústí nad Orlicí,2,0,0,0,
-A93,R2451,R61 Gorol,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n.,2,0,0,0,KADR:8061
-A93,R2453,S10,Kolín – Přelouč - Pardubice hl. n. - Kolín,2,0,0,0,KADR:1010
-A93,R2466,R17 Vltava,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
-A93,R2467,R17 Lužnice,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
-A93,R2469,T2,Děčín hl.n. / Liberec – Krásná Lípa/Rumburk – Mikulášovice,2,0,0,0,KADR:4102
-A93,R2463,,Pardubice hl. n. - Přelouč,2,0,0,0,
-A93,R2461,S10,Choceň - Kolín - Kolín – Přelouč,2,0,0,0,KADR:1010
-A93,R2477,,Choceň - Pardubice hl. n.,2,0,0,0,
-A93,R2478,L6,Liberec – Černousy,2,0,0,0,KADR:5006
-A93,R2479,L61,Liberec – Jindřichovice pod Smrkem,2,0,0,0,KADR:5061
-A93,R2475,S4,"Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004|KADR:8061
-A93,R2470,L1,Liberec – Harrachov,2,0,0,0,KADR:5001
-A93,R2286,Rožmberk,Třebíč - Jihlava,2,0,0,0,
-A93,R2288,,Okříšky - Jihlava,2,0,0,0,
-A93,R2283,,Havlíčkův Brod - Humpolec,2,0,0,0,
-A93,R2284,,Třebíč - Jihlava,2,0,0,0,
-A93,R2285,,Třebíč - Okříšky,2,0,0,0,
-A93,R2297,S31,Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
-A93,R2298,,N. Město na M. - Žďár n.S.,2,0,0,0,
-A93,R2299,M10,"Olomouc – Prostějov, Olomouc – Velké Losiny",2,0,0,0,KADR:7110
-A93,R2293,Rožmberk,Okříšky - Jihlava,2,0,0,0,
-A93,R2294,S31,Tišnov - Žďár n.S. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
-A93,R2295,S31,Bystřice nad Pernštejnem - Žďár n.S. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
-A93,R2296,S31,Tišnov - N. Město na M. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
-A93,R2290,,Náměšť nad Oslavou - Okříšky,2,0,0,0,
-A93,R2292,VELTLÍNSKÉ ZELENÉ,Okříšky - Jihlava,2,0,0,0,
-A98,R2309,RegioJet,Brno hlavní nádraží - Praha-Zahradní Město,2,0,0,0,
-A93,R2305,M41,Červenka – Prostějov,2,0,0,0,KADR:7141
-A93,R2307,M42,Červenka – Litovel – Mladeč,2,0,0,0,KADR:7142
-A93,R2302,V33,Meziměstí - Teplice nad Metují - Adršpach,2,0,0,0,KADR:5233
-A93,R2303,M61,(Jeseník –) Lipová Lázně – Javorník ve Slezsku,2,0,0,0,KADR:7161
-A93,R2304,L9,Martinice v Krkonoších - Jilemnice - Jablonec nad Jizerou - Rokytnice nad Jizerou,2,0,0,0,KADR:5009
-A93,R2300,M70,Olomouc – Hranice na Moravě – Hustopeče nad Bečvou – Vsetín,2,0,0,0,KADR:7170
-A98,R2315,RegioJet,Praha-Zahradní Město - Břeclav,2,0,0,0,
-A98,R2313,S49,Praha-Hostivař – Praha-Libeň – Roztoky u Prahy,2,0,0,0,KADR:1049
-A100,R4520,,Moravský Karlov - Letohrad,2,0,0,0,
-A100,R4519,,Králíky - Ústí nad Orlicí,2,0,0,0,
-A100,R4517,,Jablonné nad Orlicí - Ústí nad Orlicí,2,0,0,0,
-A100,R4518,,Letohrad - Ústí nad Orlicí,2,0,0,0,
-A100,R4516,,Moravský Karlov - Ústí nad Orlicí,2,0,0,0,
-A102,R4506,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
-A102,R4504,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
-A102,R4505,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
-A94,R3606,,Měcholupy - Jirkov,2,0,0,0,
-A100,R4528,,Hanušovice - Letohrad,2,0,0,0,
-A100,R4529,,Hanušovice - Ústí nad Orlicí,2,0,0,0,
-A100,R4527,,Hanušovice - Lichkov,2,0,0,0,
-A93,R2367,V41,Trutnov - Stará Paka - Chlumec nad Cidlinou - Kolín,2,0,0,0,KADR:5241
-A93,R2369,V2,Hradec Králové - Týniště nad Orlicí - Doudleby nad Orlicí - Letohrad,2,0,0,0,KADR:5202
-A93,R2364,S15,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.) - Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník,2,0,0,0,KADR:8015|KADR:8019
-A93,R2366,U21,Roudnice nad Labem – Bříza obec,2,0,0,0,KADR:4021
-A93,R2360,,Horní Cerekev - Kostelec u Jihlavy,2,0,0,0,
-A93,R2361,CYKLO OHŘE,Karlovy Vary - Cheb,2,0,0,0,
-A93,R2362,S5 Lysohor,Ostrava–Svinov – Ostrava–Vítkovice – Frýdek–Místek – Frýdlant nad Ostravicí – Ostravice,2,0,0,0,KADR:8005
-A93,R2378,S14,Slavonice - Jihlava - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2379,S14,"Km 52,900 - Sedlejov - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R2374,S14,"Km 52,900 - Jihlava - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R2376,S14,"Km 52,900 - Jihlava město - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R2377,S14,Slavonice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2370,,Telč - Havlíčkův Brod,2,0,0,0,
-A93,R2371,S14,"Km 52,900 - Třebíč - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R2373,Rožmberk,Jihlava - Třebíč,2,0,0,0,
-A93,R2385,T9 Rožmitálský motoráček,Březnice – Rožmitál p. Tř.,2,0,0,0,KADR:2009
-A93,R2386,Sp1,Přerov – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7210
-A93,R2387,S10/S15,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník - Opava východ - Krnov,2,0,0,0,KADR:8010|KADR:8015
-A93,R2388,U8,Děčín – Česká Kamenice – Rumburk,2,0,0,0,KADR:4008
-A93,R2381,S14,Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2383,S10,Tábor – Bechyně ,2,0,0,0,KADR:3110
-A93,R2384,,Tábor - Bechyně,2,0,0,0,
-A93,R2396,R24,Praha – Kladno – Rakovník,2,0,0,0,KADR:24
-A93,R2397,R45,Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1145
-A93,R2398,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
-A93,R2392,T6 Brdy,Praha – Beroun – Březnice – Blatná,2,0,0,0,KADR:2006
-A93,R2393,Berounka,Plzeň hl. n. - Klatovy,2,0,0,0,
-A93,R2394,Berounka,Rokycany - Klatovy,2,0,0,0,
-A93,R2395,Šumava,Plzeň hl. n. - Ž. Ruda-Alžbětín,2,0,0,0,
-A93,R2390,S5,Ostrava–Svinov – Ostrava–Vítkovice – Frýdek–Místek – Frýdlant nad Ostravicí – Ostravice,2,0,0,0,KADR:8005
-A93,R2391,V23,Hradec Králové - Týniště nad Orlicí - Doudleby nad Orlicí - Potštejn / Rokytnice v Orlických horách,2,0,0,0,KADR:5223
-A93,R2327,S28,Kutná Hora – Zruč nad Sázavou,2,0,0,0,KADR:1028
-A93,R2328,S3/S43,Neratovice – Kralupy nad Vltavou - Praha - Neratovice – Mělník,2,0,0,0,KADR:1003|KADR:1043
-A93,R2329,S20/S28,Kolín – Světlá nad Sázavou - Kutná Hora – Zruč nad Sázavou,2,0,0,0,KADR:1020|KADR:1028
-A93,R2323,S11,Pečky – Kouřim,2,0,0,0,KADR:1011
-A93,R2324,S23,Neratovice – Čelákovice,2,0,0,0,KADR:1023
-A93,R2326,S88,Praha – Vrané nad Vltavou – Dobříš,2,0,0,0,KADR:1088
-A93,R2334,,Žlutice - Toužim,2,0,0,0,
-A93,R2336,S59,Protivec – Bochov,2,0,0,0,KADR:1059
-A93,R2337,M4,Olomouc – Drahanovice (– Prostějov),2,0,0,0,KADR:7104
-A93,R2330,S99,Benešov u Prahy – Trhový Štěpánov,2,0,0,0,KADR:1099
-A93,R2331,S57,Rakovník - Bečov nad Teplou - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057
-A93,R2332,S57,Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057
-A93,R2333,S57,Rakovník - Blatno u Jesenice – Žlutice - Rakovník - Toužim,2,0,0,0,KADR:1057
-A93,R2349,S13,Tábor - Jihlava - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2347,S54,Praha – Hostivice – Středokluky – Podlešín – Slaný,2,0,0,0,KADR:1054
-A93,R2348,S54/S65,Praha – Hostivice – Rudná u Prahy - Praha – Hostivice – Středokluky – Podlešín – Slaný,2,0,0,0,KADR:1054|KADR:1065
-A93,R2341,R12/S6/Sp4 Radhošť,Brno – Nezamyslice – Kojetín - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm - Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:6012|KADR:7240|KADR:8006
-A93,R2343,R12/Sp4 Radhošť,Brno – Nezamyslice – Kojetín - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:6012|KADR:7240
-A93,R2356,,Horní Cerekev - Dobronín,2,0,0,0,
-A93,R2357,,Horní Cerekev - Jihlava,2,0,0,0,
-A93,R2358,,Pelhřimov - Dobronín,2,0,0,0,
-A93,R2352,S13,Tábor - Batelov - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2353,S13,Tábor - Dobronín - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2354,S13,Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2355,S13,Tábor - Kostelec u Jihlavy - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2350,S13,Tábor - Horní Cerekev - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2351,S13,Tábor - Pelhřimov - Tábor – Pacov,2,0,0,0,KADR:3113
-A93,R2646,,Jihlava - Havlíčkův Brod,2,0,0,0,
-A84,R3984,,Sušice - Klatovy,2,0,0,0,
-A93,R2606,L12,Smržovka – Josefův Důl,2,0,0,0,KADR:5012
-A93,R2608,S76,Zadní Třebáň – Lochovice,2,0,0,0,KADR:1076
-A93,R2609,S76 Brdy,Zadní Třebáň – Lochovice,2,0,0,0,KADR:1076
-A93,R2602,,Karlovy Vary - Merklín,2,0,0,0,
-A93,R2603,,Karlovy Vary dolní n. - Merklín,2,0,0,0,
-A93,R2604,,Heřmanův Městec - Pardubice hl. n.,2,0,0,0,
-A93,R2605,L18,Železný Brod – Tanvald,2,0,0,0,KADR:5018
-A93,R2600,,Moravany - Holice,2,0,0,0,
-A93,R2601,,Chrudim - Moravany,2,0,0,0,
-A98,R2612,RegioJet,Chałupki - Ostrava hlavní nádraží,2,0,0,0,
-A93,R2613,U40,Louny – Slaný,2,0,0,0,KADR:4040
-A93,R3940,,Mariánské Lázně - Cheb,2,0,0,0,
-A93,R2610,S7/S76,Praha – Beroun - Zadní Třebáň – Lochovice,2,0,0,0,KADR:1007|KADR:1076
-A93,R3800,,Chrudim - Pardubice hl. n.,2,0,0,0,
-A93,R2529,,Karlovy Vary dolní n. - Nová Role,2,0,0,0,
-A93,R2525,,"Karlovy Vary dolní n. - Km 29,225",2,0,0,0,
-A93,R2527,,"Karlovy Vary - Km 29,225",2,0,0,0,
-A93,R2521,,Karlovy Vary dolní n. - Karlovy Vary,2,0,0,0,
-A93,R2522,,Karlovy Vary - Nové Hamry,2,0,0,0,
-A93,R2523,,Karlovy Vary - Nejdek,2,0,0,0,
-A93,R2524,,Karlovy Vary dolní n. - Nové Hamry,2,0,0,0,
-A93,R2520,,Karlovy Vary dolní n. - Nejdek,2,0,0,0,
-A93,R2537,S61,Bzenec – Moravský Písek,2,0,0,0,KADR:6061
-A93,R2538,S6/S61,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Bzenec – Moravský Písek,2,0,0,0,KADR:6006|KADR:6061
-A93,R2539,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6091
-A93,R2532,S6,Praha – Rudná u Prahy – Beroun,2,0,0,0,KADR:1006
-A93,R2534,V21,Hradec Králové - Týniště nad Orlicí - Častolovice - Rychnov nad Kněžnou - Solnice,2,0,0,0,KADR:5221
-A93,R2530,,Karlovy Vary dolní n. - Nejdek zastávka,2,0,0,0,
-A93,R2531,,Nejdek - Nejdek zastávka,2,0,0,0,
-A93,R2548,S42,Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
-A93,R2549,S42,Zastávka u Brna - Třebíč - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
-A93,R2543,S82,Havlíčkův Brod - Zruč n.S. - Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
-A93,R2546,M44,Prostějov – Dzbel,2,0,0,0,KADR:7144
-A93,R2540,S44,Kralupy nad Vltavou – Velvary,2,0,0,0,KADR:1044
-A93,R2541,S82,Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
-A93,R2542,S82,Havlíčkův Brod - Ledeč n.S. - Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
-A93,R2558,M65,Jeseník – Zlaté Hory,2,0,0,0,KADR:7165
-A93,R2559,S13,Opava východ – Hradec nad Moravicí,2,0,0,0,KADR:8013
-A93,R2555,S42,Zastávka u Brna - Jihlava - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
-A93,R2551,S42,Zastávka u Brna - Okříšky - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
-A93,R2552,,Náměšť nad Oslavou - Třebíč,2,0,0,0,
-A93,R2553,S42 Rožmberk,Zastávka u Brna - Třebíč - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
-A101,R3418,Leo Express,Ostrava hlavní nádraží - Bohumín,2,0,0,0,
-A64,R1204,RB65,"Görlitz Bahnhof - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
-A93,R2507,U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník,2,0,0,0,KADR:4014
-A64,R1203,RB65,"Cottbus Hbf - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
-A64,R1202,RB65,"Weißwasser Bahnhof - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
-A64,R1201,RB65,"Zittau, Bahnhof - Weißwasser Bahnhof",2,0,0,0,IDOL_GTFS:254
-A93,R2505,U16,Chomutov – Hradec u Kadaně,2,0,0,0,KADR:4016
-A64,R1205,RB65,Cottbus Hbf - Görlitz Bahnhof,2,0,0,0,IDOL_GTFS:254
-A93,R2500,,Aš - Hranice v Čechách,2,0,0,0,
-A93,R2501,,Aš - Aš město,2,0,0,0,
-A93,R2502,P32,Holýšov – Staňkov – Poběžovice,2,0,0,0,KADR:3232
-A64,R1200,RB65,"Zittau, Bahnhof - Cottbus Hbf",2,0,0,0,IDOL_GTFS:254
-A101,R3444,,Děčín hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
-A101,R3443,,Děčín hlavní nádraží - Bohumín,2,0,0,0,
-A93,R2518,,Nejdek - Johanngeorgenstadt,2,0,0,0,
-A93,R2519,,Nejdek - Potůčky,2,0,0,0,
-A93,R2514,,Karlovy Vary - Potůčky,2,0,0,0,
-A93,R2515,,Karlovy Vary dolní n. - Potůčky,2,0,0,0,
-A93,R2516,,Karlovy Vary dolní n. - Johanngeorgenstadt,2,0,0,0,
-A93,R2517,,Karlovy Vary - Johanngeorgenstadt,2,0,0,0,
-A101,R3437,Leo Express,Bohumín - Bad Schandau,2,0,0,0,
-A101,R3436,,Ostrava hlavní nádraží - Bad Schandau,2,0,0,0,
-A93,R2569,,Budišov u Třebíče - Velké Meziříčí,2,0,0,0,
-A93,R2565,,Velké Meziříčí zastávka - Žďár n.S.,2,0,0,0,
-A93,R2566,,Velké Meziříčí - Žďár n.S.,2,0,0,0,
-A93,R2567,,Studenec - Žďár n.S.,2,0,0,0,
-A93,R2568,,Studenec - Velké Meziříčí,2,0,0,0,
-A93,R2561,S31,Studénka – Bílovec,2,0,0,0,KADR:8031
-A93,R2562,S81,Znojmo - Okříšky - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A93,R2563,S81,Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A93,R2564,,Moravské Budějovice - Okříšky,2,0,0,0,
-A93,R2560,S32,Suchdol nad Odrou – Fulnek,2,0,0,0,KADR:8032
-A93,R2576,,Cheb - Luby u Chebu,2,0,0,0,
-A93,R2577,S65,Praha – Hostivice – Rudná u Prahy,2,0,0,0,KADR:1065
-A93,R2572,,Dzbel - Česká Třebová,2,0,0,0,
-A93,R2574,,Moravská Třebová - Česká Třebová,2,0,0,0,
-A93,R2575,S9/S98,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy - Olbramovice – Sedlčany,2,0,0,0,KADR:1009|KADR:1098
-A93,R2570,,Moravská Třebová - Třebovice v Čechách,2,0,0,0,
-A93,R2587,,Nové Sedlo u Lokte - Loket,2,0,0,0,
-A93,R2588,,Chodov - Loket,2,0,0,0,
-A93,R2589,,Karlovy Vary - Loket,2,0,0,0,
-A93,R2583,,Horní Slavkov-Kounice - Karlovy Vary,2,0,0,0,
-A93,R2584,,Krásný Jez - Horní Slavkov-Kounice,2,0,0,0,
-A93,R2585,,Karlovy Vary - Horní Slavkov-Kounice,2,0,0,0,
-A93,R2586,,Karlovy Vary dolní n. - Loket,2,0,0,0,
-A93,R2580,P12/S12,Kasejovice – Blatná - Nepomuk – Kasejovice,2,0,0,0,KADR:3112|KADR:3212
-A93,R2598,,Heřmanův Městec - Přelouč,2,0,0,0,
-A93,R2599,,Chrudim - Holice,2,0,0,0,
-A93,R2594,P13/P22,Plzeň – Bezdružice - Plzeň – Radnice,2,0,0,0,KADR:3213|KADR:3222
-A93,R2595,P22,Plzeň – Radnice,2,0,0,0,KADR:3222
-A93,R2596,P13,Plzeň – Bezdružice,2,0,0,0,KADR:3213
-A93,R2597,P13/P14,Plzeň – Bezdružice - Tachov – Planá u Mariánských Lázní,2,0,0,0,KADR:3213|KADR:3214
-A93,R2590,,Nová Role - Loket,2,0,0,0,
-A93,R2591,V43,Kunčice nad Labem – Vrchlabí,2,0,0,0,KADR:5243
-A93,R2592,P31,Nýřany – Heřmanova Huť,2,0,0,0,KADR:3231
-A93,R2593,P21,Rokycany – Nezvěstice,2,0,0,0,KADR:3221
-A93,R2808,S57,Praha – Kladno – Rakovník - Praha-Bubny - Bečov nad Teplou - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
-A84,R1509,,Mariánské Lázně - Bečov nad Teplou,2,0,0,0,
-A84,R1508,,Mariánské Lázně - Karlovy Vary dolní n.,2,0,0,0,
-A99,R2825,,Hodonín - Znojmo,2,0,0,0,
-A84,R1503,U52,Žatec – Lovosice – Ústí nad Labem,2,0,0,0,KADR:4052
-A84,R1507,,Bečov nad Teplou - Karlovy Vary dolní n.,2,0,0,0,
-A84,R1505,R25,Plzeň – Blatno u Jesenice – Chomutov – Most,2,0,0,0,KADR:25
-A84,R1504,T8,(Děčín hl.n. -) Ústí nad Labem hl.n. – Moldava v Krušných horách,2,0,0,0,KADR:4108
-A84,R1519,,Kraslice - Klingenthal,2,0,0,0,
-A84,R1514,S7,Nové Údolí – Číčenice,2,0,0,0,KADR:3107
-A84,R1513,S8,Strakonice – Volary,2,0,0,0,KADR:3108
-A99,R2832,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava - Veselí nad Moravou - Hodonín,2,0,0,0,KADR:6091
-A84,R1518,D66,Trutnov – Sędzisław ,2,0,0,0,KADR:5266
-A84,R1517,P23,Klatovy – Domažlice,2,0,0,0,KADR:3223
-A84,R1516,P11/P23,Klatovy – Domažlice - Strakonice – Horažďovice předměstí – Sušice – Klatovy,2,0,0,0,KADR:3211|KADR:3223
-A84,R1515,P11,Strakonice – Horažďovice předměstí – Sušice – Klatovy,2,0,0,0,KADR:3211
-A93,R2836,,Slatiňany - Pardubice centrum,2,0,0,0,
-A84,R1510,S4,České Budějovice – Nové Údolí / Volary,2,0,0,0,KADR:3104
-A92,R1553,,Kopidlno - Dolní Bousov,2,0,0,0,
-A92,R1552,,Dolní Bousov - Kopidlno,2,0,0,0,
-A92,R1551,T4,Lovosice – Chotiměř,2,0,0,0,KADR:4104
-A92,R1557,,Bakov nad Jizerou - Kopidlno,2,0,0,0,
-A92,R1556,,Kopidlno - Bakov nad Jizerou,2,0,0,0,
-A92,R1554,U10,Litoměřice horní n. – Lovosice – Třebívlice – Most,2,0,0,0,KADR:4010
-A91,R1550,,Osoblaha - Třemešná ve Slezsku úzký rozchod,2,0,0,0,
-A94,R1569,RE2,Liberec – Zittau – Dresden,2,0,0,0,KADR:5902
-A94,R1568,L7,Liberec – Zittau – Varnsdorf-pivovar Kocour,2,0,0,0,KADR:5007
-A94,R1567,L2,Liberec – Žandov (– Děčín hl.n.),2,0,0,0,KADR:5002
-A93,R1562,S90,Benešov u Prahy – Tábor,2,0,0,0,KADR:1090
-A93,R1561,S90/S98,Benešov u Prahy – Tábor - Olbramovice – Sedlčany,2,0,0,0,KADR:1090|KADR:1098
-A93,R1560,S2,České Budějovice – Tábor (– Chotoviny),2,0,0,0,KADR:3102
-A94,R1566,L4,Mladá Boleslav – Česká Lípa – Jedlová (– Rumburk),2,0,0,0,KADR:5004
-A93,R1564,S98,Olbramovice – Sedlčany,2,0,0,0,KADR:1098
-A94,R1579,S58/U12,Rakovník - Kralovice u Rakovníka - Rakovník – Louny – Most – Osek město,2,0,0,0,KADR:1058|KADR:4012
-A94,R1578,S58,Rakovník - Kralovice u Rakovníka,2,0,0,0,KADR:1058
-A94,R1573,T7,Chomutov – Vejprty,2,0,0,0,KADR:4107
-A94,R1572,T9,Liberec – Rybniště – Mikulášovice – Rumburk,2,0,0,0,KADR:4109
-A94,R1571,RE2 Vánoční kometa,Liberec – Zittau – Dresden,2,0,0,0,KADR:5902
-A94,R1570,L7 Vánoční kometa,Liberec – Zittau – Varnsdorf-pivovar Kocour,2,0,0,0,KADR:5007
-A94,R1577,S58/U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník - Rakovník - Kralovice u Rakovníka,2,0,0,0,KADR:1058|KADR:4014
-A94,R1576,L24 Mácháč,Liberec – Doksy,2,0,0,0,KADR:5024
-A94,R1575,T2,Děčín hl.n. / Liberec – Krásná Lípa/Rumburk – Mikulášovice,2,0,0,0,KADR:4102
-A94,R1574,U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník,2,0,0,0,KADR:4014
-A94,R1584,,Rakovník - Kolešovice,2,0,0,0,
-A94,R1583,L24 Údolská pouť,Liberec – Doksy,2,0,0,0,KADR:5024
-A94,R1585,,Kolešovice - Rakovník,2,0,0,0,
-A94,R1580,U12,Rakovník – Louny – Most – Osek město,2,0,0,0,KADR:4012
-A88,R1529,S16,Třemešná ve Slezsku – Osoblaha,2,0,0,0,KADR:8016
-A87,R1528,Český les,Bělá nad Radbuzou - Plzeň hl. n.,2,0,0,0,
-A84,R1525,,Karlovy Vary dolní n. - Zwotental,2,0,0,0,
-A84,R1524,,Karlovy Vary dolní n. - Klingenthal,2,0,0,0,
-A84,R1523,,Sokolov - Zwotental,2,0,0,0,
-A84,R1522,,Sokolov - Klingenthal,2,0,0,0,
-A86,R1527,,Praha hlavní nádraží - Bad Schandau,2,0,0,0,
-A86,R1526,,Bad Schandau - Praha hlavní nádraží,2,0,0,0,
-A84,R1521,,Sokolov - Kraslice,2,0,0,0,
-A84,R1520,,Kraslice - Zwotental,2,0,0,0,
-A89,R1531,T8,Most – Osek – Moldava v Krušných horách,2,0,0,0,KADR:4198
-A88,R1530,S17,Milotice nad Opavou – Vrbno pod Pradědem,2,0,0,0,KADR:8017
-A89,R1533,,Moravské Budějovice - Jemnice,2,0,0,0,
-A89,R1532,T6,Kadaň-Prunéřov – Kadaňský Rohozec / Podbořany,2,0,0,0,KADR:4106
-A90,R1538,,Kořenov - Tanvald,2,0,0,0,
-A93,R2863,Brněnský drak,Brno hl. n. - Praha hl. n.,2,0,0,0,
-A90,R1535,,Turnov - Rovensko pod Troskami,2,0,0,0,
-A91,R1549,,Třemešná ve Slezsku úzký rozchod - Osoblaha,2,0,0,0,
-A90,R1543,,Semily - Turnov,2,0,0,0,
-A90,R1542,,Křižany - Liberec,2,0,0,0,
-A90,R1541,,Liberec - Křižany,2,0,0,0,
-A90,R1547,,Kořenov - Harrachov,2,0,0,0,
-A90,R1546,,Harrachov - Kořenov,2,0,0,0,
-A90,R1540,,Tanvald - Kořenov,2,0,0,0,
-A95,R1594,S34,Praha – Praha-Čakovice,2,0,0,0,KADR:1034
-A95,R1598,T1 Pražský motoráček,Praha hl.n. – Praha-Zličín,2,0,0,0,KADR:2001
-A95,R1595,,Praha hl. n. - Praha-Čakovice,2,0,0,0,
-A102,R2318,U3/U5,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov - Ústí n.L. – Úpořiny – Bílina – Most,2,0,0,0,KADR:4003|KADR:4005
-A102,R2317,U5,Ústí n.L. – Úpořiny – Bílina – Most,2,0,0,0,KADR:4005
-A102,R2319,U13,Most – Žatec západ,2,0,0,0,KADR:4013
-A102,R2316,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
-A93,R2713,,Hohenau - Břeclav,2,0,0,0,
-A99,R2775,,Velká nad Veličkou - Hodonín,2,0,0,0,
-A102,R2321,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
-A102,R2322,U16,Chomutov – Hradec u Kadaně,2,0,0,0,KADR:4016
-A93,R2749,,Chrudim - Pardubice centrum,2,0,0,0,
-A92,R2743,,Dětenice - Kopidlno,2,0,0,0,
-A92,R2744,,Kopidlno - Dětenice,2,0,0,0,
-A99,R2756,,Veselí nad Moravou - Strážnice,2,0,0,0,
-A99,R1716,R24,Praha – Kladno – Rakovník,2,0,0,0,KADR:24
-A99,R1715,S53,(Uherský Brod –) Újezdec u Luhačovic – Luhačovice,2,0,0,0,KADR:7253
-A99,R1714,S2,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
-A99,R1713,Sp5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:7250
-A99,R1719,S22,(Vsetín -) Horní Lideč – Střelná (– ZSSK),2,0,0,0,KADR:7222
-A99,R1718,,Bylnice - Horní Lideč,2,0,0,0,
-A99,R1717,L31,Železný Brod – Tanvald,2,0,0,0,KADR:5031
-A99,R1711,S23,Vsetín – Velké Karlovice,2,0,0,0,KADR:7223
-A99,R1727,S52,(Brno -) Zaječí – Čejč – Hodonín,2,0,0,0,KADR:6052
-A99,R1726,,Kobylí na Moravě - Zaječí,2,0,0,0,
-A99,R1725,R26,Praha – Zdice – Příbram – Písek – České Budějovice,2,0,0,0,KADR:26
-A99,R1724,S2 Hostýn,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
-A99,R1729,,Hodonín - Zaječí,2,0,0,0,
-A99,R1728,R21,Praha – Mladá Boleslav – Turnov – Tanvald,2,0,0,0,KADR:21
-A99,R1734,R14,Pardubice – Hradec Králové – Turnov – Liberec,2,0,0,0,KADR:14
-A99,R1700,S6,Staré Město u Uherského Hradiště – Uherské Hradiště – Veselí nad Moravou,2,0,0,0,KADR:7206
-A93,R1799,S31/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031|KADR:1036
-A93,R1794,S80,Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080
-A93,R1793,S8,Praha – Vrané nad Vltavou – Čerčany,2,0,0,0,KADR:1008
-A93,R1792,S4/U4,Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:4004
-A93,R1791,S31,Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031
-A93,R1798,S40/S43,Kralupy nad Vltavou – Slaný  - Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1040|KADR:1043
-A93,R1797,S40,Kralupy nad Vltavou – Slaný ,2,0,0,0,KADR:1040
-A93,R1796,S40/U40,Kralupy nad Vltavou – Slaný  - Louny – Slaný,2,0,0,0,KADR:1040|KADR:4040
-A93,R1795,S5,České Velenice – Veselí nad Lužnicí,2,0,0,0,KADR:3105
-A93,R1790,S31/S35,Mladá Boleslav město - Turnov - Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031|KADR:1035
-A93,R1778,S6,České Budějovice – Protivín – Písek město,2,0,0,0,KADR:3106
-A93,R1776,S1,České Velenice – České Budějovice – Zliv – Dívčice – Strakonice,2,0,0,0,KADR:3101
-A93,R1775,S1/S20,Kolín – Světlá nad Sázavou - Praha – Poříčany – Kolín,2,0,0,0,KADR:1001|KADR:1020
-A93,R1773,S1,Praha – Poříčany – Kolín,2,0,0,0,KADR:1001
-A93,R1789,S35,Mladá Boleslav město - Turnov,2,0,0,0,KADR:1035
-A93,R1788,S4,Praha – Kralupy nad Vltavou – Hněvice,2,0,0,0,KADR:1004
-A93,R1783,,Jihlava město - Havlíčkův Brod,2,0,0,0,
-A93,R1782,P1J,Strakonice – Horažďovice předměstí – Plzeň – Pňovany,2,0,0,0,KADR:3201
-A93,R1787,S23,Tábor – Jindřichův Hradec,2,0,0,0,KADR:3123
-A93,R1785,S3,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
-A95,R1609,Mochovský motoráček,Mochov - Praha-Vysočany,2,0,0,0,
-A95,R1608,Mochovský motoráček,Praha-Vysočany - Mochov,2,0,0,0,
-A95,R1607,T7 Rakovnický rychlík,Praha hl.n. – Rakovník,2,0,0,0,KADR:2007
-A95,R1600,T1 Kamenický motoráček,Česká Kamenice – Kamenický Šenov,2,0,0,0,KADR:4101
-A95,R1606,T8 Posázavský motoráček,Praha hl.n. – Vrané nad Vltavou – Čerčany,2,0,0,0,KADR:2008
-A95,R1605,S43,Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1043
-A95,R1614,T3 Kokořínský rychlík,Praha-Vršovice – Mšeno,2,0,0,0,KADR:2003
-A97,R1628,,Harrachov - Tanvald,2,0,0,0,
-A97,R1627,,Kořenov - Harrachov,2,0,0,0,
-A85,R2968,,Jindřichův Hradec-JHMD - Horní Skrýchov,2,0,0,0,
-A85,R2969,,Horní Skrýchov - Jindřichův Hradec-JHMD,2,0,0,0,
-A97,R1626,,Harrachov - Kořenov,2,0,0,0,
-A97,R1625,,Tanvald - Harrachov,2,0,0,0,
-A99,R1675,,Myjava - Hodonín - Myjava - Hodonín,2,0,0,0,
-A99,R1674,,Myjava - Břeclav,2,0,0,0,
-A99,R1673,,Vrbovce - Břeclav,2,0,0,0,
-A99,R1679,,Hodonín - Veselí nad Moravou,2,0,0,0,
-A99,R1676,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava - Veselí nad Moravou - Hodonín - Veselí nad Moravou - Hodonín,2,0,0,0,KADR:6091
-A99,R1671,,Velká nad Veličkou - Strážnice,2,0,0,0,
-A99,R1670,,Liberec - Ústí n. L. hl. n.,2,0,0,0,
-A99,R1685,,Břeclav - Znojmo,2,0,0,0,
-A99,R1684,,Hrušovany nad Jevišovkou-Šanov - Znojmo,2,0,0,0,
-A99,R1689,,Hodonín - Břeclav,2,0,0,0,
-A99,R1688,,Hodonín - Hrušovany nad Jevišovkou-Šanov,2,0,0,0,
-A99,R1687,,Břeclav - Hrušovany nad Jevišovkou-Šanov,2,0,0,0,
-A99,R1680,P1J,Strakonice – Horažďovice předměstí – Plzeň – Pňovany,2,0,0,0,KADR:3201
-A99,R1697,R22,Kolín – Mladá Boleslav – Česká Lípa – Rumburk (– Šluknov),2,0,0,0,KADR:22
-A99,R1696,L4,Mladá Boleslav – Česká Lípa – Jedlová (– Rumburk),2,0,0,0,KADR:5004
-A99,R1699,L3,Liberec - Stará Paka - Jaroměř / Nová Paka,2,0,0,0,KADR:5003
-A99,R1698,S5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
-A99,R1638,,Veselí nad Moravou - Hodonín,2,0,0,0,
-A99,R1636,,Myjava - Veselí nad Moravou,2,0,0,0,
-A99,R1631,,Javorník nad Veličkou zastávka - Hodonín,2,0,0,0,
-A99,R1635,,Vrbovce - Veselí nad Moravou,2,0,0,0,
-A99,R1634,,Myjava - Hodonín,2,0,0,0,
-A99,R1633,,Vrbovce - Hodonín,2,0,0,0,
-A99,R1632,,Javorník nad Veličkou zastávka - Veselí nad Moravou,2,0,0,0,
-A85,R2970,,Jindřichův Hradec-JHMD - Jindřiš,2,0,0,0,
-A85,R2971,,Jindřiš - Jindřichův Hradec-JHMD,2,0,0,0,
-A98,R1649,RegioJet,Čadca - Praha hlavní nádraží,2,0,0,0,
-A98,R1648,RegioJet,Bohumín - Praha-Zahradní Město,2,0,0,0,
-A98,R1642,RegioJet,Praha hlavní nádraží - Čadca,2,0,0,0,
-A98,R1640,,Praha hlavní nádraží - Čadca,2,0,0,0,
-A98,R1647,RegioJet,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
-A98,R1645,,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
-A98,R1652,RegioJet,Ostrava hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
-A99,R1669,R14,Ústí nad Labem – Česká Lípa – Liberec,2,0,0,0,KADR:94
-A101,R2815,,Bohumín - Praha hlavní nádraží,2,0,0,0,
-A93,R4153,,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
-A93,R1906,,Chałupki - Bohumín,2,0,0,0,
-A93,R1901,,Aš - Selb-Plößberg,2,0,0,0,
-A93,R1900,,Cheb - Selb-Plößberg,2,0,0,0,
-A93,R1905,,Bohumín - Chałupki,2,0,0,0,
-A93,R1904,Ex5/Ex3 Berliner,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
-A93,R1903,U28,Děčín hl.n. – Bad Schandau – Sebnitz – Rumburk,2,0,0,0,KADR:4028
-A93,R1902,,Schirnding - Aš město,2,0,0,0,
-A93,R1955,V10,Hradec Králové - Chlumec nad Cidlinou,2,0,0,0,KADR:5210
-A93,R1954,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Cheb,2,0,0,0,KADR:4002
-A93,R1953,,Chomutov - Karlovy Vary - Chomutov - Karlovy Vary,2,0,0,0,
-A93,R1959,,České Velenice - Gmünd NÖ,2,0,0,0,
-A93,R1958,,Gmünd NÖ - České Velenice,2,0,0,0,
-A93,R1957,R49 Sázava,Praha – Říčany – Benešov u Prahy – Tábor,2,0,0,0,KADR:1149
-A93,R1952,U2,Chomutov - Karlovy Vary - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
-A93,R1951,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Karlovy Vary,2,0,0,0,KADR:4002
-A93,R1950,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Karlovy Vary,2,0,0,0,KADR:4002
-A93,R1966,R17 Silva Nortica,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
-A93,R1968,nightjet,Břeclav - Bad Schandau,2,0,0,0,
-A93,R1963,S3 Vltava Dunaj,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
-A93,R1960,S3 Donau Moldau,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
-A93,R1975,nightjet,Bad Schandau - Břeclav,2,0,0,0,
-A93,R1989,S20,Kolín – Světlá nad Sázavou - Žďár n.S. - Kolín,2,0,0,0,KADR:1020
-A93,R1988,S20,Havlíčkův Brod - Kolín - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
-A93,R1985,Ex3 Metropol,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
-A93,R1984,Ex5 Canopus,Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:5
-A93,R1918,Chopin,Břeclav - Chałupki,2,0,0,0,
-A93,R1917,Carpatia,Chałupki - Bohumín,2,0,0,0,
-A93,R1911,Slovakia,Čadca - Praha-Michle autovlak,2,0,0,0,
-A93,R1916,Carpatia,Bohumín - Chałupki,2,0,0,0,
-A93,R1914,Slovakia,Praha-Michle autovlak - Čadca,2,0,0,0,
-A93,R1929,S5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
-A93,R1928,S2/S3,Březová nad Svitavou – Blansko – Brno – Křenovice horní nádraží - Níhov – Tišnov – Brno – Šakvice / Židlochovice,2,0,0,0,KADR:6002|KADR:6003
-A93,R1920,Chopin,Chałupki - Břeclav,2,0,0,0,
-A93,R1927,S2,Březová nad Svitavou – Blansko – Brno – Křenovice horní nádraží,2,0,0,0,KADR:6002
-A93,R1926,S3,Níhov – Tišnov – Brno – Šakvice / Židlochovice,2,0,0,0,KADR:6003
-A93,R1925,S6,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště,2,0,0,0,KADR:6006
-A93,R1924,S41,Brno – Moravské Bránice – Ivančice / Hrušovany nad Jevišovkou-Šanov,2,0,0,0,KADR:6041
-A93,R1939,S6/S9/S91,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6006|KADR:6009|KADR:6091
-A93,R1934,S4,Brno – Zastávka u Brna,2,0,0,0,KADR:6004
-A93,R1932,S20,Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
-A93,R1931,S3/S51/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Níhov – Tišnov – Brno – Šakvice / Židlochovice - Šakvice – Břeclav,2,0,0,0,KADR:6003|KADR:6009|KADR:6051
-A93,R1938,S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6009
-A93,R1937,R33,Cheb – Německo,2,0,0,0,KADR:33
-A93,R1936,S43,Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1043
-A93,R1935,S4/S43/U4,Neratovice – Kralupy nad Vltavou - Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:1043|KADR:4004
-A93,R1930,S6/S91,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6006|KADR:6091
-A93,R1944,,Břeclav - Hohenau,2,0,0,0,
-A93,R1942,S82,Retz - Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
-A93,R1949,U2,Chomutov - Cheb - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
-A93,R1948,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
-A93,R1947,S4/U54,Děčín – Hněvice - Praha – Kralupy nad Vltavou – Hněvice,2,0,0,0,KADR:1004|KADR:4054
-A93,R1946,U4,Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:4004
-A93,R1940,S82,Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
-A93,R1999,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Cheb,2,0,0,0,KADR:4002
-A93,R1998,R42,Praha – Lysá nad Labem – Nymburk – Kolín,2,0,0,0,KADR:1142
-A93,R1990,S20,Jihlava město - Kolín - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
-A93,R1996,S20,Havlíčkův Brod - Čáslav - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
-A93,R1993,S20,Jihlava město - Čáslav - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
-A94,R4206,,Žatec - Lužná u Rakovníka,2,0,0,0,
-A93,R4215,,Karlovy Vary - Mariánské Lázně,2,0,0,0,
-A93,R1835,R13,Brno – Břeclav – Hodonín,2,0,0,0,KADR:6013
-A93,R1833,R16 Berounka,Praha – Plzeň – Klatovy – Železná Ruda,2,0,0,0,KADR:16
-A93,R1832,R10 Hradečan,Praha – Hradec Králové – Trutnov,2,0,0,0,KADR:10
-A93,R1839,R20 Labe,Praha – Ústí nad Labem – Děčín,2,0,0,0,KADR:20
-A93,R1838,R15 Krušnohor,Praha – Ústí nad Labem – Karlovy Vary – Cheb,2,0,0,0,KADR:15
-A93,R1837,R15 Labe,Praha – Ústí nad Labem – Karlovy Vary – Cheb,2,0,0,0,KADR:15
-A93,R1836,R13 Moravan,Brno – Břeclav – Přerov – Olomouc,2,0,0,0,KADR:13
-A93,R1831,R18 Zlínský expres,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
-A93,R1830,R9 Vysočina,Praha – Havlíčkův Brod – Brno / Jihlava,2,0,0,0,KADR:9
-A93,R1846,Ex4 Moravia,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A93,R1845,Ex3 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
-A93,R1844,R18 Přerovský zubr,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
-A93,R1843,R19 Třebovka,Praha – Česká Třebová – Brno,2,0,0,0,KADR:19
-A93,R1849,Ex1 Silesia,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
-A93,R1848,Ex4 Sobieski,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A93,R1847,Ex4 Polonia,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A106,R2765,,Ostrava-Svinov - Ostrava-Vítkovice,2,0,0,0,
-A106,R2766,,Ostrava-Vítkovice - Ostrava-Svinov,2,0,0,0,
-A93,R1842,R19 Svitava,Praha – Česká Třebová – Brno,2,0,0,0,KADR:19
-A93,R1841,R10 Krakonoš,Praha – Hradec Králové – Trutnov,2,0,0,0,KADR:10
-A93,R1857,Ex5 Berliner,Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:5
-A93,R1855,Ex1 Ostravan,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
-A93,R1854,Ex4 Báthory,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A93,R1859,Ex5/Ex3 Hungaria,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
-A93,R1858,Ex3/Ex5 Hungaria,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
-A93,R1852,Ex2 Valašský expres,Praha – Olomouc – Vsetín – Horní Lideč – Slovensko,2,0,0,0,KADR:2
-A93,R1850,Ex1 Cracovia,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
-A101,R2795,Leo Express,Praha hlavní nádraží - Bohumín,2,0,0,0,
-A93,R1868,Pendolino Košičan,Čadca - Praha hlavní nádraží,2,0,0,0,
-A93,R1865,Comenius,Bohumín - Zebrzydowice,2,0,0,0,
-A93,R1869,Pendolino Košičan,Praha hlavní nádraží - Čadca,2,0,0,0,
-A93,R1863,Comenius,Zebrzydowice - Bohumín,2,0,0,0,
-A93,R1862,Ex4 Porta Moravica,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A93,R1861,Ex4 Danubius,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A101,R2785,Leo Express,Bohumín - Praha hlavní nádraží,2,0,0,0,
-A93,R4069,Krakonoš,Hradec Král. hl. n. - Jaroměř,2,0,0,0,
-A93,R4064,Krakonoš,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
-A93,R4065,Hradečan,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
-A93,R1809,S32,Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032
-A93,R1802,S2/S31/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mladá Boleslav – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1031|KADR:1036
-A93,R1801,S30/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1030|KADR:1036
-A93,R1800,S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou,2,0,0,0,KADR:1036
-A93,R1806,S30,Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1030
-A93,R1805,S33,Mělník – Mladá Boleslav,2,0,0,0,KADR:1033
-A93,R1804,S33/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mělník – Mladá Boleslav,2,0,0,0,KADR:1033|KADR:1036
-A93,R1803,S2/S31,Mladá Boleslav – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1031
-A93,R4073,Krakonoš,Jaroměř - Hradec Král. hl. n.,2,0,0,0,
-A93,R1818,T4 Cyklohráček,Praha-Zličín - Hostivice - Podlešín – Slaný,2,0,0,0,KADR:2004
-A93,R1812,S7,Praha – Beroun,2,0,0,0,KADR:1007
-A93,R1811,S22,Praha – Lysá nad Labem – Milovice,2,0,0,0,KADR:1022
-A93,R1810,S9,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy,2,0,0,0,KADR:1009
-A93,R1817,S7 Berounka,Praha – Beroun,2,0,0,0,KADR:1007
-A93,R1829,R18 Slovácký expres,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
-A93,R1824,Silvestrovský expres,Kubova Huť - Vimperk,2,0,0,0,
-A93,R1822,,N. Město na M. - Havlíčkův Brod,2,0,0,0,
-A93,R1821,,Žďár n.S. - Havlíčkův Brod,2,0,0,0,
-A93,R1827,Silvestrovský expres,Vimperk - Kubova Huť,2,0,0,0,
-A93,R1876,Ex32 Baltic express,Praha – Lichkov – Polsko,2,0,0,0,KADR:32
-A93,R1871,Ex4 Prater,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
-A93,R1875,Ex5/Ex3 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
-A93,R1874,Ex3/Ex5 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
-A93,R1873,Olza,Bohumín - Zebrzydowice,2,0,0,0,
-A93,R1872,Olza,Zebrzydowice - Bohumín,2,0,0,0,
-A93,R1888,Ex1 Kysučan,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
-A93,R1880,Ex3 Metropolitan,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
-A93,R1886,Ex7 Jižní expres,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
-A93,R1885,,Kúty - Praha hlavní nádraží,2,0,0,0,
-A93,R1883,Ex3 Metropolitan Slovenská strela,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
-A93,R1899,,Selb-Plößberg - Aš,2,0,0,0,
-A93,R1893,,Cheb - Plesná,2,0,0,0,
-A93,R1890,,Cheb - Bad Brambach,2,0,0,0,
-A93,R1896,,Schirnding - Cheb,2,0,0,0,
-A93,R1895,,Schirnding - Selb-Plößberg,2,0,0,0,
-A93,R4387,,Horní Planá - Český Krumlov,2,0,0,0,
-A98,R4383,RegioJet,Praha-Zahradní Město - Brno hlavní nádraží,2,0,0,0,
-A93,R4388,,Český Krumlov - Horní Planá,2,0,0,0,
-A93,R4386,,Havlíčkův Brod - Hlinsko v Č.,2,0,0,0,
-A93,R4380,,Hlinsko v Č. - Pardubice centrum,2,0,0,0,
-A99,R4396,S8,Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008
-A99,R4397,R13/S8/S82 Expres-Pálava-Podyjí,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6013|KADR:6082
-A99,R4398,S8 Expres-Pálava-Podyjí,Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008
-A99,R4399,S41,Brno – Moravské Bránice – Ivančice / Hrušovany nad Jevišovkou-Šanov,2,0,0,0,KADR:6041
-A99,R4394,R13/S8/S82 Expres Pálava-Podyjí ,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6013|KADR:6082
-A99,R4395,R13/S8,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008|KADR:6013
-A94,R4390,,Rakovník - Most,2,0,0,0,
-A94,R4391,POCHOD ŽIVOTA,Most - Lužná u Rakovníka,2,0,0,0,
-A101,R1745,Leo Express,Praha hlavní nádraží - Čadca,2,0,0,0,
-A101,R1735,Leo Express,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
-A93,R4349,Opavan,Opava východ - Vl.01435 PHAjih odj.,2,0,0,0,
-A93,R4341,,Ústí nad Labem hlavní nádraží - Děčín hlavní nádraží,2,0,0,0,
-A93,R4342,Ex32 Glacensis,Praha – Lichkov – Polsko,2,0,0,0,KADR:32
-A95,R4358,Kralovický rychlík,Praha-Čakovice - Kralovice u Rakovníka,2,0,0,0,
-A95,R4359,Kralovický rychlík,Kralovice u Rakovníka - Praha-Čakovice,2,0,0,0,
-A93,R4354,Slovakia,Bohumín - Praha-Michle autovlak,2,0,0,0,
-A93,R3024,S57/S59 Hartenštejn,Protivec – Bochov - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:1059
-A96,R3022,S18,Bruntál – Malá Morávka,2,0,0,0,KADR:8018
-A93,R4356,Slovakia,Praha-Michle autovlak - Bohumín,2,0,0,0,
-A99,R4351,L35,(Jičín -) Libuň – Turnov – Malá Skála / Liberec,2,0,0,0,KADR:5035
-A98,R4352,R23,Kolín – Mělník – Ústí nad Labem,2,0,0,0,KADR:23
-A93,R4357,Slovakia,Bohumín - Čadca,2,0,0,0,
-A93,R4350,S15 Cvilín,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník - Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27|KADR:8015
-A93,R4353,S10 Cvilín,Opava východ - Krnov - Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27|KADR:8010
-A93,R4369,R54,Brno hl. n. - Třebíč - Brno – Náměšť nad Oslavou,2,0,0,0,KADR:6054
-A98,R4360,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
-A98,R4362,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
-A98,R4363,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
-A93,R4368,R44,Praha – Kralupy nad Vltavou,2,0,0,0,KADR:1144
-A95,R4361,T10 Bezdězský rychlík,Praha hl. n. - Doksy - Praha-Vršovice – Mikulášovice,2,0,0,0,KADR:2010
-A93,R4364,Ex41 Slovan,Praha  – Olomouc – Břeclav (– Slovensko),2,0,0,0,KADR:41
-A93,R4378,,Pardubice centrum - Hradec Král. hl. n.,2,0,0,0,
-A93,R4379,,Havlíčkův Brod - Pardubice centrum,2,0,0,0,
-A93,R4372,S14,Slavonice - Jihlava město - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R4374,S14,"Návr.voz.km 52,900 - Havlíčkův Brod - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R4370,S81,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A93,R4371,S81,Znojmo - Havlíčkův Brod - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A101,R1770,,Praha hlavní nádraží - Bohumín,2,0,0,0,
-A101,R1768,,Čadca - Ostrava-Svinov,2,0,0,0,
-A101,R1769,,Praha hlavní nádraží - Čadca,2,0,0,0,
-A101,R1760,,Praha hlavní nádraží - Břeclav,2,0,0,0,
-A101,R1763,,Čadca - Praha hlavní nádraží,2,0,0,0,
-A101,R1757,,Břeclav - Praha hlavní nádraží,2,0,0,0,
-A101,R1750,Leo Express,Čadca - Praha hlavní nádraží,2,0,0,0,
-A93,R4428,,Česká Třebová - Přelouč,2,0,0,0,
-A93,R4424,,Skuteč - Pardubice centrum - Skuteč - Pardubice centrum,2,0,0,0,
-A93,R4426,,Svitavy - Česká Třebová,2,0,0,0,
-A93,R4427,,Březová n. Svit. - Česká Třebová,2,0,0,0,
-A93,R4423,,Skuteč - Pardubice centrum,2,0,0,0,
-A99,R4433,S8/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008|KADR:6009
-A99,R4434,S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6009
-A99,R4435,S82,Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
-A99,R4436,S8/S82,Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6082
-A93,R4447,S31,Bystřice nad Pernštejnem - Havlíčkův Brod - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
-A98,R4458,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
-A98,R4459,S32/U32,Ústí nad Labem – Mělník – Lysá nad Labem - Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032|KADR:4032
-A93,R4457,S4/U4/U54,Děčín – Hněvice - Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:4004|KADR:4054
-A99,R4400,R13,Brno – Břeclav – Hodonín,2,0,0,0,KADR:6013
-A98,R4402,RegioJet,Čadca - Praha-Zahradní Město,2,0,0,0,
-A105,R4014,,Kroměříž - Tovačov,2,0,0,0,
-A105,R4015,,Tovačov - Kroměříž,2,0,0,0,
-A99,R4416,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6091
-A99,R4417,S9/S91,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6009|KADR:6091
-A93,R4418,S2/S1/S2,Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8002|KADR:8002
-A93,R4419,S2/S9,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1009
-A93,R4414,S7/S2,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002|KADR:8007
-A98,R4410,R9 RegioJet,Praha – Havlíčkův Brod – Brno / Jihlava,2,0,0,0,KADR:9
-A93,R4415,R66 Gorol,Ostrava-Svinov – Bohumín – Karviná hl. n. – Český Těšín – Mosty u Jablunkova zast. – Čadca,2,0,0,0,KADR:8066
-A98,R4411,RegioJet,Ostrava hlavní nádraží - Praha-Zahradní Město,2,0,0,0,
-A93,R4277,,Neratovice - Mělník,2,0,0,0,
-A93,R4273,Jihlava,Horní Cerekev - Jihlava,2,0,0,0,
-A93,R4284,,Rantířov - Jihlava,2,0,0,0,
-A93,R4297,,Bechyně - Tábor,2,0,0,0,
-A100,R1662,,Lichkov - Międzylesie,2,0,0,0,
-A100,R1663,,Międzylesie - Lichkov,2,0,0,0,
-A100,R1659,,Moravský Karlov - Dolní Lipka,2,0,0,0,
-A100,R1653,,Králíky - Letohrad,2,0,0,0,
-A100,R1656,,Moravský Karlov - Králíky,2,0,0,0,
-A100,R1658,,Jablonné nad Orlicí - Letohrad,2,0,0,0,
-A93,R4307,Rožmberk,Okříšky - Horní Cerekev,2,0,0,0,
-A93,R4306,,Jihlava - Horní Cerekev,2,0,0,0,
-A95,R4321,,Praha-Čakovice - Praha-Satalice,2,0,0,0,
-A95,R4322,,Praha-Satalice - Praha-Čakovice,2,0,0,0,
-A86,R4348,,Praha-Holešovice - Bad Schandau,2,0,0,0,
-A93,R3256,Slovan,Praha hlavní nádraží - Břeclav,2,0,0,0,
-A93,R4581,,"Karlovy Vary dolní n. - Návr.voz.km 29,225",2,0,0,0,
-A93,R4582,,"Karlovy Vary - Návr.voz.km 29,225",2,0,0,0,
-A93,R4580,,Nejdek - Nové Hamry,2,0,0,0,
-A93,R4599,S57/S59,Protivec – Bochov - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:1059
-A93,R4619,T5,Roudnice n.L. – Straškov – Libochovice,2,0,0,0,KADR:4105
-A93,R4618,T11,Děčín hl.n. – Telnice,2,0,0,0,KADR:4111
-A93,R2008,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Mariánské Lázně,2,0,0,0,KADR:4002
-A93,R2003,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
-A93,R2002,,Karlovy Vary dolní n. - Sokolov,2,0,0,0,
-A93,R2001,,Karlovy Vary - Cheb,2,0,0,0,
-A93,R2007,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Mariánské Lázně,2,0,0,0,KADR:4002
-A93,R2006,P1Z,Plzeň – Mariánské Lázně,2,0,0,0,KADR:3200
-A93,R2004,U2,Chomutov - Loket - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
-A93,R2014,M6,Šumperk – Jeseník,2,0,0,0,KADR:7106
-A93,R2011,M7,Olomouc – Přerov – Hustopeče nad Bečvou – Vsetín,2,0,0,0,KADR:7107
-A93,R2018,Opavan,Opava východ - Praha Jih,2,0,0,0,
-A93,R2017,Ex7 Pendolino,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
-A93,R2015,Ex6 Bavorský expres,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
-A93,R2010,S32/U32,Ústí nad Labem – Mělník – Lysá nad Labem - Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032|KADR:4032
-A93,R2025,Pendolino,Ostrava hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
-A93,R2023,Pendolino,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
-A93,R2029,Ex6 Ostravan,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
-A93,R2028,Pendolino,Praha hlavní nádraží - Bohumín,2,0,0,0,
-A93,R2027,Pendolino,Bohumín - Praha hlavní nádraží,2,0,0,0,
-A93,R2020,Ex6 Pendolino,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
-A93,R2035,Colours Expres,Praha hlavní nádraží - Ostrava střed,2,0,0,0,
-A93,R2034,S7 Brdy,Praha – Beroun,2,0,0,0,KADR:1007
-A93,R2039,S2/S21,Nymburk – Kopidlno – Jičín - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1021
-A93,R2037,S2,Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002
-A93,R2032,Ex3 Brněnský drak,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
-A93,R2031,Colours Expres,Ostrava střed - Praha hlavní nádraží,2,0,0,0,
-A93,R4620,L31,Železný Brod – Tanvald,2,0,0,0,KADR:5031
-A93,R4621,S33 Břidlice,Bohumín  – Ostrava hl.n. – Ostrava–Svinov – Suchdol nad Odrou – Odry – Vítkov – Budišov nad Budišovkou,2,0,0,0,KADR:8033
-A93,R3193,,Žihle - Blatno u Jesenice,2,0,0,0,
-A93,R4468,,Nová Pec - Volary,2,0,0,0,
-A93,R4469,Kleť,Kájov - České Budějovice,2,0,0,0,
-A93,R4464,,Český Krumlov - Volary,2,0,0,0,
-A93,R4465,,Nové Údolí - Černá v Pošumaví,2,0,0,0,
-A93,R4466,,Černá v Pošumaví - Volary,2,0,0,0,
-A85,R4474,Hvozdnický Express,Opava východ - Svobodné Heřmanice,2,0,0,0,
-A93,R4467,,Nové Údolí - Nová Pec,2,0,0,0,
-A85,R4475,Hvozdnický Express,Svobodné Heřmanice - Opava východ,2,0,0,0,
-A93,R4461,Silvestrovský expres,České Budějovice - Kubova Huť,2,0,0,0,
-A93,R4462,Silvestrovský expres,Kubova Huť - České Budějovice,2,0,0,0,
-A93,R4463,,Volary - Český Krumlov,2,0,0,0,
-A97,R4479,ZUBAČKA 2027,Tanvald - Kořenov,2,0,0,0,
-A97,R4476,ZUBAČKA 2027,Kořenov - Tanvald,2,0,0,0,
-A97,R4477,ZUBAČKA 2027,Harrachov - Kořenov,2,0,0,0,
-A97,R4478,ZUBAČKA 2027,Harrachov - Tanvald,2,0,0,0,
-A94,R4472,T7,Chomutov - Cranzahl - Chomutov – Vejprty,2,0,0,0,KADR:4107
-A94,R4473,T7,Chomutov – Vejprty - Most - Cranzahl,2,0,0,0,KADR:4107
-A93,R4470,Kleť,České Budějovice - Kájov,2,0,0,0,
-A90,R4490,ZUBAČKA 2027,Kořenov - Tanvald,2,0,0,0,
-A90,R4491,ZUBAČKA 2027,Tanvald - Harrachov,2,0,0,0,
-A90,R4489,PARNÍ VLAKY NA ZUBAČCE,Harrachov - Kořenov,2,0,0,0,
-A90,R4486,,Turnov - Semily,2,0,0,0,
-A90,R4487,,Rovensko pod Troskami - Turnov,2,0,0,0,
-A90,R4488,PARNÍ VLAKY NA ZUBAČCE,Kořenov - Harrachov,2,0,0,0,
-A90,R4481,,Turnov - Martinice v Krkonoších,2,0,0,0,
-A90,R4482,,Martinice v Krkonoších - Turnov,2,0,0,0,
-A90,R4483,,Martinice v Krkonoších - Rokytnice nad Jizerou,2,0,0,0,
-A90,R4484,,Rokytnice nad Jizerou - Martinice v Krkonoších,2,0,0,0,
-A90,R4496,HISTORICKÝ MOTORÁČEK,Liberec - Kořenov,2,0,0,0,
-A90,R4497,HISTORICKÝ MOTORÁČEK,Kořenov - Tanvald,2,0,0,0,
-A90,R4498,HISTORICKÝ MOTORÁČEK,Tanvald - Kořenov,2,0,0,0,
-A90,R4492,ZUBAČKA 2027,Harrachov - Kořenov,2,0,0,0,
-A90,R4493,ZUBAČKA 2027,Kořenov - Harrachov,2,0,0,0,
-A90,R4494,ZUBAČKA 2027,Harrachov - Tanvald,2,0,0,0,
-A90,R4495,HISTORICKÝ MOTORÁČEK,Kořenov - Liberec,2,0,0,0,
-A89,R4507,T8,(Děčín hl.n. -) Ústí nad Labem hl.n. – Moldava v Krušných horách,2,0,0,0,KADR:4108
-A93,R4545,S14,"Návr.voz.km 52,900 - Jihlava - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R4546,S14,"Návr.voz.km 52,900 - Sedlejov - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R4541,,Telč - Jihlava město,2,0,0,0,
-A84,R4550,T3,Ústí n.L. – Velké Březno,2,0,0,0,KADR:4103
-A93,R4542,S14,Dačice - Jihlava město - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R4543,S14,"Návr.voz.km 52,900 - Jihlava město - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R3213,Metropol,Brno hl. n. - Česká Třebová,2,0,0,0,
-A93,R4544,,Telč - Dobronín,2,0,0,0,
-A93,R4540,,Telč - Jihlava,2,0,0,0,
-A99,R4559,S5 Valašský Jarmek,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
-A93,R4557,S7/S21,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Český Těšín – Cieszyn,2,0,0,0,KADR:8007|KADR:8021
-A93,R4558,S21,Český Těšín – Cieszyn,2,0,0,0,KADR:8021
-A92,R4553,Podřípská Střela,Zlonice - Straškov,2,0,0,0,
-A92,R4554,Podřípská Střela,Ctiněves - Zlonice,2,0,0,0,
-A92,R4555,Podřípská Střela,Straškov - Zlonice,2,0,0,0,
-A92,R4556,Podřípská Střela,Zlonice - Louny,2,0,0,0,
-A92,R4551,Podřípská Střela,Zlonice - Ctiněves,2,0,0,0,
-A92,R4552,Podřípská Střela,Louny - Zlonice,2,0,0,0,
-A93,R3232,Slovan,Břeclav - Praha hlavní nádraží,2,0,0,0,
-A93,R3233,Slovan,Kúty - Praha hlavní nádraží,2,0,0,0,
-A99,R4560,S2 Valašský Jarmek,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
-A98,R4509,S32,Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032
-A90,R4500,HISTORICKÝ MOTORÁČEK,Tanvald - Harrachov,2,0,0,0,
-A90,R4501,HISTORICKÝ MOTORÁČEK,Harrachov - Tanvald,2,0,0,0,
-A93,R4515,,Karlovy Vary - Sokolov,2,0,0,0,
-A93,R4510,S3/S33,Mělník – Mladá Boleslav - Praha - Neratovice – Mělník,2,0,0,0,KADR:1003|KADR:1033
-A99,R4523,P3,Plzeň – Domažlice město,2,0,0,0,KADR:3203
-A84,R4534,S17,Milotice nad Opavou – Vrbno pod Pradědem,2,0,0,0,KADR:8017
-A98,R4530,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
-A93,R4533,R12/Sp4,Brno – Nezamyslice – Kojetín - Bystřice pod Hostýnem - Brno hl. n. - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:6012|KADR:7240
-A93,R2168,S15,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník,2,0,0,0,KADR:8015
-A93,R2167,S19,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.),2,0,0,0,KADR:8019
-A93,R2166,S10,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.) - Opava východ - Krnov,2,0,0,0,KADR:8010|KADR:8019
-A93,R2165,S10,Opava východ - Krnov,2,0,0,0,KADR:8010
-A93,R3498,,Valašské Meziříčí - Rožnov pod Radhoštěm,2,0,0,0,
-A93,R2169,P2/S70,Beroun – Kařez - Hořovice – Rokycany – Plzeň – Klatovy,2,0,0,0,KADR:1070|KADR:3202
-A93,R2160,R31 Rožmberk,České Budějovice - Plzeň,2,0,0,0,KADR:31
-A93,R2164,S6,Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:8006
-A93,R2161,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
-A93,R2178,S22,Březová nad Svitavou – Letovice - Letovice - Česká Třebová,2,0,0,0,KADR:6022
-A93,R2171,P2,Hořovice – Rokycany – Plzeň – Klatovy,2,0,0,0,KADR:3202
-A93,R2170,S70,Beroun – Kařez,2,0,0,0,KADR:1070
-A93,R2175,V6 Krakonoš,Pardubice centrum - Jaroměř - Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
-A93,R2173,V6,Pardubice centrum - Jaroměř - Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
-A93,R2188,,Slatiňany - Pardubice hl. n.,2,0,0,0,
-A93,R2181,,Žďárec u Skutče - Pardubice hl. n.,2,0,0,0,
-A93,R2180,,Hlinsko v Č. - Pardubice hl. n.,2,0,0,0,
-A93,R2185,,Havlíčkův Brod - Pardubice hl. n.,2,0,0,0,
-A93,R2193,S22,Březová nad Svitavou – Letovice,2,0,0,0,KADR:6022
-A93,R2190,,Havlíčkův Brod - Žďárec u Skutče,2,0,0,0,
-A93,R2194,S22,Březová nad Svitavou – Letovice - Letovice - Svitavy,2,0,0,0,KADR:6022
-A107,R4437,Porciunkule,Vrchlabí - Trutnov hlavní nádraží,2,0,0,0,
-A107,R4438,Porciunkule,Trutnov hlavní nádraží - Vrchlabí,2,0,0,0,
-A107,R4439,Porciunkule,Hostinné - Vrchlabí,2,0,0,0,
-A93,R3523,,Praha hlavní nádraží - Rakovník,2,0,0,0,
-A93,R3524,,Rakovník - Praha hlavní nádraží,2,0,0,0,
-A107,R4440,Porciunkule,Vrchlabí - Hostinné,2,0,0,0,
-A107,R4441,Porciunkule,Hostinné - Trutnov hlavní nádraží,2,0,0,0,
-A107,R4442,Porciunkule,Trutnov hlavní nádraží - Kunčice nad Labem,2,0,0,0,
-A107,R4443,Porciunkule,Kunčice nad Labem - Trutnov hlavní nádraží,2,0,0,0,
-A101,R4413,Leo Express,Petrovice u Karviné - Praha hlavní nádraží,2,0,0,0,
-A101,R4408,Leo Express,Praha hlavní nádraží - Brno hlavní nádraží,2,0,0,0,
-A101,R4409,Leo Express,Brno hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
-A101,R4406,Leo Express,Praha hlavní nádraží - Břeclav,2,0,0,0,
-A101,R4405,Leo Express,Čadca - Praha-Holešovice,2,0,0,0,
-A93,R2245,S80 Želivka,Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080
-A93,R2244,R49/S80 Želivka,Praha – Říčany – Benešov u Prahy – Tábor - Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080|KADR:1149
-A93,R2243,V34,Teplice nad Metují - Adršpach - Trutnov,2,0,0,0,KADR:5234
-A93,R2242,,Lednice - Břeclav,2,0,0,0,
-A93,R2249,R43/S3 Jizera,Praha - Neratovice – Mělník - Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1003|KADR:1143
-A93,R2248,R43 Jizera,Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1143
-A93,R2246,R43/S35 Jizera,Mladá Boleslav město - Turnov - Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1035|KADR:1143
-A93,R2241,,Břeclav - Lednice,2,0,0,0,
-A93,R2240,R49/S80 Posázaví,Praha – Říčany – Benešov u Prahy – Tábor - Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080|KADR:1149
-A93,R2255,S57,Praha Masaryk. n. - Bečov nad Teplou - Praha – Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
-A93,R2254,S57,Praha – Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
-A93,R2253,R45/S50,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1050|KADR:1145
-A93,R2257,R12,"Olomouc – Šumperk, Zábřeh – Jeseník, Šumperk – Jeseník",2,0,0,0,KADR:7112
-A93,R2252,S50/S57,Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1050|KADR:1057
-A93,R2251,R45/S50/S57,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1050|KADR:1057|KADR:1145
-A93,R2250,R44/S40,Kralupy nad Vltavou – Slaný  - Praha – Kralupy nad Vltavou,2,0,0,0,KADR:1040|KADR:1144
-A93,R2266,S14 Renesance,Slavonice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2265,Renesance,Telč - Jihlava,2,0,0,0,
-A93,R2264,Renesance,Telč - Havlíčkův Brod,2,0,0,0,
-A93,R2269,S14 Renesance,Dačice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2268,S14 Renesance,Slavonice - Jihlava - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2263,M62,Hanušovice – Staré Město pod Sněžníkem,2,0,0,0,KADR:7162
-A93,R2262,M14,Šumperk – Sobotín,2,0,0,0,KADR:7114
-A93,R2261,R13,Brno – Břeclav – Přerov – Olomouc,2,0,0,0,KADR:13
-A93,R2260,R18,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
-A93,R2277,S81 VELTLÍNSKÉ ZELENÉ,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A93,R2275,R54 HORÁCKÝ EXPRES,Brno hl. n. - Třebíč - Brno – Náměšť nad Oslavou,2,0,0,0,KADR:6054
-A93,R2279,S81 RYZLINK RÝNSKÝ,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
-A93,R2270,S14 Renesance,Dačice - Jihlava - Slavonice – Telč,2,0,0,0,KADR:3114
-A93,R2272,S14 Renesance,"Km 52,900 - Havlíčkův Brod - Slavonice – Telč",2,0,0,0,KADR:3114
-A93,R2209,Dny NATO,"Mošnov, Ostrava Airport - Olomouc hlavní nádraží",2,0,0,0,
-A93,R2207,S9 Gorol,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009
-A93,R2206,S9,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009
-A93,R2201,S4,Kojetín – Kroměříž – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7204
-A93,R2200,Ex6 Západní expres,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
-A93,R2205,S9,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín,2,0,0,0,KADR:8009|KADR:8061
-A93,R2204,S4,"Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004
-A93,R2203,S2,Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002
-A93,R2202,S43,Bystřice pod Hostýnem – Kroměříž – Zborovice / Kojetín,2,0,0,0,KADR:7243
-A98,R2214,RegioJet,Praha-Zahradní Město - Čadca,2,0,0,0,
-A98,R2218,RegioJet,Břeclav - Praha-Zahradní Město,2,0,0,0,
-A98,R2211,RegioJet,Opava východ - Praha-Zahradní Město,2,0,0,0,
-A98,R2210,,Návsí - Praha-Zahradní Město,2,0,0,0,
-A98,R2222,,Praha-Zahradní Město - Břeclav,2,0,0,0,
-A93,R2227,R41 Vrchlice,Praha – Kolín – Kutná Hora,2,0,0,0,KADR:1141
-A93,R2226,S8,"Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice",2,0,0,0,KADR:8008
-A117,R4480,S16,Třemešná ve Slezsku – Osoblaha,2,0,0,0,KADR:8016
-A93,R2233,S21,Skalice nad Svitavou – Boskovice – Velké Opatovice,2,0,0,0,KADR:6021
-A93,R2232,S51,Šakvice – Břeclav,2,0,0,0,KADR:6051
-A93,R2231,S3/S51,Níhov – Tišnov – Brno – Šakvice / Židlochovice - Šakvice – Břeclav,2,0,0,0,KADR:6003|KADR:6051
-A93,R2238,S3/S31 Pernštejn,Brno hl. n. - Žďár n.S. - Níhov – Tišnov – Brno – Šakvice / Židlochovice - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6003|KADR:6031
-A93,R2237,Sp5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:7250
-A93,R2236,S6/Sp5 Javořina,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:6006|KADR:7250
-A93,R2235,S6/Sp5,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:6006|KADR:7250
-A93,R2230,S27,Čáslav – Třemošnice,2,0,0,0,KADR:1027
-A93,R2090,V50,Hradec Králové – Jičín – Turnov,2,0,0,0,KADR:5250
-A93,R2089,S9,Strakonice – Ražice – Písek – Tábor,2,0,0,0,KADR:3109
-A93,R2088,S60,Beroun – Zdice – Březnice,2,0,0,0,KADR:1060
-A93,R2083,Dny NATO,"Brno hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
-A93,R2082,Dny NATO,"Mošnov, Ostrava Airport - Brno hlavní nádraží",2,0,0,0,
-A93,R2081,Dny NATO,"Praha hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
-A93,R2080,Dny NATO,"Mošnov, Ostrava Airport - Praha hlavní nádraží",2,0,0,0,
-A93,R2087,S60,Strakonice – Blatná – Březnice,2,0,0,0,KADR:3160
-A93,R2086,S60,Beroun – Zdice – Březnice - Strakonice – Blatná – Březnice,2,0,0,0,KADR:1060|KADR:3160
-A93,R2085,U22,Vraňany - Straškov - Bříza obec,2,0,0,0,KADR:4022
-A93,R2084,Ex2 Jan Perner,Praha – Olomouc – Vsetín – Horní Lideč – Slovensko,2,0,0,0,KADR:2
-A93,R2099,,Ústí n.L. západ - Děčín hl. n.,2,0,0,0,
-A93,R2093,P4,Plzeň hl. n. - Blatno u Jesenice - Plzeň – Žihle,2,0,0,0,KADR:3204
-A93,R2092,P4,Plzeň – Žihle,2,0,0,0,KADR:3204
-A93,R2091,P24,Klatovy – Železná Ruda-Alžbětín,2,0,0,0,KADR:3224
-A93,R2098,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
-A93,R2097,U7,Děčín – Ústí nad Labem-Střekov – Ústí nad Labem západ,2,0,0,0,KADR:4007
-A93,R2095,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
-A93,R2047,Ex7 Budvar,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
-A93,R2045,P3,Plzeň – Domažlice město,2,0,0,0,KADR:3203
-A93,R2044,V42,Trutnov - Vrchlabí / Jilemnice / Stará Paka,2,0,0,0,KADR:5242
-A93,R2049,P32/P33,Domažlice – Tachov - Holýšov – Staňkov – Poběžovice,2,0,0,0,KADR:3232|KADR:3233
-A93,R2048,P33,Domažlice – Tachov,2,0,0,0,KADR:3233
-A93,R2043,L5,Stará Paka - Lomnice nad Popelkou - Ploužnice,2,0,0,0,KADR:5005
-A93,R2042,S12,Poříčany – Nymburk,2,0,0,0,KADR:1012
-A93,R2041,S12/S2,Poříčany – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1012
-A93,R2040,S21,Nymburk – Kopidlno – Jičín,2,0,0,0,KADR:1021
-A93,R2058,M20,"Olomouc – Šumperk, Přerov – Olomouc",2,0,0,0,KADR:7120
-A93,R2055,M5,Olomouc – Moravský Beroun,2,0,0,0,KADR:7105
-A93,R2059,M2,Nezamyslice – Přerov – Olomouc – Uničov – Šumperk,2,0,0,0,KADR:7102
-A93,R2050,P14,Tachov – Planá u Mariánských Lázní,2,0,0,0,KADR:3214
-A93,R2054,Dny NATO,"Olomouc hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
-A93,R2053,U11,Česká Lípa – Litoměřice h.n. – Lovosice – Louny – Postoloprty,2,0,0,0,KADR:4011
-A93,R2051,S66,Březnice – Protivín,2,0,0,0,KADR:3166
-A93,R2061,M1,Nezamyslice – Prostějov – Olomouc – Zábřeh na Moravě – Šumperk – Kouty nad Desnou,2,0,0,0,KADR:7101
-A93,R3393,,Volary - Nové Údolí,2,0,0,0,
-A93,R2064,M2/S71,Nezamyslice – Přerov – Olomouc – Uničov – Šumperk - Vyškov na Moravě – Nezamyslice,2,0,0,0,KADR:6071|KADR:7102
-A93,R2078,P34,Domažlice – Furth im Wald,2,0,0,0,KADR:3234
-A93,R2077,R12 Bouzov,Brno – Olomouc – Šumperk / Jeseník,2,0,0,0,KADR:12
-A93,R2072,S71,Vyškov na Moravě – Nezamyslice,2,0,0,0,KADR:6071
-A93,R2076,R27 Praděd,Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27
-A93,R2075,R27 Cvilín,Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27
-A93,R2074,Sp4,Bystřice pod Hostýnem - Olomouc hl. n. - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7240
-A93,R3401,,Rožnov pod Radhoštěm - Valašské Meziříčí,2,0,0,0,
-A116,R4392,,Pardubice-Rosice nad Labem - Bílá Třemešná,2,0,0,0,
-A116,R4393,,Bílá Třemešná - Pardubice-Rosice nad Labem,2,0,0,0,
-A98,R2127,R8 RegioJet,Brno – Vyškov – Přerov – Bohumín,2,0,0,0,KADR:8
-A98,R2126,R8,Brno – Vyškov – Přerov – Bohumín,2,0,0,0,KADR:8
-A98,R2125,S61,(Praha-Vršovice –) Praha hl.n. – Úvaly,2,0,0,0,KADR:1061
-A98,R2124,R23 RegioJet,Kolín – Mělník – Ústí nad Labem,2,0,0,0,KADR:23
-A98,R2129,RegioJet,Praha-Zahradní Město - Havířov,2,0,0,0,
-A98,R2128,RegioJet,Praha-Zahradní Město - Návsí,2,0,0,0,
-A93,R2123,V25,"Meziměstí - Teplice nad Metují - Hronov - Náchod - Týniště nad Orlicí - Choceň, Opočno - Dobruška",2,0,0,0,KADR:5225
-A93,R2122,V20,Hradec Králové - Týniště nad Orlicí - Borohrádek,2,0,0,0,KADR:5220
-A93,R2121,V22,Týniště nad Orlicí - Choceň,2,0,0,0,KADR:5222
-A93,R2120,L34,Liberec – Turnov – Rovensko pod Troskami,2,0,0,0,KADR:5034
-A98,R2138,RegioJet,Praha-Zahradní Město - Ostrava hlavní nádraží,2,0,0,0,
-A98,R2137,RegioJet,Praha-Zahradní Město - Bohumín,2,0,0,0,
-A98,R2136,RegioJet,Praha-Zahradní Město - Opava východ,2,0,0,0,
-A98,R2133,,Praha-Zahradní Město - Návsí,2,0,0,0,
-A98,R2132,,Praha-Zahradní Město - Havířov,2,0,0,0,
-A102,R4389,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
-A98,R2147,RegioJet,Havířov - Praha-Zahradní Město,2,0,0,0,
-A98,R2140,,Praha-Zahradní Město - Brno hlavní nádraží,2,0,0,0,
-A98,R2145,RegioJet,Návsí - Praha-Zahradní Město,2,0,0,0,
-A93,R2157,R11 Jihlava,Brno - Jihlava - České Budějovice,2,0,0,0,KADR:11
-A93,R2156,S3/S30,Praha - Neratovice – Mělník - Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1003|KADR:1030
-A93,R2155,S3,Praha - Neratovice – Mělník,2,0,0,0,KADR:1003
-A93,R2154,V4 Krakonoš,Pardubice - Hradec Králové - Jaroměř - Trutnov - Svoboda nad Úpou,2,0,0,0,KADR:5204
-A93,R3486,,Volary - Lenora,2,0,0,0,
-A93,R2159,R31 Bezdrev,České Budějovice - Plzeň,2,0,0,0,KADR:31
-A93,R3487,,Lenora - Volary,2,0,0,0,
-A93,R2158,R11 Rožmberk,Brno - Jihlava - České Budějovice,2,0,0,0,KADR:11
-A93,R2153,V4,Pardubice - Hradec Králové - Jaroměř - Trutnov - Svoboda nad Úpou,2,0,0,0,KADR:5204
-A103,R4345,Na výlet k Táboru!,Libuň - Lomnice nad Popelkou,2,0,0,0,
-A103,R4346,Na výlet k Táboru!,Lomnice nad Popelkou - Turnov,2,0,0,0,
-A103,R4343,Na výlet k Táboru!,Turnov - Mnichovo Hradiště,2,0,0,0,
-A103,R4344,Na výlet k Táboru!,Mnichovo Hradiště - Lomnice nad Popelkou,2,0,0,0,
-A103,R4347,Na výlet k Táboru!,Lomnice nad Popelkou - Libuň,2,0,0,0,
-A101,R4385,Leo Express,Břeclav - Praha hlavní nádraží,2,0,0,0,
-A93,R2109,R61,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n.,2,0,0,0,KADR:8061
-A93,R2107,S9,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín,2,0,0,0,KADR:8009
-A93,R2102,S45/S5,Kralupy nad Vltavou – Kladno - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005|KADR:1045
-A93,R2101,S50,Kladno – Rakovník,2,0,0,0,KADR:1050
-A93,R2100,S5/S50,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005|KADR:1050
-A93,R2105,V51,Lomnice nad Popelkou - Stará Paka - Chlumec nad Cidlinou - Městec Králové,2,0,0,0,KADR:5251
-A93,R2104,V40,Trutnov – Svoboda nad Úpou,2,0,0,0,KADR:5240
-A93,R2103,S5,Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005
-A115,R4366,Ex36 Bavorský Express,Praha hl. n. - Furth im Wald - Praha – Plzeň – Domažlice – Německo                                                       ,2,0,0,0,KADR:36
-A115,R4367,Ex36 Bavorský Express,Praha – Plzeň – Domažlice – Německo                                                       ,2,0,0,0,KADR:36
-A115,R4365,Ex36 Bavorský Express,Praha – Plzeň – Domažlice – Německo                                                        - Praha-Holešovice - Furth im Wald,2,0,0,0,KADR:36
-A93,R2119,RE20,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
-A93,R2118,RE20 Vánoční kometa,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
-A93,R2113,V6,Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
-A93,R2112,S6/S9,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6006|KADR:6009
-A93,R2111,M11,Zábřeh na Moravě - Česká Třebová - Zábřeh na Moravě – Hoštejn,2,0,0,0,KADR:7111
-A93,R2110,M11,Zábřeh na Moravě - Rudoltice v Čechách - Zábřeh na Moravě – Hoštejn,2,0,0,0,KADR:7111
-A93,R2117,RE20 Letní kometa,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
-A93,R2115,V6 Krakonoš,Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
-A93,R2114,,Hradec Král. hl. n. - Jaroměř,2,0,0,0,
+A95,R2406,S14,Slavonice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R2407,S14,Slavonice - Jihlava - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R2408,S14,"Km 52,900 - Sedlejov - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R2402,Rožmberk,Jihlava - Třebíč,2,0,0,0,
+A95,R2403,S14,"Km 52,900 - Jihlava - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R2400,S14,"Km 52,900 - Třebíč - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R2417,U8,Děčín – Česká Kamenice – Rumburk,2,0,0,0,KADR:4008
+A95,R2419,S5,Ostrava–Svinov – Ostrava–Vítkovice – Frýdek–Místek – Frýdlant nad Ostravicí – Ostravice,2,0,0,0,KADR:8005
+A95,R2413,,Tábor - Bechyně,2,0,0,0,
+A95,R2414,T9 Rožmitálský motoráček,Březnice – Rožmitál p. Tř.,2,0,0,0,KADR:2009
+A95,R2415,Sp1,Přerov – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7210
+A95,R2416,S10/S15,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník - Opava východ - Krnov,2,0,0,0,KADR:8010|KADR:8015
+A95,R2410,S14,Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R2412,S10,Tábor – Bechyně ,2,0,0,0,KADR:3110
+A101,R3334,,Veselí nad Moravou - Hodonín,2,0,0,0,
+A95,R2424,Šumava,Plzeň hl. n. - Ž. Ruda-Alžbětín,2,0,0,0,
+A95,R2425,R24,Praha – Kladno – Rakovník,2,0,0,0,KADR:24
+A95,R2426,R45,Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1145
+A95,R2427,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
+A95,R2420,V23,Hradec Králové - Týniště nad Orlicí - Doudleby nad Orlicí - Potštejn / Rokytnice v Orlických horách,2,0,0,0,KADR:5223
+A95,R2421,T6 Brdy,Praha – Beroun – Březnice – Blatná,2,0,0,0,KADR:2006
+A95,R2422,Berounka,Plzeň hl. n. - Klatovy,2,0,0,0,
+A95,R2423,Berounka,Rokycany - Klatovy,2,0,0,0,
+A95,R2439,,Česká Třebová - Pardubice hl. n.,2,0,0,0,
+A95,R2435,V3,Pardubice - Hradec Králové - Jaroměř - Náchod - Teplice nad Metují - Broumov,2,0,0,0,KADR:5203
+A95,R2436,V3 Krakonoš,Pardubice - Hradec Králové - Jaroměř - Náchod - Teplice nad Metují - Broumov,2,0,0,0,KADR:5203
+A95,R2438,S10,Kolín – Přelouč - Česká Třebová - Kolín,2,0,0,0,KADR:1010
+A95,R2431,S6,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:8006|KADR:8007
+A95,R2432,S11,Opava východ – Kravaře ve Slezsku – Hlučín,2,0,0,0,KADR:8011
+A95,R2433,S12,Kravaře ve Slezsku – Chuchelná,2,0,0,0,KADR:8012
+A95,R2434,V30,Starkoč - Náchod - Hronov - Teplice nad Metují - Broumov,2,0,0,0,KADR:5230
+A95,R2430,S7,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov,2,0,0,0,KADR:8007
+A95,R2486,,Svitavy - Ústí nad Orlicí,2,0,0,0,
+A95,R2487,,Česká Třebová - Ústí nad Orlicí,2,0,0,0,
+A95,R2488,S10,Brandýs nad Orlicí - Kolín - Kolín – Přelouč,2,0,0,0,KADR:1010
+A95,R2482,S10,Kolín – Přelouč - Pardubice hl. n. - Kolín,2,0,0,0,KADR:1010
+A95,R2484,S10,Kolín – Přelouč - Svitavy - Kolín,2,0,0,0,KADR:1010
+A95,R2480,R61 Gorol,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n.,2,0,0,0,KADR:8061
+A95,R2498,T2,Děčín hl.n. / Liberec – Krásná Lípa/Rumburk – Mikulášovice,2,0,0,0,KADR:4102
+A95,R2499,L1,Liberec – Harrachov,2,0,0,0,KADR:5001
+A95,R2495,R17 Vltava,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
+A95,R2496,R17 Lužnice,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
+A95,R2490,S10,Choceň - Kolín - Kolín – Přelouč,2,0,0,0,KADR:1010
+A95,R2492,,Pardubice hl. n. - Přelouč,2,0,0,0,
+A95,R2446,Rychmburk,Svitavy - Žďárec u Skutče,2,0,0,0,
+A95,R2447,,Svitavy - Pustá Kamenice,2,0,0,0,
+A95,R2448,,Svitavy - Borová u Poličky,2,0,0,0,
+A95,R2449,,Svitavy - Polička,2,0,0,0,
+A95,R2442,,Lanškroun - Rudoltice v Čechách,2,0,0,0,
+A95,R2443,V5,Hradec Králové – Jičín – Turnov,2,0,0,0,KADR:5205
+A95,R2444,V31,Starkoč - Václavice - Náchod,2,0,0,0,KADR:5231
+A95,R2445,,Rudoltice v Čechách - Česká Třebová,2,0,0,0,
+A95,R2440,,Lanškroun - Česká Třebová,2,0,0,0,
+A95,R2441,V24,Trutnov - Teplice nad Metují - Hronov - Náchod - Týniště nad Orlicí - Choceň,2,0,0,0,KADR:5224
+A95,R2457,Rychmburk,Polička - Žďárec u Skutče,2,0,0,0,
+A95,R2459,,Skuteč - Žďárec u Skutče,2,0,0,0,
+A95,R2453,,Česká Třebová - Skuteč,2,0,0,0,
+A95,R2450,,Svitavy - Skuteč,2,0,0,0,
+A95,R2451,,Svitavy - Žďárec u Skutče,2,0,0,0,
+A95,R2452,,Svitavy - Čachnov,2,0,0,0,
+A95,R2468,,Žďárec u Skutče - Pardubice centrum,2,0,0,0,
+A95,R2469,S42,Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7242
+A95,R2464,,Česká Třebová - Choceň,2,0,0,0,
+A95,R2465,,Choceň - Vysoké Mýto,2,0,0,0,
+A95,R2466,R19,Brno hl. n. - Česká Třebová - Brno – Březová nad Svitavou,2,0,0,0,KADR:6019
+A95,R2467,S22,Březová nad Svitavou – Letovice - Letovice - Ústí nad Orlicí,2,0,0,0,KADR:6022
+A95,R2460,,Choceň - Litomyšl,2,0,0,0,
+A95,R2461,,Choceň - Vysoké Mýto město,2,0,0,0,
+A95,R2462,,Česká Třebová - Litomyšl,2,0,0,0,
+A95,R2463,,Česká Třebová - Vysoké Mýto město,2,0,0,0,
+A95,R2475,S1,Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001
+A95,R2476,S33,Bohumín  – Ostrava hl.n. – Ostrava–Svinov – Suchdol nad Odrou – Odry – Vítkov – Budišov nad Budišovkou,2,0,0,0,KADR:8033
+A95,R2477,S34,Suchdol nad Odrou – Nový Jičín město,2,0,0,0,KADR:8034
+A95,R2478,S9,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009|KADR:8061
+A95,R2471,S11/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Otrokovice – Vizovice,2,0,0,0,KADR:6009|KADR:7211
+A95,R2472,S1,Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7201
+A95,R2473,S1/S4,Kojetín – Kroměříž – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm - Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice),2,0,0,0,KADR:7201|KADR:7204
+A95,R2474,S1/S11,Kroměříž – Hulín – Otrokovice – Zlín (– Vizovice) - Otrokovice – Vizovice,2,0,0,0,KADR:7201|KADR:7211
+A95,R2470,S11,Otrokovice – Vizovice,2,0,0,0,KADR:7211
+A95,R2288,R18,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
+A95,R2289,R13,Brno – Břeclav – Přerov – Olomouc,2,0,0,0,KADR:13
+A95,R2285,R12,"Olomouc – Šumperk, Zábřeh – Jeseník, Šumperk – Jeseník",2,0,0,0,KADR:7112
+A95,R2280,S50/S57,Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1050|KADR:1057
+A95,R2281,R45/S50,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1050|KADR:1145
+A95,R2282,S57,Praha – Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
+A95,R2283,S57,Praha Masaryk. n. - Bečov nad Teplou - Praha – Kladno – Rakovník - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
+A95,R2297,S14 Renesance,Dačice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R2291,M62,Hanušovice – Staré Město pod Sněžníkem,2,0,0,0,KADR:7162
+A95,R2292,Renesance,Telč - Havlíčkův Brod,2,0,0,0,
+A95,R2294,S14 Renesance,Slavonice - Havlíčkův Brod - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R2290,M14,Šumperk – Sobotín,2,0,0,0,KADR:7114
+A101,R4561,P3,Plzeň – Domažlice město,2,0,0,0,KADR:3203
+A102,R4555,,Jablonné nad Orlicí - Ústí nad Orlicí,2,0,0,0,
+A102,R4556,,Letohrad - Ústí nad Orlicí,2,0,0,0,
+A102,R4554,,Moravský Karlov - Ústí nad Orlicí,2,0,0,0,
+A102,R4557,,Králíky - Ústí nad Orlicí,2,0,0,0,
+A102,R4558,,Moravský Karlov - Letohrad,2,0,0,0,
+A96,R3629,,Žatec - Lužná u Rakovníka,2,0,0,0,
+A104,R4542,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
+A104,R4543,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
+A100,R4547,S32,Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032
+A104,R4544,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
+A95,R2307,S81 RYZLINK RÝNSKÝ,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A95,R2303,R54 HORÁCKÝ EXPRES,Brno hl. n. - Třebíč - Brno – Náměšť nad Oslavou,2,0,0,0,KADR:6054
+A95,R2305,S81 VELTLÍNSKÉ ZELENÉ,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A96,R3635,,Měcholupy - Jirkov,2,0,0,0,
+A95,R2300,S14 Renesance,"Km 52,900 - Havlíčkův Brod - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R2318,,Náměšť nad Oslavou - Okříšky,2,0,0,0,
+A95,R2314,Rožmberk,Třebíč - Jihlava,2,0,0,0,
+A95,R2316,,Okříšky - Jihlava,2,0,0,0,
+A95,R2311,,Havlíčkův Brod - Humpolec,2,0,0,0,
+A95,R2312,,Třebíč - Jihlava,2,0,0,0,
+A95,R2313,,Třebíč - Okříšky,2,0,0,0,
+A102,R4566,,Hanušovice - Letohrad,2,0,0,0,
+A100,R4568,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
+A102,R4567,,Hanušovice - Ústí nad Orlicí,2,0,0,0,
+A102,R4565,,Hanušovice - Lichkov,2,0,0,0,
+A95,R3603,,Praha hlavní nádraží - Rakovník,2,0,0,0,
+A95,R3604,,Rakovník - Praha hlavní nádraží,2,0,0,0,
+A119,R4518,S16,Třemešná ve Slezsku – Osoblaha,2,0,0,0,KADR:8016
+A95,R2365,S59,Protivec – Bochov,2,0,0,0,KADR:1059
+A95,R2366,M4,Olomouc – Drahanovice (– Prostějov),2,0,0,0,KADR:7104
+A95,R2361,S57,Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057
+A95,R2362,S57,Rakovník - Blatno u Jesenice – Žlutice - Rakovník - Toužim,2,0,0,0,KADR:1057
+A95,R2363,,Žlutice - Toužim,2,0,0,0,
+A95,R2360,S57,Rakovník - Bečov nad Teplou - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057
+A95,R2376,S54,Praha – Hostivice – Středokluky – Podlešín – Slaný,2,0,0,0,KADR:1054
+A95,R2377,S54/S65,Praha – Hostivice – Rudná u Prahy - Praha – Hostivice – Středokluky – Podlešín – Slaný,2,0,0,0,KADR:1054|KADR:1065
+A95,R2378,S13,Tábor - Jihlava - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2379,S13,Tábor - Horní Cerekev - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2372,R12/Sp4 Radhošť,Brno – Nezamyslice – Kojetín - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:6012|KADR:7240
+A95,R2370,R12/S6/Sp4 Radhošť,Brno – Nezamyslice – Kojetín - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm - Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:6012|KADR:7240|KADR:8006
+A95,R2387,,Pelhřimov - Dobronín,2,0,0,0,
+A95,R2389,,Horní Cerekev - Kostelec u Jihlavy,2,0,0,0,
+A95,R2383,S13,Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2384,S13,Tábor - Kostelec u Jihlavy - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2385,,Horní Cerekev - Dobronín,2,0,0,0,
+A95,R2386,,Horní Cerekev - Jihlava,2,0,0,0,
+A95,R2380,S13,Tábor - Pelhřimov - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2381,S13,Tábor - Batelov - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2382,S13,Tábor - Dobronín - Tábor – Pacov,2,0,0,0,KADR:3113
+A95,R2398,V2,Hradec Králové - Týniště nad Orlicí - Doudleby nad Orlicí - Letohrad,2,0,0,0,KADR:5202
+A95,R2399,,Telč - Havlíčkův Brod,2,0,0,0,
+A95,R2395,U21,Roudnice nad Labem – Bříza obec,2,0,0,0,KADR:4021
+A95,R2396,V41,Trutnov - Stará Paka - Chlumec nad Cidlinou - Kolín,2,0,0,0,KADR:5241
+A95,R2390,CYKLO OHŘE,Karlovy Vary - Cheb,2,0,0,0,
+A95,R2391,S5 Lysohor,Ostrava–Svinov – Ostrava–Vítkovice – Frýdek–Místek – Frýdlant nad Ostravicí – Ostravice,2,0,0,0,KADR:8005
+A95,R2393,S15,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.) - Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník,2,0,0,0,KADR:8015|KADR:8019
+A95,R2325,S31,Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
+A95,R2326,,N. Město na M. - Žďár n.S.,2,0,0,0,
+A95,R2327,M10,"Olomouc – Prostějov, Olomouc – Velké Losiny",2,0,0,0,KADR:7110
+A95,R2328,M70,Olomouc – Hranice na Moravě – Hustopeče nad Bečvou – Vsetín,2,0,0,0,KADR:7170
+A95,R2321,Rožmberk,Okříšky - Jihlava,2,0,0,0,
+A95,R2322,S31,Tišnov - Žďár n.S. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
+A95,R2323,S31,Bystřice nad Pernštejnem - Žďár n.S. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
+A95,R2324,S31,Tišnov - N. Město na M. - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
+A95,R2320,VELTLÍNSKÉ ZELENÉ,Okříšky - Jihlava,2,0,0,0,
+A101,R4598,S2 Valašský Jarmek,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
+A101,R4597,S5 Valašský Jarmek,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
+A95,R2332,L9,Martinice v Krkonoších - Jilemnice - Jablonec nad Jizerou - Rokytnice nad Jizerou,2,0,0,0,KADR:5009
+A95,R2333,M41,Červenka – Prostějov,2,0,0,0,KADR:7141
+A95,R2335,M42,Červenka – Litovel – Mladeč,2,0,0,0,KADR:7142
+A95,R2330,V33,Meziměstí - Teplice nad Metují - Adršpach,2,0,0,0,KADR:5233
+A95,R2331,M61,(Jeseník –) Lipová Lázně – Javorník ve Slezsku,2,0,0,0,KADR:7161
+A95,R2358,S20/S28,Kolín – Světlá nad Sázavou - Kutná Hora – Zruč nad Sázavou,2,0,0,0,KADR:1020|KADR:1028
+A95,R2359,S99,Benešov u Prahy – Trhový Štěpánov,2,0,0,0,KADR:1099
+A95,R2355,S88,Praha – Vrané nad Vltavou – Dobříš,2,0,0,0,KADR:1088
+A95,R2356,S28,Kutná Hora – Zruč nad Sázavou,2,0,0,0,KADR:1028
+A95,R2357,S3/S43,Neratovice – Kralupy nad Vltavou - Praha - Neratovice – Mělník,2,0,0,0,KADR:1003|KADR:1043
+A95,R2352,S11,Pečky – Kouřim,2,0,0,0,KADR:1011
+A95,R2353,S23,Neratovice – Čelákovice,2,0,0,0,KADR:1023
+A95,R3971,,Cheb - Aš,2,0,0,0,
+A95,R2642,U40,Louny – Slaný,2,0,0,0,KADR:4040
+A95,R3970,,Mariánské Lázně - Cheb,2,0,0,0,
+A100,R2250,,Praha-Zahradní Město - Břeclav,2,0,0,0,
+A100,R2252,RegioJet,Praha-Zahradní Město - Břeclav,2,0,0,0,
+A100,R2246,RegioJet,Břeclav - Praha-Zahradní Město,2,0,0,0,
+A100,R2245,RegioJet,Praha-Zahradní Město - Čadca,2,0,0,0,
+A109,R3570,S VDA na Zubačku ,Kořenov - Hradec Králové hlavní nádraží,2,0,0,0,
+A95,R3939,,Žlutice - Bečov nad Teplou,2,0,0,0,
+A95,R2609,P12/S12,Kasejovice – Blatná - Nepomuk – Kasejovice,2,0,0,0,KADR:3112|KADR:3212
+A95,R2604,S9/S98,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy - Olbramovice – Sedlčany,2,0,0,0,KADR:1009|KADR:1098
+A95,R2605,,Cheb - Luby u Chebu,2,0,0,0,
+A95,R2606,S65,Praha – Hostivice – Rudná u Prahy,2,0,0,0,KADR:1065
+A95,R2600,,Moravská Třebová - Česká Třebová,2,0,0,0,
+A95,R2601,,Dzbel - Česká Třebová,2,0,0,0,
+A95,R2619,,Nová Role - Loket,2,0,0,0,
+A95,R2615,,Karlovy Vary dolní n. - Loket,2,0,0,0,
+A95,R2616,,Nové Sedlo u Lokte - Loket,2,0,0,0,
+A95,R2617,,Chodov - Loket,2,0,0,0,
+A95,R2618,,Karlovy Vary - Loket,2,0,0,0,
+A95,R2612,,Horní Slavkov-Kounice - Karlovy Vary,2,0,0,0,
+A95,R2613,,Krásný Jez - Horní Slavkov-Kounice,2,0,0,0,
+A95,R2614,,Karlovy Vary - Horní Slavkov-Kounice,2,0,0,0,
+A100,R2240,RegioJet,Čadca - Praha-Zahradní Město,2,0,0,0,
+A100,R2243,RegioJet,Praha hlavní nádraží - Čadca,2,0,0,0,
+A95,R2626,P13/P14,Plzeň – Bezdružice - Tachov – Planá u Mariánských Lázní,2,0,0,0,KADR:3213|KADR:3214
+A95,R2627,,Heřmanův Městec - Přelouč,2,0,0,0,
+A95,R2628,,Chrudim - Holice,2,0,0,0,
+A95,R2629,,Moravany - Holice,2,0,0,0,
+A95,R2622,P21,Rokycany – Nezvěstice,2,0,0,0,KADR:3221
+A95,R2623,P13/P22,Plzeň – Bezdružice - Plzeň – Radnice,2,0,0,0,KADR:3213|KADR:3222
+A95,R2624,P22,Plzeň – Radnice,2,0,0,0,KADR:3222
+A95,R2625,P13,Plzeň – Bezdružice,2,0,0,0,KADR:3213
+A95,R2620,V43,Kunčice nad Labem – Vrchlabí,2,0,0,0,KADR:5243
+A109,R3567,S VDA na Zubačku ,Hradec Králové hlavní nádraží - Tanvald,2,0,0,0,
+A95,R2621,P31,Nýřany – Heřmanova Huť,2,0,0,0,KADR:3231
+A109,R3568,S VDA na Zubačku ,Tanvald - Kořenov,2,0,0,0,
+A100,R2239,RegioJet,Opava východ - Praha-Zahradní Město,2,0,0,0,
+A100,R2238,,Návsí - Praha-Zahradní Město,2,0,0,0,
+A95,R2637,S76,Zadní Třebáň – Lochovice,2,0,0,0,KADR:1076
+A95,R2638,S76 Brdy,Zadní Třebáň – Lochovice,2,0,0,0,KADR:1076
+A95,R2639,S7/S76,Praha – Beroun - Zadní Třebáň – Lochovice,2,0,0,0,KADR:1007|KADR:1076
+A95,R2633,,Heřmanův Městec - Pardubice hl. n.,2,0,0,0,
+A95,R2634,L18,Železný Brod – Tanvald,2,0,0,0,KADR:5018
+A95,R2635,L12,Smržovka – Josefův Důl,2,0,0,0,KADR:5012
+A95,R2630,,Chrudim - Moravany,2,0,0,0,
+A95,R2631,,Karlovy Vary - Merklín,2,0,0,0,
+A95,R2632,,Karlovy Vary dolní n. - Merklín,2,0,0,0,
+A67,R1229,RB65,"Weißwasser Bahnhof - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
+A67,R1228,RB65,"Zittau, Bahnhof - Weißwasser Bahnhof",2,0,0,0,IDOL_GTFS:254
+A103,R3470,,Děčín hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
+A103,R3472,,Děčín hlavní nádraží - Bohumín,2,0,0,0,
+A67,R1223,RB64,Hoyerswerda Bahnhof - Görlitz Bahnhof,2,0,0,0,IDOL_GTFS:253
+A95,R2527,,Cheb - Aš město,2,0,0,0,
+A67,R1222,RB64,Hoyerswerda Bahnhof - Niesky Bahnhof,2,0,0,0,IDOL_GTFS:253
+A95,R2529,,Aš - Hranice v Čechách,2,0,0,0,
+A67,R1227,RB65,"Zittau, Bahnhof - Cottbus Hbf",2,0,0,0,IDOL_GTFS:254
+A67,R1226,RB65,Görlitz Bahnhof - Cottbus Hbf,2,0,0,0,IDOL_GTFS:254
+A67,R1225,RB64,Görlitz Bahnhof - Hoyerswerda Bahnhof,2,0,0,0,IDOL_GTFS:253
+A95,R2525,L62,Raspenava – Bílý Potok pod Smrkem,2,0,0,0,KADR:5062
+A67,R1224,RB64,Niesky Bahnhof - Hoyerswerda Bahnhof,2,0,0,0,IDOL_GTFS:253
+A95,R2526,S45,Kralupy nad Vltavou – Kladno,2,0,0,0,KADR:1045
+A95,R2520,S60/S75,Beroun – Rakovník - Beroun – Zdice – Březnice,2,0,0,0,KADR:1060|KADR:1075
+A95,R2521,U6,Lovosice – Teplice v Čechách,2,0,0,0,KADR:4006
+A103,R3466,Leo Express,Bohumín - Bad Schandau,2,0,0,0,
+A103,R3465,,Ostrava hlavní nádraží - Bad Schandau,2,0,0,0,
+A67,R1232,RB65,Cottbus Hbf - Görlitz Bahnhof,2,0,0,0,IDOL_GTFS:254
+A67,R1231,RB65,"Görlitz Bahnhof - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
+A95,R2534,U16,Chomutov – Hradec u Kadaně,2,0,0,0,KADR:4016
+A95,R2536,U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník,2,0,0,0,KADR:4014
+A95,R2530,,Aš - Aš město,2,0,0,0,
+A95,R2531,P32,Holýšov – Staňkov – Poběžovice,2,0,0,0,KADR:3232
+A67,R1230,RB65,"Cottbus Hbf - Zittau, Bahnhof",2,0,0,0,IDOL_GTFS:254
+A100,R2161,,Praha-Zahradní Město - Návsí,2,0,0,0,
+A100,R2160,,Praha-Zahradní Město - Havířov,2,0,0,0,
+A100,R2165,RegioJet,Praha-Zahradní Město - Bohumín,2,0,0,0,
+A100,R2164,RegioJet,Praha-Zahradní Město - Opava východ,2,0,0,0,
+A100,R2166,RegioJet,Praha-Zahradní Město - Ostrava hlavní nádraží,2,0,0,0,
+A95,R2549,,Karlovy Vary dolní n. - Nejdek,2,0,0,0,
+A95,R2545,,Karlovy Vary dolní n. - Johanngeorgenstadt,2,0,0,0,
+A95,R2546,,Karlovy Vary - Johanngeorgenstadt,2,0,0,0,
+A95,R2547,,Nejdek - Johanngeorgenstadt,2,0,0,0,
+A95,R2548,,Nejdek - Potůčky,2,0,0,0,
+A95,R2543,,Karlovy Vary - Potůčky,2,0,0,0,
+A95,R2544,,Karlovy Vary dolní n. - Potůčky,2,0,0,0,
+A100,R2158,RegioJet,Praha-Zahradní Město - Havířov,2,0,0,0,
+A100,R2152,R23 RegioJet,Kolín – Mělník – Ústí nad Labem,2,0,0,0,KADR:23
+A100,R2154,R8,Brno – Vyškov – Přerov – Bohumín,2,0,0,0,KADR:8
+A100,R2153,S61,(Praha-Vršovice –) Praha hl.n. – Úvaly,2,0,0,0,KADR:1061
+A100,R2156,RegioJet,Praha-Zahradní Město - Návsí,2,0,0,0,
+A100,R2155,R8 RegioJet,Brno – Vyškov – Přerov – Bohumín,2,0,0,0,KADR:8
+A95,R2556,,"Karlovy Vary - Km 29,225",2,0,0,0,
+A95,R2558,,Karlovy Vary dolní n. - Nová Role,2,0,0,0,
+A95,R2559,,Karlovy Vary dolní n. - Nejdek zastávka,2,0,0,0,
+A95,R2552,,Karlovy Vary - Nejdek,2,0,0,0,
+A95,R2553,,Karlovy Vary dolní n. - Nové Hamry,2,0,0,0,
+A95,R2554,,"Karlovy Vary dolní n. - Km 29,225",2,0,0,0,
+A95,R2550,,Karlovy Vary dolní n. - Karlovy Vary,2,0,0,0,
+A95,R2551,,Karlovy Vary - Nové Hamry,2,0,0,0,
+A95,R2506,,Choceň - Pardubice hl. n.,2,0,0,0,
+A95,R2507,L6,Liberec – Černousy,2,0,0,0,KADR:5006
+A95,R2508,L61,Liberec – Jindřichovice pod Smrkem,2,0,0,0,KADR:5061
+A95,R2504,S4,"Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004|KADR:8061
+A95,R3830,,Chrudim - Pardubice hl. n.,2,0,0,0,
+A103,R3447,Leo Express,Ostrava hlavní nádraží - Bohumín,2,0,0,0,
+A95,R2518,S4,"Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004|KADR:8008
+A95,R2519,S75,Beroun – Rakovník,2,0,0,0,KADR:1075
+A95,R2512,S3/S4,"Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8003|KADR:8004
+A95,R2513,S3,Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě,2,0,0,0,KADR:8003
+A95,R2514,S3,Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002|KADR:8003
+A95,R2515,S3,"Bohumín - Ostrava-Svinov - Studénka - Suchdol nad Odrou - Hranice na Moravě - Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice",2,0,0,0,KADR:8003|KADR:8008
+A95,R2510,S18,Kolín – Ledečko – Sázava,2,0,0,0,KADR:1018
+A95,R2567,S6/S61,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Bzenec – Moravský Písek,2,0,0,0,KADR:6006|KADR:6061
+A95,R2568,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6091
+A95,R2569,S44,Kralupy nad Vltavou – Velvary,2,0,0,0,KADR:1044
+A95,R2563,V21,Hradec Králové - Týniště nad Orlicí - Častolovice - Rychnov nad Kněžnou - Solnice,2,0,0,0,KADR:5221
+A95,R2566,S61,Bzenec – Moravský Písek,2,0,0,0,KADR:6061
+A95,R2560,,Nejdek - Nejdek zastávka,2,0,0,0,
+A95,R2561,S6,Praha – Rudná u Prahy – Beroun,2,0,0,0,KADR:1006
+A100,R2172,RegioJet,Návsí - Praha-Zahradní Město,2,0,0,0,
+A100,R2174,RegioJet,Havířov - Praha-Zahradní Město,2,0,0,0,
+A95,R2578,S42,Zastávka u Brna - Třebíč - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
+A100,R2170,,Praha-Zahradní Město - Brno hlavní nádraží,2,0,0,0,
+A95,R2575,M44,Prostějov – Dzbel,2,0,0,0,KADR:7144
+A95,R2577,S42,Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
+A95,R2570,S82,Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
+A95,R2571,S82,Havlíčkův Brod - Ledeč n.S. - Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
+A95,R2572,S82,Havlíčkův Brod - Zruč n.S. - Zruč nad Sázavou – Ledeč nad Sázavou – Světlá nad Sázavou,2,0,0,0,KADR:1082
+A95,R2589,S32,Suchdol nad Odrou – Fulnek,2,0,0,0,KADR:8032
+A95,R2587,M65,Jeseník – Zlaté Hory,2,0,0,0,KADR:7165
+A95,R2588,S13,Opava východ – Hradec nad Moravicí,2,0,0,0,KADR:8013
+A95,R2581,,Náměšť nad Oslavou - Třebíč,2,0,0,0,
+A95,R2582,S42 Rožmberk,Zastávka u Brna - Třebíč - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
+A95,R2584,S42,Zastávka u Brna - Jihlava - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
+A95,R2580,S42,Zastávka u Brna - Okříšky - Zastávka u Brna – Náměšť nad Oslavou,2,0,0,0,KADR:6042
+A95,R2596,,Studenec - Žďár n.S.,2,0,0,0,
+A95,R2597,,Studenec - Velké Meziříčí,2,0,0,0,
+A95,R2598,,Budišov u Třebíče - Velké Meziříčí,2,0,0,0,
+A95,R2599,,Moravská Třebová - Třebovice v Čechách,2,0,0,0,
+A95,R2592,S81,Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A95,R2593,,Moravské Budějovice - Okříšky,2,0,0,0,
+A95,R2594,,Velké Meziříčí zastávka - Žďár n.S.,2,0,0,0,
+A95,R2595,,Velké Meziříčí - Žďár n.S.,2,0,0,0,
+A95,R2590,S31,Studénka – Bílovec,2,0,0,0,KADR:8031
+A95,R2591,S81,Znojmo - Okříšky - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A95,R2837,S57,Praha – Kladno – Rakovník - Praha-Bubny - Bečov nad Teplou - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:24
+A91,R1559,T6,Kadaň-Prunéřov – Kadaňský Rohozec / Podbořany,2,0,0,0,KADR:4106
+A91,R1558,T8,Most – Osek – Moldava v Krušných horách,2,0,0,0,KADR:4198
+A90,R1557,S17,Milotice nad Opavou – Vrbno pod Pradědem,2,0,0,0,KADR:8017
+A90,R1556,S16,Třemešná ve Slezsku – Osoblaha,2,0,0,0,KADR:8016
+A92,R1569,,Křižany - Liberec,2,0,0,0,
+A92,R1562,,Turnov - Rovensko pod Troskami,2,0,0,0,
+A92,R1568,,Liberec - Křižany,2,0,0,0,
+A92,R1567,,Tanvald - Kořenov,2,0,0,0,
+A92,R1565,,Kořenov - Tanvald,2,0,0,0,
+A95,R2892,Brněnský drak,Brno hl. n. - Praha hl. n.,2,0,0,0,
+A91,R1560,,Moravské Budějovice - Jemnice,2,0,0,0,
+A94,R1579,,Dolní Bousov - Kopidlno,2,0,0,0,
+A94,R1578,T4,Lovosice – Chotiměř,2,0,0,0,KADR:4104
+A92,R1574,,Kořenov - Harrachov,2,0,0,0,
+A92,R1573,,Harrachov - Kořenov,2,0,0,0,
+A93,R1577,,Osoblaha - Třemešná ve Slezsku úzký rozchod,2,0,0,0,
+A93,R1576,,Třemešná ve Slezsku úzký rozchod - Osoblaha,2,0,0,0,
+A92,R1570,,Semily - Turnov,2,0,0,0,
+A95,R1589,S90,Benešov u Prahy – Tábor,2,0,0,0,KADR:1090
+A95,R1588,S90/S98,Benešov u Prahy – Tábor - Olbramovice – Sedlčany,2,0,0,0,KADR:1090|KADR:1098
+A94,R1584,,Bakov nad Jizerou - Kopidlno,2,0,0,0,
+A94,R1583,,Kopidlno - Bakov nad Jizerou,2,0,0,0,
+A94,R1581,U10,Litoměřice horní n. – Lovosice – Třebívlice – Most,2,0,0,0,KADR:4010
+A95,R1587,S2,České Budějovice – Tábor (– Chotoviny),2,0,0,0,KADR:3102
+A94,R1580,,Kopidlno - Dolní Bousov,2,0,0,0,
+A86,R1534,,Bečov nad Teplou - Karlovy Vary dolní n.,2,0,0,0,
+A86,R1532,R25,Plzeň – Blatno u Jesenice – Chomutov – Most,2,0,0,0,KADR:25
+A86,R1531,T8,(Děčín hl.n. -) Ústí nad Labem hl.n. – Moldava v Krušných horách,2,0,0,0,KADR:4108
+A86,R1537,S4,České Budějovice – Nové Údolí / Volary,2,0,0,0,KADR:3104
+A86,R1536,,Mariánské Lázně - Bečov nad Teplou,2,0,0,0,
+A86,R1535,,Mariánské Lázně - Karlovy Vary dolní n.,2,0,0,0,
+A86,R1530,U52,Žatec – Lovosice – Ústí nad Labem,2,0,0,0,KADR:4052
+A86,R1545,D66,Trutnov – Sędzisław ,2,0,0,0,KADR:5266
+A86,R1544,P23,Klatovy – Domažlice,2,0,0,0,KADR:3223
+A86,R1543,P11/P23,Klatovy – Domažlice - Strakonice – Horažďovice předměstí – Sušice – Klatovy,2,0,0,0,KADR:3211|KADR:3223
+A86,R1542,P11,Strakonice – Horažďovice předměstí – Sušice – Klatovy,2,0,0,0,KADR:3211
+A86,R1549,,Sokolov - Klingenthal,2,0,0,0,
+A86,R1548,,Sokolov - Kraslice,2,0,0,0,
+A95,R2865,,Slatiňany - Pardubice centrum,2,0,0,0,
+A86,R1547,,Kraslice - Zwotental,2,0,0,0,
+A86,R1546,,Kraslice - Klingenthal,2,0,0,0,
+A86,R1541,S7,Nové Údolí – Číčenice,2,0,0,0,KADR:3107
+A86,R1540,S8,Strakonice – Volary,2,0,0,0,KADR:3108
+A88,R1554,,Praha hlavní nádraží - Bad Schandau,2,0,0,0,
+A88,R1553,,Bad Schandau - Praha hlavní nádraží,2,0,0,0,
+A89,R1555,Český les,Bělá nad Radbuzou - Plzeň hl. n.,2,0,0,0,
+A86,R1552,,Karlovy Vary dolní n. - Zwotental,2,0,0,0,
+A86,R1551,,Karlovy Vary dolní n. - Klingenthal,2,0,0,0,
+A86,R1550,,Sokolov - Zwotental,2,0,0,0,
+A96,R1599,T9,Liberec – Rybniště – Mikulášovice – Rumburk,2,0,0,0,KADR:4109
+A96,R1598,RE2 Vánoční kometa,Liberec – Zittau – Dresden,2,0,0,0,KADR:5902
+A96,R1593,L4,Mladá Boleslav – Česká Lípa – Jedlová (– Rumburk),2,0,0,0,KADR:5004
+A95,R1591,S98,Olbramovice – Sedlčany,2,0,0,0,KADR:1098
+A96,R1597,L7 Vánoční kometa,Liberec – Zittau – Varnsdorf-pivovar Kocour,2,0,0,0,KADR:5007
+A96,R1596,RE2,Liberec – Zittau – Dresden,2,0,0,0,KADR:5902
+A96,R1595,L7,Liberec – Zittau – Varnsdorf-pivovar Kocour,2,0,0,0,KADR:5007
+A96,R1594,L2,Liberec – Žandov (– Děčín hl.n.),2,0,0,0,KADR:5002
+A95,R2778,,Chrudim - Pardubice centrum,2,0,0,0,
+A94,R2773,,Kopidlno - Dětenice,2,0,0,0,
+A94,R2772,,Dětenice - Kopidlno,2,0,0,0,
+A100,R2341,S49,Praha-Hostivař – Praha-Libeň – Roztoky u Prahy,2,0,0,0,KADR:1049
+A100,R2337,RegioJet,Brno hlavní nádraží - Praha-Zahradní Město,2,0,0,0,
+A95,R2738,,Brno hlavní nádraží - Hustopeče u Brna,2,0,0,0,
+A95,R2742,,Hohenau - Břeclav,2,0,0,0,
+A104,R2351,U16,Chomutov – Hradec u Kadaně,2,0,0,0,KADR:4016
+A104,R2350,,Ústí n. L. hl. n. - Litvínov,2,0,0,0,
+A104,R2349,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
+A104,R2345,U5,Ústí n.L. – Úpořiny – Bílina – Most,2,0,0,0,KADR:4005
+A104,R2344,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
+A104,R2347,U13,Most – Žatec západ,2,0,0,0,KADR:4013
+A104,R2346,U3/U5,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov - Ústí n.L. – Úpořiny – Bílina – Most,2,0,0,0,KADR:4003|KADR:4005
+A100,R2641,RegioJet,Chałupki - Ostrava hlavní nádraží,2,0,0,0,
+A96,R1607,U12,Rakovník – Louny – Most – Osek město,2,0,0,0,KADR:4012
+A96,R1606,S58/U12,Rakovník - Kralovice u Rakovníka - Rakovník – Louny – Most – Osek město,2,0,0,0,KADR:1058|KADR:4012
+A96,R1601,U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník,2,0,0,0,KADR:4014
+A96,R1600,T7,Chomutov – Vejprty,2,0,0,0,KADR:4107
+A96,R1605,S58,Rakovník - Kralovice u Rakovníka,2,0,0,0,KADR:1058
+A96,R1604,S58/U14,Jirkov - Chomutov - Lužná u Rakovníka – Rakovník - Rakovník - Kralovice u Rakovníka,2,0,0,0,KADR:1058|KADR:4014
+A96,R1603,L24 Mácháč,Liberec – Doksy,2,0,0,0,KADR:5024
+A96,R1602,T2,Děčín hl.n. / Liberec – Krásná Lípa/Rumburk – Mikulášovice,2,0,0,0,KADR:4102
+A96,R1612,,Kolešovice - Rakovník,2,0,0,0,
+A96,R1611,,Rakovník - Kolešovice,2,0,0,0,
+A96,R1610,L24 Údolská pouť,Liberec – Doksy,2,0,0,0,KADR:5024
+A97,R1627,T1 Kamenický motoráček,Česká Kamenice – Kamenický Šenov,2,0,0,0,KADR:4101
+A97,R1622,,Praha hl. n. - Praha-Čakovice,2,0,0,0,
+A97,R1621,S34,Praha – Praha-Čakovice,2,0,0,0,KADR:1034
+A97,R1625,T1 Pražský motoráček,Praha hl.n. – Praha-Zličín,2,0,0,0,KADR:2001
+A97,R1633,T8 Posázavský motoráček,Praha hl.n. – Vrané nad Vltavou – Čerčany,2,0,0,0,KADR:2008
+A97,R1632,S43,Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1043
+A97,R1636,Mochovský motoráček,Mochov - Praha-Vysočany,2,0,0,0,
+A97,R1635,Mochovský motoráček,Praha-Vysočany - Mochov,2,0,0,0,
+A97,R1634,T7 Rakovnický rychlík,Praha hl.n. – Rakovník,2,0,0,0,KADR:2007
+A97,R1641,T3 Kokořínský rychlík,Praha-Vršovice – Mšeno,2,0,0,0,KADR:2003
+A99,R1653,,Harrachov - Kořenov,2,0,0,0,
+A87,R2997,,Jindřichův Hradec-JHMD - Horní Skrýchov,2,0,0,0,
+A99,R1652,,Tanvald - Harrachov,2,0,0,0,
+A87,R2998,,Horní Skrýchov - Jindřichův Hradec-JHMD,2,0,0,0,
+A87,R2999,,Jindřichův Hradec-JHMD - Jindřiš,2,0,0,0,
+A99,R1655,,Harrachov - Tanvald,2,0,0,0,
+A99,R1654,,Kořenov - Harrachov,2,0,0,0,
+A103,R2814,Leo Express,Bohumín - Praha hlavní nádraží,2,0,0,0,
+A101,R2804,,Velká nad Veličkou - Hodonín,2,0,0,0,
+A95,R1907,Ex3 Metropolitan,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
+A95,R1903,Ex32 Baltic express,Praha – Lichkov – Polsko,2,0,0,0,KADR:32
+A95,R1902,Ex5/Ex3 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
+A95,R1901,Ex3/Ex5 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
+A95,R1900,Olza,Bohumín - Zebrzydowice,2,0,0,0,
+A103,R2824,Leo Express,Praha hlavní nádraží - Bohumín,2,0,0,0,
+A95,R4103,Krakonoš,Jaroměř - Hradec Král. hl. n.,2,0,0,0,
+A95,R1959,S20,Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
+A95,R1954,S2,Březová nad Svitavou – Blansko – Brno – Křenovice horní nádraží,2,0,0,0,KADR:6002
+A95,R1953,S3,Níhov – Tišnov – Brno – Šakvice / Židlochovice,2,0,0,0,KADR:6003
+A95,R1952,S6,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště,2,0,0,0,KADR:6006
+A95,R1951,S41,Brno – Moravské Bránice – Ivančice / Hrušovany nad Jevišovkou-Šanov,2,0,0,0,KADR:6041
+A95,R1958,S3/S51/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Níhov – Tišnov – Brno – Šakvice / Židlochovice - Šakvice – Břeclav,2,0,0,0,KADR:6003|KADR:6009|KADR:6051
+A95,R1957,S6/S91,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6006|KADR:6091
+A95,R1956,S5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
+A95,R1955,S2/S3,Březová nad Svitavou – Blansko – Brno – Křenovice horní nádraží - Níhov – Tišnov – Brno – Šakvice / Židlochovice,2,0,0,0,KADR:6002|KADR:6003
+A95,R1965,S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6009
+A95,R1964,R33,Cheb – Německo,2,0,0,0,KADR:33
+A95,R1963,S43,Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1043
+A95,R1962,S4/S43/U4,Neratovice – Kralupy nad Vltavou - Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:1043|KADR:4004
+A95,R1969,S82,Retz - Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
+A95,R1967,S82,Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
+A95,R1966,S6/S9/S91,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6006|KADR:6009|KADR:6091
+A95,R1961,S4,Brno – Zastávka u Brna,2,0,0,0,KADR:6004
+A95,R1976,U2,Chomutov - Cheb - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
+A95,R1975,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
+A95,R1974,S4/U54,Děčín – Hněvice - Praha – Kralupy nad Vltavou – Hněvice,2,0,0,0,KADR:1004|KADR:4054
+A95,R1973,U4,Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:4004
+A95,R1979,U2,Chomutov - Karlovy Vary - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
+A95,R1978,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Karlovy Vary,2,0,0,0,KADR:4002
+A95,R1977,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Karlovy Vary,2,0,0,0,KADR:4002
+A95,R1971,,Břeclav - Hohenau,2,0,0,0,
+A95,R1987,S3 Donau Moldau,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
+A95,R1986,,České Velenice - Gmünd NÖ,2,0,0,0,
+A95,R1985,,Gmünd NÖ - České Velenice,2,0,0,0,
+A95,R1984,R49 Sázava,Praha – Říčany – Benešov u Prahy – Tábor,2,0,0,0,KADR:1149
+A95,R1982,V10,Hradec Králové - Chlumec nad Cidlinou,2,0,0,0,KADR:5210
+A95,R1981,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Cheb,2,0,0,0,KADR:4002
+A95,R1980,,Chomutov - Karlovy Vary - Chomutov - Karlovy Vary,2,0,0,0,
+A95,R1917,,Cheb - Bad Brambach,2,0,0,0,
+A95,R1915,Ex1 Kysučan,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
+A95,R1910,Ex3 Metropolitan Slovenská strela,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
+A95,R1913,Ex7 Jižní expres,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
+A95,R4183,,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
+A101,R2854,,Hodonín - Znojmo,2,0,0,0,
+A95,R1929,,Schirnding - Aš město,2,0,0,0,
+A95,R1928,,Aš - Selb-Plößberg,2,0,0,0,
+A95,R1927,,Cheb - Selb-Plößberg,2,0,0,0,
+A95,R1926,,Selb-Plößberg - Aš,2,0,0,0,
+A95,R1920,,Cheb - Plesná,2,0,0,0,
+A95,R1923,,Schirnding - Cheb,2,0,0,0,
+A95,R1922,,Schirnding - Selb-Plößberg,2,0,0,0,
+A103,R2844,,Bohumín - Praha hlavní nádraží,2,0,0,0,
+A95,R1938,Slovakia,Čadca - Praha-Michle autovlak,2,0,0,0,
+A95,R1932,,Bohumín - Chałupki,2,0,0,0,
+A95,R1931,Ex5/Ex3 Berliner,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
+A95,R1930,U28,Děčín hl.n. – Bad Schandau – Sebnitz – Rumburk,2,0,0,0,KADR:4028
+A95,R1933,,Chałupki - Bohumín,2,0,0,0,
+A95,R1943,Carpatia,Bohumín - Chałupki,2,0,0,0,
+A95,R1941,Slovakia,Praha-Michle autovlak - Čadca,2,0,0,0,
+A95,R1947,Chopin,Chałupki - Břeclav,2,0,0,0,
+A95,R1945,Chopin,Břeclav - Chałupki,2,0,0,0,
+A95,R1944,Carpatia,Chałupki - Bohumín,2,0,0,0,
+A101,R2861,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava - Veselí nad Moravou - Hodonín,2,0,0,0,KADR:6091
+A95,R1998,nightjet,Břeclav - Bad Schandau,2,0,0,0,
+A95,R1990,S3 Vltava Dunaj,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
+A95,R1993,R17 Silva Nortica,Praha – Tábor – České Budějovice / Třeboň – České Velenice –  Rakousko,2,0,0,0,KADR:17
+A86,R4014,,Sušice - Klatovy,2,0,0,0,
+A95,R1839,S7,Praha – Beroun,2,0,0,0,KADR:1007
+A95,R1838,S22,Praha – Lysá nad Labem – Milovice,2,0,0,0,KADR:1022
+A95,R1833,S30,Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1030
+A95,R1832,S33,Mělník – Mladá Boleslav,2,0,0,0,KADR:1033
+A95,R1831,S33/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mělník – Mladá Boleslav,2,0,0,0,KADR:1033|KADR:1036
+A95,R1830,S2/S31,Mladá Boleslav – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1031
+A95,R1837,S9,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy,2,0,0,0,KADR:1009
+A95,R1836,S32,Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032
+A95,R1849,,N. Město na M. - Havlíčkův Brod,2,0,0,0,
+A95,R1844,S7 Berounka,Praha – Beroun,2,0,0,0,KADR:1007
+A95,R1848,,Žďár n.S. - Havlíčkův Brod,2,0,0,0,
+A95,R1845,T4 Cyklohráček,Praha-Zličín - Hostivice - Podlešín – Slaný,2,0,0,0,KADR:2004
+A95,R1854,Silvestrovský expres,Vimperk - Kubova Huť,2,0,0,0,
+A95,R1859,R10 Hradečan,Praha – Hradec Králové – Trutnov,2,0,0,0,KADR:10
+A95,R1858,R18 Zlínský expres,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
+A95,R1857,R9 Vysočina,Praha – Havlíčkův Brod – Brno / Jihlava,2,0,0,0,KADR:9
+A95,R1856,R18 Slovácký expres,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
+A108,R2795,,Ostrava-Vítkovice - Ostrava-Svinov,2,0,0,0,
+A95,R1851,Silvestrovský expres,Kubova Huť - Vimperk,2,0,0,0,
+A108,R2794,,Ostrava-Svinov - Ostrava-Vítkovice,2,0,0,0,
+A95,R1866,R20 Labe,Praha – Ústí nad Labem – Děčín,2,0,0,0,KADR:20
+A95,R1865,R15 Krušnohor,Praha – Ústí nad Labem – Karlovy Vary – Cheb,2,0,0,0,KADR:15
+A95,R1864,R15 Labe,Praha – Ústí nad Labem – Karlovy Vary – Cheb,2,0,0,0,KADR:15
+A95,R1863,R13 Moravan,Brno – Břeclav – Přerov – Olomouc,2,0,0,0,KADR:13
+A95,R1869,R19 Svitava,Praha – Česká Třebová – Brno,2,0,0,0,KADR:19
+A95,R1868,R10 Krakonoš,Praha – Hradec Králové – Trutnov,2,0,0,0,KADR:10
+A95,R1862,R13,Brno – Břeclav – Hodonín,2,0,0,0,KADR:6013
+A95,R1860,R16 Berounka,Praha – Plzeň – Klatovy – Železná Ruda,2,0,0,0,KADR:16
+A101,R2785,,Veselí nad Moravou - Strážnice,2,0,0,0,
+A95,R1805,S6,České Budějovice – Protivín – Písek město,2,0,0,0,KADR:3106
+A95,R1809,P1J,Strakonice – Horažďovice předměstí – Plzeň – Pňovany,2,0,0,0,KADR:3201
+A95,R1800,S1,Praha – Poříčany – Kolín,2,0,0,0,KADR:1001
+A95,R1803,S1,České Velenice – České Budějovice – Zliv – Dívčice – Strakonice,2,0,0,0,KADR:3101
+A95,R1802,S1/S20,Kolín – Světlá nad Sázavou - Praha – Poříčany – Kolín,2,0,0,0,KADR:1001|KADR:1020
+A95,R1819,S4/U4,Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:4004
+A95,R1818,S31,Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031
+A95,R1817,S31/S35,Mladá Boleslav město - Turnov - Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031|KADR:1035
+A95,R1816,S35,Mladá Boleslav město - Turnov,2,0,0,0,KADR:1035
+A95,R1810,,Jihlava město - Havlíčkův Brod,2,0,0,0,
+A95,R1815,S4,Praha – Kralupy nad Vltavou – Hněvice,2,0,0,0,KADR:1004
+A95,R1814,S23,Tábor – Jindřichův Hradec,2,0,0,0,KADR:3123
+A95,R1812,S3,Jindřichův Hradec – České Budějovice – Rybník – Horní Dvořiště / Lipno nad Vltavou,2,0,0,0,KADR:3103
+A95,R1829,S2/S31/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mladá Boleslav – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1031|KADR:1036
+A95,R1828,S30/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1030|KADR:1036
+A95,R1827,S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou,2,0,0,0,KADR:1036
+A95,R1822,S5,České Velenice – Veselí nad Lužnicí,2,0,0,0,KADR:3105
+A95,R1821,S80,Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080
+A95,R1820,S8,Praha – Vrané nad Vltavou – Čerčany,2,0,0,0,KADR:1008
+A95,R1826,S31/S36,Mladá Boleslav hl.n. – Lomnice nad Popelkou - Mladá Boleslav – Nymburk,2,0,0,0,KADR:1031|KADR:1036
+A95,R1825,S40/S43,Kralupy nad Vltavou – Slaný  - Neratovice – Kralupy nad Vltavou,2,0,0,0,KADR:1040|KADR:1043
+A95,R1824,S40,Kralupy nad Vltavou – Slaný ,2,0,0,0,KADR:1040
+A95,R1823,S40/U40,Kralupy nad Vltavou – Slaný  - Louny – Slaný,2,0,0,0,KADR:1040|KADR:4040
+A95,R4099,Krakonoš,Hradec Král. hl. n. - Jaroměř,2,0,0,0,
+A95,R4095,Hradečan,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
+A95,R4094,Krakonoš,Jaroměř - Chlumec nad Cidlinou,2,0,0,0,
+A95,R1877,Ex1 Cracovia,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
+A95,R1876,Ex1 Silesia,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
+A95,R1875,Ex4 Sobieski,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1874,Ex4 Polonia,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1879,Ex2 Valašský expres,Praha – Olomouc – Vsetín – Horní Lideč – Slovensko,2,0,0,0,KADR:2
+A95,R1873,Ex4 Moravia,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1872,Ex3 Vindobona,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
+A95,R1871,R18 Přerovský zubr,Praha – Olomouc – Luhačovice / Veselí nad Moravou,2,0,0,0,KADR:18
+A95,R1870,R19 Třebovka,Praha – Česká Třebová – Brno,2,0,0,0,KADR:19
+A95,R1888,Ex4 Danubius,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1886,Ex5/Ex3 Hungaria,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
+A95,R1885,Ex3/Ex5 Hungaria,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko - Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:3|KADR:5
+A95,R1889,Ex4 Porta Moravica,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1884,Ex5 Berliner,Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:5
+A95,R1882,Ex1 Ostravan,Praha – Ostrava – Návsí / Opava,2,0,0,0,KADR:1
+A95,R1881,Ex4 Báthory,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1899,Olza,Zebrzydowice - Bohumín,2,0,0,0,
+A95,R1898,Ex4 Prater,Rakousko / Slovensko – Břeclav – Přerov – Bohumín,2,0,0,0,KADR:4
+A95,R1897,Pendolino Košičan,Praha hlavní nádraží - Čadca,2,0,0,0,
+A95,R1890,Comenius,Zebrzydowice - Bohumín,2,0,0,0,
+A95,R1895,Pendolino Košičan,Čadca - Praha hlavní nádraží,2,0,0,0,
+A95,R1892,Comenius,Bohumín - Zebrzydowice,2,0,0,0,
+A101,R1724,R22,Kolín – Mladá Boleslav – Česká Lípa – Rumburk (– Šluknov),2,0,0,0,KADR:22
+A95,R4389,S15 Cvilín,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník - Ostrava – Krnov – Olomouc - Ostrava-Svinov - Jeseník,2,0,0,0,KADR:27|KADR:8015
+A101,R1725,S5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice (– Vlárský  průsmyk / ZSSK),2,0,0,0,KADR:7205
+A101,R1726,L3,Liberec - Stará Paka - Jaroměř / Nová Paka,2,0,0,0,KADR:5003
+A101,R1727,S6,Staré Město u Uherského Hradiště – Uherské Hradiště – Veselí nad Moravou,2,0,0,0,KADR:7206
+A98,R3051,S18,Bruntál – Malá Morávka,2,0,0,0,KADR:8018
+A95,R4387,Opavan,Opava východ - Vl.01435 PHAjih odj.,2,0,0,0,
+A95,R4388,S15 Cvilín,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník - Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27|KADR:8015
+A95,R3053,S57/S59 Hartenštejn,Protivec – Bochov - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:1059
+A101,R1723,L4,Mladá Boleslav – Česká Lípa – Jedlová (– Rumburk),2,0,0,0,KADR:5004
+A95,R4380,Ex32 Glacensis,Praha – Lichkov – Polsko,2,0,0,0,KADR:32
+A97,R4398,Kralovický rychlík,Kralovice u Rakovníka - Praha-Čakovice,2,0,0,0,
+A101,R1714,,Břeclav - Hrušovany nad Jevišovkou-Šanov,2,0,0,0,
+A101,R1715,,Hodonín - Hrušovany nad Jevišovkou-Šanov,2,0,0,0,
+A101,R1716,,Hodonín - Břeclav,2,0,0,0,
+A95,R4396,Slovakia,Bohumín - Čadca,2,0,0,0,
+A97,R4397,Kralovický rychlík,Praha-Čakovice - Kralovice u Rakovníka,2,0,0,0,
+A95,R4392,S10 Cvilín,Opava východ - Krnov - Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27|KADR:8010
+A95,R4393,Slovakia,Bohumín - Praha-Michle autovlak,2,0,0,0,
+A95,R4395,Slovakia,Praha-Michle autovlak - Bohumín,2,0,0,0,
+A101,R1711,,Hrušovany nad Jevišovkou-Šanov - Znojmo,2,0,0,0,
+A101,R1712,,Břeclav - Znojmo,2,0,0,0,
+A101,R1746,S22,(Vsetín -) Horní Lideč – Střelná (– ZSSK),2,0,0,0,KADR:7222
+A101,R1740,Sp5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:7250
+A101,R1741,S2,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
+A101,R1742,S53,(Uherský Brod –) Újezdec u Luhačovic – Luhačovice,2,0,0,0,KADR:7253
+A101,R1743,R24,Praha – Kladno – Rakovník,2,0,0,0,KADR:24
+A101,R1744,L31,Železný Brod – Tanvald,2,0,0,0,KADR:5031
+A101,R1745,,Bylnice - Horní Lideč,2,0,0,0,
+A101,R1738,S23,Vsetín – Velké Karlovice,2,0,0,0,KADR:7223
+A97,R4351,,Praha-Čakovice - Praha-Satalice,2,0,0,0,
+A97,R4352,,Praha-Satalice - Praha-Čakovice,2,0,0,0,
+A101,R1702,,Myjava - Hodonín - Myjava - Hodonín,2,0,0,0,
+A101,R1703,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava - Veselí nad Moravou - Hodonín - Veselí nad Moravou - Hodonín,2,0,0,0,KADR:6091
+A101,R1705,,Hodonín - Veselí nad Moravou,2,0,0,0,
+A101,R1707,P1J,Strakonice – Horažďovice předměstí – Plzeň – Pňovany,2,0,0,0,KADR:3201
+A101,R1700,,Vrbovce - Břeclav,2,0,0,0,
+A101,R1701,,Myjava - Břeclav,2,0,0,0,
+A88,R4386,,Praha-Holešovice - Bad Schandau,2,0,0,0,
+A95,R4377,,Prostějov hl. n. - Olomouc hl. n.,2,0,0,0,
+A92,R4373,,Kořenov - Jablonec nad Nisou,2,0,0,0,
+A92,R4374,,Jablonec nad Nisou - Kořenov,2,0,0,0,
+A92,R4372,,Liberec - Tanvald,2,0,0,0,
+A103,R1792,,Čadca - Praha hlavní nádraží,2,0,0,0,
+A103,R1795,,Čadca - Ostrava-Svinov,2,0,0,0,
+A103,R1796,,Praha hlavní nádraží - Čadca,2,0,0,0,
+A103,R1797,,Praha hlavní nádraží - Bohumín,2,0,0,0,
+A103,R1798,,Praha hlavní nádraží - Břeclav,2,0,0,0,
+A101,R1761,R14,Pardubice – Hradec Králové – Turnov – Liberec,2,0,0,0,KADR:14
+A103,R1762,Leo Express,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
+A101,R1751,S2 Hostýn,(Rožnov pod Radhoštěm –) Valašské Meziříčí – Vsetín – Horní Lideč – Bylnice,2,0,0,0,KADR:7202
+A101,R1752,R26,Praha – Zdice – Příbram – Písek – České Budějovice,2,0,0,0,KADR:26
+A101,R1753,,Kobylí na Moravě - Zaječí,2,0,0,0,
+A101,R1754,S52,(Brno -) Zaječí – Čejč – Hodonín,2,0,0,0,KADR:6052
+A101,R1755,R21,Praha – Mladá Boleslav – Turnov – Tanvald,2,0,0,0,KADR:21
+A101,R1756,,Hodonín - Zaječí,2,0,0,0,
+A103,R1783,,Břeclav - Praha hlavní nádraží,2,0,0,0,
+A103,R1777,Leo Express,Čadca - Praha hlavní nádraží,2,0,0,0,
+A103,R1772,Leo Express,Praha hlavní nádraží - Čadca,2,0,0,0,
+A96,R4429,,Rakovník - Most,2,0,0,0,
+A95,R4426,,Horní Planá - Český Krumlov,2,0,0,0,
+A95,R4427,,Český Krumlov - Horní Planá,2,0,0,0,
+A95,R4425,,Havlíčkův Brod - Hlinsko v Č.,2,0,0,0,
+A96,R4430,POCHOD ŽIVOTA,Most - Lužná u Rakovníka,2,0,0,0,
+A95,R4456,S2/S1/S2,Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8002|KADR:8002
+A95,R4457,S2/S9,Milovice – Lysá nad Labem – Praha – Říčany – Benešov u Prahy - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1009
+A95,R4452,S7/S2,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002|KADR:8007
+A95,R4453,R66 Gorol,Ostrava-Svinov – Bohumín – Karviná hl. n. – Český Těšín – Mosty u Jablunkova zast. – Čadca,2,0,0,0,KADR:8066
+A107,R4044,,Kroměříž - Tovačov,2,0,0,0,
+A107,R4045,,Tovačov - Kroměříž,2,0,0,0,
+A95,R4408,R54,Brno hl. n. - Třebíč - Brno – Náměšť nad Oslavou,2,0,0,0,KADR:6054
+A95,R4409,S81,Znojmo - Jihlava - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A95,R4407,R44,Praha – Kralupy nad Vltavou,2,0,0,0,KADR:1144
+A97,R4400,T10 Bezdězský rychlík,Praha hl. n. - Doksy - Praha-Vršovice – Mikulášovice,2,0,0,0,KADR:2010
+A95,R4403,Ex41 Slovan,Praha  – Olomouc – Břeclav (– Slovensko),2,0,0,0,KADR:41
+A95,R4419,,Hlinsko v Č. - Pardubice centrum,2,0,0,0,
+A95,R4417,,Pardubice centrum - Hradec Král. hl. n.,2,0,0,0,
+A95,R4418,,Havlíčkův Brod - Pardubice centrum,2,0,0,0,
+A95,R4411,S14,Slavonice - Jihlava město - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R4413,S14,"Návr.voz.km 52,900 - Havlíčkův Brod - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R4410,S81,Znojmo - Havlíčkův Brod - Znojmo – Moravské Budějovice,2,0,0,0,KADR:6081
+A95,R4282,,Svitavy - Česká Třebová,2,0,0,0,
+A95,R4245,,Karlovy Vary - Mariánské Lázně,2,0,0,0,
+A102,R1690,,Międzylesie - Lichkov,2,0,0,0,
+A102,R1683,,Moravský Karlov - Králíky,2,0,0,0,
+A102,R1685,,Jablonné nad Orlicí - Letohrad,2,0,0,0,
+A102,R1686,,Moravský Karlov - Dolní Lipka,2,0,0,0,
+A102,R1689,,Lichkov - Międzylesie,2,0,0,0,
+A102,R1680,,Králíky - Letohrad,2,0,0,0,
+A100,R1673,RegioJet,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
+A100,R1675,RegioJet,Bohumín - Praha-Zahradní Město,2,0,0,0,
+A100,R1676,RegioJet,Čadca - Praha hlavní nádraží,2,0,0,0,
+A100,R1679,RegioJet,Ostrava hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
+A101,R1696,R14,Ústí nad Labem – Česká Lípa – Liberec,2,0,0,0,KADR:94
+A101,R1697,,Liberec - Ústí n. L. hl. n.,2,0,0,0,
+A101,R1698,,Velká nad Veličkou - Strážnice,2,0,0,0,
+A100,R1672,,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
+A101,R1661,,Myjava - Hodonín,2,0,0,0,
+A101,R1662,,Vrbovce - Veselí nad Moravou,2,0,0,0,
+A101,R1663,,Myjava - Veselí nad Moravou,2,0,0,0,
+A100,R1667,,Praha hlavní nádraží - Čadca,2,0,0,0,
+A101,R1660,,Vrbovce - Hodonín,2,0,0,0,
+A101,R1658,,Javorník nad Veličkou zastávka - Hodonín,2,0,0,0,
+A101,R1659,,Javorník nad Veličkou zastávka - Veselí nad Moravou,2,0,0,0,
+A95,R4307,,Neratovice - Mělník,2,0,0,0,
+A95,R4303,Jihlava,Horní Cerekev - Jihlava,2,0,0,0,
+A95,R4314,,Rantířov - Jihlava,2,0,0,0,
+A95,R4327,,Bechyně - Tábor,2,0,0,0,
+A87,R3000,,Jindřiš - Jindřichův Hradec-JHMD,2,0,0,0,
+A95,R4336,,Jihlava - Horní Cerekev,2,0,0,0,
+A95,R4337,Rožmberk,Okříšky - Horní Cerekev,2,0,0,0,
+A92,R3296,,Kořenov - Liberec,2,0,0,0,
+A94,R4589,Podřípská Střela,Zlonice - Ctiněves,2,0,0,0,
+A95,R4583,S14,"Návr.voz.km 52,900 - Jihlava - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R4584,S14,"Návr.voz.km 52,900 - Sedlejov - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R4580,S14,Dačice - Jihlava město - Slavonice – Telč,2,0,0,0,KADR:3114
+A95,R4581,S14,"Návr.voz.km 52,900 - Jihlava město - Slavonice – Telč",2,0,0,0,KADR:3114
+A95,R4582,,Telč - Dobronín,2,0,0,0,
+A95,R4595,S7/S21,Frýdek–Místek – Český Těšín – karviná hl.n.  –  Bohumín  – Ostrava–Svinov - Český Těšín – Cieszyn,2,0,0,0,KADR:8007|KADR:8021
+A95,R4596,S21,Český Těšín – Cieszyn,2,0,0,0,KADR:8021
+A94,R4591,Podřípská Střela,Zlonice - Straškov,2,0,0,0,
+A95,R3260,Slovan,Břeclav - Praha hlavní nádraží,2,0,0,0,
+A94,R4592,Podřípská Střela,Ctiněves - Zlonice,2,0,0,0,
+A94,R4593,Podřípská Střela,Straškov - Zlonice,2,0,0,0,
+A94,R4594,Podřípská Střela,Zlonice - Louny,2,0,0,0,
+A94,R4590,Podřípská Střela,Louny - Zlonice,2,0,0,0,
+A95,R3285,Slovan,Praha hlavní nádraží - Břeclav,2,0,0,0,
+A95,R4618,,Nejdek - Nové Hamry,2,0,0,0,
+A95,R4619,,"Karlovy Vary dolní n. - Návr.voz.km 29,225",2,0,0,0,
+A95,R2009,nightjet,Bad Schandau - Břeclav,2,0,0,0,
+A95,R2018,S20,Jihlava město - Kolín - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
+A95,R2017,S20,Kolín – Světlá nad Sázavou - Žďár n.S. - Kolín,2,0,0,0,KADR:1020
+A95,R2012,Ex5 Canopus,Praha – Ústí nad Labem – Děčín – Německo,2,0,0,0,KADR:5
+A95,R2011,nightjet,Bad Schandau - Ústí nad Labem hlavní nádraží,2,0,0,0,
+A95,R2016,S20,Havlíčkův Brod - Kolín - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
+A95,R2013,Ex3 Metropol,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
+A95,R2029,,Karlovy Vary - Cheb,2,0,0,0,
+A95,R2021,S20,Jihlava město - Čáslav - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
+A95,R2027,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Cheb,2,0,0,0,KADR:4002
+A95,R2026,R42,Praha – Lysá nad Labem – Nymburk – Kolín,2,0,0,0,KADR:1142
+A95,R2024,S20,Havlíčkův Brod - Čáslav - Kolín – Světlá nad Sázavou,2,0,0,0,KADR:1020
+A95,R2039,M7,Olomouc – Přerov – Hustopeče nad Bečvou – Vsetín,2,0,0,0,KADR:7107
+A95,R2034,P1Z,Plzeň – Mariánské Lázně,2,0,0,0,KADR:3200
+A95,R2032,U2,Chomutov - Loket - Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
+A95,R2031,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary,2,0,0,0,KADR:4002
+A95,R2038,S32/U32,Ústí nad Labem – Mělník – Lysá nad Labem - Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032|KADR:4032
+A95,R2036,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Kadaň-Prunéřov - Mariánské Lázně,2,0,0,0,KADR:4002
+A95,R2035,U2,Chomutov – Klášterec nad Ohří – Karlovy Vary - Klášterec nad Ohří - Mariánské Lázně,2,0,0,0,KADR:4002
+A95,R2030,,Karlovy Vary dolní n. - Sokolov,2,0,0,0,
+A95,R4620,,"Karlovy Vary - Návr.voz.km 29,225",2,0,0,0,
+A95,R4637,S57/S59,Protivec – Bochov - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1057|KADR:1059
+A95,R4657,T5,Roudnice n.L. – Straškov – Libochovice,2,0,0,0,KADR:4105
+A95,R4658,L31,Železný Brod – Tanvald,2,0,0,0,KADR:5031
+A95,R4659,S33 Břidlice,Bohumín  – Ostrava hl.n. – Ostrava–Svinov – Suchdol nad Odrou – Odry – Vítkov – Budišov nad Budišovkou,2,0,0,0,KADR:8033
+A95,R4656,T11,Děčín hl.n. – Telnice,2,0,0,0,KADR:4111
+A95,R4466,,Česká Třebová - Přelouč,2,0,0,0,
+A95,R4462,,Skuteč - Pardubice centrum - Skuteč - Pardubice centrum,2,0,0,0,
+A95,R4465,,Březová n. Svit. - Česká Třebová,2,0,0,0,
+A95,R4461,,Skuteč - Pardubice centrum,2,0,0,0,
+A95,R4485,S31,Bystřice nad Pernštejnem - Havlíčkův Brod - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6031
+A95,R4499,Silvestrovský expres,České Budějovice - Kubova Huť,2,0,0,0,
+A95,R4495,S4/U4/U54,Děčín – Hněvice - Praha – Kralupy nad Vltavou – Hněvice - Ústí nad Labem hl.n. – Roudnice nad Labem – Hněvice,2,0,0,0,KADR:1004|KADR:4004|KADR:4054
+A95,R4548,S3/S33,Mělník – Mladá Boleslav - Praha - Neratovice – Mělník,2,0,0,0,KADR:1003|KADR:1033
+A91,R4545,T8,(Děčín hl.n. -) Ústí nad Labem hl.n. – Moldava v Krušných horách,2,0,0,0,KADR:4108
+A92,R4540,HISTORICKÝ MOTORÁČEK,Harrachov - Tanvald,2,0,0,0,
+A92,R4541,HISTORICKÝ MOTORÁČEK,Kořenov - Tanvald,2,0,0,0,
+A95,R3222,,Žihle - Blatno u Jesenice,2,0,0,0,
+A95,R4553,,Karlovy Vary - Sokolov,2,0,0,0,
+A86,R4572,S17,Milotice nad Opavou – Vrbno pod Pradědem,2,0,0,0,KADR:8017
+A95,R4578,,Telč - Jihlava,2,0,0,0,
+A95,R4579,,Telč - Jihlava město,2,0,0,0,
+A86,R4588,T3,Ústí n.L. – Velké Březno,2,0,0,0,KADR:4103
+A95,R3242,Metropol,Brno hl. n. - Česká Třebová,2,0,0,0,
+A95,R4571,R12/Sp4,Brno – Nezamyslice – Kojetín - Bystřice pod Hostýnem - Brno hl. n. - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:6012|KADR:7240
+A95,R4507,Kleť,Kájov - České Budějovice,2,0,0,0,
+A95,R4508,Kleť,České Budějovice - Kájov,2,0,0,0,
+A95,R4503,,Nové Údolí - Černá v Pošumaví,2,0,0,0,
+A95,R4504,,Černá v Pošumaví - Volary,2,0,0,0,
+A87,R4512,Hvozdnický Express,Opava východ - Svobodné Heřmanice,2,0,0,0,
+A95,R4505,,Nové Údolí - Nová Pec,2,0,0,0,
+A87,R4513,Hvozdnický Express,Svobodné Heřmanice - Opava východ,2,0,0,0,
+A95,R4506,,Nová Pec - Volary,2,0,0,0,
+A95,R4500,Silvestrovský expres,Kubova Huť - České Budějovice,2,0,0,0,
+A95,R4501,,Volary - Český Krumlov,2,0,0,0,
+A95,R4502,,Český Krumlov - Volary,2,0,0,0,
+A99,R4514,ZUBAČKA 2027,Kořenov - Tanvald,2,0,0,0,
+A99,R4515,ZUBAČKA 2027,Harrachov - Kořenov,2,0,0,0,
+A99,R4516,ZUBAČKA 2027,Harrachov - Tanvald,2,0,0,0,
+A99,R4517,ZUBAČKA 2027,Tanvald - Kořenov,2,0,0,0,
+A92,R4519,,Turnov - Martinice v Krkonoších,2,0,0,0,
+A96,R4510,T7,Chomutov - Cranzahl - Chomutov – Vejprty,2,0,0,0,KADR:4107
+A96,R4511,T7,Chomutov – Vejprty - Most - Cranzahl,2,0,0,0,KADR:4107
+A92,R4528,ZUBAČKA 2027,Kořenov - Tanvald,2,0,0,0,
+A92,R4529,ZUBAČKA 2027,Tanvald - Harrachov,2,0,0,0,
+A92,R4524,,Turnov - Semily,2,0,0,0,
+A92,R4525,,Rovensko pod Troskami - Turnov,2,0,0,0,
+A92,R4526,PARNÍ VLAKY NA ZUBAČCE,Kořenov - Harrachov,2,0,0,0,
+A92,R4527,PARNÍ VLAKY NA ZUBAČCE,Harrachov - Kořenov,2,0,0,0,
+A92,R4520,,Martinice v Krkonoších - Turnov,2,0,0,0,
+A92,R4521,,Martinice v Krkonoších - Rokytnice nad Jizerou,2,0,0,0,
+A92,R4522,,Rokytnice nad Jizerou - Martinice v Krkonoších,2,0,0,0,
+A92,R4536,HISTORICKÝ MOTORÁČEK,Tanvald - Kořenov,2,0,0,0,
+A92,R4538,HISTORICKÝ MOTORÁČEK,Tanvald - Harrachov,2,0,0,0,
+A92,R4531,ZUBAČKA 2027,Kořenov - Harrachov,2,0,0,0,
+A92,R4532,ZUBAČKA 2027,Harrachov - Tanvald,2,0,0,0,
+A92,R4533,HISTORICKÝ MOTORÁČEK,Kořenov - Liberec,2,0,0,0,
+A92,R4534,HISTORICKÝ MOTORÁČEK,Liberec - Kořenov,2,0,0,0,
+A92,R4530,ZUBAČKA 2027,Harrachov - Kořenov,2,0,0,0,
+A95,R2188,R31 Rožmberk,České Budějovice - Plzeň,2,0,0,0,KADR:31
+A95,R2187,R31 Bezdrev,České Budějovice - Plzeň,2,0,0,0,KADR:31
+A95,R2186,R11 Rožmberk,Brno - Jihlava - České Budějovice,2,0,0,0,KADR:11
+A95,R2185,R11 Jihlava,Brno - Jihlava - České Budějovice,2,0,0,0,KADR:11
+A95,R2189,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
+A95,R2184,S3/S30,Praha - Neratovice – Mělník - Všetaty - Mladá Boleslav město,2,0,0,0,KADR:1003|KADR:1030
+A95,R2183,S3,Praha - Neratovice – Mělník,2,0,0,0,KADR:1003
+A95,R2182,V4 Krakonoš,Pardubice - Hradec Králové - Jaroměř - Trutnov - Svoboda nad Úpou,2,0,0,0,KADR:5204
+A95,R2181,V4,Pardubice - Hradec Králové - Jaroměř - Trutnov - Svoboda nad Úpou,2,0,0,0,KADR:5204
+A95,R2199,P2,Hořovice – Rokycany – Plzeň – Klatovy,2,0,0,0,KADR:3202
+A95,R2198,S70,Beroun – Kařez,2,0,0,0,KADR:1070
+A95,R2197,P2/S70,Beroun – Kařez - Hořovice – Rokycany – Plzeň – Klatovy,2,0,0,0,KADR:1070|KADR:3202
+A95,R2196,S15,Krnov – Třemešná ve Slezsku – Jindřichov ve Slezsku – Mikulovice – Jeseník,2,0,0,0,KADR:8015
+A95,R2195,S19,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.),2,0,0,0,KADR:8019
+A95,R2194,S10,Krnov – Milotice nad Opavou – Bruntál – Moravský Beroun / Rýmařov – (Olomouc hl. n.) - Opava východ - Krnov,2,0,0,0,KADR:8010|KADR:8019
+A95,R2193,S10,Opava východ - Krnov,2,0,0,0,KADR:8010
+A95,R2192,S6,Ostrava hl.n. – Frýdek-Místek – Frenštát pod Radhoštěm – Valašské Meziříčí,2,0,0,0,KADR:8006
+A100,R4440,RegioJet,Praha-Zahradní Město - Brno hlavní nádraží,2,0,0,0,
+A101,R4435,S8,Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008
+A101,R4436,R13/S8/S82 Expres-Pálava-Podyjí,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6013|KADR:6082
+A101,R4433,R13/S8/S82 Expres Pálava-Podyjí ,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6013|KADR:6082
+A101,R4434,R13/S8,Brno – Břeclav – Hodonín - Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008|KADR:6013
+A101,R4439,R13,Brno – Břeclav – Hodonín,2,0,0,0,KADR:6013
+A101,R4437,S8 Expres-Pálava-Podyjí,Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008
+A101,R4438,S41,Brno – Moravské Bránice – Ivančice / Hrušovany nad Jevišovkou-Šanov,2,0,0,0,KADR:6041
+A104,R4428,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
+A103,R4424,Leo Express,Břeclav - Praha hlavní nádraží,2,0,0,0,
+A95,R3515,,Volary - Lenora,2,0,0,0,
+A95,R3516,,Lenora - Volary,2,0,0,0,
+A101,R4455,S9/S91,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6009|KADR:6091
+A103,R4451,Leo Express,Petrovice u Karviné - Praha hlavní nádraží,2,0,0,0,
+A101,R4454,S91,Hodonín – Strážnice – Veselí nad Moravou – Velká nad Veličkou – Vrbovce – Myjava,2,0,0,0,KADR:6091
+A95,R3528,,Valašské Meziříčí - Rožnov pod Radhoštěm,2,0,0,0,
+A103,R4444,Leo Express,Čadca - Praha-Holešovice,2,0,0,0,
+A103,R4445,Leo Express,Praha hlavní nádraží - Břeclav,2,0,0,0,
+A103,R4448,Leo Express,Brno hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
+A118,R4431,,Pardubice-Rosice nad Labem - Bílá Třemešná,2,0,0,0,
+A103,R4446,Leo Express,Praha hlavní nádraží - Brno hlavní nádraží,2,0,0,0,
+A100,R4449,RegioJet,Ostrava hlavní nádraží - Praha-Zahradní Město,2,0,0,0,
+A118,R4432,,Bílá Třemešná - Pardubice-Rosice nad Labem,2,0,0,0,
+A117,R4405,Ex36 Bavorský Express,Praha hl. n. - Furth im Wald - Praha – Plzeň – Domažlice – Německo                                                       ,2,0,0,0,KADR:36
+A117,R4406,Ex36 Bavorský Express,Praha – Plzeň – Domažlice – Německo                                                       ,2,0,0,0,KADR:36
+A117,R4404,Ex36 Bavorský Express,Praha – Plzeň – Domažlice – Německo                                                        - Praha-Holešovice - Furth im Wald,2,0,0,0,KADR:36
+A100,R4401,U51,Ústí nad Labem hl.n. – Most – Chomutov – Klášterec nad Ohří,2,0,0,0,KADR:4051
+A100,R4402,U54,Děčín – Hněvice,2,0,0,0,KADR:4054
+A95,R2259,S3/S51,Níhov – Tišnov – Brno – Šakvice / Židlochovice - Šakvice – Břeclav,2,0,0,0,KADR:6003|KADR:6051
+A95,R2254,S8,"Ostrava střed / Bohumín – Ostrava hl.n. – Ostrava–Svinov – Studénka – Mošnov, Ostrava Airport – Štramberk – Veřovice",2,0,0,0,KADR:8008
+A95,R2258,S27,Čáslav – Třemošnice,2,0,0,0,KADR:1027
+A95,R2255,R41 Vrchlice,Praha – Kolín – Kutná Hora,2,0,0,0,KADR:1141
+A95,R2265,Sp5,Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:7250
+A95,R2264,S6/Sp5 Javořina,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:6006|KADR:7250
+A95,R2263,S6/Sp5,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Staré Město u Uherského Hradiště – Uherské Hradiště – Újezdec u Luhačovic – Bojkovice – Bylnice,2,0,0,0,KADR:6006|KADR:7250
+A95,R2269,,Břeclav - Lednice,2,0,0,0,
+A95,R2268,R49/S80 Posázaví,Praha – Říčany – Benešov u Prahy – Tábor - Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080|KADR:1149
+A95,R2266,S3/S31 Pernštejn,Brno hl. n. - Žďár n.S. - Níhov – Tišnov – Brno – Šakvice / Židlochovice - Tišnov – Nedvědice – Rovné-Divišov,2,0,0,0,KADR:6003|KADR:6031
+A95,R2261,S21,Skalice nad Svitavou – Boskovice – Velké Opatovice,2,0,0,0,KADR:6021
+A95,R2260,S51,Šakvice – Břeclav,2,0,0,0,KADR:6051
+A95,R2276,R43 Jizera,Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1143
+A95,R2274,R43/S35 Jizera,Mladá Boleslav město - Turnov - Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1035|KADR:1143
+A95,R2273,S80 Želivka,Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080
+A95,R2279,R45/S50/S57,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec - Rakovník - Blatno u Jesenice – Žlutice,2,0,0,0,KADR:1050|KADR:1057|KADR:1145
+A95,R2278,R44/S40,Kralupy nad Vltavou – Slaný  - Praha – Kralupy nad Vltavou,2,0,0,0,KADR:1040|KADR:1144
+A95,R2277,R43/S3 Jizera,Praha - Neratovice – Mělník - Praha – Neratovice – Mladá Boleslav,2,0,0,0,KADR:1003|KADR:1143
+A95,R2272,R49/S80 Želivka,Praha – Říčany – Benešov u Prahy – Tábor - Čerčany - Zruč nad Sázavou,2,0,0,0,KADR:1080|KADR:1149
+A95,R2271,V34,Teplice nad Metují - Adršpach - Trutnov,2,0,0,0,KADR:5234
+A95,R2270,,Lednice - Břeclav,2,0,0,0,
+A95,R2206,S22,Březová nad Svitavou – Letovice - Letovice - Česká Třebová,2,0,0,0,KADR:6022
+A95,R2209,,Žďárec u Skutče - Pardubice hl. n.,2,0,0,0,
+A95,R2208,,Hlinsko v Č. - Pardubice hl. n.,2,0,0,0,
+A109,R4479,Porciunkule,Hostinné - Trutnov hlavní nádraží,2,0,0,0,
+A109,R4477,Porciunkule,Hostinné - Vrchlabí,2,0,0,0,
+A109,R4478,Porciunkule,Vrchlabí - Hostinné,2,0,0,0,
+A95,R2203,V6 Krakonoš,Pardubice centrum - Jaroměř - Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
+A95,R2201,V6,Pardubice centrum - Jaroměř - Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
+A109,R4475,Porciunkule,Vrchlabí - Trutnov hlavní nádraží,2,0,0,0,
+A109,R4476,Porciunkule,Trutnov hlavní nádraží - Vrchlabí,2,0,0,0,
+A101,R4471,S8/S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov - Břeclav – Mikulov na Moravě – Znojmo,2,0,0,0,KADR:6008|KADR:6009
+A101,R4472,S9,Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6009
+A101,R4473,S82,Znojmo – Šatov – Retz,2,0,0,0,KADR:6082
+A101,R4474,S8/S82,Břeclav – Mikulov na Moravě – Znojmo - Znojmo – Šatov – Retz,2,0,0,0,KADR:6008|KADR:6082
+A95,R2218,,Havlíčkův Brod - Žďárec u Skutče,2,0,0,0,
+A95,R2216,,Slatiňany - Pardubice hl. n.,2,0,0,0,
+A95,R2213,,Havlíčkův Brod - Pardubice hl. n.,2,0,0,0,
+A95,R2229,S4,Kojetín – Kroměříž – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7204
+A95,R2228,Ex6 Západní expres,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
+A95,R2221,S22,Březová nad Svitavou – Letovice,2,0,0,0,KADR:6022
+A95,R2222,S22,Březová nad Svitavou – Letovice - Letovice - Svitavy,2,0,0,0,KADR:6022
+A100,R4496,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
+A100,R4497,S32/U32,Ústí nad Labem – Mělník – Lysá nad Labem - Štětí – Všetaty – Lysá nad Labem,2,0,0,0,KADR:1032|KADR:4032
+A95,R2237,Dny NATO,"Mošnov, Ostrava Airport - Olomouc hlavní nádraží",2,0,0,0,
+A95,R2232,S4,"Petrovice u Karviné – Karviná hl. n. – Dětmarovice – Bohumín - Ostrava-Svinov - Studénka - Mošnov, Ostrava Airport",2,0,0,0,KADR:8004
+A95,R2231,S2,Opava východ – Ostrava–Svinov – Ostrava střed – Havířov – Český Těšín – Mosty u Jablunkova – Mosty u Jablunkova zastávka,2,0,0,0,KADR:8002
+A95,R2230,S43,Bystřice pod Hostýnem – Kroměříž – Zborovice / Kojetín,2,0,0,0,KADR:7243
+A95,R2235,S9 Gorol,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009
+A95,R2234,S9,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín - Ostrava–Svinov – Ostrava-Vítkovice – Ostrava-Kunčice,2,0,0,0,KADR:8001|KADR:8009
+A95,R2233,S9,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n. - Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín,2,0,0,0,KADR:8009|KADR:8061
+A109,R4480,Porciunkule,Trutnov hlavní nádraží - Kunčice nad Labem,2,0,0,0,
+A109,R4481,Porciunkule,Kunčice nad Labem - Trutnov hlavní nádraží,2,0,0,0,
+A95,R2089,M1,Nezamyslice – Prostějov – Olomouc – Zábřeh na Moravě – Šumperk – Kouty nad Desnou,2,0,0,0,KADR:7101
+A95,R2087,M2,Nezamyslice – Přerov – Olomouc – Uničov – Šumperk,2,0,0,0,KADR:7102
+A95,R2086,M20,"Olomouc – Šumperk, Přerov – Olomouc",2,0,0,0,KADR:7120
+A95,R2081,U11,Česká Lípa – Litoměřice h.n. – Lovosice – Louny – Postoloprty,2,0,0,0,KADR:4011
+A95,R2083,M5,Olomouc – Moravský Beroun,2,0,0,0,KADR:7105
+A95,R2082,Dny NATO,"Olomouc hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
+A95,R2092,M2/S71,Nezamyslice – Přerov – Olomouc – Uničov – Šumperk - Vyškov na Moravě – Nezamyslice,2,0,0,0,KADR:6071|KADR:7102
+A95,R2045,Ex7 Pendolino,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
+A95,R2043,Ex6 Bavorský expres,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
+A95,R2042,M6,Šumperk – Jeseník,2,0,0,0,KADR:7106
+A95,R2048,Ex6 Pendolino,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
+A95,R2046,Opavan,Opava východ - Praha Jih,2,0,0,0,
+A95,R2056,Pendolino,Praha hlavní nádraží - Bohumín,2,0,0,0,
+A95,R2055,Pendolino,Bohumín - Praha hlavní nádraží,2,0,0,0,
+A95,R2053,Pendolino,Ostrava hlavní nádraží - Praha hlavní nádraží,2,0,0,0,
+A95,R2059,Colours Expres,Ostrava střed - Praha hlavní nádraží,2,0,0,0,
+A95,R2057,Ex6 Ostravan,Praha – Plzeň – Cheb,2,0,0,0,KADR:6
+A95,R2051,Pendolino,Praha hlavní nádraží - Ostrava hlavní nádraží,2,0,0,0,
+A95,R2067,S2/S21,Nymburk – Kopidlno – Jičín - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1021
+A95,R2065,S2,Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002
+A95,R2069,S12/S2,Poříčany – Nymburk - Praha – Lysá nad Labem – Kolín,2,0,0,0,KADR:1002|KADR:1012
+A95,R2068,S21,Nymburk – Kopidlno – Jičín,2,0,0,0,KADR:1021
+A95,R2063,Colours Expres,Praha hlavní nádraží - Ostrava střed,2,0,0,0,
+A95,R2062,S7 Brdy,Praha – Beroun,2,0,0,0,KADR:1007
+A95,R2060,Ex3 Brněnský drak,Praha – Pardubice – Brno – Břeclav – Rakousko / Slovensko,2,0,0,0,KADR:3
+A95,R2078,P14,Tachov – Planá u Mariánských Lázní,2,0,0,0,KADR:3214
+A95,R2077,P32/P33,Domažlice – Tachov - Holýšov – Staňkov – Poběžovice,2,0,0,0,KADR:3232|KADR:3233
+A95,R2076,P33,Domažlice – Tachov,2,0,0,0,KADR:3233
+A95,R2075,Ex7 Budvar,Praha – Tábor – Č. Budějovice – Rakousko / Český Krumlov,2,0,0,0,KADR:7
+A95,R2079,S66,Březnice – Protivín,2,0,0,0,KADR:3166
+A95,R2070,S12,Poříčany – Nymburk,2,0,0,0,KADR:1012
+A95,R2073,P3,Plzeň – Domažlice město,2,0,0,0,KADR:3203
+A95,R2072,V42,Trutnov - Vrchlabí / Jilemnice / Stará Paka,2,0,0,0,KADR:5242
+A95,R2071,L5,Stará Paka - Lomnice nad Popelkou - Ploužnice,2,0,0,0,KADR:5005
+A95,R2129,S50,Kladno – Rakovník,2,0,0,0,KADR:1050
+A95,R2128,S5/S50,Kladno – Rakovník - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005|KADR:1050
+A95,R2127,,Ústí n.L. západ - Děčín hl. n.,2,0,0,0,
+A95,R2121,P4,Plzeň hl. n. - Blatno u Jesenice - Plzeň – Žihle,2,0,0,0,KADR:3204
+A95,R2120,P4,Plzeň – Žihle,2,0,0,0,KADR:3204
+A95,R2126,U3,Děčín hl.n. – Ústí nad Labem hl.n. – Teplice v Čechách – Litvínov,2,0,0,0,KADR:4003
+A95,R2125,U7,Děčín – Ústí nad Labem-Střekov – Ústí nad Labem západ,2,0,0,0,KADR:4007
+A95,R2123,U32,Ústí nad Labem – Mělník – Lysá nad Labem,2,0,0,0,KADR:4032
+A100,R4399,U1,Děčín hl.n. – Ústí nad Labem hl.n. – Most – Chomutov – Kadaň předměstí,2,0,0,0,KADR:4001
+A95,R2139,M11,Zábřeh na Moravě - Česká Třebová - Zábřeh na Moravě – Hoštejn,2,0,0,0,KADR:7111
+A95,R2138,M11,Zábřeh na Moravě - Rudoltice v Čechách - Zábřeh na Moravě – Hoštejn,2,0,0,0,KADR:7111
+A101,R4390,L35,(Jičín -) Libuň – Turnov – Malá Skála / Liberec,2,0,0,0,KADR:5035
+A100,R4391,R23,Kolín – Mělník – Ústí nad Labem,2,0,0,0,KADR:23
+A95,R2133,V51,Lomnice nad Popelkou - Stará Paka - Chlumec nad Cidlinou - Městec Králové,2,0,0,0,KADR:5251
+A95,R2132,V40,Trutnov – Svoboda nad Úpou,2,0,0,0,KADR:5240
+A95,R2131,S5,Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005
+A95,R2130,S45/S5,Kralupy nad Vltavou – Kladno - Praha – Kladno – Kladno-Ostrovec,2,0,0,0,KADR:1005|KADR:1045
+A95,R2137,R61,Krnov – Opava východ – Ostrava–Svinov – Ostrava hl.n.,2,0,0,0,KADR:8061
+A95,R2135,S9,Ostrava-Svinov - Ostrava-Vítkovice – Ostrava-Kunčice – Havířov - Český Těšín,2,0,0,0,KADR:8009
+A116,R4376,,Starý Plzenec - Sokolov,2,0,0,0,
+A105,R4385,Na výlet k Táboru!,Lomnice nad Popelkou - Libuň,2,0,0,0,
+A116,R4375,,Sokolov - Starý Plzenec,2,0,0,0,
+A95,R2149,V22,Týniště nad Orlicí - Choceň,2,0,0,0,KADR:5222
+A95,R2143,V6 Krakonoš,Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
+A95,R2142,,Hradec Král. hl. n. - Jaroměř,2,0,0,0,
+A95,R2141,V6,Pardubice – Hradec Králové – Jaroměř,2,0,0,0,KADR:5206
+A95,R2148,L34,Liberec – Turnov – Rovensko pod Troskami,2,0,0,0,KADR:5034
+A95,R2147,RE20,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
+A95,R2146,RE20 Vánoční kometa,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
+A95,R2145,RE20 Letní kometa,Dresden – Ústí nad Labem – Litoměřice město,2,0,0,0,KADR:4920
+A95,R2140,S6/S9,Brno – Kyjov – Veselí nad Moravou – Staré Město u Uh. Hradiště - Břeclav – Hodonín – Staré Město u Uh. Hradiště – Otrokovice – Hulín – Přerov,2,0,0,0,KADR:6006|KADR:6009
+A95,R2151,V25,"Meziměstí - Teplice nad Metují - Hronov - Náchod - Týniště nad Orlicí - Choceň, Opočno - Dobruška",2,0,0,0,KADR:5225
+A95,R2150,V20,Hradec Králové - Týniště nad Orlicí - Borohrádek,2,0,0,0,KADR:5220
+A95,R3422,,Volary - Nové Údolí,2,0,0,0,
+A105,R4383,Na výlet k Táboru!,Libuň - Lomnice nad Popelkou,2,0,0,0,
+A105,R4384,Na výlet k Táboru!,Lomnice nad Popelkou - Turnov,2,0,0,0,
+A105,R4381,Na výlet k Táboru!,Turnov - Mnichovo Hradiště,2,0,0,0,
+A105,R4382,Na výlet k Táboru!,Mnichovo Hradiště - Lomnice nad Popelkou,2,0,0,0,
+A95,R2108,Dny NATO,"Mošnov, Ostrava Airport - Praha hlavní nádraží",2,0,0,0,
+A95,R2106,P34,Domažlice – Furth im Wald,2,0,0,0,KADR:3234
+A95,R2105,R12 Bouzov,Brno – Olomouc – Šumperk / Jeseník,2,0,0,0,KADR:12
+A95,R2109,Dny NATO,"Praha hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
+A95,R2100,S71,Vyškov na Moravě – Nezamyslice,2,0,0,0,KADR:6071
+A95,R2104,R27 Praděd,Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27
+A95,R2103,R27 Cvilín,Ostrava – Krnov – Olomouc,2,0,0,0,KADR:27
+A95,R2102,Sp4,Bystřice pod Hostýnem - Olomouc hl. n. - Kojetín – Hulín – Valašské Meziříčí – Rožnov pod Radhoštěm,2,0,0,0,KADR:7240
+A95,R3430,,Rožnov pod Radhoštěm - Valašské Meziříčí,2,0,0,0,
+A100,R4379,R9 RegioJet,Praha – Havlíčkův Brod – Brno / Jihlava,2,0,0,0,KADR:9
+A95,R2119,P24,Klatovy – Železná Ruda-Alžbětín,2,0,0,0,KADR:3224
+A95,R2118,V50,Hradec Králové – Jičín – Turnov,2,0,0,0,KADR:5250
+A95,R2117,S9,Strakonice – Ražice – Písek – Tábor,2,0,0,0,KADR:3109
+A95,R2116,S60,Beroun – Zdice – Březnice,2,0,0,0,KADR:1060
+A95,R2111,Dny NATO,"Brno hlavní nádraží - Mošnov, Ostrava Airport",2,0,0,0,
+A95,R2110,Dny NATO,"Mošnov, Ostrava Airport - Brno hlavní nádraží",2,0,0,0,
+A95,R2115,S60,Strakonice – Blatná – Březnice,2,0,0,0,KADR:3160
+A95,R2114,S60,Beroun – Zdice – Březnice - Strakonice – Blatná – Březnice,2,0,0,0,KADR:1060|KADR:3160
+A95,R2113,U22,Vraňany - Straškov - Bříza obec,2,0,0,0,KADR:4022
+A95,R2112,Ex2 Jan Perner,Praha – Olomouc – Vsetín – Horní Lideč – Slovensko,2,0,0,0,KADR:2
