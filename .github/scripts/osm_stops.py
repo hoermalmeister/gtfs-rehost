@@ -30,7 +30,8 @@ import xml.sax.saxutils as su
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_hr_pdf as B  # noqa: E402
 
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 MATCH_M = 50
 UA = {"User-Agent": "gtfs-rehost (+https://github.com/hoermalmeister/gtfs-rehost)"}
 
@@ -49,7 +50,10 @@ def overpass(query):
             try:
                 r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
                 r.raise_for_status()
-                return r.json()
+                try:
+                    return r.json()
+                except ValueError:
+                    raise RuntimeError(f"not JSON: {r.text[:300]!r}")
             except Exception as e:  # noqa: BLE001
                 last = e
                 print(f"overpass {url}: {e}", flush=True)
