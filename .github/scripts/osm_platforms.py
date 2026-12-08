@@ -75,6 +75,7 @@ class Platforms:
         self.st_name = {s["stop_id"]: s["stop_name"] for s in stations}
         self.notes = []  # report lines
         self.alias = {}
+        self.node_group = {}
         nodes = {e["id"]: e for e in data["elements"] if e["type"] == "node" and e.get("tags", {}).get("ref")}
         self.nodes = nodes
         bad_net = [n for n in nodes.values() if n["tags"].get("network", "").lower() != net.lower()]
@@ -105,8 +106,11 @@ class Platforms:
                 self.notes.append(f"- `ref={ref}` je na {len(ns)} uzlech: " + ", ".join(
                     f"[{n['id']}](https://www.openstreetmap.org/node/{n['id']})" for n in ns) +
                     " – v GTFS dostanou přípony " + ", ".join(f"_{chr(65 + i)}" for i in range(len(ns))))
+                far = max(dist(xy(a), xy(b)) for a in ns for b in ns) > 300
                 for i, n in enumerate(ns):
                     self.sid[n["id"]] = f"{ref}_{chr(65 + i)}"
+                    if far:  # two different stops: separate groups
+                        self.node_group[n["id"]] = self.sid[n["id"]]
         # relations: per line the ordered groups and their platforms
         self.rel = {}
         for e in data["elements"]:
@@ -140,6 +144,8 @@ class Platforms:
         self.skipped = collections.defaultdict(set)
 
     def group_key(self, n):
+        if n["id"] in self.node_group:
+            return self.node_group[n["id"]]
         b = base(n["tags"]["ref"])
         return self.alias.get(b, b)
 

@@ -22,7 +22,7 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 4 | 8 spárováno | LIPIK_CENTAR → `LIPNIK`, DOBROVAC → `DOBROVAC_I` | FILIPOVAC_II, PAKRAC_BOLNICA |
 | 5 | 6 spárováno | PAKRAC_II → `PARKAC_II` | – |
 | 6 | 8 spárováno | LIPIK_CENTAR → `LIPNIK`, DOBROVAC → `DOBROVAC_I`, LIPIK_BOLNICA → `LIPNIK_BOLNICA` | FILIPOVAC_II, PAKRAC_BOLNICA |
-| 7 | 29 spárováno | BUCJE_PAKRAC → `BUCJE`, LIPIK_CENTAR → `LIPNIK`, POZEGA_SIJACKA_CESTA → `SIJACKA_CESTA` | FILIPOVAC_II, PAKRAC_BOLNICA, PAKRAC_IVANA_GUNDULICA |
+| 7 | 29 spárováno | LIPIK_CENTAR → `LIPNIK`, BUCJE_PAKRAC → `BUCJE_A`, POZEGA_SIJACKA_CESTA → `SIJACKA_CESTA` | FILIPOVAC_II, PAKRAC_BOLNICA, PAKRAC_IVANA_GUNDULICA |
 | 8 | 13 spárováno | POZEGA_SIJACKA_CESTA → `SIJACKA_CESTA` | BRESTOVAC_II |
 | 9 | 15 spárováno | POZEGA_SIJACKA_CESTA → `SIJACKA_CESTA` | – |
 | 10 | 9 spárováno | – | – |
@@ -41,7 +41,7 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 22 | 13 spárováno | PLETERNICA → `PLETERNICA_II` | – |
 | 23 | 14 spárováno | – | – |
 | 24 | 18 spárováno | – | – |
-| 25 | 26 spárováno | ZAGRADE_II → `ZAGRAE_II` | – |
+| 25 | 26 spárováno | ZAGRADE_II → `ZAGRAE_II`, BUCJE → `BUCJE_B` | – |
 | 26 | 8 spárováno | PLETERNICA → `PLETERNICA_II`, RATKOVICA → `RAKTOVICA` | – |
 | 27 | 14 spárováno | – | – |
 | 28 | 5 spárováno | – | – |
@@ -58,31 +58,13 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 - linka 29: MARINO_SELO → POLJANA, nevložené: ANTUNOVAC_III
 - linka 29: POLJANA → MARINO_SELO, nevložené: ANTUNOVAC_III
 
-## Přípona _TAM/_ZPET nesedí na pravou stranu silnice
+## Označník vybraný bez silnice
 
-Pro každý směr linky vyhrává přípona, jejíž označníky jsou většinou vpravo; u těchto zastávek je vpravo ten druhý (zkontroluj přípony, nebo jde o posunuté označníky).
+Označník pro směr se vybírá podle strany silnice, na které stojí (nejbližší silnice do 40 m). U těchto zastávek to nešlo (silnice chybí, oba označníky na stejné straně, křižovatka), takže rozhodla přípona _TAM/_ZPET podle ostatních zastávek linky nebo poloha dvojice.
 
-- linka 15, směr 0: KUTJEVO_CENTAR
-- linka 15, směr 1: KUTJEVO_CENTAR
-- linka 2, směr 0: PAKRAC_BOLNICA
-- linka 2, směr 1: PAKRAC_BOLNICA
-- linka 20, směr 0: BUK, MIGALOVCI
-- linka 20, směr 1: BUK, MIGALOVCI
-- linka 21, směr 0: FEROVAC
-- linka 21, směr 1: FEROVAC
-- linka 24, směr 0: FRKLJEVCI, KADANOVCI
-- linka 24, směr 1: FRKLJEVCI, KADANOVCI
-- linka 25, směr 0: BILICE, FRKLJEVCI, KADANOVCI, PLETERNICA_III
-- linka 25, směr 1: BILICE, FRKLJEVCI, KADANOVCI, PLETERNICA_III
-- linka 3, směr 0: PAKRAC_BOLNICA, RADENOVCI
-- linka 3, směr 1: PAKRAC_BOLNICA, RADENOVCI
-- linka 4, směr 0: PAKRAC_BOLNICA
-- linka 4, směr 1: PAKRAC_BOLNICA
-- linka 6, směr 0: PAKRAC_BOLNICA
-- linka 6, směr 1: PAKRAC_BOLNICA
-- linka 7, směr 0: BRESTOVAC
-- linka 7, směr 1: BRESTOVAC
-- linka 8, směr 0: BRESTOVAC
-- linka 8, směr 1: BRESTOVAC
-- linka 9, směr 0: BRESTOVAC
-- linka 9, směr 1: BRESTOVAC
+- linka 5: PAKRAC_I
+- linka 12: KANTROVCI_R
+- linka 14: KAPTOL
+- linka 15: KUTJEVO_GROBLJE
+- linka 20: BUK
+- linka 26: RAKTOVICA
