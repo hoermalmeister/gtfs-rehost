@@ -68,10 +68,12 @@ class Platforms:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         mpath = os.path.join(feed, "osm_match.json")
-        self.manual = {}
+        self.manual, self.order = {}, {}
         if os.path.exists(mpath):
             with open(mpath, encoding="utf-8") as f:
-                self.manual = {k: v.upper() for k, v in json.load(f).get("map", {}).items()}
+                mj = json.load(f)
+                self.manual = {k: v.upper() for k, v in mj.get("map", {}).items()}
+                self.order = {k.upper(): [g.upper() for g in v] for k, v in mj.get("order", {}).items()}
         self.st_name = {s["stop_id"]: s["stop_name"] for s in stations}
         self.notes = []  # report lines
         self.alias = {}
@@ -124,7 +126,11 @@ class Platforms:
                     if g not in plats:
                         order.append(g)
                     plats[g].append(n)
-                self.rel[e["tags"].get("ref", "").upper()] = (order, plats)
+                line = e["tags"].get("ref", "").upper()
+                want = self.order.get(line)
+                if want:  # osm_match.json "order": the real order of the stops of a line
+                    order = [g for g in want if g in plats] + [g for g in order if g not in want]
+                self.rel[line] = (order, plats)
         # all platforms of a group (over every relation; a group not in a line's relation)
         self.gall = collections.defaultdict(dict)
         for order, plats in self.rel.values():
@@ -242,7 +248,9 @@ class Platforms:
         out = []
         for k, (a, b, g, tp) in enumerate(chain):
             if g.startswith("?"):
-                alerts.append(f"Linka {line}: zastávka {g[1:]} nemá v OSM označník")
+                msg = f"Linka {line}: zastávka {g[1:]} nemá v OSM označník"
+                if msg not in alerts:
+                    alerts.append(msg)
                 out.append((a, b, g[1:], tp))
                 continue
             cand = self.candidates(line, g)

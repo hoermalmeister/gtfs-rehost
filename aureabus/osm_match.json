@@ -1,11 +1,22 @@
 {
  "_comment": "jízdní řád stop_id (nebo LINKA|stop_id) -> ref označníku v OSM bez přípony _TAM/_ZPET",
  "map": {
-  "LIPIK_CENTAR": "LIPNIK",
   "TORANJ_PAKRAC": "TOKANJ",
   "HRNJEVAC": "HRNJAVEC",
   "PLETERNICA_IVANINDVORSKA_UL": "IVANODVORSKA_ULICA",
   "PLETERNICA": "PLETERNICA_II",
-  "DOBROVAC": "DOBROVAC_I"
+  "DOBROVAC": "DOBROVAC_I",
+  "LIPIK_CENTAR": "LIPIK"
+ },
+ "order": {
+  "29": [
+   "BREKINSKA",
+   "GAJ",
+   "POLJANA",
+   "ANTUNOVAC_1",
+   "MARINO_SELO",
+   "ANTUNOVAC_II",
+   "ANTUNOVAC_III"
+  ]
  }
 }

@@ -478,9 +478,17 @@ def build(feed, compute=False):
         first = None
         tcount = 0
         for ti, t in enumerate(tables):
-            ids = []
+            ids, occ = [], {}
             for name, _ in t["stops"]:
-                sid = stop_id(line, name)
+                # fixes.json "repeat": a name printed on several rows that are different stops,
+                # e.g. {"29|ANTUNOVAC R": {"0": ["ANTUNOVAC_II", "ANTUNOVAC_III"], "1": [...]}}
+                rep = fixes.get("repeat", {}).get(f"{line}|{norm_name(name)}")
+                if rep:
+                    lst = rep.get(str(t["dir"] if t["dir"] is not None else ti), []) if isinstance(rep, dict) else rep
+                    i = occ[name] = occ.get(name, -1) + 1
+                    sid = lst[min(i, len(lst) - 1)] if lst else stop_id(line, name)
+                else:
+                    sid = stop_id(line, name)
                 if not sid:
                     missing.add(norm_name(name))
                 elif sid not in sname:
