@@ -372,6 +372,27 @@ out geom;""")
           f"{sum(e['type'] == 'relation' for e in keep)} relations")
 
 
+# --------------------------------------------------------------- busstops
+
+def busstops(feed):
+    """every bus stop in feed.json "mhd_bbox" (all tags) -> <feed>/osm/busstops.json"""
+    cfg = B.load_json(feed, "feed.json")
+    la0, la1, lo0, lo1 = cfg.get("mhd_bbox") or cfg["bbox"]
+    data = overpass(f"""[out:json][timeout:240];
+(
+  node["highway"="bus_stop"]({la0},{lo0},{la1},{lo1});
+  node["public_transport"="platform"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
+  node["public_transport"="stop_position"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
+);
+out meta;
+relation["route"="bus"]({la0},{lo0},{la1},{lo1});
+out tags;""")
+    os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
+    with open(os.path.join(feed, "osm", "busstops.json"), "w", encoding="utf-8") as f:
+        json.dump(data["elements"], f, ensure_ascii=False, indent=0)
+    print(f"busstops: {len(data['elements'])} elements")
+
+
 # -------------------------------------------------------------------- sync
 
 def sync(feed, log=print):
@@ -423,5 +444,7 @@ if __name__ == "__main__":
         sync(feed)
     elif cmd == "dump":
         dump(feed)
+    elif cmd == "busstops":
+        busstops(feed)
     else:
         raise SystemExit(__doc__)
