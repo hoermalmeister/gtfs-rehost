@@ -326,10 +326,50 @@ out meta;""")
         if el["type"] == "node" and not el.get("tags"):
             continue
         keep.append(el)
+    # the road next to every platform (direction + which side the platform is on), so that
+    # the platform of a pair can be chosen by the direction of the trip
+    roads = overpass(f"""[out:json][timeout:240];
+(
+  node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+  relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+);
+node._->.p;
+(.p; node(r);)->.p;
+way(around.p:40)["highway"]["highway"!~"^(footway|path|cycleway|steps|pedestrian|platform|track|bridleway|corridor|proposed|construction|bus_stop|elevator)$"];
+out geom;""")
+    segs = []
+    for w in roads["elements"]:
+        g = w.get("geometry") or []
+        for a, b in zip(g, g[1:]):
+            segs.append((w.get("tags", {}).get("highway", ""), a, b))
+    kx = math.cos(math.radians((la0 + la1) / 2)) * 111320
+    ky = 110540
+    for el in keep:
+        if el["type"] != "node":
+            continue
+        px, py = el["lon"] * kx, el["lat"] * ky
+        best = None
+        for hw, a, b in segs:
+            ax, ay, bx, by = a["lon"] * kx, a["lat"] * ky, b["lon"] * kx, b["lat"] * ky
+            dx, dy = bx - ax, by - ay
+            L2 = dx * dx + dy * dy
+            if not L2:
+                continue
+            t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / L2))
+            fx, fy = ax + t * dx, ay + t * dy
+            d = math.hypot(px - fx, py - fy)
+            if best is None or d < best[0]:
+                L = math.sqrt(L2)
+                # offset > 0: platform on the left when going along (tx, ty)
+                best = (d, dx / L, dy / L, (dx * (py - ay) - dy * (px - ax)) / L, hw)
+        if best and best[0] <= 40:
+            el["_road"] = {"d": round(best[0], 1), "tx": round(best[1], 4), "ty": round(best[2], 4),
+                           "off": round(best[3], 1), "highway": best[4]}
     os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
     with open(os.path.join(feed, "osm", "osm_dump.json"), "w", encoding="utf-8") as f:
         json.dump({"osm3s": data.get("osm3s", {}), "elements": keep}, f, ensure_ascii=False, indent=0)
-    print(f"dump: {sum(e['type'] == 'node' for e in keep)} nodes, {sum(e['type'] == 'relation' for e in keep)} relations")
+    print(f"dump: {sum(e['type'] == 'node' for e in keep)} nodes ({sum('_road' in e for e in keep)} with a road), "
+          f"{sum(e['type'] == 'relation' for e in keep)} relations")
 
 
 # -------------------------------------------------------------------- sync

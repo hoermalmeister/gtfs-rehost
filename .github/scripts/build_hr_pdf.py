@@ -446,7 +446,9 @@ def service_id(code, period):
 
 def build(feed, compute=False):
     lines = load_json(feed, "lines.json")
-    stops = read_csv(os.path.join(feed, "stops.txt"))
+    # with "osm_platforms" the timetable stops are in stations.txt and stops.txt is generated
+    # from the platforms mapped in OpenStreetMap (osm_platforms.py)
+    stops = read_csv(os.path.join(feed, "stations.txt" if CFG.get("osm_platforms") else "stops.txt"))
     sname = {s["stop_id"]: s["stop_name"] for s in stops}
     smap = load_json(feed, "stops_map.json", {})
     cfg = load_json(feed, "calendar.json")
@@ -541,6 +543,10 @@ def build(feed, compute=False):
             alerts.append("stop_id ze stops_map.json chybí ve stops.txt: " + ", ".join(sorted(bad)))
         raise SystemExit("unmapped stops")
 
+    if CFG.get("osm_platforms"):
+        stops = osm_platforms(feed, stops, trips, st)
+        sname.update({x["stop_id"]: x["stop_name"] for x in stops})
+
     # nicer trip ids: line-direction-departure
     seen = {}
     rename = {}
@@ -587,6 +593,8 @@ def build(feed, compute=False):
 
     # ---- fares
     used = {r["stop_id"] for r in st}
+    if CFG.get("osm_platforms"):
+        write_csv(feed, "stops.txt", list(stops[0]), stops)
     if fares.get("type", "zones") == "distance":
         if compute:
             compute_distances(feed, stops, st)
@@ -620,9 +628,42 @@ def build(feed, compute=False):
     log(f"{len(routes)} routes, {len(trips)} trips, {len(st)} stop_times, {len(used)} stops, {start}..{end}")
     if nocoord:
         log(f"{len(nocoord)} stops without coordinates")
-    unused = sorted(set(sname) - used)
+    unused = [] if CFG.get("osm_platforms") else sorted(set(sname) - used)
     if unused:
         log("stops without service:", ", ".join(unused))
+
+
+def osm_platforms(feed, stations, trips, st):
+    """timetable stops -> OSM platforms (+ stops between them from the route relations)"""
+    import osm_platforms as OP
+    P = OP.Platforms(feed, stations, CFG.get("osm_network") or "hr:" + CFG["name"])
+    by_trip = {}
+    for r in st:
+        by_trip.setdefault(r["trip_id"], []).append(r)
+    tinfo = {t["trip_id"]: (t["route_id"], t["direction_id"]) for t in trips}
+    line_sids = {}
+    for tid, rows in by_trip.items():
+        lst = line_sids.setdefault(tinfo[tid][0], [])
+        for r in rows:
+            if r["stop_id"] not in lst:
+                lst.append(r["stop_id"])
+    for line, sids in line_sids.items():
+        P.match_line(line, sids)
+    seqs = {}
+    for tid, rows in by_trip.items():
+        line, d = tinfo[tid]
+        seqs[tid] = [(secs(r["arrival_time"][:5]), secs(r["departure_time"][:5]), r["stop_id"]) for r in rows]
+        P.collect(line, d, [P.group_of(line, x[2]) or "?" + x[2] for x in seqs[tid]])
+    st.clear()
+    for tid, seq in seqs.items():
+        line, d = tinfo[tid]
+        for n, (a, b, sid, tp) in enumerate(P.resolve(line, d, seq, alerts), 1):
+            st.append({"trip_id": tid, "arrival_time": gtime(a), "departure_time": gtime(b),
+                       "stop_id": sid, "stop_sequence": str(n), "timepoint": tp})
+    P.write_report()
+    log(f"osm: {len(P.used)} platforms used, {sum(len(v) for v in P.extras_used.values())} extra stops "
+        f"from relations, see {feed}/osm/platforms.md")
+    return P.gtfs_stops()
 
 
 def fares_zones(feed, fares, stops, st):
@@ -805,9 +846,10 @@ def fares_distance(feed, fares, stops, routes, trips, st):
         return f"km_{lo}_{hi}"
     used = sorted({x for _, a, b in pairs for x in (a, b)})
     name = {s["stop_id"]: s["stop_name"] for s in stops}
-    if any(s.get("zone_id") != s["stop_id"] for s in stops):  # fares v1: every stop is its own zone
-        for s in stops:
-            s["zone_id"] = s["stop_id"]
+    if any(s.get("zone_id") != s["stop_id"] for s in stops if s.get("location_type", "0") in ("", "0")):
+        for s in stops:  # fares v1: every stop is its own zone
+            if s.get("location_type", "0") in ("", "0"):
+                s["zone_id"] = s["stop_id"]
         fields = list(stops[0].keys())
         write_csv(feed, "stops.txt", fields, stops)
     write_csv(feed, "areas.txt", ["area_id", "area_name"], [{"area_id": x, "area_name": name.get(x, x)} for x in used])
@@ -1034,7 +1076,10 @@ def main():
             if CFG.get("osm_network"):  # stop positions are maintained in OpenStreetMap
                 import osm_stops
                 try:
-                    osm_stops.sync(feed, log=log)
+                    if CFG.get("osm_platforms"):
+                        osm_stops.dump(feed)
+                    else:
+                        osm_stops.sync(feed, log=log)
                 except (Exception, SystemExit) as e:  # noqa: BLE001
                     log(f"osm sync failed: {e}")
         build(feed, compute=cmd in ("update", "distances"))
