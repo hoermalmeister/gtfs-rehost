@@ -1,301 +1,305 @@
 agency_id,route_id,route_short_name,route_long_name,route_type,is_night,is_regional,is_substitute_transport,relations
 A37,R271,617,Kladno - Slaný - Roudnice nad Labem,3,0,0,0,CISJR:220617|PID:L617
 A30,R276,617,Kladno - Slaný - Roudnice nad Labem,3,0,0,0,CISJR:221617|PID:L617
-A128,R4699,590,Kadaň-Klášterec nad Ohří-Vejprty-Annaberg-Buchholz,3,0,0,0,CISJR:1590
 A31,R274,639,"Štětí,Hněvice-Štětí",3,0,0,0,CISJR:552639
 A31,R273,635,Úštěk-Hoštka-Štětí-Roudnice n. L.,3,0,0,0,CISJR:552635
-A128,R4697,585,Jirkov-Chomutov-Kurort Oberwiesenthal,3,0,0,0,CISJR:1585
-A43,R280,466,Mělník - Spomyšl - Kralupy nad Vltavou,3,0,0,0,CISJR:250466|PID:L466
+A46,R279,475,Mělník - Horní Počaply - Bechlín - Krabčice,3,0,0,0,CISJR:250475|PID:L475
 A38,R295,305,"Praha,Zličín - Karlovy Vary",3,0,0,0,CISJR:100305|PID:L305
-A43,R279,475,Mělník - Horní Počaply - Bechlín - Krabčice,3,0,0,0,CISJR:250475|PID:L475
+A46,R280,466,Mělník - Spomyšl - Kralupy nad Vltavou,3,0,0,0,CISJR:250466|PID:L466
 A43,R275,646,Mělník - Nová Ves - Kralupy nad Vltavou,3,0,0,0,CISJR:250646|PID:L646
 A43,R272,413,"Praha,Letňany - Ledčice - Litoměřice",3,0,0,0,CISJR:100413|PID:L413
 A31,R305,745,Žatec-Podbořany-Lubenec-Valeč,3,0,0,0,CISJR:562745
 A31,R310,743,Žatec-Měcholupy-Podbořany,3,0,0,0,CISJR:562743
-A43,R399,467,Mladá Boleslav - Mělník - Roudnice nad Labem,3,0,0,0,CISJR:261467|PID:L467
-A53,R6186,469,Česká Lípa - Nový Bor - Česká Kamenice - Jetřichovice,3,0,0,0,CISJR:500469
-A14,R464,589,Kvílice - Hořešovice - Líský - Louny,3,0,0,0,CISJR:220589|PID:L589
-A14,R463,389,"Praha,Nádraží Veleslavín - Slaný - Louny - Chomutov",3,0,0,0,CISJR:100389|PID:L389
-A60,R406,467,Mladá Boleslav - Mělník - Roudnice nad Labem,3,0,0,0,CISJR:260467|PID:L467
-A31,R465,708,Panenský Týnec - Klobuky - Slaný,3,0,0,0,CISJR:562708|PID:L708
-A43,R478,369,"Praha,Ládví - Štětí",3,0,0,0,CISJR:100369|PID:L369
-A31,R6207,191,MHD Varnsdorf: Nemocnice - Kaufland,3,0,0,0,CISJR:512191
-A31,R6209,404,Rumburk-Staré Křečany-Krásná Lípa-Doubice,3,0,0,0,CISJR:512404
-A31,R6208,403,"Varnsdorf-Dolní Podluží-Chřibská,Krásné Pole",3,0,0,0,CISJR:512403
-A31,R6218,424,"Benešov n. Pl.-Heřmanov,Blankartice-Heřmanov,Fojtovice",3,0,0,0,CISJR:512424
-A31,R6217,436,"Děčín-Dobrná-Huntířov-Srbská Kamenice-Jetřichovice,Vysoká Lípa",3,0,0,0,CISJR:512436
-A31,R6219,431,"Děčín-Malšovice,Javory-Malšovice,Borek",3,0,0,0,CISJR:512431
-A31,R6214,408,"Mikulášovice-Velký Šenov-Šluknov,Rožany",3,0,0,0,CISJR:512408
-A31,R6213,406,Lobendava-Dolní Poustevna,3,0,0,0,CISJR:512406
-A31,R6216,422,Benešov n. Pl.-Markvartice-Kerhartice-Č. Kamenice-Kunratice,3,0,0,0,CISJR:512422
-A31,R6215,421,Česká Kamenice-Srbská Kamenice,3,0,0,0,CISJR:512421
-A31,R6210,407,"Staré Křečany,Brtníky-Krásná Lípa-Varnsdorf",3,0,0,0,CISJR:512407
-A31,R6212,434,"Děčín-Hřensko,Mezná-Jetřichovice-Chřibská-Krásná Lípa",3,0,0,0,CISJR:512434
-A31,R6211,410,"Varnsdorf-Rumburk-Jiříkov-Šluknov-Velký Šenov-Lobendava,Severní",3,0,0,0,CISJR:512410
-A37,R542,619,Kladno - Lány - Třtice - Ročov,3,0,0,0,CISJR:220619|PID:L619
-A37,R541,600,Kladno - Nové Strašecí - Louny,3,0,0,0,CISJR:220600|PID:L600
-A31,R6389,706,"Třebívlice-Děčany,Semeč",3,0,0,0,CISJR:552706
-A31,R6386,684,Roudnice n.Labem-Chodouny-Litoměřice,3,0,0,0,CISJR:552684
-A31,R6385,683,Litoměřice-Libotenice-Roudnice n.Labem-Horní Beřkovice,3,0,0,0,CISJR:552683
-A31,R6388,704,"Louny-Koštice-Třebívlice-Libčeves,Řisuty",3,0,0,0,CISJR:562704
-A31,R6387,686,"MHD Roudnice nad Labem: Roudnice n.L.,Žižkova - Roudnice n.L.,žel.st. - Roudnice n.L.,Glazura",3,0,0,0,CISJR:552686
-A31,R6382,666,"Lovosice-Čížkovice,,cementárna",3,0,0,0,CISJR:552666
-A31,R6381,665,Lovosice-Klapý-Libochovice-Peruc,3,0,0,0,CISJR:552665
-A31,R6384,681,Brozany n.Ohří-Roudnice n.Labem-Černěves,3,0,0,0,CISJR:552681
-A31,R6383,680,Roudnice n. L.- Račiněves-Horní Beřkovice,3,0,0,0,CISJR:552680
-A31,R6380,664,"Lovosice-Klapý-Třebívlice,Skalice",3,0,0,0,CISJR:552664
-A31,R6397,716,Louny-Hřivice-Pnětluky,3,0,0,0,CISJR:562716
-A31,R6396,705,"Louny-Slavětín-Peruc,Telce",3,0,0,0,CISJR:562705
-A31,R6399,718,Louny-Zálužice-Žatec,3,0,0,0,CISJR:562718
-A31,R6398,717,"Lipno,Drahomyšl-Tuchořice,Třeskonice",3,0,0,0,CISJR:562717
-A31,R6357,624,Litoměřice-Býčkovice-Liběšice,3,0,0,0,CISJR:552624
-A31,R6356,622,"Litoměřice-Malečov,Rýdeč",3,0,0,0,CISJR:552622
-A31,R6359,629,Litoměřice-Kamýk,3,0,0,0,CISJR:552629
-A31,R6358,625,"Litoměřice-Polepy-Hoštka-Štětí,Hněvice",3,0,0,0,CISJR:552625
-A31,R6355,621,"Velké Žernoseky-Malíč-Litoměřice-Žitenice,Skalice",3,0,0,0,CISJR:552621
-A31,R6354,620,"Litoměřice-Hlinná,Tlučeň",3,0,0,0,CISJR:552620
-A31,R6368,685,Štětí-Hoštka-Roudnice n.Labem-Libochovice,3,0,0,0,CISJR:552685
-A31,R6367,632,"Lovečkovice- Úštěk,Konojedy",3,0,0,0,CISJR:552632
-A31,R6369,637,Litoměřice-Brozany n.Ohří-Libochovice,3,0,0,0,CISJR:552637
-A31,R6364,628,Litoměřice-Žalhostice-Píšťany-Velké Žernoseky-Libochovany,3,0,0,0,CISJR:552628
-A31,R6363,634,"Štětí,Hněvice-Štětí,Újezd",3,0,0,0,CISJR:552634
-A31,R6366,631,"Liběšice-Lovečkovice,Touchořiny",3,0,0,0,CISJR:552631
-A31,R6365,630,"Úštěk-Úštěk,Lukov",3,0,0,0,CISJR:552630
-A31,R6360,627,"Litoměřice-Liběšice,Dolní Nezly",3,0,0,0,CISJR:552627
-A31,R6362,636,Úštěk-Liběšice-Polepy-Roudnice n. L.,3,0,0,0,CISJR:552636
-A31,R6361,626,"Litoměřice-Polepy,Hrušovany-Štětí,Radouň",3,0,0,0,CISJR:552626
-A31,R6379,663,"Lovosice-Velemín,Milešov-Velemín,Dobkovičky-Žalany",3,0,0,0,CISJR:552663
-A31,R6378,662,"Lovosice-Třebenice,Kocourov",3,0,0,0,CISJR:552662
-A31,R6375,703,"Třebívlice-Děčany-Louny-Bitozeves,,Triangle-východ",3,0,0,0,CISJR:552703
-A31,R6374,660,Lovosice-Třebenice-Třebívlice-Libčeves-Most,3,0,0,0,CISJR:552660
-A31,R6377,661,Litoměřice-Lovosice-Třebenice-Třebívlice-Libčeves,3,0,0,0,CISJR:552661
-A31,R6376,702,"Chlumčany,Vlčí-Louny-Libčeves",3,0,0,0,CISJR:562702
-A31,R6371,652,Lovosice-Chotěšov-Libochovice,3,0,0,0,CISJR:552652
-A31,R6370,651,Litoměřice-Lovosice-Malé Žernoseky,3,0,0,0,CISJR:552651
-A31,R6373,687,Roudnice n.Labem-Mšené-lázně-Louny,3,0,0,0,CISJR:552687
-A31,R6372,689,Lovosice-Libochovice-Mšené-lázně-Roudnice n.Labem,3,0,0,0,CISJR:552689
+A135,R4872,590,Kadaň-Klášterec nad Ohří-Vejprty-Annaberg-Buchholz,3,0,0,0,CISJR:1590
+A46,R402,467,Mladá Boleslav - Mělník - Roudnice nad Labem,3,0,0,0,CISJR:261467|PID:L467
+A14,R467,589,Kvílice - Hořešovice - Líský - Louny,3,0,0,0,CISJR:220589|PID:L589
+A14,R466,389,"Praha,Nádraží Veleslavín - Slaný - Louny - Chomutov",3,0,0,0,CISJR:100389|PID:L389
+A135,R4870,585,Jirkov-Chomutov-Kurort Oberwiesenthal,3,0,0,0,CISJR:1585
+A62,R409,467,Mladá Boleslav - Mělník - Roudnice nad Labem,3,0,0,0,CISJR:260467|PID:L467
+A31,R468,708,Panenský Týnec - Klobuky - Slaný,3,0,0,0,CISJR:562708|PID:L708
+A43,R481,369,"Praha,Ládví - Štětí",3,0,0,0,CISJR:100369|PID:L369
+A37,R545,619,Kladno - Lány - Třtice - Ročov,3,0,0,0,CISJR:220619|PID:L619
+A37,R544,600,Kladno - Nové Strašecí - Louny,3,0,0,0,CISJR:220600|PID:L600
+A194,R8516,43,NOČNÍ PROVOZ: Severní Terasa - Mírová - Hornická - Divadlo - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595043
+A194,R8517,46,NOČNÍ PROVOZ: Všebořice - Beethovenova - Divadlo - Výstupní - Krásné Březno - Pod Vyhlídkou,11,0,0,0,CISJR:595046
+A194,R8518,70,(Klíše lázně) - Divadlo - Mírové náměstí - Vojanova - Jungmannova - Krásné Březno - OD Květ - Mojžíř,11,0,0,0,CISJR:595070
+A194,R8519,71,Vozovna DP - Klíše lázně - Divadlo - Krásné Březno - OD Květ - Skalka,11,0,0,0,CISJR:595071
+A191,R8515,819,Dopravní podnik - Nová Ves,11,0,0,0,CISJR:585819
+A191,R8511,107,"Řetenice,Tolstého - Prosetice",11,0,0,0,CISJR:585107
+A191,R8512,108,Nová Ves - Panorama,11,0,0,0,CISJR:585108
+A191,R8513,111,Nová Ves - Panorama,11,0,0,0,CISJR:585111
+A191,R8514,119,Nová Ves - Dopravní podnik,11,0,0,0,CISJR:585119
+A191,R8510,106,"Kladruby,náves - Proboštov,Přítkov",11,0,0,0,CISJR:585106
+A54,R6367,569,Chomutov-Údlice-Velemyšleves,3,0,0,0,CISJR:522569
+A54,R6366,568,Chomutov-Strupčice-Jirkov,3,0,0,0,CISJR:522568
+A54,R6369,578,Chomutov-Kadaň-Podbořany,3,0,0,0,CISJR:522578
+A54,R6368,570,"Vysoká Pec-Chomutov-Bitozeves,,Triangle-východ",3,0,0,0,CISJR:522570
+A54,R6363,560,"Chomutov-Blatno-Kalek,Načetín",3,0,0,0,CISJR:522560
+A54,R6365,565,Radonice-Chomutov-Jirkov-Most,3,0,0,0,CISJR:522565
+A54,R6364,561,Chomutov-Jirkov-Boleboř-Hora Svaté Kateřiny,3,0,0,0,CISJR:522561
+A191,R8508,104,"Panorama - Řetenice,Tolstého",11,0,0,0,CISJR:585104
+A191,R8509,105,"Řetenice,Tolstého - Anger",11,0,0,0,CISJR:585105
+A191,R8505,101,Nová Ves - Srbická,11,0,0,0,CISJR:585101
+A191,R8506,102,Hudcov - Srbická,11,0,0,0,CISJR:585102
+A191,R8507,103,Prosetice - Panorama,11,0,0,0,CISJR:585103
+A54,R6377,599,Kadaň-Podbořany,3,0,0,0,CISJR:522599
+A54,R6376,598,Kadaň-Radonice-Veliká Ves-Podbořany,3,0,0,0,CISJR:522598
+A189,R8503,4,"Most,Dopravní podnik - Litvínov,Citadela",0,0,0,0,CISJR:575004
+A189,R8504,40,"Most,Velebudická - Most,nádraží - Litvínov,Citadela",0,0,0,0,CISJR:575040
+A194,R8523,80,Mírová - Masarykova nemocnice - Vinařská - Beethovenova - Divadlo - Mírové náměstí - Kamenný Vrch - Karla IV.,11,0,0,0,CISJR:595080
+A194,R8524,84,Všebořice - Beethovenova - Divadlo - Mírové náměstí - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595084
+A194,R8525,87,Mírová - Severní Terasa - Hornická - Divadlo - Mírové náměstí - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595087
+A194,R8526,88,(Severní Terasa) - Mírová - Elba - Hornická - Divadlo - Mírové náměstí - Výstupní - Žežická - (Krásné Březno - Pod Vyhlídkou),11,0,0,0,CISJR:595088
+A194,R8520,72,Staré Předlice - (Předlická) - Globus - Nové Předlice - Divadlo - Malátova - Mírová - Severní Terasa,11,0,0,0,CISJR:595072
+A194,R8521,73,(Koštov konečná) - Václavské nám. - (Metal) - Stará škola - Nové Předlice - Divadlo - Kamenný Vrch - Karla IV.,11,0,0,0,CISJR:595073
+A194,R8522,76,Všebořice - Beethovenova - Divadlo - Vojanova - Výstupní - Krásné Březno - Pod Vyhlídkou,11,0,0,0,CISJR:595076
+A31,R6346,432,Libouchec-Děčín-Labská Stráň-Janov,3,0,0,0,CISJR:592432
+A31,R6345,439,"Jílové-Jílové,Sněžník",3,0,0,0,CISJR:512439
+A31,R6347,441,"Česká Kamenice-Janov-Hřensko-Hřensko,Mezná",3,0,0,0,CISJR:512441
+A31,R6342,437,Děčín-Benešov n. Pl.-Verneřice-Rychnov,3,0,0,0,CISJR:512437
+A31,R6341,431,"Děčín-Malšovice,Javory-Malšovice,Borek",3,0,0,0,CISJR:512431
+A31,R6344,438,"Děčín-Hřensko,Mezná",3,0,0,0,CISJR:512438
+A31,R6343,433,"Děčín-Jílové,Sněžník",3,0,0,0,CISJR:512433
+A31,R6340,424,"Benešov n. Pl.-Heřmanov,Blankartice-Heřmanov,Fojtovice",3,0,0,0,CISJR:512424
+A189,R8500,1,"Most,Velebudická - Litvínov,Citadela",0,0,0,0,CISJR:575001
+A189,R8501,2,"Most,nádraží - Most,Velebudická",0,0,0,0,CISJR:575002
+A189,R8502,3,"Most,nádraží - Litvínov,Citadela",0,0,0,0,CISJR:575003
+A53,R1514,461,461 Nový Bor - Kamenický Šenov - Prysk - Česká Kamenice,3,0,0,0,CISJR:500461|IDOL_GTFS:1240
+A53,R1538,460,460 Nový Bor - Česká Kamenice - Děčín,3,0,0,0,CISJR:500460|IDOL_GTFS:1239
+A53,R1547,469,469 Česká Lípa - Nový Bor - Česká Kamenice - Jetřichovice,3,0,0,0,CISJR:500469|IDOL_GTFS:1242
+A53,R1546,462,462 Česká Lípa - Volfartice - Kamenický Šenov - Česká Kamenice,3,0,0,0,CISJR:500462|IDOL_GTFS:1241
 A8,R296,760,Rakovník - Podbořany,3,0,0,0,CISJR:310760|PID:L760
-A30,R631,595,Velvary - Poštovice - Peruc,3,0,0,0,CISJR:220595|PID:L595
-A20,R630,650,Litoměřice  - Mšené-lázně - Slaný - Kladno,3,0,0,0,CISJR:553650|PID:L650
-A54,R6404,733,Žatec-Most,3,0,0,0,CISJR:562733
-A31,R6427,525,Litvínov-Mariánské Radčice-Braňany,3,0,0,0,CISJR:572525
-A54,R6403,732,Žatec-Chomutov-Litvínov,3,0,0,0,CISJR:562732
-A31,R6426,524,"Litvínov,Záluží-Dubí-Chlumec",3,0,0,0,CISJR:572524
-A54,R6406,735,"Žatec-Bitozeves-Blažim-Výškov,Počerady",3,0,0,0,CISJR:562735
-A31,R6428,526,"Litvínov-Osek,Dlouhá Louka",3,0,0,0,CISJR:572526
-A54,R6400,721,Louny-Lenešice-Postoloprty-Havraň-Most,3,0,0,0,CISJR:562721
-A54,R6402,731,"Žatec-Staňkovice,Triangle-jih",3,0,0,0,CISJR:562731
-A31,R6425,523,Litvínov-Český Jiřetín,3,0,0,0,CISJR:572523
-A54,R6415,762,"Podbořany-Krásný Dvůr-Podbořany,Kněžice",3,0,0,0,CISJR:562762
-A54,R6414,755,"Žatec-Žiželice,Stroupeč",3,0,0,0,CISJR:562755
-A54,R6411,750,Podbořany-Krásný Dvůr-Čeradice-Žatec,3,0,0,0,CISJR:562750
-A54,R6413,752,"Žatec-Nové Sedlo,Břežany",3,0,0,0,CISJR:562752
-A54,R6412,751,"Žatec-Čeradice-Radonice,Kadaňský Rohozec",3,0,0,0,CISJR:562751
-A54,R6429,529,"Litvínov-Bitozeves,Triangle-východ",3,0,0,0,CISJR:572529
-A54,R6432,545,"Lužice - Most - Bělušice,Odolice",3,0,0,0,CISJR:572545
-A54,R6431,544,Braňany-Most-Strupčice,3,0,0,0,CISJR:572544
-A54,R6430,543,"Litvínov-Most-Bitozeves,Triangle-východ",3,0,0,0,CISJR:572543
-A31,R6409,741,Žatec-Kounov-Pnětluky,3,0,0,0,CISJR:562741
-A31,R6408,739,Žatec-Lipno-Louny,3,0,0,0,CISJR:562739
-A31,R6405,734,Žatec-Postoloprty-Louny,3,0,0,0,CISJR:562734
-A31,R6407,738,Žatec-Lišany-Postoloprty,3,0,0,0,CISJR:562738
-A31,R6401,726,Postoloprty-Lišany-Postoloprty,3,0,0,0,CISJR:562726
-A31,R6419,768,Podbořany-Nepomyšl-Podbořanský Rohozec,3,0,0,0,CISJR:562768
-A31,R6416,764,"Podbořany-Měcholupy,Velká Černoc",3,0,0,0,CISJR:562764
-A31,R6418,767,Podbořany-Valeč,3,0,0,0,CISJR:562767
-A31,R6417,766,Podbořany-Kryry-Jesenice-Kralovice,3,0,0,0,CISJR:562766
-A31,R6410,744,Žatec-Podbořany-Blatno,3,0,0,0,CISJR:562744
-A54,R6246,570,"Vysoká Pec-Chomutov-Bitozeves,,Triangle-východ",3,0,0,0,CISJR:522570
-A54,R6245,569,Chomutov-Údlice-Velemyšleves,3,0,0,0,CISJR:522569
-A54,R6247,578,Chomutov-Kadaň-Podbořany,3,0,0,0,CISJR:522578
-A54,R6242,561,Chomutov-Jirkov-Boleboř-Hora Svaté Kateřiny,3,0,0,0,CISJR:522561
-A54,R6241,560,"Chomutov-Blatno-Kalek,Načetín",3,0,0,0,CISJR:522560
-A54,R6244,568,Chomutov-Strupčice-Jirkov,3,0,0,0,CISJR:522568
-A54,R6243,565,Radonice-Chomutov-Jirkov-Most,3,0,0,0,CISJR:522565
-A54,R6255,599,Kadaň-Podbořany,3,0,0,0,CISJR:522599
-A54,R6254,598,Kadaň-Radonice-Veliká Ves-Podbořany,3,0,0,0,CISJR:522598
+A15,R1530,440,440    Kamenický Šenov - Nový Bor - Cvikov - Jablonné v Podještědí - Liberec,3,0,0,0,CISJR:500440|IDOL_GTFS:1229
+A20,R633,650,Litoměřice  - Mšené-lázně - Slaný - Kladno,3,0,0,0,CISJR:553650|PID:L650
+A30,R634,595,Velvary - Poštovice - Peruc,3,0,0,0,CISJR:220595|PID:L595
+A31,R6459,636,Úštěk-Liběšice-Polepy-Roudnice n. L.,3,0,0,0,CISJR:552636
+A31,R6456,629,Litoměřice-Kamýk,3,0,0,0,CISJR:552629
+A31,R6455,625,"Litoměřice-Polepy-Hoštka-Štětí,Hněvice",3,0,0,0,CISJR:552625
+A31,R6458,626,"Litoměřice-Polepy,Hrušovany-Štětí,Radouň",3,0,0,0,CISJR:552626
+A31,R6457,627,"Litoměřice-Liběšice,Dolní Nezly",3,0,0,0,CISJR:552627
+A31,R6452,621,"Velké Žernoseky-Malíč-Litoměřice-Žitenice,Skalice",3,0,0,0,CISJR:552621
+A31,R6451,620,"Litoměřice-Hlinná,Tlučeň",3,0,0,0,CISJR:552620
+A31,R6454,624,Litoměřice-Býčkovice-Liběšice,3,0,0,0,CISJR:552624
+A31,R6453,622,"Litoměřice-Malečov,Rýdeč",3,0,0,0,CISJR:552622
 A8,R334,415,"Praha,Zličín - Kadaň",3,0,0,0,CISJR:100415|PID:L415
-A31,R6225,441,"Česká Kamenice-Janov-Hřensko-Hřensko,Mezná",3,0,0,0,CISJR:512441
-A31,R6224,432,Libouchec-Děčín-Labská Stráň-Janov,3,0,0,0,CISJR:592432
-A31,R6221,433,"Děčín-Jílové,Sněžník",3,0,0,0,CISJR:512433
-A31,R6220,437,Děčín-Benešov n. Pl.-Verneřice-Rychnov,3,0,0,0,CISJR:512437
-A31,R6223,439,"Jílové-Jílové,Sněžník",3,0,0,0,CISJR:512439
-A31,R6222,438,"Děčín-Hřensko,Mezná",3,0,0,0,CISJR:512438
-A190,R8471,88,(Severní Terasa) - Mírová - Elba - Hornická - Divadlo - Mírové náměstí - Výstupní - Žežická - (Krásné Březno - Pod Vyhlídkou),11,0,0,0,CISJR:595088
-A190,R8470,87,Mírová - Severní Terasa - Hornická - Divadlo - Mírové náměstí - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595087
-A190,R8468,80,Mírová - Masarykova nemocnice - Vinařská - Beethovenova - Divadlo - Mírové náměstí - Kamenný Vrch - Karla IV.,11,0,0,0,CISJR:595080
-A190,R8469,84,Všebořice - Beethovenova - Divadlo - Mírové náměstí - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595084
-A190,R8464,71,Vozovna DP - Klíše lázně - Divadlo - Krásné Březno - OD Květ - Skalka,11,0,0,0,CISJR:595071
-A190,R8465,72,Staré Předlice - (Předlická) - Globus - Nové Předlice - Divadlo - Malátova - Mírová - Severní Terasa,11,0,0,0,CISJR:595072
-A190,R8466,73,(Koštov konečná) - Václavské nám. - (Metal) - Stará škola - Nové Předlice - Divadlo - Kamenný Vrch - Karla IV.,11,0,0,0,CISJR:595073
-A190,R8467,76,Všebořice - Beethovenova - Divadlo - Vojanova - Výstupní - Krásné Březno - Pod Vyhlídkou,11,0,0,0,CISJR:595076
-A190,R8461,43,NOČNÍ PROVOZ: Severní Terasa - Mírová - Hornická - Divadlo - Malátova - Stříbrníky - Dobětice točna,11,0,0,0,CISJR:595043
-A190,R8462,46,NOČNÍ PROVOZ: Všebořice - Beethovenova - Divadlo - Výstupní - Krásné Březno - Pod Vyhlídkou,11,0,0,0,CISJR:595046
-A190,R8463,70,(Klíše lázně) - Divadlo - Mírové náměstí - Vojanova - Jungmannova - Krásné Březno - OD Květ - Mojžíř,11,0,0,0,CISJR:595070
-A53,R1418,440,Kamenický Šenov - Nový Bor - Cvikov - Jablonné v Podještědí - Liberec,3,0,0,0,CISJR:500440
-A53,R1417,461,461 Nový Bor - Kamenický Šenov - Prysk - Česká Kamenice,3,0,0,0,CISJR:500461|IDOL_GTFS:972
-A185,R8448,4,"Most,Dopravní podnik - Litvínov,Citadela",0,0,0,0,CISJR:575004
-A185,R8449,40,"Most,Velebudická - Most,nádraží - Litvínov,Citadela",0,0,0,0,CISJR:575040
-A185,R8445,1,"Most,Velebudická - Litvínov,Citadela",0,0,0,0,CISJR:575001
-A185,R8446,2,"Most,nádraží - Most,Velebudická",0,0,0,0,CISJR:575002
-A185,R8447,3,"Most,nádraží - Litvínov,Citadela",0,0,0,0,CISJR:575003
-A180,R8440,353,"Písečná - Zahradní I - Vodní - Chomutov, aut.nádr.",11,0,0,0,CISJR:525353
-A180,R8438,351,"Písečná - Zahradní TIP - Vodní - Chomutov, aut.nádr.",11,0,0,0,CISJR:525351
-A180,R8439,352,Písečná - Zahradní I - Palackého - Poliklinika,11,0,0,0,CISJR:525352
-A180,R8435,340,"Poliklinika - Palackého - Jirkov, aut.nádr.",11,0,0,0,CISJR:525340
-A180,R8436,341,"Jirkov, Horník - Vodní - Palackého - Jirkov, Horník",11,0,0,0,CISJR:525341
-A180,R8437,350,Písečná - Zahradní TIP - Palackého - Poliklinika,11,0,0,0,CISJR:525350
-A187,R8460,819,Dopravní podnik - Nová Ves,11,0,0,0,CISJR:585819
-A187,R8457,108,Nová Ves - Panorama,11,0,0,0,CISJR:585108
-A187,R8458,111,Nová Ves - Panorama,11,0,0,0,CISJR:585111
-A187,R8459,119,Nová Ves - Dopravní podnik,11,0,0,0,CISJR:585119
-A187,R8453,104,"Panorama - Řetenice,Tolstého",11,0,0,0,CISJR:585104
-A187,R8454,105,"Řetenice,Tolstého - Anger",11,0,0,0,CISJR:585105
-A187,R8455,106,"Kladruby,náves - Proboštov,Přítkov",11,0,0,0,CISJR:585106
-A187,R8456,107,"Řetenice,Tolstého - Prosetice",11,0,0,0,CISJR:585107
-A187,R8450,101,Nová Ves - Srbická,11,0,0,0,CISJR:585101
-A187,R8451,102,Hudcov - Srbická,11,0,0,0,CISJR:585102
-A187,R8452,103,Prosetice - Panorama,11,0,0,0,CISJR:585103
-A53,R1476,462,462 Česká Lípa - Volfartice - Kamenický Šenov - Česká Kamenice,3,0,0,0,CISJR:500462|IDOL_GTFS:973
-A53,R1474,460,460 Nový Bor - Česká Kamenice - Děčín,3,0,0,0,CISJR:500460|IDOL_GTFS:971
-A54,R768,415,"Praha,Zličín - Kadaň",3,0,0,0,CISJR:104415|PID:L415
-A31,R1455,423,423 Benešov n.Pl. - Žandov - Verneřice,3,0,0,0,CISJR:512423|IDOL_GTFS:950
-A31,R1454,402,402 Varnsdorf-Chřibská-Česká Kamenice-Děčín,3,0,0,0,CISJR:512402|IDOL_GTFS:949
-A43,R799,464,Mělník - Lužec nad Vltavou - Horní Beřkovice,3,0,0,0,CISJR:250464|PID:L464
-A31,R1482,682,682 Dušníky - Roudnice n.L. - Snědovice -Tuháň - Dubá,3,0,0,0,CISJR:552682|IDOL_GTFS:1026
-A31,R1485,633,633 Úštěk - Snědovice - Štětí - Hněvice,3,0,0,0,CISJR:552633|IDOL_GTFS:1031
-A45,R801,468,Mělník - Dolní Beřkovice - Černouček,3,0,0,0,CISJR:250468|PID:L468
-A30,R854,596,Velvary - Černuc - Straškov-Vodochody,3,0,0,0,CISJR:220596|PID:L596
-A31,R861,650,Litoměřice  - Mšené-lázně - Slaný - Kladno,3,0,0,0,CISJR:552650|PID:L650
-A31,R886,711,Louny - Ročov - Rakovník,3,0,0,0,CISJR:562711|PID:L711
-A31,R6474,506,Měrunice-Bílina-Lovosice,3,0,0,0,CISJR:582506
-A31,R6473,504,Teplice-Bílina-Louny,3,0,0,0,CISJR:582504
-A31,R6475,508,Bílina-Lukov,3,0,0,0,CISJR:582508
-A31,R6470,501,"Bílina-Osek-Litvínov,Záluží",3,0,0,0,CISJR:582501
-A31,R6472,503,Bílina-Ohníč-Teplice,3,0,0,0,CISJR:582503
-A31,R6471,502,"Teplice-Světec-Rtyně n.Bílinou,Velvěty",3,0,0,0,CISJR:582502
-A31,R6489,456,"Ústí n.L.-Hostovice-Stebno,Chvalov",3,0,0,0,CISJR:592456
-A31,R5157,XU28,Děčín-Bad Schandau-Dolní Poustevna,3,0,0,0,CISJR:1928
-A31,R6488,454,"Chuderov,Žežice-Ústí n.L.-Teplice,Sobědruhy",3,0,0,0,CISJR:592454
-A31,R6487,450,Chlumec-Ústí n.L.-Velké Březno-Děčín,3,0,0,0,CISJR:592450
-A31,R6486,472,Ústí n.L.-Libouchec-Jílové,3,0,0,0,CISJR:592472
-A31,R6495,801,Ústí n.L.-Chabařovice-Chlumec-Krupka,3,0,0,0,CISJR:592801
-A31,R6492,458,"Ústí n.L.-Krupka-Teplice,Sobědruhy",3,0,0,0,CISJR:592458
-A31,R6491,457,"Ústí n.L.-Řehlovice-Řehlovice,Dubice",3,0,0,0,CISJR:592457
-A31,R6494,471,"Ústí n.L.-Libouchec-Jílové, Sněžník",3,0,0,0,CISJR:592471
-A31,R6493,470,"Libouchec-Libouchec,Čermná",3,0,0,0,CISJR:592470
-A31,R6490,455,"Ústí n.L.-Povrly,Český Bukov",3,0,0,0,CISJR:592455
-A182,R6353,97,Lovosice-Radejčín,3,0,0,0,CISJR:550097
-A179,R6231,210,"Děčín, Krásný Studenec - Děčín, Maxičky",3,0,0,0,CISJR:515210
-A179,R6230,209,"Děčín, Autobusové nádraží - Děčín, Nebočady",3,0,0,0,CISJR:515209
-A179,R6235,217,"Děčín, Autobusové nádraží - Děčín, Východní nádraží - Děčín, Autobusové nádraží",3,0,0,0,CISJR:515217
-A179,R6234,216,"Děčín,ZOO Děčín - Děčín, Autobusové nádraží - Děčín,ZOO Děčín",3,0,0,0,CISJR:515216
-A179,R6233,214,"Děčín, Škrabky - Děčín, Podskalí",3,0,0,0,CISJR:515214
-A179,R6232,212,"Děčín, Bělá - Děčín, Folknáře",3,0,0,0,CISJR:515212
-A179,R6228,204,"Děčín, Letná - Děčín, Březiny",3,0,0,0,CISJR:515204
-A179,R6227,202,"Děčín, Bynov - Děčín, Staré Město",3,0,0,0,CISJR:515202
-A179,R6226,201,"Děčín, Chrochvice - Děčín, Pod Nemocnicí",3,0,0,0,CISJR:515201
-A179,R6229,208,"Děčín, Autobusové nádraží - Děčín, Velká Veleň",3,0,0,0,CISJR:515208
-A128,R6271,356,Porcelánka-Nádraží ČD-Evženie-Nádraží ČD-Porcelánka,3,0,0,0,CISJR:527356
-A128,R6272,357,Náměstí-Zdrav.stř.-Petlérská-IP Verne III,3,0,0,0,CISJR:527357
-A179,R6240,237,"Děčín, Chrochvice - Děčín, Nemocnice",3,0,0,0,CISJR:515237
-A179,R6239,233,"Děčín, Chrochvice - Děčín, Bynov",3,0,0,0,CISJR:515233
-A179,R6238,232,"Děčín, Želenice - Děčín, Nebočady",3,0,0,0,CISJR:515232
-A179,R6237,229,"Děčín, Bynov - Děčín, Nebočady",3,0,0,0,CISJR:515229
-A179,R6236,218,Autobusové nádraží - Na Vyhlídce - Horní Oldřichov,3,0,0,0,CISJR:515218
-A128,R6253,593,"Kadaň-Klášterec nad Ohří-Domašín,Petlery",3,0,0,0,CISJR:522593
-A128,R6252,591,"Kadaň,Tušimice-Klášterec nad Ohří-Okounov",3,0,0,0,CISJR:522591
-A128,R6251,587,Chomutov-Místo-Vejprty,3,0,0,0,CISJR:522587
-A128,R6250,586,Chomutov-Výsluní-Vejprty,3,0,0,0,CISJR:522586
-A128,R6249,582,Vejprty-Kovářská-Boží Dar,3,0,0,0,CISJR:522582
-A128,R6248,580,Chomutov-Klášterec nad Ohří,3,0,0,0,CISJR:522580
-A180,R6266,312,"Okály - Chomutov, žel.zast. - Palackého - Důl J. Žižka",3,0,0,0,CISJR:525312
-A180,R6265,311,"Chomutov, žel.st. - Chomutov, aut.nádr. - Jirkov, aut.nádr.",3,0,0,0,CISJR:525311
-A180,R6264,310,"Globus - Březenecká I - Jirkov, aut.nádr.",3,0,0,0,CISJR:525310
-A180,R6263,309,Masokombinát - Černovice,3,0,0,0,CISJR:525309
-A180,R6269,316,"Chomutov, aut.nádr. - Jirkov, Staré Vinařice - Jirkov, aut.nádr.",3,0,0,0,CISJR:525316
-A180,R6268,314,Poliklinika - Palackého - Zadní Vinohrady - Poliklinika,3,0,0,0,CISJR:525314
-A180,R6267,313,"Jirkov, aut.nádr. - Jirkov, žel.zast. - Kaufland",3,0,0,0,CISJR:525313
-A180,R6262,308,"Okály - Palackého - Droužkovice - Březno, zdrav.stř.",3,0,0,0,CISJR:525308
-A180,R6261,307,Vodní - Palackého - Spořice - Vodní,3,0,0,0,CISJR:525307
-A180,R6260,306,Globus - Autoškola - Poliklinika,3,0,0,0,CISJR:525306
-A180,R6259,304,Podhorská - Autoškola - Palackého - Poliklinika,3,0,0,0,CISJR:525304
-A180,R6258,303,Povodí Ohře - Palackého - Jezero,3,0,0,0,CISJR:525303
-A180,R6257,302,"Chomutov, aut.nádr. - Severka - Písečná - Kaufland",3,0,0,0,CISJR:525302
-A180,R6256,301,"Globus - Kostnická - Moravská - Jirkov, aut.nádr.",3,0,0,0,CISJR:525301
-A180,R6270,317,"Chomutov, aut.nádr. - Údlice - Přečaply",3,0,0,0,CISJR:525317
-A186,R6466,491,Dubí-Teplice-Duchcov-Osek,3,0,0,0,CISJR:582491
-A186,R6465,490,"Dubí-Teplice-Modlany,Kvítkov-Modlany",3,0,0,0,CISJR:582490
-A186,R6464,488,Osek-Duchcov-Teplice-Ústí nad Labem,3,0,0,0,CISJR:582488
-A186,R6463,486,"Osek-Duchcov-Teplice-Krupka,Soběchleby/Chlumec",3,0,0,0,CISJR:582486
-A186,R6469,494,Teplice-Proboštov-Dubí,3,0,0,0,CISJR:582494
-A186,R6468,493,"Krupka-Teplice-Moldava,Dolní Moldava",3,0,0,0,CISJR:582493
-A186,R6467,492,Dubí-Teplice-Košťany-Hrob-Osek,3,0,0,0,CISJR:582492
-A186,R6462,485,"Osek-Košťany-Teplice-Krupka,Soběchleby/Chlumec",3,0,0,0,CISJR:582485
-A186,R6461,484,"Osek-Duchcov-Teplice-Krupka,Fojtovice",3,0,0,0,CISJR:582484
-A186,R6460,483,"Teplice-Krupka,Vrchoslav",3,0,0,0,CISJR:582483
-A185,R6456,60,"Litvínov,Janov - Litvínov,Hamr - Litvínov - Lom - Lom,Loučná - Osek",3,0,0,0,CISJR:576060
-A185,R6455,28,"Litvínov,Záluží - Horní Jiřetín,Černice - Horní Jiřetín",3,0,0,0,CISJR:576028
-A185,R6454,27,"Litvínov,nádraží - Litvínov,Šumná",3,0,0,0,CISJR:576027
-A185,R6453,23,Litvínov - Meziboří - Litvínov,3,0,0,0,CISJR:576023
-A186,R6459,482,"Proboštov,Přítkov-Teplice-Kostomlaty p. Milešovkou",3,0,0,0,CISJR:582482
-A186,R6458,481,"Krupka,Bohosudov-Proboštov-Teplice-Žim",3,0,0,0,CISJR:582481
-A186,R6457,480,Dubí-Teplice-Krupka-Chlumec,3,0,0,0,CISJR:582480
-A185,R6452,21,"Litvínov,Janov - Litvínov,Hamr (Lom,Loučná - Lom) - Litvínov - Litvínov,Záluží",3,0,0,0,CISJR:576021
-A185,R6451,15,"Litvínov,nádraží - Litvínov,Janov,škola - Litvínov,nádraží",3,0,0,0,CISJR:576015
-A185,R6450,14,"Litvínov - Litvínov,Hamr - Litvínov,Janov - Horní Jiřetín,Černice - Horní Jiřetín",3,0,0,0,CISJR:576014
-A189,R6485,283,"Bílina,VMG I- Chudeřice,záv.- Bílina,sídl.ZCH- Bílina,nám.- Bílina,poliklinika- Bílina,pož.zbroj.- Bílina,sídl.ZCH- Chudeřice,záv.- Bílina,VMG I",3,0,0,0,CISJR:587283
-A189,R6484,282,"Bílina,sídl.ZCH- Bílina,nám.- Bílina,hřbitov- Bílina,poliklinika- Bílina,VMG I- Bílina,hřbitov- Bílina,pož.zbroj.- Bílina,sídl.ZCH",3,0,0,0,CISJR:587282
-A189,R6483,281,"Bílina,sídl.ZCH- Bílina,aut.nádr.- Bílina,nám.- Bílina,poliklinika-Bílina,aut.nádr.- Bílina,pož.zbroj.- Bílina,sídl.ZCH",3,0,0,0,CISJR:587281
-A187,R6481,112,"Teplice,,Benešovo náměstí - Jeníkov,Oldřichov,Barbora",3,0,0,0,CISJR:585112
-A187,R6480,110,Doubravická - Buzulucká,3,0,0,0,CISJR:585110
-A186,R6477,803,Teplice-Osek,3,0,0,0,CISJR:582803
-A186,R6476,802,Teplice-Dubí,3,0,0,0,CISJR:582802
-A187,R6479,109,Prosetice - Panorama,3,0,0,0,CISJR:585109
-A186,R6478,804,Teplice-Krupka,3,0,0,0,CISJR:582804
-A185,R6445,50,1.náměstí - Čsl. armády,3,0,0,0,CISJR:575050
-A185,R6444,31,"Most,nádraží - OD PRIOR - Havraň - Havraň,Joseph",3,0,0,0,CISJR:575031
-A185,R6443,30,Jezero Most - Nádraží - Nemocnice - Nádraží - Jezero Most,3,0,0,0,CISJR:575030
-A185,R6442,25,"Báňská - Kahan - Vtelno,Na Gruntě",3,0,0,0,CISJR:575025
-A185,R6449,13,"Litvínov,Křížatky - Litvínov,Janov - Litvínov,Hamr - Litvínov - Lom - Lom,Loučná - Osek",3,0,0,0,CISJR:576013
-A185,R6448,8,"Litvínov,nádraží - Litvínov,průmyslová zóna",3,0,0,0,CISJR:576008
-A185,R6447,53,"Vtelno,Na Gruntě/Rudolice - Nádraží - Kahan - 10.ZŠ",3,0,0,0,CISJR:575053
-A185,R6446,51,"Čepirohy, okály - Průběžná - Dům peněžnictví",3,0,0,0,CISJR:575051
-A185,R6441,22,"Nádraží - Souš,Matylda",3,0,0,0,CISJR:575022
-A185,R6440,20,Nádraží - OD PRIOR - Zahražany - Čsl. armády - Muzeum,3,0,0,0,CISJR:575020
-A185,R6439,18,Obchodní dům PRIOR - 14.ZŠ,3,0,0,0,CISJR:575018
-A185,R6434,9,"Dopravní podnik - Čepirohy,okály - Dopravní podnik",3,0,0,0,CISJR:575009
-A185,R6433,5,"Nádraží - OD PRIOR - Okružní,SHELL/Vtelno,Na Gruntě",3,0,0,0,CISJR:575005
-A185,R6438,17,Hipodrom - Dopravní podnik - Zahražany - Dopravní podnik - Hipodrom,3,0,0,0,CISJR:575017
-A185,R6437,16,Jezero Most - Nádraží - Za Krematoriem - Nádraží - Jezero Most,3,0,0,0,CISJR:575016
-A185,R6436,12,"Dopravní podnik - Nádraží - Komořany - Litvínov,Záluží",3,0,0,0,CISJR:575012
-A185,R6435,10,"Most,Velebudice,škola - Most,nádraží - Obrnice",3,0,0,0,CISJR:575010
-A190,R6498,41,NOČNÍ DOPRAVA: Vozovna DP - Klíše lázně - Divadlo - Krásné Březno - Mojžíř - Skalka,3,0,0,0,CISJR:595041
-A190,R6499,42,NOČNÍ DOPRAVA: Václavské náměstí / Staré Předlice - Vozovna DP - Divadlo - Střekov II - Brná,3,0,0,0,CISJR:595042
-A186,R6497,458,Ústí n.L.-Krupka,3,0,0,0,CISJR:593458
-A186,R6496,454,Ústí nad Labem-Modlany,3,0,0,0,CISJR:593454
-A190,R6514,X,Mírová - Elba - Sociální Péče - Severní Terasa - Mírová,3,0,0,0,CISJR:595200
-A190,R6513,92,Nové krematorium - Střekov nádraží - ZPA - Vojanova - Výstupní - Krásné Březno - Pod Vyhlídkou,3,0,0,0,CISJR:595092
-A190,R6512,91,Dobětice točna - Stříbrníky - Mírová - Severní Terasa - Hornická - Poliklinika - Vozovna DP,3,0,0,0,CISJR:595091
-A190,R6511,90,Vozovna DP - Klíše lázně - Kaufland - Průmyslová - Globus - Trmická - Pod Svahem - Hlavní nádraží,3,0,0,0,CISJR:595090
-A190,R6510,89,Václavské náměstí - (Metal) - Stará škola - Trmická - Divadlo - Pekařská - Sibiřská - Ryjice,3,0,0,0,CISJR:595089
-A190,R6506,82,Všebořice OC - Bukov - Na Spálence - Poliklinika - Divadlo - Kamenný Vrch - Brná - Sebuzín - Církvice,3,0,0,0,CISJR:595082
-A190,R6505,81,(Přestanov) - (Chlumec) - Všebořice OC - Bukov - Na Spálence - Poliklinika - Divadlo - Střekov nádraží - Brná - (Sebuzín - Církvice),3,0,0,0,CISJR:595081
-A190,R6504,79,(Vozovna DP - Klíše lázně) - Divadlo - Střekov nádraží - Karla IV. - Střekov II - Nové krematorium / Nová Ves - Kojetice,3,0,0,0,CISJR:595079
-A190,R6503,78,Všebořice OC - Bukov - Klíše lázně - Nové Předlice - Václavské náměstí,3,0,0,0,CISJR:595078
-A190,R6509,86,Strážky - Habrovice - Skorotice - Božtěšice - Bukov - Všebořice,3,0,0,0,CISJR:595086
-A190,R6508,85,(Strážky) - Habrovice - (Neznabohy) - Masarykova nemocnice - Divadlo - Vaňov - (Dolní Zálezly),3,0,0,0,CISJR:595085
-A190,R6507,83,(Předlice Kolonie) - Vozovna DP - Průmyslová - Divadlo - Olšinky - Svádov obce - Olešnice,3,0,0,0,CISJR:595083
-A190,R6502,77,(Severní Terasa) - Mírová - Malátova - Poliklinika - Klíše lázně - Vozovna DP - Nové Předlice - (Metal) - Václavské náměstí,3,0,0,0,CISJR:595077
-A190,R6501,75,Všebořice OC - Severní Terasa - Stříbrníky - Výstupní - Krásné Březno - Pod Vyhlídkou,3,0,0,0,CISJR:595075
-A190,R6500,74,Všebořice OC - Severní Terasa - Stříbrníky - Prior - Krásné Březno - OD Květ - Skalka,3,0,0,0,CISJR:595074
-A31,R4677,401,Jiříkov-Ebersbach-Rumburk-Seifhennersdorf-Varnsdorf-Großschönau,3,0,0,0,CISJR:1401
-A31,R4678,409,Chřibská-Rybniště-Krásná Lípa-Rumburk-D.Poustevna,3,0,0,0,CISJR:512409
-A31,R4679,435,"Hřensko,Mezná-Hřensko-Schmilka",3,0,0,0,CISJR:1435
-A31,R4684,623,Bohušovice n.O.-Litoměřice-Třebušín-Lovečkovice-Verneřice,3,0,0,0,CISJR:552623
-A31,R4680,452,Verneřice-Ústí n.L.-Bahratal,3,0,0,0,CISJR:1452
-A31,R4681,453,"Libouchec-Velké Chvojno-Ústí n.L.-Malečov,Rýdeč",3,0,0,0,CISJR:592453
-A31,R4682,459,"Petrovice,Krásný Les-Petrovice",3,0,0,0,CISJR:592459
-A31,R4683,451,"Petrovice,Krásný Les-Ústí n.L.-Velké Březno-Homole u P.,Suletice",3,0,0,0,CISJR:592451
-A31,R4696,521,Litvínov-Brandov-Olbernhau,3,0,0,0,CISJR:1521
-A54,R4698,588,Chomutov-Hora Sv. Šebestiána-Marienberg,3,0,0,0,CISJR:1588
+A53,R1418,461,461 Nový Bor - Kamenický Šenov - Prysk - Česká Kamenice,3,0,0,0,CISJR:500461|IDOL_GTFS:972
+A184,R8492,350,Písečná - Zahradní TIP - Palackého - Poliklinika,11,0,0,0,CISJR:525350
+A184,R8493,351,"Písečná - Zahradní TIP - Vodní - Chomutov, aut.nádr.",11,0,0,0,CISJR:525351
+A184,R8494,352,Písečná - Zahradní I - Palackého - Poliklinika,11,0,0,0,CISJR:525352
+A184,R8495,353,"Písečná - Zahradní I - Vodní - Chomutov, aut.nádr.",11,0,0,0,CISJR:525353
+A184,R8490,340,"Poliklinika - Palackého - Jirkov, aut.nádr.",11,0,0,0,CISJR:525340
+A184,R8491,341,"Jirkov, Horník - Vodní - Palackého - Jirkov, Horník",11,0,0,0,CISJR:525341
+A87,R1442,423,423 Benešov n.Pl. - Žandov - Verneřice,3,0,0,0,CISJR:512423|IDOL_GTFS:950
+A87,R1441,402,402 Varnsdorf-Chřibská-Česká Kamenice-Děčín,3,0,0,0,CISJR:512402|IDOL_GTFS:949
+A87,R1464,633,633 Úštěk - Snědovice - Štětí - Hněvice,3,0,0,0,CISJR:552633|IDOL_GTFS:1031
+A87,R1461,682,682 Dušníky - Roudnice n.L. - Snědovice -Tuháň - Dubá,3,0,0,0,CISJR:552682|IDOL_GTFS:1026
+A54,R774,415,"Praha,Zličín - Kadaň",3,0,0,0,CISJR:104415|PID:L415
+A53,R1456,462,462 Česká Lípa - Volfartice - Kamenický Šenov - Česká Kamenice,3,0,0,0,CISJR:500462|IDOL_GTFS:973
+A53,R1455,460,460 Nový Bor - Česká Kamenice - Děčín,3,0,0,0,CISJR:500460|IDOL_GTFS:971
+A31,R6329,191,MHD Varnsdorf: Nemocnice - Kaufland,3,0,0,0,CISJR:512191
+A31,R6339,436,"Děčín-Dobrná-Huntířov-Srbská Kamenice-Jetřichovice,Vysoká Lípa",3,0,0,0,CISJR:512436
+A31,R6338,422,Benešov n. Pl.-Markvartice-Kerhartice-Č. Kamenice-Kunratice,3,0,0,0,CISJR:512422
+A31,R6335,406,Lobendava-Dolní Poustevna,3,0,0,0,CISJR:512406
+A31,R6334,434,"Děčín-Hřensko,Mezná-Jetřichovice-Chřibská-Krásná Lípa",3,0,0,0,CISJR:512434
+A31,R6337,421,Česká Kamenice-Srbská Kamenice,3,0,0,0,CISJR:512421
+A31,R6336,408,"Mikulášovice-Velký Šenov-Šluknov,Rožany",3,0,0,0,CISJR:512408
+A31,R6331,404,Rumburk-Staré Křečany-Krásná Lípa-Doubice,3,0,0,0,CISJR:512404
+A31,R6330,403,"Varnsdorf-Dolní Podluží-Chřibská,Krásné Pole",3,0,0,0,CISJR:512403
+A31,R6333,410,"Varnsdorf-Rumburk-Jiříkov-Šluknov-Velký Šenov-Lobendava,Severní",3,0,0,0,CISJR:512410
+A31,R6332,407,"Staré Křečany,Brtníky-Krásná Lípa-Varnsdorf",3,0,0,0,CISJR:512407
+A31,R6588,471,"Ústí n.L.-Libouchec-Jílové, Sněžník",3,0,0,0,CISJR:592471
+A31,R6587,470,"Libouchec-Libouchec,Čermná",3,0,0,0,CISJR:592470
+A31,R6589,801,Ústí n.L.-Chabařovice-Chlumec-Krupka,3,0,0,0,CISJR:592801
+A31,R6584,455,"Ústí n.L.-Povrly,Český Bukov",3,0,0,0,CISJR:592455
+A31,R6583,456,"Ústí n.L.-Hostovice-Stebno,Chvalov",3,0,0,0,CISJR:592456
+A31,R6586,458,"Ústí n.L.-Krupka-Teplice,Sobědruhy",3,0,0,0,CISJR:592458
+A31,R6585,457,"Ústí n.L.-Řehlovice-Řehlovice,Dubice",3,0,0,0,CISJR:592457
+A31,R6580,472,Ústí n.L.-Libouchec-Jílové,3,0,0,0,CISJR:592472
+A31,R6582,454,"Chuderov,Žežice-Ústí n.L.-Teplice,Sobědruhy",3,0,0,0,CISJR:592454
+A31,R6581,450,Chlumec-Ústí n.L.-Velké Březno-Děčín,3,0,0,0,CISJR:592450
+A46,R807,468,Mělník - Dolní Beřkovice - Černouček,3,0,0,0,CISJR:250468|PID:L468
+A46,R805,464,Mělník - Lužec nad Vltavou - Horní Beřkovice,3,0,0,0,CISJR:250464|PID:L464
+A31,R867,650,Litoměřice  - Mšené-lázně - Slaný - Kladno,3,0,0,0,CISJR:552650|PID:L650
+A30,R860,596,Velvary - Černuc - Straškov-Vodochody,3,0,0,0,CISJR:220596|PID:L596
+A31,R892,711,Louny - Ročov - Rakovník,3,0,0,0,CISJR:562711|PID:L711
+A31,R5330,XU28,Děčín-Bad Schandau-Dolní Poustevna,3,0,0,0,CISJR:1928
+A54,R6498,733,Žatec-Most,3,0,0,0,CISJR:562733
+A54,R6494,721,Louny-Lenešice-Postoloprty-Havraň-Most,3,0,0,0,CISJR:562721
+A54,R6497,732,Žatec-Chomutov-Litvínov,3,0,0,0,CISJR:562732
+A54,R6496,731,"Žatec-Staňkovice,Triangle-jih",3,0,0,0,CISJR:562731
+A31,R6467,652,Lovosice-Chotěšov-Libochovice,3,0,0,0,CISJR:552652
+A31,R6466,651,Litoměřice-Lovosice-Malé Žernoseky,3,0,0,0,CISJR:552651
+A31,R6469,660,Lovosice-Třebenice-Třebívlice-Libčeves-Most,3,0,0,0,CISJR:552660
+A31,R6468,687,Roudnice n.Labem-Mšené-lázně-Louny,3,0,0,0,CISJR:552687
+A31,R6463,631,"Liběšice-Lovečkovice,Touchořiny",3,0,0,0,CISJR:552631
+A31,R6462,630,"Úštěk-Úštěk,Lukov",3,0,0,0,CISJR:552630
+A31,R6465,637,Litoměřice-Brozany n.Ohří-Libochovice,3,0,0,0,CISJR:552637
+A31,R6464,632,"Lovečkovice- Úštěk,Konojedy",3,0,0,0,CISJR:552632
+A31,R6461,628,Litoměřice-Žalhostice-Píšťany-Velké Žernoseky-Libochovany,3,0,0,0,CISJR:552628
+A31,R6460,634,"Štětí,Hněvice-Štětí,Újezd",3,0,0,0,CISJR:552634
+A31,R6478,680,Roudnice n. L.- Račiněves-Horní Beřkovice,3,0,0,0,CISJR:552680
+A31,R6477,666,"Lovosice-Čížkovice,,cementárna",3,0,0,0,CISJR:552666
+A31,R6479,681,Brozany n.Ohří-Roudnice n.Labem-Černěves,3,0,0,0,CISJR:552681
+A31,R6474,663,"Lovosice-Velemín,Milešov-Velemín,Dobkovičky-Žalany",3,0,0,0,CISJR:552663
+A31,R6473,662,"Lovosice-Třebenice,Kocourov",3,0,0,0,CISJR:552662
+A31,R6476,665,Lovosice-Klapý-Libochovice-Peruc,3,0,0,0,CISJR:552665
+A31,R6475,664,"Lovosice-Klapý-Třebívlice,Skalice",3,0,0,0,CISJR:552664
+A31,R6470,703,"Třebívlice-Děčany-Louny-Bitozeves,,Triangle-východ",3,0,0,0,CISJR:552703
+A31,R6472,661,Litoměřice-Lovosice-Třebenice-Třebívlice-Libčeves,3,0,0,0,CISJR:552661
+A31,R6471,702,"Chlumčany,Vlčí-Louny-Libčeves",3,0,0,0,CISJR:562702
+A31,R6481,686,"MHD Roudnice nad Labem: Roudnice n.L.,Žižkova - Roudnice n.L.,žel.st. - Roudnice n.L.,Glazura",3,0,0,0,CISJR:552686
+A31,R6480,684,Roudnice n.Labem-Chodouny-Litoměřice,3,0,0,0,CISJR:552684
+A31,R6483,706,"Třebívlice-Děčany,Semeč",3,0,0,0,CISJR:552706
+A31,R6482,704,"Louny-Koštice-Třebívlice-Libčeves,Řisuty",3,0,0,0,CISJR:562704
+A31,R6499,734,Žatec-Postoloprty-Louny,3,0,0,0,CISJR:562734
+A31,R6495,726,Postoloprty-Lišany-Postoloprty,3,0,0,0,CISJR:562726
+A31,R6492,717,"Lipno,Drahomyšl-Tuchořice,Třeskonice",3,0,0,0,CISJR:562717
+A31,R6491,716,Louny-Hřivice-Pnětluky,3,0,0,0,CISJR:562716
+A31,R6493,718,Louny-Zálužice-Žatec,3,0,0,0,CISJR:562718
+A31,R6490,705,"Louny-Slavětín-Peruc,Telce",3,0,0,0,CISJR:562705
+A87,R1609,682,"682 Dušníky-Roudnice n.L.-Štětí-Snědovice,Sukorady-Dubá",3,0,0,0,CISJR:552682|IDOL_GTFS:1327
+A31,R1611,683,Litoměřice-Libotenice-Roudnice n.Labem-Horní Beřkovice,3,0,0,0,CISJR:552683
+A31,R1610,685,Štětí-Hoštka-Roudnice n.Labem-Libochovice,3,0,0,0,CISJR:552685
+A31,R1612,689,Lovosice-Libochovice-Mšené-lázně-Roudnice n.Labem,3,0,0,0,CISJR:552689
+A54,R6525,544,Braňany-Most-Strupčice,3,0,0,0,CISJR:572544
+A54,R6524,543,"Litvínov-Most-Bitozeves,Triangle-východ",3,0,0,0,CISJR:572543
+A54,R6526,545,"Lužice - Most - Bělušice,Odolice",3,0,0,0,CISJR:572545
+A54,R6523,529,"Litvínov-Bitozeves,Triangle-východ",3,0,0,0,CISJR:572529
+A31,R6569,508,Bílina-Lukov,3,0,0,0,CISJR:582508
+A31,R6566,503,Bílina-Ohníč-Teplice,3,0,0,0,CISJR:582503
+A31,R6565,502,"Teplice-Světec-Rtyně n.Bílinou,Velvěty",3,0,0,0,CISJR:582502
+A31,R6568,506,Měrunice-Bílina-Lovosice,3,0,0,0,CISJR:582506
+A31,R6567,504,Teplice-Bílina-Louny,3,0,0,0,CISJR:582504
+A31,R6564,501,"Bílina-Osek-Litvínov,Záluží",3,0,0,0,CISJR:582501
+A31,R6504,744,Žatec-Podbořany-Blatno,3,0,0,0,CISJR:562744
+A31,R6503,741,Žatec-Kounov-Pnětluky,3,0,0,0,CISJR:562741
+A31,R6502,739,Žatec-Lipno-Louny,3,0,0,0,CISJR:562739
+A31,R6501,738,Žatec-Lišany-Postoloprty,3,0,0,0,CISJR:562738
+A31,R6519,523,Litvínov-Český Jiřetín,3,0,0,0,CISJR:572523
+A31,R6511,766,Podbořany-Kryry-Jesenice-Kralovice,3,0,0,0,CISJR:562766
+A31,R6510,764,"Podbořany-Měcholupy,Velká Černoc",3,0,0,0,CISJR:562764
+A31,R6513,768,Podbořany-Nepomyšl-Podbořanský Rohozec,3,0,0,0,CISJR:562768
+A31,R6512,767,Podbořany-Valeč,3,0,0,0,CISJR:562767
+A54,R6507,752,"Žatec-Nové Sedlo,Břežany",3,0,0,0,CISJR:562752
+A54,R6506,751,"Žatec-Čeradice-Radonice,Kadaňský Rohozec",3,0,0,0,CISJR:562751
+A54,R6509,762,"Podbořany-Krásný Dvůr-Podbořany,Kněžice",3,0,0,0,CISJR:562762
+A54,R6508,755,"Žatec-Žiželice,Stroupeč",3,0,0,0,CISJR:562755
+A54,R6505,750,Podbořany-Krásný Dvůr-Čeradice-Žatec,3,0,0,0,CISJR:562750
+A31,R6522,526,"Litvínov-Osek,Dlouhá Louka",3,0,0,0,CISJR:572526
+A31,R6521,525,Litvínov-Mariánské Radčice-Braňany,3,0,0,0,CISJR:572525
+A54,R6500,735,"Žatec-Bitozeves-Blažim-Výškov,Počerady",3,0,0,0,CISJR:562735
+A31,R6520,524,"Litvínov,Záluží-Dubí-Chlumec",3,0,0,0,CISJR:572524
+A183,R6348,201,"Děčín, Chrochvice - Děčín, Pod Nemocnicí",3,0,0,0,CISJR:515201
+A135,R6394,357,Náměstí-Zdrav.stř.-Petlérská-IP Verne III,3,0,0,0,CISJR:527357
+A135,R6393,356,Porcelánka-Nádraží ČD-Evženie-Nádraží ČD-Porcelánka,3,0,0,0,CISJR:527356
+A183,R6349,202,"Děčín, Bynov - Děčín, Staré Město",3,0,0,0,CISJR:515202
+A183,R6362,237,"Děčín, Chrochvice - Děčín, Nemocnice",3,0,0,0,CISJR:515237
+A183,R6361,233,"Děčín, Chrochvice - Děčín, Bynov",3,0,0,0,CISJR:515233
+A183,R6360,232,"Děčín, Želenice - Děčín, Nebočady",3,0,0,0,CISJR:515232
+A183,R6359,229,"Děčín, Bynov - Děčín, Nebočady",3,0,0,0,CISJR:515229
+A183,R6358,218,Autobusové nádraží - Na Vyhlídce - Horní Oldřichov,3,0,0,0,CISJR:515218
+A183,R6357,217,"Děčín, Autobusové nádraží - Děčín, Východní nádraží - Děčín, Autobusové nádraží",3,0,0,0,CISJR:515217
+A183,R6356,216,"Děčín,ZOO Děčín - Děčín, Autobusové nádraží - Děčín,ZOO Děčín",3,0,0,0,CISJR:515216
+A183,R6351,208,"Děčín, Autobusové nádraží - Děčín, Velká Veleň",3,0,0,0,CISJR:515208
+A183,R6350,204,"Děčín, Letná - Děčín, Březiny",3,0,0,0,CISJR:515204
+A183,R6355,214,"Děčín, Škrabky - Děčín, Podskalí",3,0,0,0,CISJR:515214
+A183,R6354,212,"Děčín, Bělá - Děčín, Folknáře",3,0,0,0,CISJR:515212
+A183,R6353,210,"Děčín, Krásný Studenec - Děčín, Maxičky",3,0,0,0,CISJR:515210
+A183,R6352,209,"Děčín, Autobusové nádraží - Děčín, Nebočady",3,0,0,0,CISJR:515209
+A135,R6374,591,"Kadaň,Tušimice-Klášterec nad Ohří-Okounov",3,0,0,0,CISJR:522591
+A135,R6373,587,Chomutov-Místo-Vejprty,3,0,0,0,CISJR:522587
+A135,R6372,586,Chomutov-Výsluní-Vejprty,3,0,0,0,CISJR:522586
+A135,R6371,582,Vejprty-Kovářská-Boží Dar,3,0,0,0,CISJR:522582
+A135,R6375,593,"Kadaň-Klášterec nad Ohří-Domašín,Petlery",3,0,0,0,CISJR:522593
+A135,R6370,580,Chomutov-Klášterec nad Ohří,3,0,0,0,CISJR:522580
+A184,R6389,313,"Jirkov, aut.nádr. - Jirkov, žel.zast. - Kaufland",3,0,0,0,CISJR:525313
+A184,R6388,312,"Okály - Chomutov, žel.zast. - Palackého - Důl J. Žižka",3,0,0,0,CISJR:525312
+A184,R6383,307,Vodní - Palackého - Spořice - Vodní,3,0,0,0,CISJR:525307
+A184,R6382,306,Globus - Autoškola - Poliklinika,3,0,0,0,CISJR:525306
+A184,R6381,304,Podhorská - Autoškola - Palackého - Poliklinika,3,0,0,0,CISJR:525304
+A184,R6380,303,Povodí Ohře - Palackého - Jezero,3,0,0,0,CISJR:525303
+A184,R6387,311,"Chomutov, žel.st. - Chomutov, aut.nádr. - Jirkov, aut.nádr.",3,0,0,0,CISJR:525311
+A184,R6386,310,"Globus - Březenecká I - Jirkov, aut.nádr.",3,0,0,0,CISJR:525310
+A184,R6385,309,Masokombinát - Černovice,3,0,0,0,CISJR:525309
+A184,R6384,308,"Okály - Palackého - Droužkovice - Březno, zdrav.stř.",3,0,0,0,CISJR:525308
+A184,R6379,302,"Chomutov, aut.nádr. - Severka - Písečná - Kaufland",3,0,0,0,CISJR:525302
+A184,R6378,301,"Globus - Kostnická - Moravská - Jirkov, aut.nádr.",3,0,0,0,CISJR:525301
+A184,R6392,317,"Chomutov, aut.nádr. - Údlice - Přečaply",3,0,0,0,CISJR:525317
+A184,R6391,316,"Chomutov, aut.nádr. - Jirkov, Staré Vinařice - Jirkov, aut.nádr.",3,0,0,0,CISJR:525316
+A184,R6390,314,Poliklinika - Palackého - Zadní Vinohrady - Poliklinika,3,0,0,0,CISJR:525314
+A193,R6579,283,"Bílina,VMG I- Chudeřice,záv.- Bílina,sídl.ZCH- Bílina,nám.- Bílina,poliklinika- Bílina,pož.zbroj.- Bílina,sídl.ZCH- Chudeřice,záv.- Bílina,VMG I",3,0,0,0,CISJR:587283
+A193,R6578,282,"Bílina,sídl.ZCH- Bílina,nám.- Bílina,hřbitov- Bílina,poliklinika- Bílina,VMG I- Bílina,hřbitov- Bílina,pož.zbroj.- Bílina,sídl.ZCH",3,0,0,0,CISJR:587282
+A193,R6577,281,"Bílina,sídl.ZCH- Bílina,aut.nádr.- Bílina,nám.- Bílina,poliklinika-Bílina,aut.nádr.- Bílina,pož.zbroj.- Bílina,sídl.ZCH",3,0,0,0,CISJR:587281
+A191,R6574,110,Doubravická - Buzulucká,3,0,0,0,CISJR:585110
+A191,R6573,109,Prosetice - Panorama,3,0,0,0,CISJR:585109
+A190,R6572,804,Teplice-Krupka,3,0,0,0,CISJR:582804
+A191,R6575,112,"Teplice,,Benešovo náměstí - Jeníkov,Oldřichov,Barbora",3,0,0,0,CISJR:585112
+A190,R6571,803,Teplice-Osek,3,0,0,0,CISJR:582803
+A190,R6570,802,Teplice-Dubí,3,0,0,0,CISJR:582802
+A190,R6563,494,Teplice-Proboštov-Dubí,3,0,0,0,CISJR:582494
+A190,R6562,493,"Krupka-Teplice-Moldava,Dolní Moldava",3,0,0,0,CISJR:582493
+A190,R6561,492,Dubí-Teplice-Košťany-Hrob-Osek,3,0,0,0,CISJR:582492
+A190,R6560,491,Dubí-Teplice-Duchcov-Osek,3,0,0,0,CISJR:582491
+A194,R6599,81,(Přestanov) - (Chlumec) - Všebořice OC - Bukov - Na Spálence - Poliklinika - Divadlo - Střekov nádraží - Brná - (Sebuzín - Církvice),3,0,0,0,CISJR:595081
+A194,R6598,79,(Vozovna DP - Klíše lázně) - Divadlo - Střekov nádraží - Karla IV. - Střekov II - Nové krematorium / Nová Ves - Kojetice,3,0,0,0,CISJR:595079
+A194,R6593,42,NOČNÍ DOPRAVA: Václavské náměstí / Staré Předlice - Vozovna DP - Divadlo - Střekov II - Brná,3,0,0,0,CISJR:595042
+A194,R6592,41,NOČNÍ DOPRAVA: Vozovna DP - Klíše lázně - Divadlo - Krásné Březno - Mojžíř - Skalka,3,0,0,0,CISJR:595041
+A194,R6597,78,Všebořice OC - Bukov - Klíše lázně - Nové Předlice - Václavské náměstí,3,0,0,0,CISJR:595078
+A194,R6596,77,(Severní Terasa) - Mírová - Malátova - Poliklinika - Klíše lázně - Vozovna DP - Nové Předlice - (Metal) - Václavské náměstí,3,0,0,0,CISJR:595077
+A194,R6595,75,Všebořice OC - Severní Terasa - Stříbrníky - Výstupní - Krásné Březno - Pod Vyhlídkou,3,0,0,0,CISJR:595075
+A194,R6594,74,Všebořice OC - Severní Terasa - Stříbrníky - Prior - Krásné Březno - OD Květ - Skalka,3,0,0,0,CISJR:595074
+A190,R6591,458,Ústí n.L.-Krupka,3,0,0,0,CISJR:593458
+A190,R6590,454,Ústí nad Labem-Modlany,3,0,0,0,CISJR:593454
+A189,R6540,51,"Čepirohy, okály - Průběžná - Dům peněžnictví",3,0,0,0,CISJR:575051
+A189,R6544,14,"Litvínov - Litvínov,Hamr - Litvínov,Janov - Horní Jiřetín,Černice - Horní Jiřetín",3,0,0,0,CISJR:576014
+A189,R6543,13,"Litvínov,Křížatky - Litvínov,Janov - Litvínov,Hamr - Litvínov - Lom - Lom,Loučná - Osek",3,0,0,0,CISJR:576013
+A189,R6542,8,"Litvínov,nádraží - Litvínov,průmyslová zóna",3,0,0,0,CISJR:576008
+A189,R6541,53,"Vtelno,Na Gruntě/Rudolice - Nádraží - Kahan - 10.ZŠ",3,0,0,0,CISJR:575053
+A189,R6537,30,Jezero Most - Nádraží - Nemocnice - Nádraží - Jezero Most,3,0,0,0,CISJR:575030
+A189,R6536,25,"Báňská - Kahan - Vtelno,Na Gruntě",3,0,0,0,CISJR:575025
+A189,R6535,22,"Nádraží - Souš,Matylda",3,0,0,0,CISJR:575022
+A189,R6534,20,Nádraží - OD PRIOR - Zahražany - Čsl. armády - Muzeum,3,0,0,0,CISJR:575020
+A189,R6539,50,1.náměstí - Čsl. armády,3,0,0,0,CISJR:575050
+A189,R6538,31,"Most,nádraží - OD PRIOR - Havraň - Havraň,Joseph",3,0,0,0,CISJR:575031
+A189,R6533,18,Obchodní dům PRIOR - 14.ZŠ,3,0,0,0,CISJR:575018
+A189,R6532,17,Hipodrom - Dopravní podnik - Zahražany - Dopravní podnik - Hipodrom,3,0,0,0,CISJR:575017
+A189,R6531,16,Jezero Most - Nádraží - Za Krematoriem - Nádraží - Jezero Most,3,0,0,0,CISJR:575016
+A189,R6530,12,"Dopravní podnik - Nádraží - Komořany - Litvínov,Záluží",3,0,0,0,CISJR:575012
+A189,R6529,10,"Most,Velebudice,škola - Most,nádraží - Obrnice",3,0,0,0,CISJR:575010
+A189,R6528,9,"Dopravní podnik - Čepirohy,okály - Dopravní podnik",3,0,0,0,CISJR:575009
+A189,R6527,5,"Nádraží - OD PRIOR - Okružní,SHELL/Vtelno,Na Gruntě",3,0,0,0,CISJR:575005
+A190,R6559,490,"Dubí-Teplice-Modlany,Kvítkov-Modlany",3,0,0,0,CISJR:582490
+A190,R6558,488,Osek-Duchcov-Teplice-Ústí nad Labem,3,0,0,0,CISJR:582488
+A190,R6553,482,"Proboštov,Přítkov-Teplice-Kostomlaty p. Milešovkou",3,0,0,0,CISJR:582482
+A190,R6552,481,"Krupka,Bohosudov-Proboštov-Teplice-Žim",3,0,0,0,CISJR:582481
+A190,R6551,480,Dubí-Teplice-Krupka-Chlumec,3,0,0,0,CISJR:582480
+A190,R6557,486,"Osek-Duchcov-Teplice-Krupka,Soběchleby/Chlumec",3,0,0,0,CISJR:582486
+A190,R6556,485,"Osek-Košťany-Teplice-Krupka,Soběchleby/Chlumec",3,0,0,0,CISJR:582485
+A190,R6555,484,"Osek-Duchcov-Teplice-Krupka,Fojtovice",3,0,0,0,CISJR:582484
+A190,R6554,483,"Teplice-Krupka,Vrchoslav",3,0,0,0,CISJR:582483
+A189,R6550,60,"Litvínov,Janov - Litvínov,Hamr - Litvínov - Lom - Lom,Loučná - Osek",3,0,0,0,CISJR:576060
+A189,R6548,27,"Litvínov,nádraží - Litvínov,Šumná",3,0,0,0,CISJR:576027
+A189,R6547,23,Litvínov - Meziboří - Litvínov,3,0,0,0,CISJR:576023
+A189,R6546,21,"Litvínov,Janov - Litvínov,Hamr (Lom,Loučná - Lom) - Litvínov - Litvínov,Záluží",3,0,0,0,CISJR:576021
+A189,R6545,15,"Litvínov,nádraží - Litvínov,Janov,škola - Litvínov,nádraží",3,0,0,0,CISJR:576015
+A189,R6549,28,"Litvínov,Záluží - Horní Jiřetín,Černice - Horní Jiřetín",3,0,0,0,CISJR:576028
+A194,R6608,X,Mírová - Elba - Sociální Péče - Severní Terasa - Mírová,3,0,0,0,CISJR:595200
+A194,R6607,92,Nové krematorium - Střekov nádraží - ZPA - Vojanova - Výstupní - Krásné Březno - Pod Vyhlídkou,3,0,0,0,CISJR:595092
+A194,R6606,91,Dobětice točna - Stříbrníky - Mírová - Severní Terasa - Hornická - Poliklinika - Vozovna DP,3,0,0,0,CISJR:595091
+A194,R6601,83,(Předlice Kolonie) - Vozovna DP - Průmyslová - Divadlo - Olšinky - Svádov obce - Olešnice,3,0,0,0,CISJR:595083
+A194,R6600,82,Všebořice OC - Bukov - Na Spálence - Poliklinika - Divadlo - Kamenný Vrch - Brná - Sebuzín - Církvice,3,0,0,0,CISJR:595082
+A194,R6605,90,Vozovna DP - Klíše lázně - Kaufland - Průmyslová - Globus - Trmická - Pod Svahem - Hlavní nádraží,3,0,0,0,CISJR:595090
+A194,R6604,89,Václavské náměstí - (Metal) - Stará škola - Trmická - Divadlo - Pekařská - Sibiřská - Ryjice,3,0,0,0,CISJR:595089
+A194,R6603,86,Strážky - Habrovice - Skorotice - Božtěšice - Bukov - Všebořice,3,0,0,0,CISJR:595086
+A194,R6602,85,(Strážky) - Habrovice - (Neznabohy) - Masarykova nemocnice - Divadlo - Vaňov - (Dolní Zálezly),3,0,0,0,CISJR:595085
+A186,R6450,97,Lovosice-Radejčín,3,0,0,0,CISJR:550097
+A54,R4871,588,Chomutov-Hora Sv. Šebestiána-Marienberg,3,0,0,0,CISJR:1588
+A31,R4857,623,Bohušovice n.O.-Litoměřice-Třebušín-Lovečkovice-Verneřice,3,0,0,0,CISJR:552623
+A31,R4853,452,Verneřice-Ústí n.L.-Bahratal,3,0,0,0,CISJR:1452
+A31,R4854,453,"Libouchec-Velké Chvojno-Ústí n.L.-Malečov,Rýdeč",3,0,0,0,CISJR:592453
+A31,R4855,459,"Petrovice,Krásný Les-Petrovice",3,0,0,0,CISJR:592459
+A31,R4856,451,"Petrovice,Krásný Les-Ústí n.L.-Velké Březno-Homole u P.,Suletice",3,0,0,0,CISJR:592451
+A31,R4850,401,Jiříkov-Ebersbach-Rumburk-Seifhennersdorf-Varnsdorf-Großschönau,3,0,0,0,CISJR:1401
+A31,R4851,409,Chřibská-Rybniště-Krásná Lípa-Rumburk-D.Poustevna,3,0,0,0,CISJR:512409
+A31,R4852,435,"Hřensko,Mezná-Hřensko-Schmilka",3,0,0,0,CISJR:1435
+A31,R4869,521,Litvínov-Brandov-Olbernhau,3,0,0,0,CISJR:1521
