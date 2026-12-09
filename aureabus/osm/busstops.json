@@ -274,16 +274,16 @@
 "id": 1421419721,
 "lat": 45.3639487,
 "lon": 17.6166126,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 5,
-"changeset": 192982212,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 6,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Nova Lipa",
-"network": "hr:Aureabus",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
 "public_transport": "platform",
 "ref": "NOVA_LIPA"
 }
@@ -309,41 +309,59 @@
 },
 {
 "type": "node",
-"id": 2451814109,
-"lat": 45.384843,
-"lon": 17.67531,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 3,
-"changeset": 192982212,
+"id": 1747451349,
+"lat": 45.3534363,
+"lon": 17.6823226,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 5,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Mihaljevci III",
-"network": "hr:Aureabus",
-"public_transport": "platform",
-"ref": "MIHALJEVCI_III",
-"shelter": "yes"
+"name": "Jurja Križanića x Mlinska",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
 }
 },
 {
 "type": "node",
-"id": 2653859892,
-"lat": 45.3771829,
-"lon": 17.6802067,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 2,
-"changeset": 192982212,
+"id": 1747451365,
+"lat": 45.3538206,
+"lon": 17.6744286,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 5,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Mihaljevci I",
+"name": "Đure Basaričeka x Josipa Andrića",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 2451814109,
+"lat": 45.384843,
+"lon": 17.67531,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 4,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Primorska 47",
+"name:hr": "Mihaljevci III",
 "network": "hr:Aureabus",
 "public_transport": "platform",
-"ref": "MIHALJEVCI_I"
+"ref": "MIHALJEVCI_III",
+"shelter": "yes"
 }
 },
 {
@@ -613,6 +631,24 @@
 },
 {
 "type": "node",
+"id": 8180510746,
+"lat": 45.3379388,
+"lon": 17.6573318,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 4,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Andrije Štampara 2",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
 "id": 8284498061,
 "lat": 45.3489516,
 "lon": 17.6747662,
@@ -876,15 +912,16 @@
 "id": 8285894259,
 "lat": 45.3427256,
 "lon": 17.6663382,
-"timestamp": "2021-09-14T12:29:58Z",
-"version": 3,
-"changeset": 111194390,
-"user": "bubipz",
-"uid": 10967838,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 4,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Pavla Radića (KTC)",
+"name": "Pavla Radića 81",
+"network": "hr:Slavonija_Bus",
 "public_transport": "platform"
 }
 },
@@ -1437,9 +1474,9 @@
 "id": 9001873583,
 "lat": 45.3302556,
 "lon": 17.7230437,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 3,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -1447,7 +1484,7 @@
 "highway": "bus_stop",
 "name": "Stjepana Radića 1 (Vidovci)",
 "name:hr": "Vidovci III",
-"network": "hr:Aureabus",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
 "public_transport": "platform",
 "ref": "VIDOVCI_III"
 }
@@ -1694,15 +1731,16 @@
 "id": 9088044674,
 "lat": 45.3330984,
 "lon": 17.6666686,
-"timestamp": "2021-09-13T13:49:20Z",
-"version": 1,
-"changeset": 111147065,
-"user": "bubipz",
-"uid": 10967838,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 2,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Babin vir",
+"name": "Tina Ujevića 22",
+"network": "hr:Slavonija_Bus",
 "public_transport": "platform"
 }
 },
@@ -1742,17 +1780,18 @@
 {
 "type": "node",
 "id": 9563669723,
-"lat": 45.3314087,
-"lon": 17.6680856,
-"timestamp": "2022-03-08T22:51:12Z",
-"version": 1,
-"changeset": 118255321,
-"user": "bubipz",
-"uid": 10967838,
+"lat": 45.3315552,
+"lon": 17.6688686,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 2,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Svetog Roka 41",
+"name": "Svetog Roka 33",
+"network": "hr:Slavonija_Bus",
 "public_transport": "platform"
 }
 },
@@ -1837,15 +1876,16 @@
 "id": 9664476449,
 "lat": 45.3296833,
 "lon": 17.6496146,
-"timestamp": "2022-04-13T22:08:20Z",
-"version": 3,
-"changeset": 119687326,
-"user": "bubipz",
-"uid": 10967838,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 4,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Drškovci (Bistro Tina)",
+"network": "hr:Slavonija_Bus",
 "public_transport": "platform"
 }
 },
@@ -2467,17 +2507,17 @@
 "id": 14461792353,
 "lat": 45.3382887,
 "lon": 17.6521593,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 1,
-"changeset": 192982212,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 2,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Frankopanska ulica",
-"public_transport": "platform",
-"ref": "FRANKOPANSKA"
+"name": "Frankopanska ulica 162",
+"network": "hr.Slavonija_Bus",
+"public_transport": "platform"
 }
 },
 {
@@ -2926,6 +2966,498 @@
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "BLACKO"
+}
+},
+{
+"type": "node",
+"id": 14469127850,
+"lat": 45.3481997,
+"lon": 17.6822627,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrvatskih branitelja 64",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127851,
+"lat": 45.3476153,
+"lon": 17.682301,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrvatskih branitelja 69",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127852,
+"lat": 45.3496113,
+"lon": 17.6737813,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Fra Kaje Adžića 73",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127853,
+"lat": 45.3433519,
+"lon": 17.6719324,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ante Starčevića 50",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127854,
+"lat": 45.3437318,
+"lon": 17.6717776,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ante Starčevića 55",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127855,
+"lat": 45.3394221,
+"lon": 17.6671572,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pavla Radića 37",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127856,
+"lat": 45.3429027,
+"lon": 17.6561113,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Andrije Štampara x Sv. Vinka Paulskog",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127857,
+"lat": 45.3428788,
+"lon": 17.6520722,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Varelovac 40",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127858,
+"lat": 45.3377099,
+"lon": 17.6485499,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Luka 12",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127859,
+"lat": 45.3373449,
+"lon": 17.6544397,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Cernička 37",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127860,
+"lat": 45.335472,
+"lon": 17.6785634,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Radića 3",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127861,
+"lat": 45.3353617,
+"lon": 17.6785505,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Radića 4",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127862,
+"lat": 45.3323726,
+"lon": 17.6648712,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vladimira Nazora 12",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127863,
+"lat": 45.3340433,
+"lon": 17.6664222,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tina Ujevića 26",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127864,
+"lat": 45.3337934,
+"lon": 17.6644197,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Slavka Kolara × Vladimira Nazora",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127865,
+"lat": 45.3341833,
+"lon": 17.6656658,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Slavka Kolara 22",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127866,
+"lat": 45.3386893,
+"lon": 17.6436538,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donji Emovci × Frankopanska",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127867,
+"lat": 45.3605833,
+"lon": 17.6136527,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nova Lipa škola",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127868,
+"lat": 45.3211614,
+"lon": 17.6348645,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrvatskih dragovoljaca x Dolska",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127869,
+"lat": 45.3235135,
+"lon": 17.635893,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrvatskih dragovoljaca 35",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127870,
+"lat": 45.3224242,
+"lon": 17.6513613,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Drškovci (Društveni dom)",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127871,
+"lat": 45.3763926,
+"lon": 17.6611149,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Golobrdci (kod kapelice)",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 14469127872,
+"lat": 45.3782165,
+"lon": 17.6740321,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Kolodvorska 7",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127873,
+"lat": 45.376668,
+"lon": 17.6806301,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Stjepana Radića 26",
+"name:hr": "Mihaljevci I",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
+"public_transport": "platform",
+"ref": "MIHALJEVCI_I_ZPET"
+}
+},
+{
+"type": "node",
+"id": 14469127874,
+"lat": 45.3772213,
+"lon": 17.6802294,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Stjepana Radića 34",
+"name:hr": "Mihaljevci I",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
+"public_transport": "platform",
+"ref": "MIHALJEVCI_I_TAM"
+}
+},
+{
+"type": "node",
+"id": 14469127875,
+"lat": 45.3584273,
+"lon": 17.6827296,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mlinska 67",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 14469127876,
+"lat": 45.3544043,
+"lon": 17.6828634,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mlinska 7",
+"network": "hr:Slavonija_Bus",
+"public_transport": "platform",
+"shelter": "yes"
 }
 },
 {
