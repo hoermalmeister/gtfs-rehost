@@ -135,14 +135,19 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
     factor, dwell, kmh = tm.get("factor", 1.3), tm.get("dwell_s", 20), tm.get("fallback_kmh", 22)
     estimated = 0
 
+    detours = set()
+
     def seg(a, b):
         nonlocal estimated
         e = dist.get(B.seg_key(a, b))
-        if e and e.get("s"):
-            return e["s"] * factor + dwell
-        estimated += 1
         (ax, ay), (bx, by) = (xy(float(by_id[x]["stop_lat"]), float(by_id[x]["stop_lon"])) for x in (a, b))
-        return math.hypot(ax - bx, ay - by) * 1.35 / (kmh / 3.6) + dwell
+        line = math.hypot(ax - bx, ay - by)
+        if e and e.get("s"):
+            if e["km"] * 1000 <= 2 * line + 500:
+                return e["s"] * factor + dwell
+            detours.add(f"{a}–{b} ({e['km']:.1f} km, vzdušně {line / 1000:.1f} km)")  # OSRM went round (turn ban, one-way)
+        estimated += 1
+        return line * 1.35 / (kmh / 3.6) + dwell
 
     name = {s["stop_id"]: s["stop_name"] for s in stops}
     n = 0
@@ -164,6 +169,8 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
                 last = t
                 st.append({"trip_id": tid, "arrival_time": B.gtime(t), "departure_time": B.gtime(t),
                            "stop_id": sid, "stop_sequence": str(k), "timepoint": "1" if k == 1 else "0"})
+    if detours:
+        log("mhd: OSRM objížďka, použit odhad: " + "; ".join(sorted(detours)))
     log(f"mhd: {len(M['lines'])} lines, {n} trips, {len(sid_of)} stops"
         + (f", {estimated} segments with an estimated travel time" if estimated else ""))
     return M
