@@ -1,0 +1,1152 @@
+{
+ "_comment": "MHD Požega (Slavonija Bus) – přepsáno z obrázků na source; zastávky = uzly OSM (seznam: vybere se podle strany silnice)",
+ "source": "https://slavonija-bus.hr/home/pozega/",
+ "agency": {
+  "agency_id": "SLAVONIJA_BUS",
+  "agency_name": "Slavonija Bus",
+  "agency_url": "https://slavonija-bus.hr/",
+  "agency_timezone": "Europe/Zagreb",
+  "agency_lang": "hr",
+  "agency_phone": "+385 35 415 165"
+ },
+ "route_color": "E30613",
+ "route_text_color": "FFFFFF",
+ "fare": {
+  "price": 0.8,
+  "name": "Karta MHD Požega"
+ },
+ "timing": {
+  "factor": 1.3,
+  "dwell_s": 20,
+  "fallback_kmh": 22
+ },
+ "stops": {
+  "Bolnica": [
+   8285894225,
+   8284498065
+  ],
+  "Osječka 34": 8285894228,
+  "Franje Cirakija 10": 8059597499,
+  "Trg Sv. Trojstva": 9001873590,
+  "Osječka (Ekonomska škola)": 9070127266,
+  "Osječka 19": 9482385676,
+  "Njemačka 41": 8059584079,
+  "Crkveni Vrhovci": 10307238535,
+  "Gradski Vrhovci 20": [
+   10307238536,
+   10307238537
+  ],
+  "Jagodnjak 178": 10307238534,
+  "Seoci (Društveni dom)": 10307238539,
+  "Jagodnjak 68": 10307238533,
+  "Jagodnjak 29": 10307238541,
+  "Jagodnjak 58": 10307238540,
+  "Jagodnjak 184": 10307238538,
+  "Hrvatskih branitelja 64": 14469127850,
+  "Jurja Križanića × Mlinska": 1747451349,
+  "Đure Basaričeka × Josipa Andrića": 1747451365,
+  "Fra Kaje Adžića 73": 14469127852,
+  "Ante Starčevića 55": 14469127854,
+  "Orljavska 3": 8285894236,
+  "Orljavska 46": 8285894310,
+  "Ante Starčevića 50": 14469127853,
+  "Hrvatskih branitelja 69": 14469127851,
+  "Kralja Krešimira 20": 8284498064,
+  "Kralja Krešimira 36": 8284498063,
+  "Kralja Krešimira 60": 8284498062,
+  "Petra Svačića × Pavla Šubića": [
+   8284498061,
+   8285894232
+  ],
+  "Bana Josipa Jelačića 81": 8285894313,
+  "Bana Josipa Jelačića 29": 8285894312,
+  "Primorska 37": 8285894311,
+  "Slavonska 3": 9070127259,
+  "Fra Grge Martića × Eugena Kvaternika": 8285894309,
+  "Eugena Kvaternika 32": 8285894308,
+  "Eugena Kvaternika 104": 8285894307,
+  "Eugena Kvaternika 174": 8285894306,
+  "Gornji Emovci": 8285894302,
+  "Borisa Hanžekovića 53": 8285894301,
+  "Borisa Hanžekovića 84": 8285894300,
+  "Borisa Hanžekovića (igralište)": 8285894299,
+  "Novi Štitnjak": [
+   8285894295,
+   8285894265
+  ],
+  "Štitnjak (kapelica)": 9563705340,
+  "Marindvor": 9563717428,
+  "Bankovci (autobusno stajalište)": 9563705341,
+  "Bankovci (skretanje)": 8285894286,
+  "Krivaj": 4986664922,
+  "Pavla Radića 249": 9563705339,
+  "Pavla Radića 175": 8285894260,
+  "Pavla Radića 131": 14461792364,
+  "Pavla Radića 81": 8285894259,
+  "Pavla Radića 37": 14469127855,
+  "Matije Gupca (Dom zdravlja)": 8285894235,
+  "Primorska 32": 8285894234,
+  "Bana Josipa Jelačića 68": 8285894233,
+  "Kralja Krešimira 85": 8285894231,
+  "Kralja Krešimira 49": 8285894230,
+  "Kralja Krešimira 27": 8285894229,
+  "Andrije Štampara 2": 8180510746,
+  "Andrije Štampara × Sv. Vinka Paulskog": 14469127856,
+  "Varelovac 40": 14469127857,
+  "Frankopanska 162": 14461792353,
+  "Luka 12": 14469127858,
+  "Cernička × Šijačka cesta": [
+   10056853407,
+   10056853406
+  ],
+  "Drškovci": 9664476449,
+  "Zagrebačka 1": 10307245186,
+  "Vladimira Nazora 12": 14469127862,
+  "Slavka Kolara 22": 14469127865,
+  "Tina Ujevića 22": 9088044674,
+  "Svetog Roka 33": 9563669723,
+  "Stjepana Radića 4": 14469127861,
+  "Donji Emovci": 14461792355,
+  "Emovački lug × Zlatni lug": 8405600871,
+  "Ugarci": 11811672230,
+  "Nova Lipa (kapelica)": 1421419721,
+  "Nova Lipa (škola)": 14469127867,
+  "Stara Lipa 33": 1421453579,
+  "Donji Emovci × Frankopanska": 14469127866,
+  "Stjepana Radića 3": 14469127860,
+  "Svetog Roka 30": 10307245185,
+  "Tina Ujevića 26": 14469127863,
+  "Slavka Kolara × Vladimira Nazora": 14469127864,
+  "Zagrebačka 20": 10307245184,
+  "Drškovci (spojna cesta)": 9664476738,
+  "Cernička 37": 14469127859,
+  "Dervišaga, Stjepana Radića 1": [
+   9001873581,
+   14466017854
+  ],
+  "Dervišaga, Stjepana Radića 30": 9001873588,
+  "Dervišaga, Stjepana Radića 62": 9001873580,
+  "Vidovci, Stjepana Radića 62": 9001873587,
+  "Vidovci, Stjepana Radića 120": 9001873589,
+  "Dubrovačka 71": 9001873594,
+  "Arslanovci 63": 9001873592,
+  "Industrijska 42": 9001873579,
+  "Arslanovci 76": 9001873591,
+  "Dubrovačka 68": 9001873593,
+  "Dubrovačka 120": 9001873586,
+  "Vidovci, Stjepana Radića 95": 14466017855,
+  "Vidovci, Stjepana Radića 53": 9001873584,
+  "Vidovci, Stjepana Radića 1": 9001873583,
+  "Dervišaga, Stjepana Radića 105": 9001873582,
+  "Novo Selo (Dolska)": 14469127868,
+  "Novo Selo, Hrvatskih dragovoljaca 35": 14469127869,
+  "Drškovci (Društveni dom)": 14469127870,
+  "Novi Mihaljevci 53": 14461792365,
+  "Mihaljevci, Primorska 47": 2451814109,
+  "Golobrdci (kapelica)": 14469127871,
+  "Mihaljevci, Kolodvorska 7": 14469127872,
+  "Mihaljevci, Stjepana Radića": [
+   14469127873,
+   14469127874
+  ],
+  "Mlinska 67": 14469127875,
+  "Mlinska 7": 14469127876
+ },
+ "lines": [
+  {
+   "id": "SB1",
+   "short": "",
+   "name": "Crkveni Vrhovci – Jagodnjak – Bolnica",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "14",
+     "deps": [
+      "06:45",
+      "08:05"
+     ],
+     "stops": [
+      "Crkveni Vrhovci",
+      "Gradski Vrhovci 20",
+      "Jagodnjak 178",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 68",
+      "Jagodnjak 29",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "14",
+     "deps": [
+      "11:00",
+      "12:45",
+      "18:40"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Jagodnjak 29",
+      "Jagodnjak 58",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 184",
+      "Gradski Vrhovci 20",
+      "Crkveni Vrhovci"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "235",
+     "deps": [
+      "06:45",
+      "08:15",
+      "12:50"
+     ],
+     "stops": [
+      "Jagodnjak 178",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 68",
+      "Jagodnjak 29",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "6",
+     "deps": [
+      "08:15"
+     ],
+     "stops": [
+      "Jagodnjak 178",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 68",
+      "Jagodnjak 29",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "235",
+     "deps": [
+      "11:00",
+      "12:35",
+      "18:40"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Jagodnjak 29",
+      "Jagodnjak 58",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 184"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "6",
+     "deps": [
+      "11:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Jagodnjak 29",
+      "Jagodnjak 58",
+      "Seoci (Društveni dom)",
+      "Jagodnjak 184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB2",
+   "short": "",
+   "name": "Hrvatskih branitelja – Jurja Križanića – Trg Sv. Trojstva – Bolnica",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "07:30",
+      "09:00",
+      "10:00",
+      "11:00",
+      "15:30"
+     ],
+     "stops": [
+      "Hrvatskih branitelja 64",
+      "Jurja Križanića × Mlinska",
+      "Đure Basaričeka × Josipa Andrića",
+      "Fra Kaje Adžića 73",
+      "Ante Starčevića 55",
+      "Orljavska 3",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "S",
+     "deps": [
+      "07:30",
+      "09:00",
+      "10:00",
+      "11:00"
+     ],
+     "stops": [
+      "Hrvatskih branitelja 64",
+      "Jurja Križanića × Mlinska",
+      "Đure Basaričeka × Josipa Andrića",
+      "Fra Kaje Adžića 73",
+      "Ante Starčevića 55",
+      "Orljavska 3",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R",
+     "deps": [
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30",
+      "17:10"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Orljavska 46",
+      "Ante Starčevića 50",
+      "Fra Kaje Adžića 73",
+      "Đure Basaričeka × Josipa Andrića",
+      "Hrvatskih branitelja 69"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "S",
+     "deps": [
+      "08:30",
+      "09:30",
+      "10:30",
+      "11:30",
+      "13:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Orljavska 46",
+      "Ante Starčevića 50",
+      "Fra Kaje Adžića 73",
+      "Đure Basaričeka × Josipa Andrića",
+      "Hrvatskih branitelja 69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB3",
+   "short": "",
+   "name": "Bolnica – Novi Štitnjak – Bankovci – Krivaj – Bolnica",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "06:10",
+      "07:10",
+      "12:10"
+     ],
+     "note": "polazak iz Fra Grge Martića",
+     "stops": [
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Štitnjak (kapelica)",
+      "Marindvor",
+      "Bankovci (autobusno stajalište)",
+      "Bankovci (skretanje)",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "07:00",
+      "09:00",
+      "10:00",
+      "12:00",
+      "13:00",
+      "14:00",
+      "15:05",
+      "17:05",
+      "19:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Kralja Krešimira 20",
+      "Kralja Krešimira 36",
+      "Kralja Krešimira 60",
+      "Petra Svačića × Pavla Šubića",
+      "Bana Josipa Jelačića 81",
+      "Bana Josipa Jelačića 29",
+      "Primorska 37",
+      "Slavonska 3",
+      "Orljavska 46",
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Štitnjak (kapelica)",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "R+S",
+     "deps": [
+      "08:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Kralja Krešimira 20",
+      "Kralja Krešimira 36",
+      "Kralja Krešimira 60",
+      "Petra Svačića × Pavla Šubića",
+      "Bana Josipa Jelačića 81",
+      "Bana Josipa Jelačića 29",
+      "Primorska 37",
+      "Slavonska 3",
+      "Orljavska 46",
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Marindvor",
+      "Bankovci (autobusno stajalište)",
+      "Krivaj",
+      "Bankovci (skretanje)",
+      "Bankovci (autobusno stajalište)",
+      "Marindvor",
+      "Štitnjak (kapelica)",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "R+S",
+     "deps": [
+      "11:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Kralja Krešimira 20",
+      "Kralja Krešimira 36",
+      "Kralja Krešimira 60",
+      "Petra Svačića × Pavla Šubića",
+      "Bana Josipa Jelačića 81",
+      "Bana Josipa Jelačića 29",
+      "Primorska 37",
+      "Slavonska 3",
+      "Orljavska 46",
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Štitnjak (kapelica)",
+      "Marindvor",
+      "Bankovci (autobusno stajalište)",
+      "Krivaj",
+      "Bankovci (skretanje)",
+      "Bankovci (autobusno stajalište)",
+      "Marindvor",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "S",
+     "deps": [
+      "07:10"
+     ],
+     "note": "polazak iz Fra Grge Martića",
+     "stops": [
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Štitnjak (kapelica)",
+      "Marindvor",
+      "Bankovci (autobusno stajalište)",
+      "Bankovci (skretanje)",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "S",
+     "deps": [
+      "13:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Kralja Krešimira 20",
+      "Kralja Krešimira 36",
+      "Kralja Krešimira 60",
+      "Petra Svačića × Pavla Šubića",
+      "Bana Josipa Jelačića 81",
+      "Bana Josipa Jelačića 29",
+      "Primorska 37",
+      "Slavonska 3",
+      "Orljavska 46",
+      "Fra Grge Martića × Eugena Kvaternika",
+      "Eugena Kvaternika 32",
+      "Eugena Kvaternika 104",
+      "Eugena Kvaternika 174",
+      "Gornji Emovci",
+      "Borisa Hanžekovića 53",
+      "Borisa Hanžekovića 84",
+      "Borisa Hanžekovića (igralište)",
+      "Novi Štitnjak",
+      "Štitnjak (kapelica)",
+      "Marindvor",
+      "Bankovci (autobusno stajalište)",
+      "Bankovci (skretanje)",
+      "Novi Štitnjak",
+      "Pavla Radića 249",
+      "Pavla Radića 175",
+      "Pavla Radića 131",
+      "Pavla Radića 81",
+      "Pavla Radića 37",
+      "Orljavska 3",
+      "Matije Gupca (Dom zdravlja)",
+      "Primorska 32",
+      "Bana Josipa Jelačića 68",
+      "Petra Svačića × Pavla Šubića",
+      "Kralja Krešimira 85",
+      "Kralja Krešimira 49",
+      "Kralja Krešimira 27",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB4",
+   "short": "",
+   "name": "Frankopanska – Bolnica",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "06:15",
+      "09:20",
+      "10:20",
+      "14:20",
+      "15:30"
+     ],
+     "stops": [
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Luka 12",
+      "Cernička × Šijačka cesta",
+      "Drškovci",
+      "Zagrebačka 1",
+      "Vladimira Nazora 12",
+      "Slavka Kolara 22",
+      "Tina Ujevića 22",
+      "Svetog Roka 33",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Stjepana Radića 4",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "S",
+     "deps": [
+      "07:30",
+      "11:20"
+     ],
+     "stops": [
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Luka 12",
+      "Cernička × Šijačka cesta",
+      "Drškovci",
+      "Zagrebačka 1",
+      "Vladimira Nazora 12",
+      "Slavka Kolara 22",
+      "Tina Ujevića 22",
+      "Svetog Roka 33",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Stjepana Radića 4",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "R+S",
+     "deps": [
+      "08:20"
+     ],
+     "stops": [
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Donji Emovci",
+      "Emovački lug × Zlatni lug",
+      "Ugarci",
+      "Nova Lipa (kapelica)",
+      "Nova Lipa (škola)",
+      "Stara Lipa 33",
+      "Donji Emovci × Frankopanska",
+      "Luka 12",
+      "Cernička × Šijačka cesta",
+      "Drškovci",
+      "Zagrebačka 1",
+      "Vladimira Nazora 12",
+      "Slavka Kolara 22",
+      "Tina Ujevića 22",
+      "Svetog Roka 33",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Stjepana Radića 4",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R",
+     "deps": [
+      "08:00",
+      "09:00",
+      "10:00",
+      "14:00",
+      "15:05",
+      "17:05"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Franje Cirakija 10",
+      "Stjepana Radića 3",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Svetog Roka 30",
+      "Tina Ujevića 26",
+      "Slavka Kolara × Vladimira Nazora",
+      "Vladimira Nazora 12",
+      "Zagrebačka 20",
+      "Drškovci (spojna cesta)",
+      "Cernička 37",
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Luka 12",
+      "Cernička × Šijačka cesta"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "S",
+     "deps": [
+      "08:00",
+      "13:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Franje Cirakija 10",
+      "Stjepana Radića 3",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Svetog Roka 30",
+      "Tina Ujevića 26",
+      "Slavka Kolara × Vladimira Nazora",
+      "Vladimira Nazora 12",
+      "Zagrebačka 20",
+      "Drškovci (spojna cesta)",
+      "Cernička 37",
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Luka 12",
+      "Cernička × Šijačka cesta"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R+S",
+     "deps": [
+      "11:00"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Franje Cirakija 10",
+      "Stjepana Radića 3",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Svetog Roka 30",
+      "Tina Ujevića 26",
+      "Slavka Kolara × Vladimira Nazora",
+      "Vladimira Nazora 12",
+      "Zagrebačka 20",
+      "Drškovci (spojna cesta)",
+      "Cernička 37",
+      "Andrije Štampara 2",
+      "Andrije Štampara × Sv. Vinka Paulskog",
+      "Varelovac 40",
+      "Frankopanska 162",
+      "Donji Emovci",
+      "Emovački lug × Zlatni lug",
+      "Ugarci",
+      "Nova Lipa (kapelica)",
+      "Nova Lipa (škola)",
+      "Stara Lipa 33",
+      "Donji Emovci × Frankopanska",
+      "Luka 12",
+      "Cernička × Šijačka cesta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB5",
+   "short": "",
+   "name": "Dervišaga – Bolnica",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "06:20",
+      "07:20",
+      "08:20",
+      "09:20",
+      "12:30",
+      "14:20",
+      "15:30"
+     ],
+     "stops": [
+      "Dervišaga, Stjepana Radića 1",
+      "Dervišaga, Stjepana Radića 30",
+      "Dervišaga, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 120",
+      "Dubrovačka 71",
+      "Arslanovci 63",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "S",
+     "deps": [
+      "07:30",
+      "08:20",
+      "11:20"
+     ],
+     "stops": [
+      "Dervišaga, Stjepana Radića 1",
+      "Dervišaga, Stjepana Radića 30",
+      "Dervišaga, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 120",
+      "Dubrovačka 71",
+      "Arslanovci 63",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 0,
+     "days": "R",
+     "deps": [
+      "10:20"
+     ],
+     "stops": [
+      "Dervišaga, Stjepana Radića 1",
+      "Dervišaga, Stjepana Radića 30",
+      "Dervišaga, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 62",
+      "Vidovci, Stjepana Radića 120",
+      "Dubrovačka 71",
+      "Arslanovci 63",
+      "Trg Sv. Trojstva",
+      "Franje Cirakija 10",
+      "Industrijska 42",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R",
+     "deps": [
+      "08:00",
+      "09:00",
+      "10:00",
+      "11:00",
+      "13:15",
+      "14:00",
+      "15:05",
+      "17:05",
+      "19:10"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Arslanovci 76",
+      "Dubrovačka 68",
+      "Dubrovačka 120",
+      "Vidovci, Stjepana Radića 95",
+      "Vidovci, Stjepana Radića 53",
+      "Vidovci, Stjepana Radića 1",
+      "Dervišaga, Stjepana Radića 105",
+      "Dervišaga, Stjepana Radića 1"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "S",
+     "deps": [
+      "08:00",
+      "11:00",
+      "13:00"
+     ],
+     "note": "na webu je u ovom okviru tekst smjera Dervišaga – Bolnica (preko Industrijske); pretpostavljena trasa radnog dana",
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Njemačka 41",
+      "Trg Sv. Trojstva",
+      "Arslanovci 76",
+      "Dubrovačka 68",
+      "Dubrovačka 120",
+      "Vidovci, Stjepana Radića 95",
+      "Vidovci, Stjepana Radića 53",
+      "Vidovci, Stjepana Radića 1",
+      "Dervišaga, Stjepana Radića 105",
+      "Dervišaga, Stjepana Radića 1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB6",
+   "short": "4",
+   "name": "Novo Selo – Drškovci – Požega",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R+S",
+     "deps": [
+      "08:45"
+     ],
+     "stops": [
+      "Novo Selo (Dolska)",
+      "Novo Selo, Hrvatskih dragovoljaca 35",
+      "Drškovci",
+      "Drškovci (Društveni dom)",
+      "Zagrebačka 1",
+      "Svetog Roka 33",
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Stjepana Radića 4",
+      "Franje Cirakija 10",
+      "Osječka 34",
+      "Bolnica"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R+S",
+     "deps": [
+      "11:35"
+     ],
+     "stops": [
+      "Bolnica",
+      "Osječka (Ekonomska škola)",
+      "Osječka 19",
+      "Franje Cirakija 10",
+      "Stjepana Radića 3",
+      "Trg Sv. Trojstva",
+      "Svetog Roka 30",
+      "Zagrebačka 20",
+      "Drškovci (Društveni dom)",
+      "Novo Selo, Hrvatskih dragovoljaca 35",
+      "Novo Selo (Dolska)"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R+S",
+     "deps": [
+      "08:30"
+     ],
+     "stops": [
+      "Franje Cirakija 10",
+      "Stjepana Radića 3",
+      "Trg Sv. Trojstva",
+      "Svetog Roka 30",
+      "Zagrebačka 20",
+      "Novo Selo, Hrvatskih dragovoljaca 35",
+      "Novo Selo (Dolska)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB7",
+   "short": "5",
+   "name": "Novi Mihaljevci – Mihaljevci – Golobrdci – Požega",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "R+S",
+     "deps": [
+      "08:40"
+     ],
+     "stops": [
+      "Novi Mihaljevci 53",
+      "Mihaljevci, Primorska 47",
+      "Golobrdci (kapelica)",
+      "Mihaljevci, Kolodvorska 7",
+      "Mihaljevci, Stjepana Radića",
+      "Mlinska 67",
+      "Hrvatskih branitelja 69",
+      "Njemačka 41",
+      "Trg Sv. Trojstva"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R+S",
+     "deps": [
+      "11:30"
+     ],
+     "stops": [
+      "Trg Sv. Trojstva",
+      "Matije Gupca (Dom zdravlja)",
+      "Stjepana Radića 4",
+      "Franje Cirakija 10",
+      "Hrvatskih branitelja 64",
+      "Mlinska 7",
+      "Mlinska 67",
+      "Mihaljevci, Stjepana Radića",
+      "Mihaljevci, Kolodvorska 7",
+      "Golobrdci (kapelica)",
+      "Mihaljevci, Primorska 47",
+      "Novi Mihaljevci 53"
+     ]
+    },
+    {
+     "dir": 1,
+     "days": "R+S",
+     "deps": [
+      "08:25"
+     ],
+     "stops": [
+      "Franje Cirakija 10",
+      "Hrvatskih branitelja 64",
+      "Mlinska 7",
+      "Mlinska 67",
+      "Mihaljevci, Stjepana Radića",
+      "Mihaljevci, Primorska 47",
+      "Novi Mihaljevci 53"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB8",
+   "short": "",
+   "name": "Industrijska – Trg Sv. Trojstva",
+   "trips": [
+    {
+     "dir": 0,
+     "days": "14",
+     "deps": [
+      "13:00"
+     ],
+     "stops": [
+      "Industrijska 42",
+      "Dubrovačka 71",
+      "Arslanovci 63",
+      "Trg Sv. Trojstva"
+     ]
+    }
+   ]
+  }
+ ]
+}
