@@ -4,6 +4,10 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 
 ## Chyby v OSM
 
+- node [1421419721](https://www.openstreetmap.org/node/1421419721) Nova Lipa: `network=hr:Aureabus;hr:Slavonija_Bus` (má být `hr:Aureabus`)
+- node [9001873583](https://www.openstreetmap.org/node/9001873583) Stjepana Radića 1 (Vidovci): `network=hr:Aureabus;hr:Slavonija_Bus` (má být `hr:Aureabus`)
+- node [14469127873](https://www.openstreetmap.org/node/14469127873) Mihaljevci, Stjepana Radića 26: `network=hr:Aureabus;hr:Slavonija_Bus` (má být `hr:Aureabus`)
+- node [14469127874](https://www.openstreetmap.org/node/14469127874) Mihaljevci, Stjepana Radića 34: `network=hr:Aureabus;hr:Slavonija_Bus` (má být `hr:Aureabus`)
 - `ref=BUCJE` je na 2 uzlech: [3151342098](https://www.openstreetmap.org/node/3151342098), [14466017873](https://www.openstreetmap.org/node/14466017873) – v GTFS dostanou přípony _A, _B
 
 ## Párování zastávek jízdního řádu na relace

@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-08T22:00:44Z",
+"timestamp_osm_base": "2026-12-09T09:18:42Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -1246,16 +1246,16 @@
 "id": 1421419721,
 "lat": 45.3639487,
 "lon": 17.6166126,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 5,
-"changeset": 192982212,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 6,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Nova Lipa",
-"network": "hr:Aureabus",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
 "public_transport": "platform",
 "ref": "NOVA_LIPA"
 },
@@ -1638,15 +1638,16 @@
 "id": 2451814109,
 "lat": 45.384843,
 "lon": 17.67531,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 3,
-"changeset": 192982212,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 4,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Mihaljevci III",
+"name": "Mihaljevci, Primorska 47",
+"name:hr": "Mihaljevci III",
 "network": "hr:Aureabus",
 "public_transport": "platform",
 "ref": "MIHALJEVCI_III",
@@ -1684,32 +1685,6 @@
 "ty": -0.7468,
 "off": 0.0,
 "highway": "unclassified"
-}
-},
-{
-"type": "node",
-"id": 2653859892,
-"lat": 45.3771829,
-"lon": 17.6802067,
-"timestamp": "2026-12-07T21:30:30Z",
-"version": 2,
-"changeset": 192982212,
-"user": "Eith",
-"uid": 10304669,
-"tags": {
-"bus": "yes",
-"highway": "bus_stop",
-"name": "Mihaljevci I",
-"network": "hr:Aureabus",
-"public_transport": "platform",
-"ref": "MIHALJEVCI_I"
-},
-"_road": {
-"d": 0.0,
-"tx": -0.5492,
-"ty": 0.8357,
-"off": 0.0,
-"highway": "secondary"
 }
 },
 {
@@ -3060,9 +3035,9 @@
 "id": 9001873583,
 "lat": 45.3302556,
 "lon": 17.7230437,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 3,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3070,7 +3045,7 @@
 "highway": "bus_stop",
 "name": "Stjepana Radića 1 (Vidovci)",
 "name:hr": "Vidovci III",
-"network": "hr:Aureabus",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
 "public_transport": "platform",
 "ref": "VIDOVCI_III"
 },
@@ -7796,6 +7771,60 @@
 }
 },
 {
+"type": "node",
+"id": 14469127873,
+"lat": 45.376668,
+"lon": 17.6806301,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Stjepana Radića 26",
+"name:hr": "Mihaljevci I",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
+"public_transport": "platform",
+"ref": "MIHALJEVCI_I_ZPET"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.623,
+"ty": 0.7823,
+"off": 3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14469127874,
+"lat": 45.3772213,
+"lon": 17.6802294,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 1,
+"changeset": 193047896,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevci, Stjepana Radića 34",
+"name:hr": "Mihaljevci I",
+"network": "hr:Aureabus;hr:Slavonija_Bus",
+"public_transport": "platform",
+"ref": "MIHALJEVCI_I_TAM"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.4886,
+"ty": 0.8725,
+"off": -3.6,
+"highway": "secondary"
+}
+},
+{
 "type": "relation",
 "id": 22791492,
 "timestamp": "2026-12-08T20:02:40Z",
@@ -9104,9 +9133,9 @@
 {
 "type": "relation",
 "id": 22792580,
-"timestamp": "2026-12-08T20:02:40Z",
-"version": 2,
-"changeset": 193027886,
+"timestamp": "2026-12-09T09:04:37Z",
+"version": 3,
+"changeset": 193047896,
 "user": "Eith",
 "uid": 10304669,
 "members": [
@@ -9182,12 +9211,17 @@
 },
 {
 "type": "node",
-"ref": 2653859892,
+"ref": 14461341409,
 "role": ""
 },
 {
 "type": "node",
-"ref": 14461341409,
+"ref": 14469127874,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14469127873,
 "role": ""
 }
 ],
