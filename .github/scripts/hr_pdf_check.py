@@ -28,6 +28,24 @@ smap = B.load_json(feed, "stops_map.json", {})
 fixes = B.load_json(feed, "fixes.json", {})
 BBOX = B.load_json(feed, "feed.json", {}).get("bbox", [-90, 90, -180, 180])  # lat_min, lat_max, lon_min, lon_max
 
+if os.path.exists(os.path.join(feed, "stations.txt")):  # stops.txt are OSM platforms: use the stations
+    sts = {r["stop_id"]: dict(r) for r in csv.DictReader(open(os.path.join(feed, "stations.txt"), encoding="utf-8-sig"))}
+    for sid, r in sts.items():
+        if sid in S:
+            r["stop_lat"], r["stop_lon"] = S[sid]["stop_lat"], S[sid]["stop_lon"]
+    S = sts
+    try:
+        import osm_platforms as OP
+        P = OP.Platforms(feed, list(sts.values()), "")
+        for sid, r in sts.items():
+            g = P.group_of("", sid) or P.manual.get(sid)
+            if not r.get("stop_lat") and g in P.gall:
+                c = list(P.gall[g].values())
+                r["stop_lat"] = str(sum(n["lat"] for n in c) / len(c))
+                r["stop_lon"] = str(sum(n["lon"] for n in c) / len(c))
+    except FileNotFoundError:
+        pass
+
 coord, bad = {}, []
 for sid, r in S.items():
     try:

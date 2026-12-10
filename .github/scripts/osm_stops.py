@@ -9,6 +9,10 @@ export <feed>   JOSM file for uploading the stops and route relations to OSM:
                 - one route relation (PTv2, stops only, ways to be added in JOSM) per
                   timetable table (= direction / variant) and a route_master per line
                 Writes <feed>/osm/<feed>_josm.osm and <feed>/osm/report.md.
+                Route relations get colour=#<route color> from lines.json; relations
+                already in OSM (network + ref) only get a missing/changed colour.
+dump <feed>     all nodes and relations with network=<osm_network> (with members) to
+                <feed>/osm/osm_dump.json, for matching stops created in OSM by hand.
 sync <feed>     stop coordinates from OSM: nodes with network=<osm_network> and
                 ref=<stop_id> move the stop in stops.txt (so a stop is corrected in OSM).
 
@@ -26,7 +30,8 @@ import xml.sax.saxutils as su
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_hr_pdf as B  # noqa: E402
 
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 MATCH_M = 50
 UA = {"User-Agent": "gtfs-rehost (+https://github.com/hoermalmeister/gtfs-rehost)"}
 
@@ -45,7 +50,10 @@ def overpass(query):
             try:
                 r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
                 r.raise_for_status()
-                return r.json()
+                try:
+                    return r.json()
+                except ValueError:
+                    raise RuntimeError(f"not JSON: {r.text[:300]!r}")
             except Exception as e:  # noqa: BLE001
                 last = e
                 print(f"overpass {url}: {e}", flush=True)
@@ -104,7 +112,8 @@ def export(feed):
   node["network"~"{re.escape(net)}"]({bb});
 );
 out meta;
-relation["network"~"{re.escape(net)}"]({bb});
+relation["network"~"{re.escape(net)}"]({bb})->.r;
+(.r; rel(br.r)["network"~"{re.escape(net)}"];);
 out meta;""")
     osm_nodes = {el["id"]: el for el in data["elements"] if el["type"] == "node"}
     osm_rels = [el for el in data["elements"] if el["type"] == "relation"]
@@ -178,6 +187,21 @@ out meta;""")
     # route relations: one per timetable table, route_master per line
     rels = []
     existing_refs = {r.get("tags", {}).get("ref") for r in osm_rels}
+
+    def colour(info):
+        c = info.get("color") or cfg.get("route_color")
+        return {"colour": "#" + c.upper()} if c else {}
+    recoloured = []
+    for r in osm_rels:  # relations already uploaded: only the colour tag
+        t = dict(r.get("tags", {}))
+        info = lines.get(t.get("ref"))
+        if info is None or t.get("type") not in ("route", "route_master") or not colour(info):
+            continue
+        if t.get("colour", "").upper() != colour(info)["colour"]:
+            t.update(colour(info))
+            rels.append({"id": r["id"], "version": r["version"], "tags": t,
+                         "members": [(m["type"], m["ref"], m.get("role", "")) for m in r.get("members", [])]})
+            recoloured.append(f"{t.get('ref')} ({r['id']})")
     name = {s["stop_id"]: s["stop_name"] for s in stops}
     missing_coord = set()
     for line, info in lines.items():
@@ -208,12 +232,12 @@ out meta;""")
             rels.append({"id": rid, "members": [("node", node_id[x], "platform") for x in ids],
                          "tags": {"type": "route", "route": "bus", "public_transport:version": "2",
                                   "ref": line, "network": net, "name": f"Bus {line}: {frm} => {to}",
-                                  "from": frm, "to": to}})
+                                  "from": frm, "to": to, **colour(info)}})
             routes.append(rid)
         if routes:
             rels.append({"id": new_id, "members": [("relation", r, "") for r in routes],
                          "tags": {"type": "route_master", "route_master": "bus", "ref": line, "network": net,
-                                  "name": f"Bus {line}: {info.get('name', '')}"}})
+                                  "name": f"Bus {line}: {info.get('name', '')}", **colour(info)}})
             new_id -= 1
 
     # write JOSM file
@@ -229,7 +253,8 @@ out meta;""")
             attrs += f" version='{n['version']}'" + (" action='modify'" if n["modify"] else "")
         out.write(f"  <node {attrs}>\n{tagxml(n['tags'])}  </node>\n")
     for r in rels:
-        out.write(f"  <relation id='{r['id']}'>\n")
+        attrs = f"id='{r['id']}'" + (f" version='{r['version']}' action='modify'" if r["id"] > 0 else "")
+        out.write(f"  <relation {attrs}>\n")
         for typ, ref, role in r["members"]:
             out.write(f"    <member type='{typ}' ref='{ref}' role='{role}' />\n")
         out.write(tagxml(r["tags"]) + "  </relation>\n")
@@ -242,8 +267,10 @@ out meta;""")
     reused = [n for n in out_nodes if n["id"] > 0]
     report.append(f"\n- použité existující zastávky: **{len(reused)}** (z toho upravené {sum(n['modify'] for n in reused)})")
     report.append(f"- nové zastávky: **{sum(1 for n in out_nodes if n['id'] < 0)}**")
-    report.append(f"- relace: **{sum(1 for r in rels if r['tags']['type'] == 'route')}** route + "
-                  f"**{sum(1 for r in rels if r['tags']['type'] == 'route_master')}** route_master")
+    report.append(f"- nové relace: **{sum(1 for r in rels if r['id'] < 0 and r['tags']['type'] == 'route')}** route + "
+                  f"**{sum(1 for r in rels if r['id'] < 0 and r['tags']['type'] == 'route_master')}** route_master")
+    if recoloured:
+        report.append(f"- existující relace s doplněnou/změněnou barvou (colour): {len(recoloured)} – {', '.join(recoloured)}")
     if unserved:
         report.append(f"- zastávky bez linky (do OSM nejdou): {', '.join(unserved)}")
     if missing_coord:
@@ -277,6 +304,93 @@ out meta;""")
     with open(os.path.join(feed, "osm", "report.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(report) + "\n")
     print("\n".join(report[:9]))
+
+
+# -------------------------------------------------------------------- dump
+
+def dump(feed):
+    cfg = B.load_json(feed, "feed.json")
+    net = cfg.get("osm_network") or "hr:" + cfg["name"]  # matched case-insensitively
+    la0, la1, lo0, lo1 = cfg["bbox"]
+    data = overpass(f"""[out:json][timeout:240];
+(
+  node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+  relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+);
+(._; >;);
+out meta;""")
+    keep = []
+    for el in data["elements"]:
+        if el["type"] == "way":  # route ways: only their ids are needed
+            continue
+        if el["type"] == "node" and not el.get("tags"):
+            continue
+        keep.append(el)
+    # the road next to every platform (direction + which side the platform is on), so that
+    # the platform of a pair can be chosen by the direction of the trip
+    roads = overpass(f"""[out:json][timeout:240];
+(
+  node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+  relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
+);
+node._->.p;
+(.p; node(r);)->.p;
+way(around.p:40)["highway"]["highway"!~"^(footway|path|cycleway|steps|pedestrian|platform|track|bridleway|corridor|proposed|construction|bus_stop|elevator)$"];
+out geom;""")
+    segs = []
+    for w in roads["elements"]:
+        g = w.get("geometry") or []
+        for a, b in zip(g, g[1:]):
+            segs.append((w.get("tags", {}).get("highway", ""), a, b))
+    kx = math.cos(math.radians((la0 + la1) / 2)) * 111320
+    ky = 110540
+    for el in keep:
+        if el["type"] != "node":
+            continue
+        px, py = el["lon"] * kx, el["lat"] * ky
+        best = None
+        for hw, a, b in segs:
+            ax, ay, bx, by = a["lon"] * kx, a["lat"] * ky, b["lon"] * kx, b["lat"] * ky
+            dx, dy = bx - ax, by - ay
+            L2 = dx * dx + dy * dy
+            if not L2:
+                continue
+            t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / L2))
+            fx, fy = ax + t * dx, ay + t * dy
+            d = math.hypot(px - fx, py - fy)
+            if best is None or d < best[0]:
+                L = math.sqrt(L2)
+                # offset > 0: platform on the left when going along (tx, ty)
+                best = (d, dx / L, dy / L, (dx * (py - ay) - dy * (px - ax)) / L, hw)
+        if best and best[0] <= 40:
+            el["_road"] = {"d": round(best[0], 1), "tx": round(best[1], 4), "ty": round(best[2], 4),
+                           "off": round(best[3], 1), "highway": best[4]}
+    os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
+    with open(os.path.join(feed, "osm", "osm_dump.json"), "w", encoding="utf-8") as f:
+        json.dump({"osm3s": data.get("osm3s", {}), "elements": keep}, f, ensure_ascii=False, indent=0)
+    print(f"dump: {sum(e['type'] == 'node' for e in keep)} nodes ({sum('_road' in e for e in keep)} with a road), "
+          f"{sum(e['type'] == 'relation' for e in keep)} relations")
+
+
+# --------------------------------------------------------------- busstops
+
+def busstops(feed):
+    """every bus stop in feed.json "mhd_bbox" (all tags) -> <feed>/osm/busstops.json"""
+    cfg = B.load_json(feed, "feed.json")
+    la0, la1, lo0, lo1 = cfg.get("mhd_bbox") or cfg["bbox"]
+    data = overpass(f"""[out:json][timeout:240];
+(
+  node["highway"="bus_stop"]({la0},{lo0},{la1},{lo1});
+  node["public_transport"="platform"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
+  node["public_transport"="stop_position"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
+);
+out meta;
+relation["route"="bus"]({la0},{lo0},{la1},{lo1});
+out tags;""")
+    os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
+    with open(os.path.join(feed, "osm", "busstops.json"), "w", encoding="utf-8") as f:
+        json.dump(data["elements"], f, ensure_ascii=False, indent=0)
+    print(f"busstops: {len(data['elements'])} elements")
 
 
 # -------------------------------------------------------------------- sync
@@ -328,5 +442,9 @@ if __name__ == "__main__":
         export(feed)
     elif cmd == "sync":
         sync(feed)
+    elif cmd == "dump":
+        dump(feed)
+    elif cmd == "busstops":
+        busstops(feed)
     else:
         raise SystemExit(__doc__)

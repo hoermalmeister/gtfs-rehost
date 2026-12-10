@@ -223,7 +223,7 @@ route_id,service_id,trip_id,trip_headsign,direction_id
 28,RSK,28-1-0615,Čaglin,1
 28,14SK,28-1-1225,Čaglin,1
 28,RSK,28-1-1443,Čaglin,1
-29,RSK,29-0-0640,Antunovac - raskrižje,0
+29,RSK,29-0-0640,Antunovac III,0
 29,RSK,29-1-1450,Brekinska,1
 3,RSK,3-0-0745,Okučani,0
 3,RSK,3-0-1400,Okučani,0
@@ -347,3 +347,98 @@ route_id,service_id,trip_id,trip_headsign,direction_id
 9,R,9-1-1200,Požega AK,1
 9,SSK,9-1-1200-2,Požega AK,1
 9,RSK,9-1-1600,Požega AK,1
+SB1,14,SB1-0-0645,Požega - bolnica,0
+SB1,235,SB1-0-0645-2,Požega - bolnica,0
+SB1,14,SB1-0-0805,Požega - bolnica,0
+SB1,235,SB1-0-0815,Požega - bolnica,0
+SB1,6,SB1-0-0815-2,Požega - bolnica,0
+SB1,235,SB1-0-1250,Požega - bolnica,0
+SB1,14,SB1-1-1100,Crkveni Vrhovci,1
+SB1,235,SB1-1-1100-2,Jagodnjak 184,1
+SB1,6,SB1-1-1100-3,Jagodnjak 184,1
+SB1,235,SB1-1-1235,Jagodnjak 184,1
+SB1,14,SB1-1-1245,Crkveni Vrhovci,1
+SB1,14,SB1-1-1840,Crkveni Vrhovci,1
+SB1,235,SB1-1-1840-2,Jagodnjak 184,1
+SB2,R,SB2-0-0730,Požega - bolnica,0
+SB2,S,SB2-0-0730-2,Požega - bolnica,0
+SB2,R,SB2-0-0900,Požega - bolnica,0
+SB2,S,SB2-0-0900-2,Požega - bolnica,0
+SB2,R,SB2-0-1000,Požega - bolnica,0
+SB2,S,SB2-0-1000-2,Požega - bolnica,0
+SB2,R,SB2-0-1100,Požega - bolnica,0
+SB2,S,SB2-0-1100-2,Požega - bolnica,0
+SB2,R,SB2-0-1530,Požega - bolnica,0
+SB2,R,SB2-1-0830,Hrvatskih branitelja 69,1
+SB2,S,SB2-1-0830-2,Hrvatskih branitelja 69,1
+SB2,R,SB2-1-0930,Hrvatskih branitelja 69,1
+SB2,S,SB2-1-0930-2,Hrvatskih branitelja 69,1
+SB2,R,SB2-1-1030,Hrvatskih branitelja 69,1
+SB2,S,SB2-1-1030-2,Hrvatskih branitelja 69,1
+SB2,R,SB2-1-1130,Hrvatskih branitelja 69,1
+SB2,S,SB2-1-1130-2,Hrvatskih branitelja 69,1
+SB2,S,SB2-1-1300,Hrvatskih branitelja 69,1
+SB2,R,SB2-1-1710,Hrvatskih branitelja 69,1
+SB3,R,SB3-0-0610,Požega - bolnica,0
+SB3,R,SB3-0-0700,Požega - bolnica,0
+SB3,R,SB3-0-0710,Požega - bolnica,0
+SB3,S,SB3-0-0710-2,Požega - bolnica,0
+SB3,R_S,SB3-0-0800,Požega - bolnica,0
+SB3,R,SB3-0-0900,Požega - bolnica,0
+SB3,R,SB3-0-1000,Požega - bolnica,0
+SB3,R_S,SB3-0-1100,Požega - bolnica,0
+SB3,R,SB3-0-1200,Požega - bolnica,0
+SB3,R,SB3-0-1210,Požega - bolnica,0
+SB3,R,SB3-0-1300,Požega - bolnica,0
+SB3,S,SB3-0-1300-2,Požega - bolnica,0
+SB3,R,SB3-0-1400,Požega - bolnica,0
+SB3,R,SB3-0-1505,Požega - bolnica,0
+SB3,R,SB3-0-1705,Požega - bolnica,0
+SB3,R,SB3-0-1900,Požega - bolnica,0
+SB4,R,SB4-0-0615,Požega - bolnica,0
+SB4,S,SB4-0-0730,Požega - bolnica,0
+SB4,R_S,SB4-0-0820,Požega - bolnica,0
+SB4,R,SB4-0-0920,Požega - bolnica,0
+SB4,R,SB4-0-1020,Požega - bolnica,0
+SB4,S,SB4-0-1120,Požega - bolnica,0
+SB4,R,SB4-0-1420,Požega - bolnica,0
+SB4,R,SB4-0-1530,Požega - bolnica,0
+SB4,R,SB4-1-0800,Požega - Šijačka cesta,1
+SB4,S,SB4-1-0800-2,Požega - Šijačka cesta,1
+SB4,R,SB4-1-0900,Požega - Šijačka cesta,1
+SB4,R,SB4-1-1000,Požega - Šijačka cesta,1
+SB4,R_S,SB4-1-1100,Požega - Šijačka cesta,1
+SB4,S,SB4-1-1300,Požega - Šijačka cesta,1
+SB4,R,SB4-1-1400,Požega - Šijačka cesta,1
+SB4,R,SB4-1-1505,Požega - Šijačka cesta,1
+SB4,R,SB4-1-1705,Požega - Šijačka cesta,1
+SB5,R,SB5-0-0620,Požega - bolnica,0
+SB5,R,SB5-0-0720,Požega - bolnica,0
+SB5,S,SB5-0-0730,Požega - bolnica,0
+SB5,R,SB5-0-0820,Požega - bolnica,0
+SB5,S,SB5-0-0820-2,Požega - bolnica,0
+SB5,R,SB5-0-0920,Požega - bolnica,0
+SB5,R,SB5-0-1020,Požega - bolnica,0
+SB5,S,SB5-0-1120,Požega - bolnica,0
+SB5,R,SB5-0-1230,Požega - bolnica,0
+SB5,R,SB5-0-1420,Požega - bolnica,0
+SB5,R,SB5-0-1530,Požega - bolnica,0
+SB5,R,SB5-1-0800,Dervišaga II,1
+SB5,S,SB5-1-0800-2,Dervišaga II,1
+SB5,R,SB5-1-0900,Dervišaga II,1
+SB5,R,SB5-1-1000,Dervišaga II,1
+SB5,R,SB5-1-1100,Dervišaga II,1
+SB5,S,SB5-1-1100-2,Dervišaga II,1
+SB5,S,SB5-1-1300,Dervišaga II,1
+SB5,R,SB5-1-1315,Dervišaga II,1
+SB5,R,SB5-1-1400,Dervišaga II,1
+SB5,R,SB5-1-1505,Dervišaga II,1
+SB5,R,SB5-1-1705,Dervišaga II,1
+SB5,R,SB5-1-1910,Dervišaga II,1
+SB6,R_S,SB6-0-0845,Požega - bolnica,0
+SB6,R_S,SB6-1-0830,Novo Selo (Dolska),1
+SB6,R_S,SB6-1-1135,Novo Selo (Dolska),1
+SB7,R_S,SB7-0-0840,Trg Sv. Trojstva,0
+SB7,R_S,SB7-1-0825,Novi Mihaljevci,1
+SB7,R_S,SB7-1-1130,Novi Mihaljevci,1
+SB8,14,SB8-0-1300,Trg Sv. Trojstva,0
