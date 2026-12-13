@@ -81,5 +81,8 @@ jobs:
             echo "No changes."
           else
             git commit -m "Update ${{ env.FEED_FOLDER }} GTFS" -m "$(cat aureabus_report.txt 2>/dev/null)"
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase --quiet && git push && break
+              sleep $((i * 10))
+            done
           fi

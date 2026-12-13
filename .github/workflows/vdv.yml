@@ -107,5 +107,8 @@ jobs:
             echo "Žádné změny k odeslání."
           else
             git commit -m "Automated update & backup of ${{ env.FEED_FOLDER }} GTFS feed"
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase --quiet && git push && break
+              sleep $((i * 10))
+            done
           fi

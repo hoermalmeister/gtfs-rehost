@@ -1,8 +1,29 @@
 import requests
 import os
+import re
 import sys
 import difflib
 from bs4 import BeautifulSoup
+
+
+def cf_decode(hexstr):
+    """Cloudflare e-mail protection: first byte is the XOR key."""
+    try:
+        key = int(hexstr[:2], 16)
+        return "".join(chr(int(hexstr[i:i + 2], 16) ^ key) for i in range(2, len(hexstr), 2))
+    except ValueError:
+        return "[email]"
+
+
+def stabilize(soup):
+    """Replace parts of the page that change on every load (Cloudflare-obfuscated e-mails)
+    with their decoded, stable value."""
+    for el in soup.select("[data-cfemail]"):
+        el.replace_with(cf_decode(el["data-cfemail"]))
+    for a in soup.find_all("a", href=True):
+        m = re.search(r"/cdn-cgi/l/email-protection#([0-9a-fA-F]+)", a["href"])
+        if m:
+            a["href"] = "mailto:" + cf_decode(m.group(1))
 
 def check_website(site_name, website_url):
     alerts = []
@@ -17,12 +38,8 @@ def check_website(site_name, website_url):
         response = requests.get(website_url)
         response.raise_for_status()
 
-        # --- NEW: Save the raw HTML archive immediately ---
-        with open(html_file, 'w', encoding='utf-8') as f:
-            f.write(response.text)
-        # --------------------------------------------------
-        
         soup = BeautifulSoup(response.text, 'html.parser')
+        stabilize(soup)
         
         if soup.body:
             body_content = soup.body.get_text(separator='\n', strip=True)
@@ -67,9 +84,13 @@ def check_website(site_name, website_url):
                 alert_msg = f"🌐 **Website Change Detected:** The readable content at {website_url} has been updated!\n\n**What changed:**\n```diff\n{diff_text}\n```"
                 alerts.append(alert_msg)
         
-        # Save the readable content for tomorrow's diff comparison
-        with open(content_file, 'w', encoding='utf-8') as f:
-            f.write(tracked_content)
+        # Save the readable content for tomorrow's diff comparison; the raw HTML is archived
+        # only when the readable content changed (it carries random ids on every load)
+        if tracked_lines != previous_lines or not os.path.exists(html_file):
+            with open(content_file, 'w', encoding='utf-8') as f:
+                f.write(tracked_content)
+            with open(html_file, 'w', encoding='utf-8') as f:
+                f.write(response.text)
             
     except Exception as e:
         alerts.append(f"⚠️ Error checking {site_name} ({website_url}): {e}")
