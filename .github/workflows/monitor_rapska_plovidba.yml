@@ -94,5 +94,9 @@ jobs:
              echo "No changes to tracking files."
           else
             git commit -m "Update monitoring files for ${{ env.SITE_NAME }}"
-            git push
+            # other workflows may have pushed meanwhile
+            for i in 1 2 3 4 5; do
+              git pull --rebase --quiet && git push && break
+              sleep $((i * 10))
+            done
           fi
