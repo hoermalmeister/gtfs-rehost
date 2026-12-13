@@ -321,7 +321,7 @@ def dump(feed):
   node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
   relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
 );
-(._; >; rel(br)["network"~"{re.escape(net)}",i];);
+(._; >; rel(br)["type"="route_master"];);
 out meta;""")
     keep = []
     for el in data["elements"]:
@@ -442,6 +442,8 @@ def dedup(feed):
         tags = dict(r.get("tags", {}))
         info = lines.get(tags.get("ref"), {})
         c = info.get("color") or cfg.get("route_color")
+        if tags.get("type") == "route_master" and not tags.get("network") and cfg.get("osm_network"):
+            tags["network"] = cfg["osm_network"]
         if c and tags.get("type") in ("route", "route_master") and not tags.get("colour"):
             tags["colour"] = "#" + c.upper()
         old = [(m["type"], m["ref"], m.get("role", "")) for m in r.get("members", [])]
