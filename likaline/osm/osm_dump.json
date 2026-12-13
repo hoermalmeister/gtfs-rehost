@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-13T10:17:21Z",
+"timestamp_osm_base": "2026-12-13T10:37:35Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -15253,6 +15253,764 @@
 },
 {
 "type": "relation",
+"id": 22790922,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790905,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790904,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790903,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790902,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 6: Gospić - Kalinovača - Oteš - Velika Plana",
+"network": "hr:Likaline",
+"ref": "6",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790923,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790901,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790900,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 7: Gospić - Kosinj - Rudinka - Vukelići",
+"network": "hr:Likaline",
+"ref": "7",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790924,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790899,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790898,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 8: Gospić - Mogorić - Gornja Ploča",
+"network": "hr:Likaline",
+"ref": "8",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790925,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790897,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790896,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 9: Korenica - Udbina",
+"network": "hr:Likaline",
+"ref": "9",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790926,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790895,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790894,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 10: Plitvica Selo - Grabovac",
+"network": "hr:Likaline",
+"ref": "10",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790927,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790893,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790892,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 10A: Vaganac - Plitvička Jezera",
+"network": "hr:Likaline",
+"ref": "10A",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790928,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790891,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790890,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 11: Donji Lapac - Korenica",
+"network": "hr:Likaline",
+"ref": "11",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790929,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790889,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790888,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 12: Otočac - Korenica - Plitvička Jezera - Rastovača",
+"network": "hr:Likaline",
+"ref": "12",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790930,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790887,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790886,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 13: Ličko Petrovo Selo - Korenica",
+"network": "hr:Likaline",
+"ref": "13",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790931,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790885,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790884,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 14: Sveti Juraj - Senj - Otočac",
+"network": "hr:Likaline",
+"ref": "14",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790932,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790883,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790882,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 15: Otočac - Jezerane - Stajnica",
+"network": "hr:Likaline",
+"ref": "15",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790933,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790881,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790880,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 15B: Otočac - Vodoteč - Lipice - Letinac",
+"network": "hr:Likaline",
+"ref": "15B",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790934,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790879,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790878,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 16: Otočac - Turjanski - Sinac - Otočac",
+"network": "hr:Likaline",
+"ref": "16",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790935,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790877,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790876,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 17: Otočac - Ličko Lešće - Ramljani",
+"network": "hr:Likaline",
+"ref": "17",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790936,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790921,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790920,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 1: Otočac - Lički Osik - Gospić",
+"network": "hr:Likaline",
+"ref": "1",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790937,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790875,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790874,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 18: Otočac - Kuterevo - Krasno",
+"network": "hr:Likaline",
+"ref": "18",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790938,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790919,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790918,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 2: Gospić - Lovinac - Štikada - Gračac",
+"network": "hr:Likaline",
+"ref": "2",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790939,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790873,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790872,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 19: Otočac - Glavac - Dabar",
+"network": "hr:Likaline",
+"ref": "19",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790940,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790917,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790916,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 3: Gospić - Korenica",
+"network": "hr:Likaline",
+"ref": "3",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790941,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790871,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790870,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 20: Metajna - Novalja - Kolan - Pag",
+"network": "hr:Likaline",
+"ref": "20",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790942,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790869,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790868,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 21: Senj - Novi Vinodolski",
+"network": "hr:Likaline",
+"ref": "21",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790943,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790915,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790914,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790913,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790912,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790911,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 4: Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena",
+"network": "hr:Likaline",
+"ref": "4",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790944,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790867,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790866,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 22: Senj - Krasno - Devčići",
+"network": "hr:Likaline",
+"ref": "22",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790945,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790910,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790909,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 4B: Karlobag - Stinica",
+"network": "hr:Likaline",
+"ref": "4B",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790946,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790865,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790864,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 23: Gospić - Lovinac - Udbina",
+"network": "hr:Likaline",
+"ref": "23",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22790947,
+"timestamp": "2026-12-07T14:48:35Z",
+"version": 1,
+"changeset": 192967965,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22790908,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790907,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22790906,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 5: Novalja - Karlobag - Gospić",
+"network": "hr:Likaline",
+"ref": "5",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
 "id": 22883410,
 "timestamp": "2026-12-08T21:59:53Z",
 "version": 1,
@@ -20267,6 +21025,764 @@
 "route": "bus",
 "to": "Gospić",
 "type": "route"
+}
+},
+{
+"type": "relation",
+"id": 22883468,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883451,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883450,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883449,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883448,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 6: Gospić - Kalinovača - Oteš - Velika Plana",
+"network": "hr:Likaline",
+"ref": "6",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883469,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883447,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883446,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 7: Gospić - Kosinj - Rudinka - Vukelići",
+"network": "hr:Likaline",
+"ref": "7",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883470,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883445,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883444,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 8: Gospić - Mogorić - Gornja Ploča",
+"network": "hr:Likaline",
+"ref": "8",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883471,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883443,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883442,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 9: Korenica - Udbina",
+"network": "hr:Likaline",
+"ref": "9",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883472,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883441,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883440,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 10: Plitvica Selo - Grabovac",
+"network": "hr:Likaline",
+"ref": "10",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883473,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883439,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883438,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 10A: Vaganac - Plitvička Jezera",
+"network": "hr:Likaline",
+"ref": "10A",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883474,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883437,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883436,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 11: Donji Lapac - Korenica",
+"network": "hr:Likaline",
+"ref": "11",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883475,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883435,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883434,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 12: Otočac - Korenica - Plitvička Jezera - Rastovača",
+"network": "hr:Likaline",
+"ref": "12",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883476,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883433,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883432,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 13: Ličko Petrovo Selo - Korenica",
+"network": "hr:Likaline",
+"ref": "13",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883477,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883431,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883430,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 14: Sveti Juraj - Senj - Otočac",
+"network": "hr:Likaline",
+"ref": "14",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883478,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883429,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883428,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 15: Otočac - Jezerane - Stajnica",
+"network": "hr:Likaline",
+"ref": "15",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883479,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883427,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883426,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 15B: Otočac - Vodoteč - Lipice - Letinac",
+"network": "hr:Likaline",
+"ref": "15B",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883480,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883425,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883424,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 16: Otočac - Turjanski - Sinac - Otočac",
+"network": "hr:Likaline",
+"ref": "16",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883481,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883423,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883422,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 17: Otočac - Ličko Lešće - Ramljani",
+"network": "hr:Likaline",
+"ref": "17",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883482,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883467,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883466,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 1: Otočac - Lički Osik - Gospić",
+"network": "hr:Likaline",
+"ref": "1",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883483,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883421,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883420,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 18: Otočac - Kuterevo - Krasno",
+"network": "hr:Likaline",
+"ref": "18",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883484,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883465,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883464,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 2: Gospić - Lovinac - Štikada - Gračac",
+"network": "hr:Likaline",
+"ref": "2",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883485,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883419,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883418,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 19: Otočac - Glavac - Dabar",
+"network": "hr:Likaline",
+"ref": "19",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883486,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883463,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883462,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 3: Gospić - Korenica",
+"network": "hr:Likaline",
+"ref": "3",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883487,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883417,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883416,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 20: Metajna - Novalja - Kolan - Pag",
+"network": "hr:Likaline",
+"ref": "20",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883488,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883415,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883414,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 21: Senj - Novi Vinodolski",
+"network": "hr:Likaline",
+"ref": "21",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883489,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883461,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883460,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883459,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883458,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883457,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 4: Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena",
+"network": "hr:Likaline",
+"ref": "4",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883490,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883413,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883412,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 22: Senj - Krasno - Devčići",
+"network": "hr:Likaline",
+"ref": "22",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883491,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883456,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883455,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 4B: Karlobag - Stinica",
+"network": "hr:Likaline",
+"ref": "4B",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883492,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883411,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883410,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 23: Gospić - Lovinac - Udbina",
+"network": "hr:Likaline",
+"ref": "23",
+"route_master": "bus",
+"type": "route_master"
+}
+},
+{
+"type": "relation",
+"id": 22883493,
+"timestamp": "2026-12-08T21:59:53Z",
+"version": 1,
+"changeset": 193031849,
+"user": "Eith",
+"uid": 10304669,
+"members": [
+{
+"type": "relation",
+"ref": 22883454,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883453,
+"role": ""
+},
+{
+"type": "relation",
+"ref": 22883452,
+"role": ""
+}
+],
+"tags": {
+"name": "Bus 5: Novalja - Karlobag - Gospić",
+"network": "hr:Likaline",
+"ref": "5",
+"route_master": "bus",
+"type": "route_master"
 }
 }
 ]
