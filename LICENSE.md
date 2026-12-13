@@ -18,7 +18,6 @@ CC BY-NC-SA 4.0. Each folder and each zip contains a `LICENSE.txt`.
 | `aureabus/` | AureaBus (Požeško-slavonska županija) |
 | `likaline/` | Lika Line (Ličko-senjska županija) |
 | `manikar/` | Manikar (Stronie Śląskie) |
-| `mzi/` | MŽI – Makedonski železnici |
 | `opatija/` | Opatija |
 | `porec/` | Poreč |
 | `rapska_plovidba/` | Rapska plovidba |
