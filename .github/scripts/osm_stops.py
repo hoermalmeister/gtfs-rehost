@@ -320,8 +320,9 @@ def dump(feed):
 (
   node["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
   relation["network"~"{re.escape(net)}",i]({la0},{lo0},{la1},{lo1});
-);
-(._; >; rel(br)["type"="route_master"];);
+)->.base;
+rel(br.base)["type"="route_master"]->.masters;
+(.base; .masters; .base >;);
 out meta;""")
     keep = []
     for el in data["elements"]:
