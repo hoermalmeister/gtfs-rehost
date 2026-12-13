@@ -2650,6 +2650,272 @@
     <tag k='type' v='route' />
     <tag k='colour' v='#4090D4' />
   </relation>
+  <relation id='22790922' version='1' action='modify'>
+    <member type='relation' ref='22790905' role='' />
+    <member type='relation' ref='22790904' role='' />
+    <member type='relation' ref='22790903' role='' />
+    <member type='relation' ref='22790902' role='' />
+    <tag k='name' v='Bus 6: Gospić - Kalinovača - Oteš - Velika Plana' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='6' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#BE1C2D' />
+  </relation>
+  <relation id='22790923' version='1' action='modify'>
+    <member type='relation' ref='22790901' role='' />
+    <member type='relation' ref='22790900' role='' />
+    <tag k='name' v='Bus 7: Gospić - Kosinj - Rudinka - Vukelići' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='7' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#F1471F' />
+  </relation>
+  <relation id='22790924' version='1' action='modify'>
+    <member type='relation' ref='22790899' role='' />
+    <member type='relation' ref='22790898' role='' />
+    <tag k='name' v='Bus 8: Gospić - Mogorić - Gornja Ploča' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='8' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#E5EA08' />
+  </relation>
+  <relation id='22790925' version='1' action='modify'>
+    <member type='relation' ref='22790897' role='' />
+    <member type='relation' ref='22790896' role='' />
+    <tag k='name' v='Bus 9: Korenica - Udbina' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='9' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#F68814' />
+  </relation>
+  <relation id='22790926' version='1' action='modify'>
+    <member type='relation' ref='22790895' role='' />
+    <member type='relation' ref='22790894' role='' />
+    <tag k='name' v='Bus 10: Plitvica Selo - Grabovac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='10' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#5E2791' />
+  </relation>
+  <relation id='22790927' version='1' action='modify'>
+    <member type='relation' ref='22790893' role='' />
+    <member type='relation' ref='22790892' role='' />
+    <tag k='name' v='Bus 10A: Vaganac - Plitvička Jezera' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='10A' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#A0158D' />
+  </relation>
+  <relation id='22790928' version='1' action='modify'>
+    <member type='relation' ref='22790891' role='' />
+    <member type='relation' ref='22790890' role='' />
+    <tag k='name' v='Bus 11: Donji Lapac - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='11' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#B03F20' />
+  </relation>
+  <relation id='22790929' version='1' action='modify'>
+    <member type='relation' ref='22790889' role='' />
+    <member type='relation' ref='22790888' role='' />
+    <tag k='name' v='Bus 12: Otočac - Korenica - Plitvička Jezera - Rastovača' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='12' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#37A83F' />
+  </relation>
+  <relation id='22790930' version='1' action='modify'>
+    <member type='relation' ref='22790887' role='' />
+    <member type='relation' ref='22790886' role='' />
+    <tag k='name' v='Bus 13: Ličko Petrovo Selo - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='13' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#6DCDBD' />
+  </relation>
+  <relation id='22790931' version='1' action='modify'>
+    <member type='relation' ref='22790885' role='' />
+    <member type='relation' ref='22790884' role='' />
+    <tag k='name' v='Bus 14: Sveti Juraj - Senj - Otočac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='14' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#CA8071' />
+  </relation>
+  <relation id='22790932' version='1' action='modify'>
+    <member type='relation' ref='22790883' role='' />
+    <member type='relation' ref='22790882' role='' />
+    <tag k='name' v='Bus 15: Otočac - Jezerane - Stajnica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='15' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#9AC9D9' />
+  </relation>
+  <relation id='22790933' version='1' action='modify'>
+    <member type='relation' ref='22790881' role='' />
+    <member type='relation' ref='22790880' role='' />
+    <tag k='name' v='Bus 15B: Otočac - Vodoteč - Lipice - Letinac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='15B' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#557F89' />
+  </relation>
+  <relation id='22790934' version='1' action='modify'>
+    <member type='relation' ref='22790879' role='' />
+    <member type='relation' ref='22790878' role='' />
+    <tag k='name' v='Bus 16: Otočac - Turjanski - Sinac - Otočac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='16' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#7FD6F7' />
+  </relation>
+  <relation id='22790935' version='1' action='modify'>
+    <member type='relation' ref='22790877' role='' />
+    <member type='relation' ref='22790876' role='' />
+    <tag k='name' v='Bus 17: Otočac - Ličko Lešće - Ramljani' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='17' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#DB115B' />
+  </relation>
+  <relation id='22790936' version='1' action='modify'>
+    <member type='relation' ref='22790921' role='' />
+    <member type='relation' ref='22790920' role='' />
+    <tag k='name' v='Bus 1: Otočac - Lički Osik - Gospić' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='1' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#4090D4' />
+  </relation>
+  <relation id='22790937' version='1' action='modify'>
+    <member type='relation' ref='22790875' role='' />
+    <member type='relation' ref='22790874' role='' />
+    <tag k='name' v='Bus 18: Otočac - Kuterevo - Krasno' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='18' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#7C7D27' />
+  </relation>
+  <relation id='22790938' version='1' action='modify'>
+    <member type='relation' ref='22790919' role='' />
+    <member type='relation' ref='22790918' role='' />
+    <tag k='name' v='Bus 2: Gospić - Lovinac - Štikada - Gračac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='2' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#292E7B' />
+  </relation>
+  <relation id='22790939' version='1' action='modify'>
+    <member type='relation' ref='22790873' role='' />
+    <member type='relation' ref='22790872' role='' />
+    <tag k='name' v='Bus 19: Otočac - Glavac - Dabar' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='19' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#F46C67' />
+  </relation>
+  <relation id='22790940' version='1' action='modify'>
+    <member type='relation' ref='22790917' role='' />
+    <member type='relation' ref='22790916' role='' />
+    <tag k='name' v='Bus 3: Gospić - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='3' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#81CC29' />
+  </relation>
+  <relation id='22790941' version='1' action='modify'>
+    <member type='relation' ref='22790871' role='' />
+    <member type='relation' ref='22790870' role='' />
+    <tag k='name' v='Bus 20: Metajna - Novalja - Kolan - Pag' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='20' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#9C1662' />
+  </relation>
+  <relation id='22790942' version='1' action='modify'>
+    <member type='relation' ref='22790869' role='' />
+    <member type='relation' ref='22790868' role='' />
+    <tag k='name' v='Bus 21: Senj - Novi Vinodolski' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='21' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#3971C1' />
+  </relation>
+  <relation id='22790943' version='1' action='modify'>
+    <member type='relation' ref='22790915' role='' />
+    <member type='relation' ref='22790914' role='' />
+    <member type='relation' ref='22790913' role='' />
+    <member type='relation' ref='22790912' role='' />
+    <member type='relation' ref='22790911' role='' />
+    <tag k='name' v='Bus 4: Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='4' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#1F6634' />
+  </relation>
+  <relation id='22790944' version='1' action='modify'>
+    <member type='relation' ref='22790867' role='' />
+    <member type='relation' ref='22790866' role='' />
+    <tag k='name' v='Bus 22: Senj - Krasno - Devčići' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='22' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#F68738' />
+  </relation>
+  <relation id='22790945' version='1' action='modify'>
+    <member type='relation' ref='22883456' role='' />
+    <member type='relation' ref='22883455' role='' />
+    <tag k='name' v='Bus 4B: Karlobag - Stinica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='4B' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#1F6634' />
+  </relation>
+  <relation id='22790946' version='1' action='modify'>
+    <member type='relation' ref='22790865' role='' />
+    <member type='relation' ref='22790864' role='' />
+    <tag k='name' v='Bus 23: Gospić - Lovinac - Udbina' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='23' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#EB038D' />
+  </relation>
+  <relation id='22790947' version='1' action='modify'>
+    <member type='relation' ref='22790908' role='' />
+    <member type='relation' ref='22790907' role='' />
+    <member type='relation' ref='22790906' role='' />
+    <tag k='name' v='Bus 5: Novalja - Karlobag - Gospić' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='5' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+    <tag k='colour' v='#F24DAF' />
+  </relation>
   <relation id='22883455' version='2' action='modify'>
     <member type='node' ref='14460961529' role='platform' />
     <member type='node' ref='14460961633' role='platform' />
@@ -4023,5 +4289,245 @@
     <tag k='route' v='bus' />
     <tag k='to' v='Gospić' />
     <tag k='type' v='route' />
+  </relation>
+  <relation id='22883468' version='1' action='delete'>
+    <member type='relation' ref='22883451' role='' />
+    <member type='relation' ref='22883450' role='' />
+    <member type='relation' ref='22883449' role='' />
+    <member type='relation' ref='22883448' role='' />
+    <tag k='name' v='Bus 6: Gospić - Kalinovača - Oteš - Velika Plana' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='6' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883469' version='1' action='delete'>
+    <member type='relation' ref='22883447' role='' />
+    <member type='relation' ref='22883446' role='' />
+    <tag k='name' v='Bus 7: Gospić - Kosinj - Rudinka - Vukelići' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='7' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883470' version='1' action='delete'>
+    <member type='relation' ref='22883445' role='' />
+    <member type='relation' ref='22883444' role='' />
+    <tag k='name' v='Bus 8: Gospić - Mogorić - Gornja Ploča' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='8' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883471' version='1' action='delete'>
+    <member type='relation' ref='22883443' role='' />
+    <member type='relation' ref='22883442' role='' />
+    <tag k='name' v='Bus 9: Korenica - Udbina' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='9' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883472' version='1' action='delete'>
+    <member type='relation' ref='22883441' role='' />
+    <member type='relation' ref='22883440' role='' />
+    <tag k='name' v='Bus 10: Plitvica Selo - Grabovac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='10' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883473' version='1' action='delete'>
+    <member type='relation' ref='22883439' role='' />
+    <member type='relation' ref='22883438' role='' />
+    <tag k='name' v='Bus 10A: Vaganac - Plitvička Jezera' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='10A' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883474' version='1' action='delete'>
+    <member type='relation' ref='22883437' role='' />
+    <member type='relation' ref='22883436' role='' />
+    <tag k='name' v='Bus 11: Donji Lapac - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='11' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883475' version='1' action='delete'>
+    <member type='relation' ref='22883435' role='' />
+    <member type='relation' ref='22883434' role='' />
+    <tag k='name' v='Bus 12: Otočac - Korenica - Plitvička Jezera - Rastovača' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='12' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883476' version='1' action='delete'>
+    <member type='relation' ref='22883433' role='' />
+    <member type='relation' ref='22883432' role='' />
+    <tag k='name' v='Bus 13: Ličko Petrovo Selo - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='13' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883477' version='1' action='delete'>
+    <member type='relation' ref='22883431' role='' />
+    <member type='relation' ref='22883430' role='' />
+    <tag k='name' v='Bus 14: Sveti Juraj - Senj - Otočac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='14' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883478' version='1' action='delete'>
+    <member type='relation' ref='22883429' role='' />
+    <member type='relation' ref='22883428' role='' />
+    <tag k='name' v='Bus 15: Otočac - Jezerane - Stajnica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='15' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883479' version='1' action='delete'>
+    <member type='relation' ref='22883427' role='' />
+    <member type='relation' ref='22883426' role='' />
+    <tag k='name' v='Bus 15B: Otočac - Vodoteč - Lipice - Letinac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='15B' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883480' version='1' action='delete'>
+    <member type='relation' ref='22883425' role='' />
+    <member type='relation' ref='22883424' role='' />
+    <tag k='name' v='Bus 16: Otočac - Turjanski - Sinac - Otočac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='16' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883481' version='1' action='delete'>
+    <member type='relation' ref='22883423' role='' />
+    <member type='relation' ref='22883422' role='' />
+    <tag k='name' v='Bus 17: Otočac - Ličko Lešće - Ramljani' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='17' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883482' version='1' action='delete'>
+    <member type='relation' ref='22883467' role='' />
+    <member type='relation' ref='22883466' role='' />
+    <tag k='name' v='Bus 1: Otočac - Lički Osik - Gospić' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='1' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883483' version='1' action='delete'>
+    <member type='relation' ref='22883421' role='' />
+    <member type='relation' ref='22883420' role='' />
+    <tag k='name' v='Bus 18: Otočac - Kuterevo - Krasno' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='18' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883484' version='1' action='delete'>
+    <member type='relation' ref='22883465' role='' />
+    <member type='relation' ref='22883464' role='' />
+    <tag k='name' v='Bus 2: Gospić - Lovinac - Štikada - Gračac' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='2' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883485' version='1' action='delete'>
+    <member type='relation' ref='22883419' role='' />
+    <member type='relation' ref='22883418' role='' />
+    <tag k='name' v='Bus 19: Otočac - Glavac - Dabar' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='19' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883486' version='1' action='delete'>
+    <member type='relation' ref='22883463' role='' />
+    <member type='relation' ref='22883462' role='' />
+    <tag k='name' v='Bus 3: Gospić - Korenica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='3' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883487' version='1' action='delete'>
+    <member type='relation' ref='22883417' role='' />
+    <member type='relation' ref='22883416' role='' />
+    <tag k='name' v='Bus 20: Metajna - Novalja - Kolan - Pag' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='20' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883488' version='1' action='delete'>
+    <member type='relation' ref='22883415' role='' />
+    <member type='relation' ref='22883414' role='' />
+    <tag k='name' v='Bus 21: Senj - Novi Vinodolski' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='21' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883489' version='1' action='delete'>
+    <member type='relation' ref='22883461' role='' />
+    <member type='relation' ref='22883460' role='' />
+    <member type='relation' ref='22883459' role='' />
+    <member type='relation' ref='22883458' role='' />
+    <member type='relation' ref='22883457' role='' />
+    <tag k='name' v='Bus 4: Gospić - Baške Oštarije - Karlobag - Sveta Marija Magdalena' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='4' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883490' version='1' action='delete'>
+    <member type='relation' ref='22883413' role='' />
+    <member type='relation' ref='22883412' role='' />
+    <tag k='name' v='Bus 22: Senj - Krasno - Devčići' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='22' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883491' version='1' action='delete'>
+    <member type='relation' ref='22883456' role='' />
+    <member type='relation' ref='22883455' role='' />
+    <tag k='name' v='Bus 4B: Karlobag - Stinica' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='4B' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883492' version='1' action='delete'>
+    <member type='relation' ref='22883411' role='' />
+    <member type='relation' ref='22883410' role='' />
+    <tag k='name' v='Bus 23: Gospić - Lovinac - Udbina' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='23' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
+  </relation>
+  <relation id='22883493' version='1' action='delete'>
+    <member type='relation' ref='22883454' role='' />
+    <member type='relation' ref='22883453' role='' />
+    <member type='relation' ref='22883452' role='' />
+    <tag k='name' v='Bus 5: Novalja - Karlobag - Gospić' />
+    <tag k='network' v='hr:Likaline' />
+    <tag k='ref' v='5' />
+    <tag k='route_master' v='bus' />
+    <tag k='type' v='route_master' />
   </relation>
 </osm>
