@@ -325,7 +325,7 @@ def build(feed, timetable, meta):
     write(feed, "shapes.txt", list(shapes[0]), shapes)
     write(feed, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_version",
                                   "feed_start_date", "feed_end_date", "feed_contact_email"],
-          [{"feed_publisher_name": "Petr Novak", "feed_publisher_url": BASE, "feed_lang": "pl",
+          [{"feed_publisher_name": "Petr Novák", "feed_publisher_url": BASE, "feed_lang": "pl",
             "feed_version": date.today().isoformat(), "feed_start_date": start.strftime("%Y%m%d"),
             "feed_end_date": end.strftime("%Y%m%d"), "feed_contact_email": "novakp@wo.cz"}])
     json.dump(sorted(timetable), open(os.path.join(feed, "lines.json"), "w"), indent=1)
