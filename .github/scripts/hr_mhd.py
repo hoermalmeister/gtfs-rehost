@@ -60,6 +60,8 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
     if missing:
         alerts.append("MHD Požega: uzly zastávek nejsou v OSM (smazané?): " + ", ".join(missing))
 
+    new_rows = []
+
     def stop_of(nid):
         if nid in sid_of:
             return sid_of[nid]
@@ -76,7 +78,9 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
             row = {k: "" for k in stops[0]}
             row.update({"stop_id": sid, "stop_name": key_of.get(nid) or n["tags"].get("name", sid),
                         "stop_lat": f"{n['lat']:.7f}", "stop_lon": f"{n['lon']:.7f}", "zone_id": sid,
-                        "location_type": "0"})
+                        "location_type": "0", "parent_station": "",
+                        "_group": "SB_" + slug(key_of.get(nid, sid)), "_gname": key_of.get(nid, sid)})
+            new_rows.append(row)
             stops.append(row)
             by_id[sid] = row
         return sid
@@ -126,6 +130,8 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
                     ids.append(stop_of(nid))
             seqs.append((line["id"], t["dir"], t["days"], t["deps"], ids))
 
+    group_stops(new_rows)
+
     if compute:  # road distances + travel times of the new segments
         tmp = [{"trip_id": f"mhd{i}", "stop_id": s, "stop_sequence": str(j)}
                for i, (_, _, _, _, ids) in enumerate(seqs) for j, s in enumerate(ids, 1)]
@@ -174,6 +180,34 @@ def add(feed, P, stops, routes, trips, st, codes, compute, log, alerts):
     log(f"mhd: {len(M['lines'])} lines, {n} trips, {len(sid_of)} stops"
         + (f", {estimated} segments with an estimated travel time" if estimated else ""))
     return M
+
+
+def group_stops(rows):
+    """one station for the platforms of one stop: same key, or < 60 m apart with the same street /
+    place name (house numbers differ by direction: Jagodnjak 178 / Jagodnjak 184)"""
+    def stem(name):
+        return re.sub(r'[\s,]*(\(.*?\)|\d+[a-z]?)\s*$', '', re.sub(r'\(.*?\)', '', name)).strip(' ,')
+    parent = {r["_group"]: r["_group"] for r in rows}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    for i, a in enumerate(rows):
+        for b in rows[i + 1:]:
+            if stem(a["_gname"]) and stem(a["_gname"]) == stem(b["_gname"]):
+                (ax, ay), (bx, by) = (xy(float(r["stop_lat"]), float(r["stop_lon"])) for r in (a, b))
+                if math.hypot(ax - bx, ay - by) < 60:
+                    parent[find(a["_group"])] = find(b["_group"])
+    names = {}
+    for r in rows:
+        names.setdefault(find(r["_group"]), set()).add(r["_gname"])
+    for r in rows:
+        g = find(r["_group"])
+        r["_group"] = g
+        ns = names[g]
+        r["_gname"] = next(iter(ns)) if len(ns) == 1 else stem(sorted(ns)[0])
 
 
 def fare(M):

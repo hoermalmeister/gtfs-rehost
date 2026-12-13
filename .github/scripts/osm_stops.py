@@ -88,6 +88,10 @@ def norm(s):
 
 def export(feed):
     cfg = B.load_json(feed, "feed.json")
+    if cfg.get("osm_platforms"):
+        # the stops are maintained in OSM now; a new export would create them a second time
+        print(f"export: {feed} takes its stops from OSM (osm_platforms) – nothing to export, use dump/dedup")
+        return
     B.CFG.update(cfg)
     net = cfg["osm_network"]
     lines = B.load_json(feed, "lines.json")
@@ -372,6 +376,112 @@ out geom;""")
           f"{sum(e['type'] == 'relation' for e in keep)} relations")
 
 
+# ------------------------------------------------------------------ dedup
+
+def dedup(feed):
+    """Objects uploaded twice (same ref / same relation): JOSM file that deletes the copy and points the
+    relations at the kept node.  Kept: the more edited one (higher version), otherwise the older one.
+    Uses <feed>/osm/osm_dump.json; writes <feed>/osm/<feed>_dedup.osm + dedup.md.  Kept route
+    relations also get colour= from lines.json."""
+    cfg = B.load_json(feed, "feed.json")
+    lines = B.load_json(feed, "lines.json")
+    with open(os.path.join(feed, "osm", "osm_dump.json"), encoding="utf-8") as f:
+        els = json.load(f)["elements"]
+    nodes = {e["id"]: e for e in els if e["type"] == "node" and e.get("tags", {}).get("ref")}
+    rels = {e["id"]: e for e in els if e["type"] == "relation"}
+    byref = {}
+    for n in nodes.values():
+        byref.setdefault(n["tags"]["ref"], []).append(n)
+    twin, dele_n, report = {}, [], []
+    for ref, ns in sorted(byref.items()):
+        if len(ns) < 2:
+            continue
+        ns.sort(key=lambda n: (-n["version"], n["id"]))
+        keep = ns[0]
+        for n in ns[1:]:
+            d = dist_m(keep["lat"], keep["lon"], n["lat"], n["lon"])
+            if d > (200 if keep["version"] > n["version"] else 30):  # two platforms with one ref: leave it
+                report.append(f"- `{ref}`: {keep['id']} a {n['id']} jsou {d:.0f} m od sebe – nechávám, oprav ručně")
+                continue
+            twin[n["id"]] = keep["id"]
+            dele_n.append(n)
+    def mapped(r):
+        return [(m["type"], twin.get(m["ref"], m["ref"]) if m["type"] == "node" else m["ref"], m.get("role", ""))
+                for m in r.get("members", [])]
+    groups = {}
+    for r in rels.values():
+        t = r.get("tags", {})
+        groups.setdefault((t.get("type"), t.get("ref"), t.get("from"), t.get("to"), t.get("name")), []).append(r)
+    rtwin, dele_r = {}, []
+    import difflib
+    for k, rs in groups.items():
+        # uploaded twice: the same relation once from each upload (older ids / newer ids)
+        if len(rs) < 2:
+            continue
+        ts = sorted({r["timestamp"][:10] for r in rs})
+        rs = sorted(rs, key=lambda r: r["id"])
+        half = len(rs) // 2
+        if len(rs) % 2 or not all(a["id"] < b["id"] for a, b in zip(rs[:half], rs[half:])):
+            report.append(f"- relace {k[1]} {k[2]} → {k[3]}: {len(rs)}× – nevím, které jsou dvojice, nechávám")
+            continue
+        olds, news = rs[:half], rs[half:]
+        free = list(news)
+        for a in olds:  # pair by the most similar member list
+            b = max(free, key=lambda b: difflib.SequenceMatcher(None, mapped(a), mapped(b)).ratio())
+            free.remove(b)
+            keep, drop = sorted((a, b), key=lambda r: (-r["version"], r["id"]))
+            rtwin[drop["id"]] = keep["id"]
+            dele_r.append(drop)
+        del ts
+    modify = []
+    gone = {r["id"] for r in dele_r}
+    for r in rels.values():
+        if r["id"] in gone:
+            continue
+        mem = [(t, rtwin.get(ref, ref) if t == "relation" else ref, role) for t, ref, role in mapped(r)]
+        tags = dict(r.get("tags", {}))
+        info = lines.get(tags.get("ref"), {})
+        c = info.get("color") or cfg.get("route_color")
+        if c and tags.get("type") in ("route", "route_master") and not tags.get("colour"):
+            tags["colour"] = "#" + c.upper()
+        old = [(m["type"], m["ref"], m.get("role", "")) for m in r.get("members", [])]
+        if mem != old or tags != r.get("tags", {}):
+            modify.append((r, tags, mem))
+
+    def esc(v):
+        return str(v).replace("&", "&amp;").replace("'", "&apos;").replace("<", "&lt;").replace(">", "&gt;")
+    out = ["<?xml version='1.0' encoding='UTF-8'?>", "<osm version='0.6' generator='gtfs-rehost osm_stops.py dedup'>"]
+    for n in dele_n:
+        out.append(f"  <node id='{n['id']}' version='{n['version']}' action='delete' lat='{n['lat']}' lon='{n['lon']}'>")
+        out += [f"    <tag k='{esc(k)}' v='{esc(v)}' />" for k, v in n["tags"].items()]
+        out.append("  </node>")
+    for r, tags, mem in modify:
+        out.append(f"  <relation id='{r['id']}' version='{r['version']}' action='modify'>")
+        out += [f"    <member type='{t}' ref='{ref}' role='{esc(role)}' />" for t, ref, role in mem]
+        out += [f"    <tag k='{esc(k)}' v='{esc(v)}' />" for k, v in tags.items()]
+        out.append("  </relation>")
+    for r in dele_r:
+        out.append(f"  <relation id='{r['id']}' version='{r['version']}' action='delete'>")
+        out += [f"    <member type='{m['type']}' ref='{m['ref']}' role='{esc(m.get('role', ''))}' />" for m in r.get("members", [])]
+        out += [f"    <tag k='{esc(k)}' v='{esc(v)}' />" for k, v in r.get("tags", {}).items()]
+        out.append("  </relation>")
+    out.append("</osm>")
+    with open(os.path.join(feed, "osm", f"{feed}_dedup.osm"), "w", encoding="utf-8") as f:
+        f.write("\n".join(out) + "\n")
+    head = [f"# {cfg['name']} – duplicity v OSM\n",
+            f"Soubor `{feed}_dedup.osm` (otevřít v JOSM a nahrát): smaže **{len(dele_n)}** zdvojených zastávek "
+            f"a **{len(dele_r)}** zdvojených relací, **{len(modify)}** relací upraví (členové → ponechaná zastávka, colour).\n",
+            "Ponechán je vždy objekt s víc úpravami (vyšší verze), jinak ten starší.\n"]
+    with open(os.path.join(feed, "osm", "dedup.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(head + report) + "\n")
+    print(f"dedup: delete {len(dele_n)} nodes, {len(dele_r)} relations; modify {len(modify)} relations")
+
+
+def dist_m(la1, lo1, la2, lo2):
+    x = math.radians(lo2 - lo1) * math.cos(math.radians((la1 + la2) / 2))
+    return 6371000 * math.hypot(x, math.radians(la2 - la1))
+
+
 # --------------------------------------------------------------- busstops
 
 def busstops(feed):
@@ -446,5 +556,7 @@ if __name__ == "__main__":
         dump(feed)
     elif cmd == "busstops":
         busstops(feed)
+    elif cmd == "dedup":
+        dedup(feed)
     else:
         raise SystemExit(__doc__)

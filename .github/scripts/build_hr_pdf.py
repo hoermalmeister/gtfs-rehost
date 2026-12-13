@@ -607,6 +607,7 @@ def build(feed, compute=False):
     # ---- fares
     used = {r["stop_id"] for r in st}
     if CFG.get("osm_platforms"):
+        stops = add_parent_stations(stops)
         write_csv(feed, "stops.txt", list(stops[0]), stops)
     if fares.get("type", "zones") == "distance":
         if compute:
@@ -624,7 +625,7 @@ def build(feed, compute=False):
     write_csv(feed, "calendar_dates.txt", ["service_id", "date", "exception_type"], cdates)
     write_csv(feed, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_version",
                                       "feed_start_date", "feed_end_date", "feed_contact_email"],
-              [{"feed_publisher_name": "Petr Novak", "feed_publisher_url": "https://github.com/hoermalmeister/gtfs-rehost",
+              [{"feed_publisher_name": "Petr Novák", "feed_publisher_url": "https://github.com/hoermalmeister/gtfs-rehost",
                 "feed_lang": CFG.get("lang", "hr"), "feed_version": today.isoformat(), "feed_start_date": start.strftime("%Y%m%d"),
                 "feed_end_date": end.strftime("%Y%m%d"), "feed_contact_email": "novakp@wo.cz"}])
     files = ["agency.txt", "stops.txt", "routes.txt", "trips.txt", "stop_times.txt", "calendar.txt",
@@ -686,7 +687,35 @@ def osm_platforms(feed, stations, trips, st):
         f"from relations, see {feed}/osm/platforms.md")
     global PLATFORMS
     PLATFORMS = P
-    return P.gtfs_stops()
+    return P.gtfs_stops(zones=load_json(feed, "fares.json", {}).get("type", "zones") == "zones")
+
+
+def add_parent_stations(stops):
+    """every platform gets a parent station (location_type=1) in the centre of the platforms of
+    its stop – also a stop with one platform for all directions.  Groups come from "_group"."""
+    groups = {}
+    for s in stops:
+        if s.get("location_type", "0") in ("", "0") and s.get("_group"):
+            groups.setdefault(s["_group"], []).append(s)
+    ids = {s["stop_id"] for s in stops}
+    out = []
+    for g, ps in sorted(groups.items()):
+        pid = f"S:{g}"
+        while pid in ids:
+            pid += "_"
+        lat = sum(float(p["stop_lat"]) for p in ps) / len(ps)
+        lon = sum(float(p["stop_lon"]) for p in ps) / len(ps)
+        row = {k: "" for k in ps[0]}
+        row.update({"stop_id": pid, "stop_name": ps[0].get("_gname") or ps[0]["stop_name"],
+                    "stop_lat": f"{lat:.7f}", "stop_lon": f"{lon:.7f}", "location_type": "1"})
+        out.append(row)
+        for p in ps:
+            p["parent_station"] = pid
+    rows = []
+    for s in out + stops:
+        rows.append({k: v for k, v in s.items() if not k.startswith("_")})
+    rows.sort(key=lambda r: (r.get("parent_station") or r["stop_id"], r.get("location_type") != "1", r["stop_id"]))
+    return rows
 
 
 def fares_zones(feed, fares, stops, st):
