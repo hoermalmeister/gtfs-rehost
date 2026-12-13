@@ -1,6 +1,6 @@
 # Lika Line – zastávky do OSM
 
-Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likaline`.
+Overpass: 589 existujících zastávek v okolí, 168 relací se sítí `hr:Likaline`.
 
 - linka 1: v OSM už relace se sítí `hr:Likaline` je, nevytvářím
 - linka 2: v OSM už relace se sítí `hr:Likaline` je, nevytvářím
@@ -29,8 +29,8 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 - linka 22: v OSM už relace se sítí `hr:Likaline` je, nevytvářím
 - linka 23: v OSM už relace se sítí `hr:Likaline` je, nevytvářím
 
-- použité existující zastávky: **224** (z toho upravené 0)
-- nové zastávky: **0**
+- použité existující zastávky: **221** (z toho upravené 0)
+- nové zastávky: **3**
 - nové relace: **0** route + **0** route_master
 - existující relace s doplněnou/změněnou barvou (colour): 168 – 23 (22790864), 23 (22790865), 22 (22790866), 22 (22790867), 21 (22790868), 21 (22790869), 20 (22790870), 20 (22790871), 19 (22790872), 19 (22790873), 18 (22790874), 18 (22790875), 17 (22790876), 17 (22790877), 16 (22790878), 16 (22790879), 15B (22790880), 15B (22790881), 15 (22790882), 15 (22790883), 14 (22790884), 14 (22790885), 13 (22790886), 13 (22790887), 12 (22790888), 12 (22790889), 11 (22790890), 11 (22790891), 10A (22790892), 10A (22790893), 10 (22790894), 10 (22790895), 9 (22790896), 9 (22790897), 8 (22790898), 8 (22790899), 7 (22790900), 7 (22790901), 6 (22790902), 6 (22790903), 6 (22790904), 6 (22790905), 5 (22790906), 5 (22790907), 5 (22790908), 4B (22790909), 4B (22790910), 4 (22790911), 4 (22790912), 4 (22790913), 4 (22790914), 4 (22790915), 3 (22790916), 3 (22790917), 2 (22790918), 2 (22790919), 1 (22790920), 1 (22790921), 6 (22790922), 7 (22790923), 8 (22790924), 9 (22790925), 10 (22790926), 10A (22790927), 11 (22790928), 12 (22790929), 13 (22790930), 14 (22790931), 15 (22790932), 15B (22790933), 16 (22790934), 17 (22790935), 1 (22790936), 18 (22790937), 2 (22790938), 19 (22790939), 3 (22790940), 20 (22790941), 21 (22790942), 4 (22790943), 22 (22790944), 4B (22790945), 23 (22790946), 5 (22790947), 23 (22883410), 23 (22883411), 22 (22883412), 22 (22883413), 21 (22883414), 21 (22883415), 20 (22883416), 20 (22883417), 19 (22883418), 19 (22883419), 18 (22883420), 18 (22883421), 17 (22883422), 17 (22883423), 16 (22883424), 16 (22883425), 15B (22883426), 15B (22883427), 15 (22883428), 15 (22883429), 14 (22883430), 14 (22883431), 13 (22883432), 13 (22883433), 12 (22883434), 12 (22883435), 11 (22883436), 11 (22883437), 10A (22883438), 10A (22883439), 10 (22883440), 10 (22883441), 9 (22883442), 9 (22883443), 8 (22883444), 8 (22883445), 7 (22883446), 7 (22883447), 6 (22883448), 6 (22883449), 6 (22883450), 6 (22883451), 5 (22883452), 5 (22883453), 5 (22883454), 4B (22883455), 4B (22883456), 4 (22883457), 4 (22883458), 4 (22883459), 4 (22883460), 4 (22883461), 3 (22883462), 3 (22883463), 2 (22883464), 2 (22883465), 1 (22883466), 1 (22883467), 6 (22883468), 7 (22883469), 8 (22883470), 9 (22883471), 10 (22883472), 10A (22883473), 11 (22883474), 12 (22883475), 13 (22883476), 14 (22883477), 15 (22883478), 15B (22883479), 16 (22883480), 17 (22883481), 1 (22883482), 18 (22883483), 2 (22883484), 19 (22883485), 3 (22883486), 20 (22883487), 21 (22883488), 4 (22883489), 22 (22883490), 4B (22883491), 23 (22883492), 5 (22883493)
 - zastávky bez linky (do OSM nejdou): JAKISNICA, LUN
@@ -49,7 +49,16 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | LICKO_LESCE_1_PTT | [12745360471](https://www.openstreetmap.org/node/12745360471) | name | Ličko lešče 1 | Ličko Lešće 1 (pošta) |
 | PERUSIC | [1886680815](https://www.openstreetmap.org/node/1886680815) | name | Perušić A | Perušić |
 | PODUM_R | [12745507733](https://www.openstreetmap.org/node/12745507733) | name | Podum-Raskrižje | Podum - raskrižje |
+| POVILE | [14460961555](https://www.openstreetmap.org/node/14460961555) | ref | POVILE_A | POVILE |
 | VRHOVINE_1 | [13886994502](https://www.openstreetmap.org/node/13886994502) | name | Vrhovine | Vrhovine 1 |
+
+## Nové zastávky s existující zastávkou v OSM 50–100 m (zvaž sloučení v JOSM)
+
+| stop_id | jméno | OSM node | vzdálenost | jméno v OSM |
+|---|---|---|---|---|
+| KLENOVICA_MAGISTRALA | Klenovica (magistrala) | [10155686179](https://www.openstreetmap.org/node/10155686179) | 77 m | Klenovica (magistrala) |
+| SV_JURAJ | Sveti Juraj | [1824554631](https://www.openstreetmap.org/node/1824554631) | 87 m | Sveti Juraj |
+| KLENOVICA_MAGISTRALA | Klenovica (magistrala) | [14485995089](https://www.openstreetmap.org/node/14485995089) | 92 m | Klenovica (magistrala) |
 
 ## Spárované zastávky
 
@@ -61,10 +70,9 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | GRABOVAC | Grabovac | [3001995662](https://www.openstreetmap.org/node/3001995662) | 94 m | Grabovac |
 | SIMUNI | Šimuni | [5153332721](https://www.openstreetmap.org/node/5153332721) | 91 m | Šimuni |
 | ZALUZNICA_1 | Zalužnica 1 | [1828152041](https://www.openstreetmap.org/node/1828152041) | 88 m | Zalužnica 1 |
-| SV_JURAJ | Sveti Juraj | [1824554631](https://www.openstreetmap.org/node/1824554631) | 87 m | Sveti Juraj |
 | VRHOVINE_1 | Vrhovine 1 | [13886994502](https://www.openstreetmap.org/node/13886994502) | 86 m | Vrhovine |
 | GRABUSIC | Grabušić | [1583683506](https://www.openstreetmap.org/node/1583683506) | 84 m | Grabušić |
-| KLENOVICA_MAGISTRALA | Klenovica (magistrala) | [10155686179](https://www.openstreetmap.org/node/10155686179) | 74 m | Klenovica (magistrala) |
+| BUNICA | Bunica | [14466676006](https://www.openstreetmap.org/node/14466676006) | 67 m | Bunica |
 | MUKINJE | Mukinje | [1800728008](https://www.openstreetmap.org/node/1800728008) | 64 m | Mukinje |
 | LEDENIK_CESARICKI_R | Ledenik Cesarički - raskrižje | [14460961595](https://www.openstreetmap.org/node/14460961595) | 58 m | Ledenik Cesarički - raskrižje |
 | KAPELA_KORENICKA | Kapela Korenička | [1583676019](https://www.openstreetmap.org/node/1583676019) | 55 m | Kapela Korenička |
@@ -73,6 +81,7 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | KORENICA | Korenica | [5656745624](https://www.openstreetmap.org/node/5656745624) | 51 m | Korenica |
 | CESARICA | Cesarica | [2167095281](https://www.openstreetmap.org/node/2167095281) | 47 m | Cesarica |
 | LICKO_LESCE_1_PTT | Ličko Lešće 1 (pošta) | [12745360471](https://www.openstreetmap.org/node/12745360471) | 44 m | Ličko lešče 1 |
+| POVILE | Povile | [14460961555](https://www.openstreetmap.org/node/14460961555) | 44 m | Povile |
 | PRVAN_SELO | Prvan Selo | [12745421013](https://www.openstreetmap.org/node/12745421013) | 43 m | Prvan Selo |
 | JEZERCE | Jezerce | [2150756050](https://www.openstreetmap.org/node/2150756050) | 40 m | Jezerce |
 | LICKI_OSIK_2_CRKVA | Lički Osik 2 (crkva) | [12745421018](https://www.openstreetmap.org/node/12745421018) | 39 m | Lički Osik 2 - Crkva |
@@ -95,6 +104,7 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | KVARTE | Kvarte | [12745360479](https://www.openstreetmap.org/node/12745360479) | 7 m | Kvarte |
 | RAKOVICA | Rakovica | [6613056088](https://www.openstreetmap.org/node/6613056088) | 6 m | Rakovica |
 | PERUSIC | Perušić | [1886680815](https://www.openstreetmap.org/node/1886680815) | 2 m | Perušić A |
+| STINICA_TRAJEKTNO_PRISTANISTE | Stinica (trajektno pristanište) | [14460961529](https://www.openstreetmap.org/node/14460961529) | 1 m | Stinica (trajektno pristanište) |
 | JOSANI | Jošani | [2598692210](https://www.openstreetmap.org/node/2598692210) | 0 m | Jošani |
 | GRACAC | Gračac | [4275445291](https://www.openstreetmap.org/node/4275445291) | 0 m | Gračac |
 | PAG | Pag | [2392675623](https://www.openstreetmap.org/node/2392675623) | 0 m | Pag |
@@ -123,7 +133,6 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | BRLOG_2 | Brlog 2 | [14460961654](https://www.openstreetmap.org/node/14460961654) | 0 m | Brlog 2 |
 | BRUSANE | Brušane | [14460961653](https://www.openstreetmap.org/node/14460961653) | 0 m | Brušane |
 | BUNIC | Bunić | [14460961652](https://www.openstreetmap.org/node/14460961652) | 0 m | Bunić |
-| BUNICA | Bunica | [14460961651](https://www.openstreetmap.org/node/14460961651) | 0 m | Bunica |
 | CASKA | Caska | [14460961650](https://www.openstreetmap.org/node/14460961650) | 0 m | Caska |
 | CATRNJA | Čatrnja | [14460961649](https://www.openstreetmap.org/node/14460961649) | 0 m | Čatrnja |
 | COVICI_2_KOD_KRUZNOG_TOKA | Čovići 2 (kod kružnog toka) | [14460961648](https://www.openstreetmap.org/node/14460961648) | 0 m | Čovići 2 (kod kružnog toka) |
@@ -202,7 +211,7 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | MLINARICI | Mlinarići | [14460961575](https://www.openstreetmap.org/node/14460961575) | 0 m | Mlinarići |
 | MOGORIC | Mogorić | [14460961574](https://www.openstreetmap.org/node/14460961574) | 0 m | Mogorić |
 | NOVALJA | Novalja AK | [14460961573](https://www.openstreetmap.org/node/14460961573) | 0 m | Novalja AK |
-| NOVI_VINODOLSKI | Novi Vinodolski | [14460961572](https://www.openstreetmap.org/node/14460961572) | 0 m | Novi Vinodolski |
+| NOVI_VINODOLSKI | Novi Vinodolski | [14466675927](https://www.openstreetmap.org/node/14466675927) | 0 m | Novi Vinodolski |
 | NOVOSELO_BILAJSKO | Novoselo Bilajsko | [14460961571](https://www.openstreetmap.org/node/14460961571) | 0 m | Novoselo Bilajsko |
 | NOVOSELO_TRNOVACKO | Novoselo Trnovačko | [14460961570](https://www.openstreetmap.org/node/14460961570) | 0 m | Novoselo Trnovačko |
 | OLTARI | Oltari | [14460961569](https://www.openstreetmap.org/node/14460961569) | 0 m | Oltari |
@@ -219,7 +228,6 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | PODOSTRA_1 | Podoštra 1 | [14460961558](https://www.openstreetmap.org/node/14460961558) | 0 m | Podoštra 1 |
 | PODOSTRA_2 | Podoštra 2 | [14460961557](https://www.openstreetmap.org/node/14460961557) | 0 m | Podoštra 2 |
 | POLJANAK | Poljanak | [14460961556](https://www.openstreetmap.org/node/14460961556) | 0 m | Poljanak |
-| POVILE | Povile | [14460961555](https://www.openstreetmap.org/node/14460961555) | 0 m | Povile |
 | PRIZNA_TRAJEKTNA_LUKA | Prizna (trajektna luka) | [14460961554](https://www.openstreetmap.org/node/14460961554) | 0 m | Prizna (trajektna luka) |
 | PROKIKE | Prokike | [14460961553](https://www.openstreetmap.org/node/14460961553) | 0 m | Prokike |
 | PROZOR | Prozor | [14460961552](https://www.openstreetmap.org/node/14460961552) | 0 m | Prozor |
@@ -239,14 +247,12 @@ Overpass: 574 existujících zastávek v okolí, 168 relací se sítí `hr:Likal
 | SINAC_2 | Sinac 2 | [14460961539](https://www.openstreetmap.org/node/14460961539) | 0 m | Sinac 2 |
 | SIROKA_KULA | Široka Kula | [14460961538](https://www.openstreetmap.org/node/14460961538) | 0 m | Široka Kula |
 | SMILJAN | Smiljan | [14460961537](https://www.openstreetmap.org/node/14460961537) | 0 m | Smiljan |
-| SMOKVICA_MAGISTRALA | Smokvica (magistrala) | [14460961536](https://www.openstreetmap.org/node/14460961536) | 0 m | Smokvica (magistrala) |
 | SMOLJANAC | Smoljanac | [14460961535](https://www.openstreetmap.org/node/14460961535) | 0 m | Smoljanac |
 | SPILNIK | Špilnik | [14460961534](https://www.openstreetmap.org/node/14460961534) | 0 m | Špilnik |
 | STAJNICA | Stajnica | [14460961533](https://www.openstreetmap.org/node/14460961533) | 0 m | Stajnica |
 | STARA_NOVALJA | Stara Novalja | [14460961532](https://www.openstreetmap.org/node/14460961532) | 0 m | Stara Novalja |
 | STIKADA_1 | Štikada 1 | [14460961531](https://www.openstreetmap.org/node/14460961531) | 0 m | Štikada 1 |
 | STIKADA_2 | Štikada 2 | [14460961530](https://www.openstreetmap.org/node/14460961530) | 0 m | Štikada 2 |
-| STINICA_TRAJEKTNO_PRISTANISTE | Stinica (trajektno pristanište) | [14460961529](https://www.openstreetmap.org/node/14460961529) | 0 m | Stinica (trajektno pristanište) |
 | STUDENCI | Studenci | [14460961528](https://www.openstreetmap.org/node/14460961528) | 0 m | Studenci |
 | SUSANJ_CESARICKI | Sušanj Cesarički | [14460961527](https://www.openstreetmap.org/node/14460961527) | 0 m | Sušanj Cesarički |
 | SVETA_JELENA | Sveta Jelena | [14460961526](https://www.openstreetmap.org/node/14460961526) | 0 m | Sveta Jelena |

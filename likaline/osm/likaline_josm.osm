@@ -124,11 +124,11 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="BUNIC" />
   </node>
-  <node id='14460961651' lat='45.0258819' lon='14.8875453' version='1'>
+  <node id='14466676006' lat='45.0253077' lon='14.8872744' version='2'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Bunica" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="BUNICA" />
   </node>
@@ -599,19 +599,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="KLANAC" />
   </node>
-  <node id='10155686179' lat='45.0976993' lon='14.8500945' version='8'>
-    <tag k="bench" v="no" />
-    <tag k="bin" v="no" />
+  <node id='-1' lat='45.0970428' lon='14.8502261'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
-    <tag k="lit" v="yes" />
     <tag k="name" v="Klenovica (magistrala)" />
-    <tag k="name:signed" v="no" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="KLENOVICA_MAGISTRALA" />
-    <tag k="shelter" v="no" />
-    <tag k="tactile_paving" v="no" />
   </node>
   <node id='14460961612' lat='44.4912664' lon='14.9623092' version='1'>
     <tag k="bus" v="yes" />
@@ -1068,11 +1062,11 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="NOVALJA" />
   </node>
-  <node id='14460961572' lat='45.1258231' lon='14.7918533' version='1'>
+  <node id='14466675927' lat='45.1258231' lon='14.7918533' version='2'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Novi Vinodolski" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="NOVI_VINODOLSKI" />
   </node>
@@ -1244,13 +1238,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="POLJANAK" />
   </node>
-  <node id='14460961555' lat='45.1164672' lon='14.8201528' version='1'>
+  <node id='14460961555' lat='45.1165088' lon='14.8207096' version='2'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Povile" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
-    <tag k="ref" v="POVILE" />
+    <tag k="ref" v="POVILE_A" />
   </node>
   <node id='4438986803' lat='44.8361143' lon='15.6694177' version='6'>
     <tag k="bench" v="no" />
@@ -1407,23 +1401,23 @@
     <tag k="ref" v="SELISTE_DREZNICKO" />
     <tag k="shelter" v="yes" />
   </node>
-  <node id='4403328954' lat='44.9897487' lon='14.9001329' version='7'>
+  <node id='4403328954' lat='44.9897487' lon='14.9001329' version='8'>
     <tag k="bench" v="no" />
     <tag k="bin" v="no" />
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Senj" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="SENJ" />
     <tag k="shelter" v="no" />
     <tag k="tactile_paving" v="no" />
   </node>
-  <node id='14460961543' lat='45.0064181' lon='14.8960906' version='1'>
+  <node id='14460961543' lat='45.0064181' lon='14.8960906' version='2'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Senj (3. Draga)" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="SENJ_3_DRAGA" />
   </node>
@@ -1493,7 +1487,7 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="SMILJAN" />
   </node>
-  <node id='14460961536' lat='45.0888081' lon='14.8539050' version='1'>
+  <node id='-2' lat='45.0888081' lon='14.8539050'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Smokvica (magistrala)" />
@@ -1559,11 +1553,11 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="STIKADA_2" />
   </node>
-  <node id='14460961529' lat='44.7201186' lon='14.8918253' version='1'>
+  <node id='14460961529' lat='44.7201091' lon='14.8918216' version='2'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Stinica (trajektno pristanište)" />
-    <tag k="network" v="hr:Likaline" />
+    <tag k="network" v="hr:Likaline;hr:Rapska_vozidba" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="STINICA_TRAJEKTNO_PRISTANISTE" />
   </node>
@@ -1631,17 +1625,13 @@
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="SV_IVAN_LOMIVRAT_MAGISTRALA" />
   </node>
-  <node id='1824554631' lat='44.9298461' lon='14.9214693' version='14'>
-    <tag k="bench" v="yes" />
-    <tag k="bin" v="no" />
+  <node id='-3' lat='44.9290667' lon='14.9213269'>
     <tag k="bus" v="yes" />
     <tag k="highway" v="bus_stop" />
     <tag k="name" v="Sveti Juraj" />
     <tag k="network" v="hr:Likaline" />
     <tag k="public_transport" v="platform" />
     <tag k="ref" v="SV_JURAJ" />
-    <tag k="shelter" v="yes" />
-    <tag k="tactile_paving" v="no" />
   </node>
   <node id='14460961520' lat='44.9733025' lon='14.9574514' version='1'>
     <tag k="bus" v="yes" />
@@ -1998,13 +1988,11 @@
     <tag k="to" v="Devčići" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22790868' version='1' action='modify'>
-    <member type='node' ref='14460961572' role='platform' />
+  <relation id='22790868' version='2' action='modify'>
     <member type='node' ref='14460961555' role='platform' />
     <member type='node' ref='10155686179' role='platform' />
     <member type='node' ref='14460961536' role='platform' />
     <member type='node' ref='14460961542' role='platform' />
-    <member type='node' ref='14460961651' role='platform' />
     <member type='node' ref='14460961526' role='platform' />
     <member type='node' ref='14460961543' role='platform' />
     <member type='node' ref='4403328954' role='platform' />
@@ -2018,16 +2006,14 @@
     <tag k="to" v="Senj" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22790869' version='1' action='modify'>
+  <relation id='22790869' version='2' action='modify'>
     <member type='node' ref='4403328954' role='platform' />
     <member type='node' ref='14460961543' role='platform' />
     <member type='node' ref='14460961526' role='platform' />
-    <member type='node' ref='14460961651' role='platform' />
     <member type='node' ref='14460961542' role='platform' />
     <member type='node' ref='14460961536' role='platform' />
     <member type='node' ref='10155686179' role='platform' />
     <member type='node' ref='14460961555' role='platform' />
-    <member type='node' ref='14460961572' role='platform' />
     <tag k="colour" v="#3971C1" />
     <tag k="from" v="Senj" />
     <tag k="name" v="Bus 21: Senj =&gt; Novi Vinodolski" />
@@ -3664,7 +3650,7 @@
     <tag k="to" v="Devčići" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22883414' version='1' action='modify'>
+  <relation id='22883414' version='2' action='modify'>
     <member type='node' ref='14466675927' role='platform' />
     <member type='node' ref='14466675910' role='platform' />
     <member type='node' ref='10155686179' role='platform' />
@@ -3672,7 +3658,6 @@
     <member type='node' ref='14466612297' role='platform' />
     <member type='node' ref='14466676006' role='platform' />
     <member type='node' ref='14466612281' role='platform' />
-    <member type='node' ref='14466612298' role='platform' />
     <member type='node' ref='4403328954' role='platform' />
     <tag k="colour" v="#3971C1" />
     <tag k="from" v="Novi Vinodolski" />
@@ -3684,9 +3669,8 @@
     <tag k="to" v="Senj" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22883415' version='1' action='modify'>
+  <relation id='22883415' version='2' action='modify'>
     <member type='node' ref='4403328954' role='platform' />
-    <member type='node' ref='14466612298' role='platform' />
     <member type='node' ref='14466612281' role='platform' />
     <member type='node' ref='14466676006' role='platform' />
     <member type='node' ref='14466612297' role='platform' />
@@ -4644,8 +4628,8 @@
     <tag k="to" v="Gospić" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22883455' version='1' action='modify'>
-    <member type='node' ref='14466612284' role='platform' />
+  <relation id='22883455' version='2' action='modify'>
+    <member type='node' ref='14460961529' role='platform' />
     <member type='node' ref='14466675988' role='platform' />
     <member type='node' ref='14466612276' role='platform' />
     <member type='node' ref='2167095281' role='platform' />
@@ -4661,13 +4645,13 @@
     <tag k="to" v="Karlobag" />
     <tag k="type" v="route" />
   </relation>
-  <relation id='22883456' version='1' action='modify'>
+  <relation id='22883456' version='2' action='modify'>
     <member type='node' ref='4404694845' role='platform' />
     <member type='node' ref='4406998757' role='platform' />
     <member type='node' ref='2167095281' role='platform' />
     <member type='node' ref='14466612276' role='platform' />
     <member type='node' ref='14466675988' role='platform' />
-    <member type='node' ref='14466612284' role='platform' />
+    <member type='node' ref='14460961529' role='platform' />
     <tag k="colour" v="#1F6634" />
     <tag k="from" v="Karlobag" />
     <tag k="name" v="Bus 4B: Karlobag =&gt; Stinica (trajektno pristanište)" />
