@@ -1150,7 +1150,6 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 16054,"Huslenky, Kychová, kovárna",49.29842570394906,18.126435829108363,0,Europe/Prague,0
 16061,"Halenkov, Dinotice, u Měrků",49.322253743784124,18.136341925106496,0,Europe/Prague,0
 16080,"Halenkov, Lušová, revír",49.35669737942338,18.150803877315514,0,Europe/Prague,0
-16086,"Rožnov p.Radh., Na Kopově",49.4969927233253,18.182433314155567,0,Europe/Prague,0
 16098,"Halenkov, farma",49.31931580797855,18.13904748615158,0,Europe/Prague,0
 16099,"Huslenky, Kychová, u č.180",49.293192365213415,18.1286284562451,0,Europe/Prague,0
 16103,"Huslenky, Černé, u Surovčáků",49.30719512120488,18.134840539014366,0,Europe/Prague,0
@@ -1212,7 +1211,6 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 16457,"Hutisko-Solanec, Za kopcem",49.41901084143371,18.201818032968816,0,Europe/Prague,0
 16463,"Tichá, rest.Fojtství",49.5707130432,18.2210845947,0,Europe/Prague,0
 16472,"Nový Hrozenkov, Čubov",49.33380513425701,18.17900904156025,0,Europe/Prague,0
-16476,"Tichá, kult.dům",49.5713996887,18.2223205566,0,Europe/Prague,0
 16484,"Brumov-Bylnice, u lipy",49.05373575554487,18.030486557393427,0,Europe/Prague,0
 16501,"Nedašov, rozc.",49.111188618585736,18.06551431859831,0,Europe/Prague,0
 16524,"Dolní Bečva, u tabulí",49.44695953557155,18.214108879826135,0,Europe/Prague,0
@@ -1551,7 +1549,6 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 57027,Bezměrov,49.3317756,17.3391342,0,Europe/Prague,0
 57029,Brno-Královo Pole,49.2308389,16.5968647,0,Europe/Prague,0
 5704,"Dřínov, rozc.Vlčí Doly",49.29108060592899,17.244119152422027,0,Europe/Prague,0
-57046,Stará Paka,50.51605630074579,15.487322230827317,0,Europe/Prague,0
 57058,Vlárský průsmyk,49.0332528,18.0529822,0,Europe/Bratislava,0
 57068,Jihlava,49.41447950071593,15.599002631213352,0,Europe/Prague,0
 57069,Havlíčkův Brod,49.5986947,15.5877361,0,Europe/Prague,0
@@ -1629,7 +1626,6 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58056,Jarohněvice,49.2630919,17.3797608,0,Europe/Prague,0
 58058,Zlín-Podvesná,49.225895,17.6910933,0,Europe/Prague,0
 5806,"Kojetín, nám.",49.353054496913984,17.303601905144973,0,Europe/Prague,0
-58075,Nedvězí,50.583996,15.35256,0,Europe/Prague,0
 58083,Milotice nad Bečvou,49.534332,17.834497,0,Europe/Prague,0
 58095,Břeclav,48.7536786,16.8927681,0,Europe/Prague,0
 58103,Záhlinice,49.2917708,17.4912414,0,Europe/Prague,0
@@ -1669,11 +1665,9 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58526,Hustopeče nad Bečvou,49.523457,17.864088,0,Europe/Prague,0
 5854,"Kojetín, žel.st.",49.34591224194439,17.304412934512197,0,Europe/Prague,0
 58544,Strážnice,48.897582987540105,17.318416173294054,0,Europe/Prague,0
-58549,Košťálov,50.568596,15.403493,0,Europe/Prague,0
 58550,Havřice,49.0326461,17.6200619,0,Europe/Prague,0
 58569,Liberec,50.761638262016824,15.04666949073794,0,Europe/Prague,0
 58571,Sudoměřice nad Moravou,48.871147,17.242571,0,Europe/Prague,0
-58577,Bělá u Staré Paky,50.532291,15.442487,0,Europe/Prague,0
 58592,Lhotka nad Bečvou,49.5038069,17.9338933,0,Europe/Prague,0
 58593,Brankovice,49.1503906,17.1339625,0,Europe/Prague,0
 58596,Kyjov zastávka,49.0031281,17.1240464,0,Europe/Prague,0
@@ -1698,12 +1692,10 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 58744,Divnice,49.0979767,17.9150658,0,Europe/Prague,0
 58761,Janová,49.3081475,18.0200633,0,Europe/Prague,0
 58762,Ponětovice,49.1547128,16.7485656,0,Europe/Prague,0
-58766,Semily,50.60343538354276,15.32386613624567,0,Europe/Prague,0
 58792,Napajedla,49.1631164,17.5047644,0,Europe/Prague,0
 58799,Bojkovice město,49.0353547,17.8110522,0,Europe/Prague,0
 58807,Slavičín,49.0741194,17.8994483,0,Europe/Prague,0
 58822,Valašské Meziříčí,49.4744719,17.9607258,0,Europe/Prague,0
-58828,Libštát,50.555859,15.417322,0,Europe/Prague,0
 58845,Valašská Polanka,49.2581214,17.9995328,0,Europe/Prague,0
 58860,Hradčovice,49.044365,17.5752353,0,Europe/Prague,0
 58875,Bystřice pod Hostýnem,49.3930436,17.6655444,0,Europe/Prague,0
@@ -1795,7 +1787,6 @@ stop_id,stop_name,stop_lat,stop_lon,location_type,stop_timezone,wheelchair_board
 63838,"Uherské Hradiště, Smetanovy sady",49.06632580000001,17.46651551331351,0,Europe/Prague,0
 63839,"Břestek, dědina",49.09386275636888,17.35533527023772,0,Europe/Prague,0
 63840,"Bojkovice, městský úřad",49.03682180582847,17.81099966982169,0,Europe/Prague,0
-63841,"Ostrožská Nová Ves, Lhotská",49.004495686230804,17.434927142149597,0,Europe/Prague,0
 63923,"Hostětín, obecní úřad",49.049937206375745,17.879140679980207,0,Europe/Prague,0
 6393,Bezměrov,49.32705357614253,17.334598901911832,0,Europe/Prague,0
 63937,"Zlín, Štípa, Pod Větřákem",49.265751914534995,17.72786831577219,0,Europe/Prague,0
