@@ -1,0 +1,21 @@
+# Linija Kampor – Rab – Kampor
+# zdroj: source/261212.xlsx (list Rab - Kampor), převod: source/convert_xlsx.py
+# a = staje, čas není uveden (dopočítá se); - = nestaje
+
+[Rab - Kampor dir=0]
+days           | RG   | RG+SG | RG+SG | RŠ    | RG    | RŠ    | RG    | RŠ    | RŠ
+Rab            | 6:15 | 7:15  | 10:25 | 12:30 | 13:40 | 14:20 | 15:15 | 18:00 | 19:45
+Groblje Kampor | a    | a     | a     | a     | a     | a     | a     | a     | a
+Kurelići       | a    | a     | a     | a     | a     | a     | a     | a     | a
+Kampor - škola | 6:25 | 7:25  | 10:35 | 12:40 | 13:50 | 14:30 | 15:25 | 18:10 | 19:55
+Kampor         | 6:30 | 7:30  | 10:40 | 12:45 | 13:55 | 14:35 | 15:30 | 18:15 | 20:00
+
+[Kampor - Rab dir=1]
+days           | RG   | RG+SG | RG+SG | RŠ    | RG    | RŠ    | RG    | RŠ    | RŠ
+Kampor         | 6:30 | 7:30  | 10:40 | 12:45 | 13:55 | 14:35 | 15:30 | 18:15 | 20:00
+Melić          | a    | a     | a     | a     | a     | a     | a     | a     | a
+Macolići       | a    | a     | a     | a     | a     | a     | a     | a     | a
+Kampor - škola | a    | a     | a     | a     | a     | a     | a     | a     | a
+Kurelići       | a    | a     | a     | a     | a     | a     | a     | a     | a
+Groblje Kampor | a    | a     | a     | a     | a     | a     | a     | a     | a
+Rab            | 6:45 | 7:45  | 10:55 | 12:55 | 14:10 | 14:50 | 15:45 | 18:30 | 20:15

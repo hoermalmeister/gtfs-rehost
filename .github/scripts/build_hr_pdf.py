@@ -424,9 +424,12 @@ def gtime(s):
 
 
 def cell_times(c):
+    """None (does not stop), "a" (stops, time not printed – interpolated), or (arrival, departure)"""
     c = c.strip()
     if not c or re.fullmatch(r'[-–—]+', c):
         return None
+    if c.lower() == "a":
+        return "a"
     m = re.fullmatch(r'(\d{1,2}[:.]\d{2})(?:\s*/\s*(\d{1,2}[:.]\d{2}))?', c)
     if not m:
         raise ValueError(f"bad time {c!r}")
@@ -452,7 +455,7 @@ def build(feed, compute=False):
     sname = {s["stop_id"]: s["stop_name"] for s in stops}
     smap = load_json(feed, "stops_map.json", {})
     cfg = load_json(feed, "calendar.json")
-    fares = load_json(feed, "fares.json")
+    fares = load_json(feed, "fares.json") if os.path.exists(os.path.join(feed, "fares.json")) else None
     fixes = load_json(feed, "fixes.json", {})
 
     def stop_id(line, name):
@@ -501,7 +504,9 @@ def build(feed, compute=False):
                 seq, split = [], False
                 for (name, cells), sid in zip(t["stops"], ids):
                     v = cell_times(cells[k])
-                    if v and v[1] - v[0] > 5 * 60:
+                    if v == "a":
+                        seq.append((None, None, sid, name))
+                    elif v and v[1] - v[0] > 5 * 60:
                         # "11:50/12:20" with a long stop: the bus makes a detour in between
                         # (line 20: Novalja 11:50 -> Stara Novalja 12:04 -> Novalja 12:20)
                         seq += [(v[0], v[0], sid, name), (v[1], v[1], sid, name)]
@@ -520,6 +525,22 @@ def build(feed, compute=False):
                     seq = merged
                 if len(seq) < 2:
                     continue
+                # "a": stops without a printed time – linear between the neighbours for now
+                # (osm_platforms() redoes it by distance), timepoint=0
+                tps = ["0" if x[0] is None else "1" for x in seq]
+                if "0" in tps:
+                    known = [i for i, x in enumerate(seq) if x[0] is not None]
+                    if not known or known[0] != 0 or known[-1] != len(seq) - 1:
+                        raise ValueError(f"linka {line}, {t['title']!r}, sloupec {k + 1}: "
+                                         f"první a poslední zastávka musí mít čas")
+                    for i0, i1 in zip(known, known[1:]):
+                        t0, t1 = seq[i0][1], seq[i1][0]
+                        if t1 < t0:
+                            t1 += 86400
+                        for i in range(i0 + 1, i1):
+                            x = t0 + (t1 - t0) * (i - i0) / (i1 - i0)
+                            x = int(round(x / 60.0)) * 60
+                            seq[i] = (x, x, seq[i][2], seq[i][3])
                 # times over midnight and sanity check
                 fixed, last = [], -1
                 for a, b, sid, name in seq:
@@ -540,9 +561,9 @@ def build(feed, compute=False):
                 tid = f"{line}-{d}-{tcount}"
                 trips.append({"route_id": rid, "service_id": svc, "trip_id": tid, "direction_id": str(d),
                               "trip_headsign": sname.get(fixed[-1][2], ""), "_dep": fixed[0][0]})
-                for n, (a, b, sid) in enumerate(fixed, 1):
+                for n, ((a, b, sid), tp) in enumerate(zip(fixed, tps), 1):
                     st.append({"trip_id": tid, "arrival_time": gtime(a), "departure_time": gtime(b),
-                               "stop_id": sid or "", "stop_sequence": str(n), "timepoint": "1"})
+                               "stop_id": sid or "", "stop_sequence": str(n), "timepoint": tp})
     if missing or bad:
         if missing:
             alerts.append(f"Neznámé zastávky – doplň do {feed}/stops_map.json (a stops.txt):\n" +
@@ -609,7 +630,9 @@ def build(feed, compute=False):
     if CFG.get("osm_platforms"):
         stops = add_parent_stations(stops)
         write_csv(feed, "stops.txt", list(stops[0]), stops)
-    if fares.get("type", "zones") == "distance":
+    if fares is None:  # no fare data for this feed
+        fare_files = []
+    elif fares.get("type", "zones") == "distance":
         if compute:
             compute_distances(feed, stops, st)
         fare_files = fares_distance(feed, fares, stops, routes, trips, st,
@@ -674,7 +697,8 @@ def osm_platforms(feed, stations, trips, st):
     seqs = {}
     for tid, rows in by_trip.items():
         line, d = tinfo[tid]
-        seqs[tid] = [(secs(r["arrival_time"][:5]), secs(r["departure_time"][:5]), r["stop_id"]) for r in rows]
+        seqs[tid] = [(secs(r["arrival_time"][:5]), secs(r["departure_time"][:5]), r["stop_id"], r.get("timepoint", "1"))
+                     for r in rows]
         P.collect(line, d, [P.group_of(line, x[2]) or "?" + x[2] for x in seqs[tid]])
     st.clear()
     for tid, seq in seqs.items():
@@ -1142,7 +1166,8 @@ def main():
                 print(hr_pdf_timetable.to_text(draft, pdf))
             return
         if cmd == "update":
-            update(feed)
+            if CFG.get("base"):  # timetables from the operator's web (feeds without it: OSM + calendar only)
+                update(feed)
             if CFG.get("osm_network"):  # stop positions are maintained in OpenStreetMap
                 import osm_stops
                 try:

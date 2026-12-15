@@ -1,0 +1,11 @@
+{
+ "_comment": "jízdní řád stop_id -> ref zastávky v OSM / extra_stops.txt bez přípony",
+ "map": {
+  "SMRIKA": "ŠMRIKA"
+ },
+ "relations": {
+  "Lopar": "Rab - Lopar",
+  "Kampor": "Rab - Kampor",
+  "Barbat": "Rab - Barbat"
+ }
+}
