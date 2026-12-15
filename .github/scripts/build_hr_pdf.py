@@ -1023,9 +1023,20 @@ def update(feed):
 
     changed_any = False
     for url, lns in pdf_lines.items():
-        fname = url.split("?")[0].rsplit("/", 1)[-1]
         key = ",".join(l for l, _ in lns)
         r = s.get(url, timeout=120)
+        if r.status_code != 200:
+            # the site links a file that is not there: lines.json "pdf_url", or <line>.pdf next to it
+            q = ("?" + url.split("?", 1)[1]) if "?" in url else ""
+            alt = [lines.get(l, {}).get("pdf_url") for l, _ in lns]
+            alt += [urljoin(url, f"{l}.pdf{q}") for l, _ in lns]
+            for a in [x for x in alt if x and x != url]:
+                ra = s.get(a, timeout=120)
+                if ra.status_code == 200 and ra.content[:4] == b"%PDF":
+                    log(f"{url}: HTTP {r.status_code}, using {a}")
+                    url, r = a, ra
+                    break
+        fname = url.split("?")[0].rsplit("/", 1)[-1]
         if r.status_code != 200:
             # broken link on the operator's site: keep the current timetable, alert once
             log(f"{fname} ({key}): HTTP {r.status_code}, keeping the current timetable")
