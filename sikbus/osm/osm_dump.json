@@ -1,0 +1,10655 @@
+{
+"osm3s": {
+"timestamp_osm_base": "2026-12-15T20:57:08Z",
+"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+},
+"elements": [
+{
+"type": "node",
+"id": 30771586,
+"lat": 43.7599602,
+"lon": 15.7404526,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tribunj Zamalin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIBUNJ_ZAMALIN"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2341,
+"ty": 0.9722,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 56431412,
+"lat": 43.5144394,
+"lon": 16.0066197,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 7,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dvornica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DVORNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9989,
+"ty": -0.046,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 59080866,
+"lat": 43.5885703,
+"lon": 15.9274178,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 7,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Primošten - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PRIMOSTEN_MAGISTRALA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6606,
+"ty": -0.7508,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 272268072,
+"lat": 43.7894948,
+"lon": 15.6357463,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Jezera II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "JEZERA_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9443,
+"ty": 0.3291,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 272268117,
+"lat": 43.7897627,
+"lon": 15.631692,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Jezera - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "JEZERA_MAGISTRALA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3899,
+"ty": -0.9209,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 274318918,
+"lat": 43.7876238,
+"lon": 15.6411848,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Jezera I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "JEZERA_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2856,
+"ty": 0.9583,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 275650130,
+"lat": 43.808291,
+"lon": 15.9351081,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 4,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Milkovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MILKOVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.38,
+"ty": -0.925,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 309282874,
+"lat": 43.8258799,
+"lon": 16.0632691,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pakovo Selo - Bilići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PAKOVO_SELO_BILICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4024,
+"ty": 0.9155,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 309282967,
+"lat": 43.7826307,
+"lon": 16.0197354,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 7,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Konjevrate",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KONJEVRATE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8549,
+"ty": -0.5187,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 309283867,
+"lat": 43.7593486,
+"lon": 15.7784774,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 8,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"name": "Vodice AK",
+"network": "hr:Šikbus",
+"public_transport": "stop_position",
+"ref": "VODICE_KOLODVOR",
+"route_ref": "Flixbus 948, N906, N947, N949, N1283, N1905"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9998,
+"ty": -0.0217,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 438150779,
+"lat": 43.8810646,
+"lon": 16.0360218,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Širitovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIRITOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3334,
+"ty": -0.9428,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 443721601,
+"lat": 43.8205566,
+"lon": 15.6712094,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 6,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pirovac - raspelo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIROVAC_RASPELO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3746,
+"ty": -0.9272,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 454334504,
+"lat": 43.4979098,
+"lon": 16.00077,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kanica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KANICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -1.0,
+"ty": -0.0007,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 454334604,
+"lat": 43.5129693,
+"lon": 16.0088775,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornja Dvornica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJA_DVORNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6788,
+"ty": 0.7343,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 454578730,
+"lat": 43.5122449,
+"lon": 16.0231673,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Modrić (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MODRIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5406,
+"ty": -0.8413,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 484826402,
+"lat": 43.7647796,
+"lon": 15.7346044,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sovlje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SOVLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9109,
+"ty": -0.4127,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 485617751,
+"lat": 43.7566798,
+"lon": 15.7506469,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tribunj Križine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIBUNJ_KRIZINE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6778,
+"ty": 0.7353,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 534407529,
+"lat": 43.5859717,
+"lon": 16.0128885,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bratski dolac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRATSKI_DOLAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1075,
+"ty": 0.9942,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 534831124,
+"lat": 43.6180965,
+"lon": 15.9769719,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kalina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KALINA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9997,
+"ty": -0.0245,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 566241941,
+"lat": 43.9144586,
+"lon": 15.9451262,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Laškovica (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LASKOVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9375,
+"ty": 0.3481,
+"off": -0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 566245981,
+"lat": 43.9878015,
+"lon": 16.0473195,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Aralice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ARALICE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.882,
+"ty": 0.4713,
+"off": -0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 579257015,
+"lat": 43.7669336,
+"lon": 16.1982212,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornje Planjane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJE_PLANJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8621,
+"ty": -0.5068,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 579293947,
+"lat": 43.6088105,
+"lon": 15.9737859,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Draga (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRAGA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8356,
+"ty": 0.5493,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 582001946,
+"lat": 44.0166684,
+"lon": 16.1179619,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Matase",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MATASE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.311,
+"ty": -0.9504,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 582001966,
+"lat": 44.0097376,
+"lon": 16.1629899,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tri Hrasta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRI_HRASTA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9254,
+"ty": -0.379,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 582001981,
+"lat": 44.0266693,
+"lon": 16.1361548,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zelići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZELICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9982,
+"ty": 0.0593,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 812029349,
+"lat": 43.9289503,
+"lon": 15.813285,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 6,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Birbirske Mostine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BIRBIRSKE_MOSTINE_A"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8229,
+"ty": -0.5682,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 812083985,
+"lat": 43.8257715,
+"lon": 15.7821218,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kovča",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOVCA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4954,
+"ty": 0.8687,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 833723712,
+"lat": 43.7473413,
+"lon": 16.1077045,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pilići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PILICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0041,
+"ty": -1.0,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 855040450,
+"lat": 44.0515792,
+"lon": 15.9172733,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Biovčino Selo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BIOVCINO_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6841,
+"ty": 0.7294,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1068455343,
+"lat": 43.9848185,
+"lon": 16.0774048,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ljubotić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LJUBOTIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2815,
+"ty": 0.9596,
+"off": -0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1068455658,
+"lat": 44.0040514,
+"lon": 16.0917489,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Marasovine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MARASOVINE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6399,
+"ty": -0.7684,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1068455674,
+"lat": 43.9728291,
+"lon": 16.0687667,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Čitluk",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CITLUK"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9928,
+"ty": 0.1201,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1073557601,
+"lat": 44.0930023,
+"lon": 16.2011565,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stančevići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STANCEVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8387,
+"ty": 0.5446,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1073557984,
+"lat": 44.0908851,
+"lon": 16.2070685,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zelenbabe",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZELENBABE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4132,
+"ty": -0.9106,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1073728009,
+"lat": 43.9925492,
+"lon": 16.2261634,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sveta Marija",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SVETA_MARIJA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4992,
+"ty": -0.8665,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1073728336,
+"lat": 43.9995321,
+"lon": 16.2240105,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Popovići II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POPOVICI_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9417,
+"ty": 0.3363,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1073728367,
+"lat": 44.0133418,
+"lon": 16.2228384,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Karine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KARINE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1321,
+"ty": -0.9912,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1073752074,
+"lat": 43.9573563,
+"lon": 16.2469124,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šušanj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SUSANJ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8292,
+"ty": 0.5589,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1073752246,
+"lat": 43.9681463,
+"lon": 16.2384317,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Simići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIMICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7754,
+"ty": -0.6315,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1073778463,
+"lat": 43.9722377,
+"lon": 16.2052331,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ramljane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RAMLJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9353,
+"ty": 0.3539,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1073778513,
+"lat": 43.9763914,
+"lon": 16.232487,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Orlići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ORLICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9994,
+"ty": -0.0334,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1073900724,
+"lat": 44.1709044,
+"lon": 16.1746135,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zorići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZORICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9918,
+"ty": 0.1277,
+"off": -0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1074182596,
+"lat": 43.890772,
+"lon": 16.1274252,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ledenci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LEDENCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8306,
+"ty": -0.5569,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1075148989,
+"lat": 43.7255025,
+"lon": 16.2191784,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nevest (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NEVEST"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9552,
+"ty": -0.2958,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1075149032,
+"lat": 43.7166284,
+"lon": 16.2396268,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donje Utore",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DONJE_UTORE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6426,
+"ty": 0.7662,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1077121179,
+"lat": 44.0655441,
+"lon": 16.175875,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dukići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DUKICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2889,
+"ty": 0.9574,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1077121387,
+"lat": 44.101477,
+"lon": 16.1578096,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Radljevac (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RADLJEVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9532,
+"ty": 0.3022,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077121859,
+"lat": 44.0842869,
+"lon": 16.1669024,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Martići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MARTICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.973,
+"ty": -0.231,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077162444,
+"lat": 44.0661914,
+"lon": 16.0535432,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vukmirice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VUKMIRICE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9576,
+"ty": -0.2882,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1077180832,
+"lat": 44.0695127,
+"lon": 16.0099103,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Trivići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9897,
+"ty": -0.1435,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077215411,
+"lat": 44.1014974,
+"lon": 16.1113741,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oton I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTON_I"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.999,
+"ty": 0.0442,
+"off": -0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077347429,
+"lat": 44.1058135,
+"lon": 16.1313731,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oton II (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTON_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7799,
+"ty": 0.626,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077348110,
+"lat": 44.1014984,
+"lon": 16.1262656,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oton - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTON_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7113,
+"ty": -0.7029,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1077657390,
+"lat": 43.5801369,
+"lon": 16.0164889,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ložnice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZNICE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7303,
+"ty": 0.6831,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1077657414,
+"lat": 43.5600946,
+"lon": 16.0250951,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sapica Doca",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SAPINA_DOCA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2831,
+"ty": -0.9591,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1081377703,
+"lat": 43.8799111,
+"lon": 16.2313601,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 8,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Miočić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MIOCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7621,
+"ty": 0.6474,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1087242019,
+"lat": 43.761213,
+"lon": 16.1114183,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mirlović Zagora II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MIRLOVIC_ZAGORA_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9109,
+"ty": -0.4126,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1097310246,
+"lat": 44.0385565,
+"lon": 15.8740564,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Modrino Selo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MODRINO_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6271,
+"ty": -0.7789,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900243,
+"lat": 43.8684351,
+"lon": 15.9286783,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gardijan (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GARDIJAN"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2392,
+"ty": 0.971,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900281,
+"lat": 43.9261501,
+"lon": 15.8020873,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Žažvić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZAZVIC_C"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3569,
+"ty": 0.9341,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1097900385,
+"lat": 43.8829804,
+"lon": 15.9142164,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dobriovići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOBRIOVICI_B"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2882,
+"ty": 0.9576,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900386,
+"lat": 43.8980773,
+"lon": 15.8639452,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vaćani (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VACANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2764,
+"ty": -0.9611,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1097900393,
+"lat": 43.9100266,
+"lon": 15.9185978,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ićevo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ICEVO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5286,
+"ty": -0.8489,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900502,
+"lat": 43.8456393,
+"lon": 15.9342661,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Prispo (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PRISPO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0629,
+"ty": 0.998,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900612,
+"lat": 43.8448974,
+"lon": 15.7828554,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gaćelezi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GACELEZI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0645,
+"ty": 0.9979,
+"off": -0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097900714,
+"lat": 43.9136021,
+"lon": 15.7883324,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Cicvare",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CICVARE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.598,
+"ty": 0.8015,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1097900731,
+"lat": 43.8845417,
+"lon": 15.9478201,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "RUPE",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "Rupe"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9882,
+"ty": -0.1532,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1097900736,
+"lat": 43.8876094,
+"lon": 15.9107159,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bratiškovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRATISKOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6046,
+"ty": 0.7965,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097908813,
+"lat": 43.9646967,
+"lon": 15.8676351,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Varivode",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VARIVODE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7392,
+"ty": 0.6735,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1097909139,
+"lat": 43.9357902,
+"lon": 15.8982587,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Smrdelje (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SMRDELJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9148,
+"ty": 0.4039,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1097922441,
+"lat": 44.0195671,
+"lon": 15.8914592,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nunić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NUNIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3004,
+"ty": -0.9538,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1111845260,
+"lat": 43.8852123,
+"lon": 16.1098861,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Trbounje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRBOUNJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.911,
+"ty": 0.4123,
+"off": -0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1111879350,
+"lat": 43.9756604,
+"lon": 16.0330405,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Puljane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PULJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5745,
+"ty": -0.8185,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1112183351,
+"lat": 43.9082374,
+"lon": 16.2093534,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Uzdolje - skretanje Biočić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UZDOLJE_SKRETANJE_BIOCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.509,
+"ty": -0.8608,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1112448883,
+"lat": 43.7712726,
+"lon": 15.9045615,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bosuć",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BOSUC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4443,
+"ty": 0.8959,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1112448916,
+"lat": 43.7845011,
+"lon": 15.8859752,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stubalj - uvala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STUBALJ_UVALA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9986,
+"ty": 0.0535,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1112449097,
+"lat": 43.7908901,
+"lon": 15.9022192,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vrulje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VRULJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5317,
+"ty": 0.8469,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1112468652,
+"lat": 43.6085736,
+"lon": 15.9586642,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Balinovi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BALINOVI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7362,
+"ty": 0.6767,
+"off": -0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1112471878,
+"lat": 43.7258995,
+"lon": 16.0824943,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vukšići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VUKSICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.998,
+"ty": 0.063,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1112471909,
+"lat": 43.9052417,
+"lon": 15.9360032,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ljubičići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LJUBICICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3515,
+"ty": -0.9362,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1112480120,
+"lat": 43.8345816,
+"lon": 16.1482558,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Žitnić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZITNIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9962,
+"ty": 0.0866,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1112480320,
+"lat": 43.7112251,
+"lon": 16.15911,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Koprno - škola",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOPRNO_SKOLA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5907,
+"ty": -0.8069,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1112480673,
+"lat": 43.8577067,
+"lon": 16.2288494,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kadina Glavica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KADINA_GLAVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8755,
+"ty": -0.4833,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1128031167,
+"lat": 43.5854354,
+"lon": 16.0416647,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kruševo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRUSEVO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9863,
+"ty": 0.165,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1128169549,
+"lat": 43.8594341,
+"lon": 16.1586848,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"name": "Drniš",
+"network": "hr:Šikbus",
+"public_transport": "stop_position",
+"ref": "DRNIS"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4532,
+"ty": 0.8914,
+"off": -0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1128170564,
+"lat": 43.8650123,
+"lon": 16.1525989,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Drniš - Put Kaluna",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRNIS_PUT_KALUNA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7881,
+"ty": 0.6156,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1137814793,
+"lat": 44.0695316,
+"lon": 16.2305366,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 5,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vrpolje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VRPOLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4808,
+"ty": 0.8768,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1138817835,
+"lat": 44.0047194,
+"lon": 16.2230501,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Popovići I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POPOVICI_I"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9997,
+"ty": 0.0262,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1138835722,
+"lat": 44.0196889,
+"lon": 16.2236068,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Biskupija - Mlin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BISKUPIJA_MLIN"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4975,
+"ty": -0.8675,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1138869279,
+"lat": 43.9823609,
+"lon": 16.2308371,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Urukali",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "URUKALI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4297,
+"ty": -0.903,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1139330952,
+"lat": 43.7672354,
+"lon": 16.1827572,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornje Planjane - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJE_PLANJANE_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.812,
+"ty": -0.5836,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1139487355,
+"lat": 43.7863863,
+"lon": 16.03971,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Širkov put",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIRKOV_PUT"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4835,
+"ty": -0.8753,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1139487666,
+"lat": 43.8642586,
+"lon": 16.1790586,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Badanj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BADANJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0635,
+"ty": 0.998,
+"off": -0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1139490947,
+"lat": 43.7869123,
+"lon": 16.0454508,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Živkovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZIVKOVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.758,
+"ty": 0.6523,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1139689765,
+"lat": 43.7210835,
+"lon": 16.1191553,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ljubostinje (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LJUBOSTINJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7579,
+"ty": -0.6524,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1139690441,
+"lat": 43.726861,
+"lon": 16.0925482,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Danilo Kraljice - Mišure",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DANILO_KRALJICE_MISURE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9011,
+"ty": 0.4337,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1139691550,
+"lat": 43.7256369,
+"lon": 16.0887862,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ramadže - Jakoliši",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RAMADZE_JAKOLISI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9993,
+"ty": -0.0361,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1142707547,
+"lat": 43.7676543,
+"lon": 16.1293971,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ostrogašica",
+"network": "bus=yes highway=bus_stop name=Mirlović Zagora I network=hr:Šikbus public_transport=platform ref=MIRLOVIC_ZAGORA_I",
+"public_transport": "platform",
+"ref": "OSTROGASICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7687,
+"ty": 0.6396,
+"off": -0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1142711598,
+"lat": 43.7405765,
+"lon": 16.105046,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Maleši (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MALESI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4773,
+"ty": 0.8787,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1142788600,
+"lat": 43.7006474,
+"lon": 16.1744043,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrge",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "HRGE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3479,
+"ty": 0.9375,
+"off": -0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1144435756,
+"lat": 43.8830626,
+"lon": 16.1384566,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornji Matići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJI_MATICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4525,
+"ty": -0.8918,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1144438604,
+"lat": 43.8957206,
+"lon": 16.1208983,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donji Matići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DONJI_MATICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7149,
+"ty": -0.6992,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1144442795,
+"lat": 43.9109397,
+"lon": 16.1456524,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Velušić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VELUSIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7603,
+"ty": 0.6496,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1164086352,
+"lat": 43.9604474,
+"lon": 16.2441619,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Jasnići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "JASNICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5573,
+"ty": 0.8303,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1166992584,
+"lat": 43.8713375,
+"lon": 16.2368102,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Parčić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PARCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3164,
+"ty": 0.9486,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1166992916,
+"lat": 43.8674983,
+"lon": 16.2395039,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kanjane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KANJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8527,
+"ty": 0.5224,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1166992926,
+"lat": 43.8982145,
+"lon": 16.2231294,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Biočić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BIOCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4758,
+"ty": -0.8795,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1172638180,
+"lat": 43.8140911,
+"lon": 16.0982639,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pakovo Selo (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PAKOVO_SELO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8436,
+"ty": -0.537,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1179519430,
+"lat": 44.0508675,
+"lon": 16.0646362,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kutlače",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KUTLACE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7196,
+"ty": -0.6944,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1179523155,
+"lat": 44.0446993,
+"lon": 16.0718485,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornji Radići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJI_RADICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5597,
+"ty": -0.8287,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1183412782,
+"lat": 43.8268642,
+"lon": 16.2548285,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ružić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUZIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8565,
+"ty": -0.5162,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1186251603,
+"lat": 43.5828092,
+"lon": 16.0027042,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vezac Donji (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VEZAC_DONJI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9917,
+"ty": 0.1284,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1186254277,
+"lat": 43.5729891,
+"lon": 16.0123093,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornje Ložnice (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJE_LOZNICE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9306,
+"ty": -0.3661,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1186254471,
+"lat": 43.5825721,
+"lon": 16.0071195,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vezac Gornji",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VEZAC_GORNJI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9891,
+"ty": 0.1474,
+"off": -0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1198702850,
+"lat": 43.7159016,
+"lon": 16.0361013,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vrljici",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VRLJICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4696,
+"ty": 0.8829,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1204239764,
+"lat": 43.7553869,
+"lon": 16.2841323,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mrše (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MRSE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9856,
+"ty": 0.1693,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1204242991,
+"lat": 43.7643164,
+"lon": 16.0614456,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Krečci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRECCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.194,
+"ty": 0.981,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1211053924,
+"lat": 43.8880588,
+"lon": 16.0400221,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Karalić (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KARALIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5661,
+"ty": 0.8244,
+"off": -0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1219514649,
+"lat": 43.9577615,
+"lon": 16.0410069,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mratovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MRATOVO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9736,
+"ty": 0.2283,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1219514948,
+"lat": 43.9448512,
+"lon": 16.0145148,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bogatić Prominski",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BOGATIC_PROMINSKI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6978,
+"ty": 0.7163,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1245176430,
+"lat": 43.9232964,
+"lon": 15.84881,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bribir",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRIBIR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7068,
+"ty": -0.7074,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295257119,
+"lat": 43.5721076,
+"lon": 15.980544,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Krč Dolac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRC_DOLAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4883,
+"ty": -0.8727,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295257177,
+"lat": 43.61084,
+"lon": 15.9825589,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Krčulj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRCULJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0073,
+"ty": -1.0,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295257271,
+"lat": 43.5771673,
+"lon": 15.994814,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stavor",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STAVOR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0975,
+"ty": 0.9952,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295258713,
+"lat": 43.6028655,
+"lon": 15.9966633,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gracini",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRACINI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9951,
+"ty": -0.0991,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295259326,
+"lat": 43.609085,
+"lon": 15.951565,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Podgreben",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PODGREBEN"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5934,
+"ty": -0.8049,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1295260779,
+"lat": 43.5719351,
+"lon": 15.9889479,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vadalj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VADALJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7492,
+"ty": -0.6623,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1333831841,
+"lat": 43.5122509,
+"lon": 15.9866715,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ljoljnica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LJOLJNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9551,
+"ty": -0.2963,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1333832299,
+"lat": 43.5153134,
+"lon": 15.9970849,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 7,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Uvala Luka",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UVALA_LUKA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.966,
+"ty": -0.2585,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1386730507,
+"lat": 44.0314661,
+"lon": 15.6143303,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 8,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"check_date:shelter": "2025-09-30",
+"name": "Benkovac",
+"network": "hr:Šikbus",
+"public_transport": "stop_position",
+"ref": "BENKOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9067,
+"ty": -0.4217,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1446488834,
+"lat": 43.9098734,
+"lon": 16.1212114,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Velušić - cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VELUSIC_CESTA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.381,
+"ty": -0.9246,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1469616762,
+"lat": 44.1509347,
+"lon": 16.1786343,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Plavno",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PLAVNO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3839,
+"ty": 0.9234,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1491910975,
+"lat": 43.9507909,
+"lon": 16.2089851,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kosovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOSOVO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4257,
+"ty": 0.9049,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1569235684,
+"lat": 43.9118967,
+"lon": 15.845725,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ostojić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OSTOJIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7788,
+"ty": 0.6273,
+"off": -0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 1685965653,
+"lat": 43.8593308,
+"lon": 15.6926169,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kašić - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KASIC_RASKRIZJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9294,
+"ty": -0.369,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1692518568,
+"lat": 43.8205057,
+"lon": 15.6653414,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pirovac - Kralja Krešimira IV (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIROVAC_KRALJA_KRESIMIRA_IV"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5008,
+"ty": -0.8655,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1737782298,
+"lat": 44.0353176,
+"lon": 16.198129,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 8,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN",
+"wheelchair": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9968,
+"ty": -0.0803,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 1739681550,
+"lat": 43.7876279,
+"lon": 15.8769761,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stubalj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STUBALJ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2317,
+"ty": 0.9728,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1757120478,
+"lat": 43.973918,
+"lon": 15.8354753,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donji Ležjići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DONJI_LEZAJICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7595,
+"ty": -0.6505,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1764669141,
+"lat": 43.8610039,
+"lon": 15.872267,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sonković",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SONKOVIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.887,
+"ty": 0.4618,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1786472233,
+"lat": 43.978549,
+"lon": 15.8305202,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gošić - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOSIC_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.1547,
+"ty": -0.988,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1788006651,
+"lat": 43.7798086,
+"lon": 15.9649465,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lozovac - Državna cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZOVAC_DRZAVNA_CESTA_B"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2323,
+"ty": -0.9726,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1788008118,
+"lat": 43.794873,
+"lon": 15.951385,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lozovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZOVAC_B"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7,
+"ty": -0.7141,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1788408364,
+"lat": 43.8402642,
+"lon": 15.9337796,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Velika Glava (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VELIKA_GLAVA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1278,
+"ty": 0.9918,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1796193839,
+"lat": 43.852416,
+"lon": 15.9446601,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srida Dubravica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIDA_DUBRAVICA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9288,
+"ty": -0.3706,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1796194214,
+"lat": 43.8707679,
+"lon": 15.9291218,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bagići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BAGICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8501,
+"ty": -0.5266,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1796194352,
+"lat": 43.8813644,
+"lon": 15.9195616,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dobriovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOBRIOVICI_A"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.552,
+"ty": -0.8339,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1796238328,
+"lat": 43.9052258,
+"lon": 15.9937142,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bogatić Miljavački",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BOGATIC_MILJAVACKI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8959,
+"ty": 0.4444,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 2018198304,
+"lat": 43.5145008,
+"lon": 16.0038051,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donja Dvornica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DONJA_DVORNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.067,
+"ty": -0.9978,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 2049790896,
+"lat": 43.7821987,
+"lon": 16.0099457,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Krnići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRNICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0038,
+"ty": -1.0,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2053538349,
+"lat": 43.8795391,
+"lon": 15.7752361,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Čista Mala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CISTA_MALA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.417,
+"ty": 0.9089,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2322207437,
+"lat": 43.7561158,
+"lon": 15.7873543,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 10,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Vodice - Hotel Olympia",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VODICE_HOTEL_OLYMPIA_A",
+"shelter": "yes",
+"tactile_paving": "no",
+"wheelchair": "yes"
+},
+"_road": {
+"d": 4.7,
+"tx": -0.7824,
+"ty": 0.6228,
+"off": -4.7,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2338035556,
+"lat": 43.9196079,
+"lon": 15.7917628,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Međare",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MEDARE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3532,
+"ty": 0.9355,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2407823021,
+"lat": 43.7771131,
+"lon": 15.9620913,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 4,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tromilja",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TROMILJA",
+"shelter": "no"
+},
+"_road": {
+"d": 8.1,
+"tx": -0.8195,
+"ty": -0.5731,
+"off": 8.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 2429662232,
+"lat": 43.8212396,
+"lon": 15.6704883,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 15,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"check_date:shelter": "2026-07-13",
+"highway": "bus_stop",
+"name": "Pirovac magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIROVAC_MAGISTRALA_A",
+"route_ref": "Flixbus 948, N906, N947, N949",
+"shelter": "yes",
+"tactile_paving": "yes"
+},
+"_road": {
+"d": 7.3,
+"tx": 0.6804,
+"ty": -0.7328,
+"off": 7.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 2434316714,
+"lat": 43.7461842,
+"lon": 15.8051878,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 8,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Srima I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_I_B",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.9777,
+"ty": 0.2102,
+"off": 6.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2434316715,
+"lat": 43.7464129,
+"lon": 15.8048927,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 8,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Srima I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_I_A",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.8688,
+"ty": 0.4952,
+"off": -5.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2669994496,
+"lat": 44.0882473,
+"lon": 16.0997884,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pađene",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PADENE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7607,
+"ty": -0.6491,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2969903639,
+"lat": 43.5880414,
+"lon": 15.9251583,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 13,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Primošten",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PRIMOSTEN",
+"shelter": "yes",
+"tactile_paving": "no",
+"wheelchair": "yes"
+},
+"_road": {
+"d": 0.7,
+"tx": 0.9997,
+"ty": -0.0247,
+"off": 0.7,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 3033608485,
+"lat": 43.7546501,
+"lon": 15.7888357,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 9,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Vodice - Hotel Olympia",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VODICE_HOTEL_OLYMPIA_B",
+"shelter": "yes",
+"source": "survey",
+"tactile_paving": "no",
+"wheelchair": "no"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.6216,
+"ty": 0.7833,
+"off": 5.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 3254481679,
+"lat": 43.9120012,
+"lon": 15.9285735,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kakavci II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KAKAVCI_II"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8414,
+"ty": 0.5404,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 3258344695,
+"lat": 43.8050515,
+"lon": 16.0688749,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pokrovnik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POKROVNIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8275,
+"ty": -0.5614,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 3260868277,
+"lat": 44.0122704,
+"lon": 15.904394,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Macure",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MACURE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8585,
+"ty": 0.5129,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 3689711027,
+"lat": 43.5406899,
+"lon": 15.9695967,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 6,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rogoznica - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ROGOZNICA_MAGISTRALA_C"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.8547,
+"ty": -0.5191,
+"off": -4.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 3733207053,
+"lat": 43.5298852,
+"lon": 15.968501,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rogoznica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ROGOZNICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9623,
+"ty": 0.272,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 3790360213,
+"lat": 43.8189152,
+"lon": 15.9240371,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 12,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "no",
+"name": "Skradin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKRADIN_B",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.1587,
+"ty": -0.9873,
+"off": -5.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 4153659292,
+"lat": 44.0880972,
+"lon": 15.9395746,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kovačević",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOVACEVIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2163,
+"ty": -0.9763,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 4280120102,
+"lat": 43.8211146,
+"lon": 15.9234013,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 9,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Skradin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKRADIN_A",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 6.7,
+"tx": 0.4556,
+"ty": -0.8902,
+"off": 6.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 4284919189,
+"lat": 43.800708,
+"lon": 15.9423394,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 4,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Skočići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKOCICI_A"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.8246,
+"ty": -0.5657,
+"off": 4.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 4831541523,
+"lat": 43.8170738,
+"lon": 15.66731,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 6,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pirovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIROVAC"
+},
+"_road": {
+"d": 12.4,
+"tx": -0.9967,
+"ty": 0.081,
+"off": -12.4,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 5822820789,
+"lat": 44.1257558,
+"lon": 16.1374977,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oton Bender",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTON_BENDER"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9774,
+"ty": 0.2112,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 5876694687,
+"lat": 43.795816,
+"lon": 15.950108,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lozovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZOVAC_A"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9942,
+"ty": 0.1078,
+"off": 0.0,
+"highway": "primary_link"
+}
+},
+{
+"type": "node",
+"id": 5879959609,
+"lat": 44.0568219,
+"lon": 16.1828643,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 5,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Petkovi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PETKOVI_B",
+"shelter": "no"
+},
+"_road": {
+"d": 7.9,
+"tx": 0.0333,
+"ty": -0.9994,
+"off": -7.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959610,
+"lat": 44.0488835,
+"lon": 16.1431658,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oćestovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OCESTOVO_B"
+},
+"_road": {
+"d": 8.0,
+"tx": -0.909,
+"ty": -0.4167,
+"off": 8.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959611,
+"lat": 44.0407937,
+"lon": 16.1268279,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Perići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PERICI_A"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.9274,
+"ty": -0.3741,
+"off": -5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959974,
+"lat": 44.004153,
+"lon": 15.9966459,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rudele",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUDELE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6736,
+"ty": -0.7391,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959975,
+"lat": 44.0578788,
+"lon": 16.1827388,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 8,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Petkovi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PETKOVI_A",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 6.4,
+"tx": 0.4794,
+"ty": -0.8776,
+"off": 6.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959976,
+"lat": 44.0481299,
+"lon": 16.1404996,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oćestovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OCESTOVO_A"
+},
+"_road": {
+"d": 8.4,
+"tx": -0.8889,
+"ty": -0.4582,
+"off": -8.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879959977,
+"lat": 43.954707,
+"lon": 15.8543027,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 5,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Đevrske",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DEVRSKE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7904,
+"ty": -0.6126,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879960185,
+"lat": 44.014503,
+"lon": 16.0109287,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ivoševci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "IVOSEVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6232,
+"ty": -0.7821,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879960186,
+"lat": 44.0497704,
+"lon": 16.1854547,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 6,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Žagrović",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZAGROVIC_B",
+"shelter": "no"
+},
+"_road": {
+"d": 8.3,
+"tx": -0.1514,
+"ty": -0.9885,
+"off": -8.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5879960187,
+"lat": 44.0416304,
+"lon": 16.1293473,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Perići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PERICI_B"
+},
+"_road": {
+"d": 5.5,
+"tx": -0.8368,
+"ty": -0.5475,
+"off": 5.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 5890368587,
+"lat": 43.7993942,
+"lon": 15.6420748,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tisno - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_CENTAR"
+},
+"_road": {
+"d": 3.0,
+"tx": -0.9962,
+"ty": 0.0867,
+"off": 3.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 6418599734,
+"lat": 44.052964,
+"lon": 16.2139207,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bolnica Knin",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BOLNICA_KNIN"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8704,
+"ty": -0.4924,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 6525534694,
+"lat": 44.1056227,
+"lon": 15.2418389,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 9,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"name": "Zadar, Autobusni kolodvor",
+"network": "hr:Liburnija Zadar;hr:Šikbus",
+"operator": "hr:Liburnija Zadar",
+"public_transport": "stop_position",
+"ref": "ZADAR",
+"route_ref": "Flixbus 927, 928, 931, 932, 934, 938, 939, 941, 948, N535, N906, N947, N948, N1283, N1905, K927(Francucević), K950(Antonio Tours), K997(Lubina Bus)",
+"website": "https://liburnija-zadar.hr/"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6185,
+"ty": 0.7858,
+"off": -0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 6584708472,
+"lat": 43.8338593,
+"lon": 15.9104267,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 9,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Skradinsko Polje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKRADINSKO_POLJE_B",
+"route_ref": "Flixbus 931, 934",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.7417,
+"ty": -0.6708,
+"off": -4.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 6633668687,
+"lat": 43.8201094,
+"lon": 15.6716256,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 6,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pirovac magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIROVAC_MAGISTRALA_B",
+"route_ref": "Flixbus 948, N906, N947, N949",
+"shelter": "yes"
+},
+"_road": {
+"d": 8.9,
+"tx": 0.6773,
+"ty": -0.7357,
+"off": -8.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7110600052,
+"lat": 44.038601,
+"lon": 16.0695614,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 5,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Radučić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RADUCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9476,
+"ty": 0.3195,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7238915705,
+"lat": 44.0858304,
+"lon": 16.0966874,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 4,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pađene - D1",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PADENE_D1_B",
+"shelter": "no"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.9628,
+"ty": -0.2703,
+"off": 5.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7238915706,
+"lat": 44.0853207,
+"lon": 16.0988097,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pađene - D1",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PADENE_D1_A"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.9498,
+"ty": -0.3129,
+"off": -3.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7865582135,
+"lat": 43.8840407,
+"lon": 15.8618991,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Karteli",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KARTELI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7695,
+"ty": 0.6386,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8033558589,
+"lat": 44.1290317,
+"lon": 16.1538371,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stojakovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STOJAKOVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8051,
+"ty": -0.5931,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8339317660,
+"lat": 43.8536462,
+"lon": 15.7617277,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Grabovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRABOVCI"
+},
+"_road": {
+"d": 6.7,
+"tx": -0.8067,
+"ty": 0.591,
+"off": 6.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8434527847,
+"lat": 43.7319795,
+"lon": 15.8934426,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"name": "Šibenik",
+"network": "hr:Šikbus",
+"public_transport": "stop_position",
+"ref": "SIBENIK_AK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7112,
+"ty": 0.703,
+"off": 0.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 8638351228,
+"lat": 43.5416036,
+"lon": 15.9684484,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rogoznica - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ROGOZNICA_MAGISTRALA_B"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.7061,
+"ty": 0.7081,
+"off": -5.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8725078333,
+"lat": 44.0421792,
+"lon": 16.1982567,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - Markovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_MARKOVAC_B"
+},
+"_road": {
+"d": 5.8,
+"tx": 0.7079,
+"ty": -0.7063,
+"off": 5.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8725078334,
+"lat": 44.0421101,
+"lon": 16.1981641,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - Markovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_MARKOVAC_A"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.7079,
+"ty": -0.7063,
+"off": -4.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 9017814412,
+"lat": 43.6128955,
+"lon": 15.9271895,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 6,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dolac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOLAC_B",
+"shelter": "yes"
+},
+"_road": {
+"d": 8.1,
+"tx": 0.6368,
+"ty": -0.771,
+"off": 8.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 9149600638,
+"lat": 43.8020151,
+"lon": 15.6491557,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tisno - luka",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_LUKA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9585,
+"ty": -0.2849,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 9427831917,
+"lat": 43.6118153,
+"lon": 15.9271954,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dolac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOLAC_A"
+},
+"_road": {
+"d": 7.8,
+"tx": -0.4486,
+"ty": -0.8937,
+"off": -7.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 9590432132,
+"lat": 43.7850949,
+"lon": 15.8991901,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bure",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BURE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3677,
+"ty": -0.93,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 9613050433,
+"lat": 43.9120639,
+"lon": 15.9547374,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Roški slap",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ROSKI_SLAP"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4741,
+"ty": -0.8805,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 9620325745,
+"lat": 43.8930334,
+"lon": 15.9450902,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rupe - spomenik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUPE_SPOMENIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3109,
+"ty": 0.9504,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 9664019725,
+"lat": 43.8705417,
+"lon": 15.6793115,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kašić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KASIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5432,
+"ty": -0.8396,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10224226242,
+"lat": 43.8347907,
+"lon": 15.7778459,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gaćalezi - državna cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GACELEZI_DRZAVNA_CESTA_A"
+},
+"_road": {
+"d": 6.9,
+"tx": -0.0785,
+"ty": 0.9969,
+"off": -6.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10224226243,
+"lat": 43.8336988,
+"lon": 15.7777666,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gaćelezi - državna cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GACELEZI_DRZAVNA_CESTA_B"
+},
+"_road": {
+"d": 9.7,
+"tx": -0.0518,
+"ty": 0.9987,
+"off": 9.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10242923653,
+"lat": 44.0651277,
+"lon": 16.2181506,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kninsko Polje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNINSKO_POLJE_A"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.0967,
+"ty": -0.9953,
+"off": 4.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10242923654,
+"lat": 44.0634686,
+"lon": 16.2181989,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kninsko Polje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNINSKO_POLJE_B"
+},
+"_road": {
+"d": 7.8,
+"tx": 0.0996,
+"ty": -0.995,
+"off": -7.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10691134886,
+"lat": 43.9108431,
+"lon": 15.9270419,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kakavci I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KAKAVCI_I"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5817,
+"ty": 0.8134,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10691134893,
+"lat": 43.9096187,
+"lon": 15.9256562,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kosa",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOSA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5868,
+"ty": 0.8098,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10691140403,
+"lat": 43.9554747,
+"lon": 15.8795785,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Varivode - centar (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VARIVODE_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7276,
+"ty": 0.686,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 10857919748,
+"lat": 43.8810815,
+"lon": 15.923803,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sladići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SLADICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0904,
+"ty": -0.9959,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 10895590848,
+"lat": 43.8963073,
+"lon": 15.9404911,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 3,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rupe - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUPE_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9871,
+"ty": -0.1601,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 10959654938,
+"lat": 43.7891862,
+"lon": 16.0256982,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Živkovića put",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZIVKOVICA_PUT"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.4146,
+"ty": -0.91,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10961429702,
+"lat": 43.7781602,
+"lon": 15.9634457,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 3,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tromilja",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TROMILJA"
+},
+"_road": {
+"d": 6.3,
+"tx": -0.7359,
+"ty": -0.6771,
+"off": -6.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11132960955,
+"lat": 43.7609071,
+"lon": 16.0987583,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mirlović Zagora I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MIRLOVIC_ZAGORA_I"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9945,
+"ty": 0.105,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 11165436605,
+"lat": 43.8082384,
+"lon": 15.7021431,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 5,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tisno - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_MAGISTRALA_D"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.3983,
+"ty": 0.9173,
+"off": -4.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11449484098,
+"lat": 43.9280879,
+"lon": 15.8141799,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 4,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bribirske Mostine (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRIBIRSKE_MOSTINE_A"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9959,
+"ty": -0.0908,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11662755664,
+"lat": 43.6362538,
+"lon": 15.9665505,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Grebaštica - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GREBASTICA_CENTAR",
+"shelter": "yes"
+},
+"_road": {
+"d": 8.1,
+"tx": 0.8958,
+"ty": -0.4444,
+"off": -8.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11662755665,
+"lat": 43.6370247,
+"lon": 15.965326,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Grebaštica - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GREBASTICA_CENTAR",
+"shelter": "yes"
+},
+"_road": {
+"d": 8.9,
+"tx": 0.7834,
+"ty": -0.6215,
+"off": 8.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11939311965,
+"lat": 43.8528156,
+"lon": 15.8843805,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gračac (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRACAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7209,
+"ty": 0.693,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12241615962,
+"lat": 43.8994365,
+"lon": 15.8130898,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilostanovi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILOSTANOVI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7444,
+"ty": -0.6677,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 12556689781,
+"lat": 43.9026093,
+"lon": 15.8058383,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Krković",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KRKOVIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3113,
+"ty": 0.9503,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12556735525,
+"lat": 43.9078052,
+"lon": 15.8334903,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pirmatovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PIRMATOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8992,
+"ty": -0.4376,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12558721961,
+"lat": 43.8954723,
+"lon": 15.9417504,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rupe - crkva",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUPE_CRKVA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.536,
+"ty": 0.8442,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 12582842398,
+"lat": 43.8474415,
+"lon": 15.8970126,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gračac cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRACAC_CESTA"
+},
+"_road": {
+"d": 6.4,
+"tx": -1.0,
+"ty": -0.0007,
+"off": -6.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12745493683,
+"lat": 44.0644023,
+"lon": 16.2188641,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kninsko Polje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNINSKO_POLJE_C"
+},
+"_road": {
+"d": 7.4,
+"tx": 0.8343,
+"ty": 0.5513,
+"off": -7.4,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 12843485760,
+"lat": 43.8214222,
+"lon": 16.0724937,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pokrovnik - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POKROVNIK_RASKRIZJE",
+"shelter": "yes"
+},
+"_road": {
+"d": 7.2,
+"tx": -0.8776,
+"ty": -0.4794,
+"off": -7.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12843485761,
+"lat": 43.8212984,
+"lon": 16.0726115,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pokrovnik - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POKROVNIK_RASKRIZJE",
+"shelter": "yes"
+},
+"_road": {
+"d": 9.3,
+"tx": -0.8776,
+"ty": -0.4794,
+"off": 9.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12843513076,
+"lat": 43.814508,
+"lon": 16.0523264,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Brnjica - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRNJICA_RASKRIZJE",
+"shelter": "yes"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.5584,
+"ty": -0.8296,
+"off": -5.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12843513077,
+"lat": 43.8145833,
+"lon": 16.0526604,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Brnjica - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRNJICA_RASKRIZJE",
+"shelter": "yes"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.9567,
+"ty": 0.291,
+"off": 3.5,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 12843514683,
+"lat": 43.824166,
+"lon": 16.0800916,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pakovo Selo - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PAKOVO_SELO_RASKRIZJE_B",
+"shelter": "yes"
+},
+"_road": {
+"d": 8.2,
+"tx": 0.7254,
+"ty": 0.6884,
+"off": -8.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12843542511,
+"lat": 43.8238858,
+"lon": 16.0794325,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pakovo Selo - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PAKOVO_SELO_RASKRIZJE_A",
+"shelter": "yes"
+},
+"_road": {
+"d": 6.4,
+"tx": 0.7193,
+"ty": 0.6947,
+"off": 6.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12920036664,
+"lat": 43.8607012,
+"lon": 15.7229725,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Putičanje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PUTICANJE_A"
+},
+"_road": {
+"d": 8.3,
+"tx": 0.4146,
+"ty": 0.91,
+"off": 8.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12920036665,
+"lat": 43.8610409,
+"lon": 15.7234658,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Putičanje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PUTICANJE_B"
+},
+"_road": {
+"d": 7.8,
+"tx": 0.5188,
+"ty": 0.8549,
+"off": -7.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12920036675,
+"lat": 43.8381539,
+"lon": 15.7254902,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dazlina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DAZLINA_A"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.3609,
+"ty": 0.9326,
+"off": 4.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 12920036676,
+"lat": 43.8374769,
+"lon": 15.7252722,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dazlina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DAZLINA_B"
+},
+"_road": {
+"d": 6.0,
+"tx": 0.3609,
+"ty": 0.9326,
+"off": -6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 13025314187,
+"lat": 43.786371,
+"lon": 16.1458185,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Donje Planjane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DONJE_PLANJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8597,
+"ty": -0.5107,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 13045640658,
+"lat": 43.825067,
+"lon": 15.5945568,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Murter",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MURTER",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2965,
+"ty": -0.955,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 13167698796,
+"lat": 43.8598493,
+"lon": 16.1556649,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Drniš - centar (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRNIS_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9772,
+"ty": 0.2121,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 13231601536,
+"lat": 43.7551096,
+"lon": 15.8987911,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 2,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilice - Dubravski put",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILICE_DUBRAVSKI_PUT_A"
+},
+"_road": {
+"d": 6.7,
+"tx": 0.3181,
+"ty": 0.948,
+"off": -6.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 13428081430,
+"lat": 43.8228794,
+"lon": 15.6036301,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"check_date": "2026-07-19",
+"check_date:bench": "2026-07-19",
+"check_date:bin": "2026-07-19",
+"check_date:lit": "2026-07-19",
+"check_date:shelter": "2026-07-19",
+"check_date:tactile_paving": "2026-07-19",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Betina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BETINA",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.6642,
+"ty": -0.7476,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 13681215378,
+"lat": 43.6261568,
+"lon": 15.9189196,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILO",
+"shelter": "yes"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.7873,
+"ty": -0.6166,
+"off": 5.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 13716469797,
+"lat": 43.7562106,
+"lon": 15.7457321,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Tribunj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIBUNJ_B",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.0,
+"tx": -0.7221,
+"ty": 0.6918,
+"off": 4.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 13716534553,
+"lat": 43.7655644,
+"lon": 15.7743731,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Vodice INA",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VODICE_INA_A",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.6,
+"tx": -0.3908,
+"ty": 0.9205,
+"off": 4.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 13716561807,
+"lat": 43.7562566,
+"lon": 15.7457963,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Tribunj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIBUNJ_A",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.7221,
+"ty": 0.6918,
+"off": -3.3,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 13716563935,
+"lat": 43.7656161,
+"lon": 15.7744679,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Vodice INA",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VODICE_INA_B",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.6,
+"tx": -0.3908,
+"ty": 0.9205,
+"off": -4.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 13716880275,
+"lat": 43.7478629,
+"lon": 15.8007785,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 7,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Srima II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_II_B",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 2.2,
+"tx": -0.846,
+"ty": 0.5331,
+"off": 2.2,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14427090407,
+"lat": 43.9831943,
+"lon": 15.970542,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kistanje II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KISTANJE_II_B",
+"shelter": "yes"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.7695,
+"ty": 0.6386,
+"off": -4.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14427090475,
+"lat": 43.9803799,
+"lon": 15.9613021,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 3,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kistanje I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KISTANJE_I_A"
+},
+"_road": {
+"d": 6.3,
+"tx": 0.9758,
+"ty": 0.2187,
+"off": -6.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14433236897,
+"lat": 43.8418401,
+"lon": 16.1448651,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 2,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Žitnić - državna cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZITNIC_DRZAVNA_CESTA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.975,
+"ty": -0.2223,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486401,
+"lat": 43.7483101,
+"lon": 15.8000405,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srima II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_II_A"
+},
+"_road": {
+"d": 3.1,
+"tx": -0.7656,
+"ty": 0.6434,
+"off": -3.1,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14473486402,
+"lat": 43.751465,
+"lon": 15.7938022,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srima III",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_III_A"
+},
+"_road": {
+"d": 3.2,
+"tx": -0.7763,
+"ty": 0.6304,
+"off": -3.2,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14473486403,
+"lat": 43.7508974,
+"lon": 15.7946653,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srima III",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SRIMA_III_B"
+},
+"_road": {
+"d": 2.0,
+"tx": -0.8413,
+"ty": 0.5405,
+"off": 2.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14473486404,
+"lat": 43.7606542,
+"lon": 15.7705796,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Osnovna škola Vodice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OSNOVNA_SKOLA_VODICE_B"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.5521,
+"ty": -0.8338,
+"off": 5.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486405,
+"lat": 43.7610337,
+"lon": 15.7707801,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Osnovna škola Vodice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OSNOVNA_SKOLA_VODICE_A"
+},
+"_road": {
+"d": 2.8,
+"tx": -0.5215,
+"ty": -0.8533,
+"off": -2.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486406,
+"lat": 43.7579004,
+"lon": 15.7660328,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vodice Pudarica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VODICE_PUDARICA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.987,
+"ty": 0.1605,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486407,
+"lat": 43.808016,
+"lon": 15.7006531,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Tisno - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_MAGISTRALA_A",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.4,
+"tx": 0.6864,
+"ty": -0.7272,
+"off": 5.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486408,
+"lat": 43.807072,
+"lon": 15.7027072,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tisno - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_MAGISTRALA_B",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.9486,
+"ty": -0.3164,
+"off": -5.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486409,
+"lat": 43.8067684,
+"lon": 15.7009711,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"check_date:shelter": "2026-04-08",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Tisno - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_MAGISTRALA_C",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.5552,
+"ty": -0.8317,
+"off": -5.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486410,
+"lat": 43.7994185,
+"lon": 15.6424503,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tisno - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TISNO_CENTAR"
+},
+"_road": {
+"d": 2.4,
+"tx": -0.9953,
+"ty": 0.0973,
+"off": -2.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486411,
+"lat": 43.8289782,
+"lon": 15.6801011,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Groblje Pirovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GROBLJE_PIROVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5156,
+"ty": -0.8568,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486412,
+"lat": 43.8137797,
+"lon": 15.7120347,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dubrava kod Tisna",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DUBRAVA_KOD_TISNA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8328,
+"ty": 0.5536,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14473486413,
+"lat": 43.879407,
+"lon": 15.8590328,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kula Petković",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KULA_PETKOVIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.4988,
+"ty": 0.8667,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14473486414,
+"lat": 43.8960156,
+"lon": 15.8001064,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lađevci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LADEVCI_A"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.4317,
+"ty": 0.902,
+"off": -5.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486415,
+"lat": 43.8952408,
+"lon": 15.7996439,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lađevci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LADEVCI_B"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.2131,
+"ty": 0.977,
+"off": 4.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486416,
+"lat": 43.7530824,
+"lon": 15.8977273,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilice - Dubravski put",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILICE_DUBRAVSKI_PUT_B"
+},
+"_road": {
+"d": 3.2,
+"tx": 0.2687,
+"ty": 0.9632,
+"off": 3.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486417,
+"lat": 43.7591351,
+"lon": 15.9007026,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilice - poslovna zona",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILICE_POSLOVNA_ZONA_A"
+},
+"_road": {
+"d": 7.4,
+"tx": 0.3283,
+"ty": 0.9446,
+"off": -7.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486418,
+"lat": 43.7583414,
+"lon": 15.90016,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilice - poslovna zona",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILICE_POSLOVNA_ZONA_B"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.328,
+"ty": 0.9447,
+"off": 4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486419,
+"lat": 43.7644864,
+"lon": 15.9033531,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Novo Naselje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NOVO_NASELJE_B"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.6762,
+"ty": 0.7367,
+"off": 5.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486420,
+"lat": 43.7639933,
+"lon": 15.9030117,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Novo Naselje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NOVO_NASELJE_A"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.4418,
+"ty": 0.8971,
+"off": -5.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486421,
+"lat": 43.7691277,
+"lon": 15.9155178,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MIHALJEVICI_B"
+},
+"_road": {
+"d": 7.6,
+"tx": 0.9988,
+"ty": -0.0485,
+"off": 7.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486422,
+"lat": 43.768984,
+"lon": 15.9167212,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mihaljevići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MIHALJEVICI_A"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.9988,
+"ty": -0.0485,
+"off": -3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486423,
+"lat": 43.7707974,
+"lon": 15.9215854,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lugovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LUGOVICI_B"
+},
+"_road": {
+"d": 6.2,
+"tx": 0.7395,
+"ty": 0.6731,
+"off": 6.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486424,
+"lat": 43.7717465,
+"lon": 15.9225681,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lugovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LUGOVICI_A"
+},
+"_road": {
+"d": 5.4,
+"tx": 0.325,
+"ty": 0.9457,
+"off": -5.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486425,
+"lat": 43.779098,
+"lon": 15.9662175,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lozovac - Državna cesta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZOVAC_DRZAVNA_CESTA_A"
+},
+"_road": {
+"d": 4.1,
+"tx": -0.9893,
+"ty": -0.1456,
+"off": 4.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486426,
+"lat": 43.796585,
+"lon": 15.9674606,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lozovac - nacionalni park",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "LOZOVAC_NACIONALNI_PARK"
+},
+"_road": {
+"d": 2.2,
+"tx": -0.8691,
+"ty": 0.4946,
+"off": -2.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14473486427,
+"lat": 43.7900746,
+"lon": 15.9581703,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tromilja - Kalauzi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TROMILJA_KALAUZI_A"
+},
+"_road": {
+"d": 6.0,
+"tx": 0.7111,
+"ty": -0.7031,
+"off": 6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486428,
+"lat": 43.7889528,
+"lon": 15.959548,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tromilja - Kalauzi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TROMILJA_KALAUZI_B"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.711,
+"ty": -0.7032,
+"off": -4.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486429,
+"lat": 43.800167,
+"lon": 15.9431997,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Skočići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKOCICI_B"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.8277,
+"ty": -0.5612,
+"off": -6.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14473486430,
+"lat": 43.8517682,
+"lon": 15.9381592,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dubravice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DUBRAVICE_A"
+},
+"_road": {
+"d": 2.2,
+"tx": 0.2464,
+"ty": 0.9692,
+"off": -2.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486431,
+"lat": 43.8513338,
+"lon": 15.9379,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dubravice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DUBRAVICE_B"
+},
+"_road": {
+"d": 3.0,
+"tx": 0.3312,
+"ty": 0.9436,
+"off": 3.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486432,
+"lat": 43.8553169,
+"lon": 15.9407552,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Uzdaj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UZDAJ"
+},
+"_road": {
+"d": 11.2,
+"tx": 0.4547,
+"ty": -0.8906,
+"off": 11.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14473486447,
+"lat": 43.84784,
+"lon": 15.9562456,
+"timestamp": "2026-12-09T22:44:40Z",
+"version": 1,
+"changeset": 193081672,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Graovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRAOVO"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.7944,
+"ty": -0.6074,
+"off": 5.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14482244007,
+"lat": 43.9236167,
+"lon": 15.969009,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Verovići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VEROVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3067,
+"ty": -0.9518,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14482244008,
+"lat": 43.8944891,
+"lon": 15.9437568,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rupe - pošta",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUPE_POSTA"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7977,
+"ty": 0.603,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14482244015,
+"lat": 43.8622891,
+"lon": 15.7803054,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dragišići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRAGISICI_B"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.6881,
+"ty": 0.7256,
+"off": 3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244016,
+"lat": 43.8615967,
+"lon": 15.7813423,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dragišići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRAGISICI_A"
+},
+"_road": {
+"d": 3.8,
+"tx": -0.6881,
+"ty": 0.7256,
+"off": -3.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244017,
+"lat": 43.8924694,
+"lon": 15.7680794,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Čista Velika",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CISTA_VELIKA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.7374,
+"ty": -0.6754,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244018,
+"lat": 43.7952143,
+"lon": 16.0294759,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Goriš - raskrižje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORIS_RASKRIZJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.409,
+"ty": -0.9125,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244019,
+"lat": 43.7732503,
+"lon": 16.041114,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tucak",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TUCAK_B"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.8549,
+"ty": -0.5187,
+"off": 3.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244020,
+"lat": 43.7728074,
+"lon": 16.0418882,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tucak",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TUCAK_A"
+},
+"_road": {
+"d": 5.9,
+"tx": 0.8549,
+"ty": -0.5187,
+"off": -5.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244021,
+"lat": 43.7716251,
+"lon": 16.0447899,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rudani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUDANI_B"
+},
+"_road": {
+"d": 3.2,
+"tx": 0.8549,
+"ty": -0.5187,
+"off": 3.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244022,
+"lat": 43.7712184,
+"lon": 16.0455043,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rudani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RUDANI_A"
+},
+"_road": {
+"d": 4.8,
+"tx": 0.8408,
+"ty": -0.5413,
+"off": -4.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244023,
+"lat": 43.767041,
+"lon": 16.0550611,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Radonić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RADONIC_B"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.8736,
+"ty": -0.4866,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244024,
+"lat": 43.7663009,
+"lon": 16.0566519,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Radonić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RADONIC_A"
+},
+"_road": {
+"d": 3.9,
+"tx": 0.8644,
+"ty": -0.5028,
+"off": -3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244025,
+"lat": 43.7624005,
+"lon": 16.0660897,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nakići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NAKICI_B"
+},
+"_road": {
+"d": 4.1,
+"tx": 0.8723,
+"ty": -0.4891,
+"off": 4.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244026,
+"lat": 43.7616873,
+"lon": 16.0675557,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nakići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NAKICI_A"
+},
+"_road": {
+"d": 7.1,
+"tx": 0.8722,
+"ty": -0.4891,
+"off": -7.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244027,
+"lat": 43.7634867,
+"lon": 16.0724897,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nakići Gornji",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NAKICI_GORNJI_B"
+},
+"_road": {
+"d": 8.7,
+"tx": 0.5369,
+"ty": 0.8436,
+"off": 8.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244028,
+"lat": 43.7629963,
+"lon": 16.0724095,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nakići Gornji",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NAKICI_GORNJI_A"
+},
+"_road": {
+"d": 6.4,
+"tx": 0.3659,
+"ty": 0.9306,
+"off": -6.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244036,
+"lat": 43.738915,
+"lon": 16.1861614,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Unešić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UNESIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6571,
+"ty": 0.7538,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244037,
+"lat": 43.7962666,
+"lon": 16.1648019,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Sedramić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SEDRAMIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.054,
+"ty": -0.9985,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244038,
+"lat": 43.7577989,
+"lon": 15.9127834,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilice - Podlukovnik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILICE_PODLUKOVNIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.705,
+"ty": -0.7092,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14482244039,
+"lat": 43.7762364,
+"lon": 15.9066478,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ćaleta-Cari",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CALETA_CARI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3366,
+"ty": 0.9416,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14482244040,
+"lat": 43.7823677,
+"lon": 15.9963745,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Koštani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOSTANI_B"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.9998,
+"ty": -0.0206,
+"off": -3.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244041,
+"lat": 43.7822671,
+"lon": 15.9978156,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Koštani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOSTANI_A"
+},
+"_road": {
+"d": 6.2,
+"tx": -1.0,
+"ty": -0.001,
+"off": 6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244042,
+"lat": 43.7822541,
+"lon": 16.0188027,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Konjevrate",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KONJEVRATE_B"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.9702,
+"ty": -0.2425,
+"off": -5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244043,
+"lat": 43.7831995,
+"lon": 16.0203046,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Konjevrate",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KONJEVRATE_A"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.5117,
+"ty": -0.8591,
+"off": 5.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244044,
+"lat": 43.8760409,
+"lon": 16.2003325,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Siverić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIVERIC_A"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.5398,
+"ty": -0.8418,
+"off": 5.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244045,
+"lat": 43.8746373,
+"lon": 16.1986387,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Siverić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIVERIC_B"
+},
+"_road": {
+"d": 6.9,
+"tx": -0.6074,
+"ty": -0.7944,
+"off": -6.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244046,
+"lat": 43.892927,
+"lon": 16.2095496,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tepljuh",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TEPLJUH"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.37,
+"ty": 0.929,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244047,
+"lat": 44.0028674,
+"lon": 16.2015736,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Polje (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3522,
+"ty": -0.9359,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244057,
+"lat": 44.0095647,
+"lon": 16.1935346,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vrbnik - groblje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VRBNIK_GROBLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9945,
+"ty": -0.1051,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244058,
+"lat": 44.0145841,
+"lon": 16.1971116,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vrbnik - Konj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "VRBNIK_KONJ"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2495,
+"ty": -0.9684,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244059,
+"lat": 44.0482374,
+"lon": 16.202249,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - SSŠ",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_SSS_A"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.5802,
+"ty": -0.8144,
+"off": 4.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244060,
+"lat": 44.047823,
+"lon": 16.2016832,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - SSŠ",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_SSS_B"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.5769,
+"ty": -0.8168,
+"off": -5.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244062,
+"lat": 43.7503109,
+"lon": 16.1257437,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Podumci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PODUMCI_B"
+},
+"_road": {
+"d": 6.7,
+"tx": 0.9387,
+"ty": -0.3446,
+"off": 6.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244063,
+"lat": 43.7505585,
+"lon": 16.1243621,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Podumci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PODUMCI_A"
+},
+"_road": {
+"d": 7.0,
+"tx": 0.933,
+"ty": -0.36,
+"off": -7.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244064,
+"lat": 43.7393398,
+"lon": 16.1657606,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Škoprci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SKOPRCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9554,
+"ty": 0.2953,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244065,
+"lat": 43.7431351,
+"lon": 16.1461503,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Unešić - Čulari",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UNESIC_CULARI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9593,
+"ty": -0.2822,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244066,
+"lat": 43.7408174,
+"lon": 16.1758616,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Babići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BABICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.763,
+"ty": -0.6464,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244067,
+"lat": 43.7214624,
+"lon": 16.1989152,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Crkva Sv. Marija",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CRKVA_SV_MARIJA_A"
+},
+"_road": {
+"d": 5.9,
+"tx": 0.3963,
+"ty": -0.9181,
+"off": -5.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244068,
+"lat": 43.7199501,
+"lon": 16.1993422,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Crkva Sv. Marija",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CRKVA_SV_MARIJA_B"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.0907,
+"ty": -0.9959,
+"off": 3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244069,
+"lat": 43.7032554,
+"lon": 16.1798074,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Cera",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CERA_B"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.9662,
+"ty": -0.2579,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244070,
+"lat": 43.7024063,
+"lon": 16.17812,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Cera",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CERA_A"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.7161,
+"ty": -0.698,
+"off": -4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244071,
+"lat": 43.7073009,
+"lon": 16.1541601,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Koprno - crkva",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOPRNO_CRKVA"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.9632,
+"ty": -0.2687,
+"off": 5.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14482244072,
+"lat": 43.7276385,
+"lon": 16.2124541,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nevest - Zelembabe",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "NEVEST_ZELEMBABE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9619,
+"ty": -0.2732,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244073,
+"lat": 43.7131152,
+"lon": 16.2590294,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gornje Utore",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GORNJE_UTORE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9436,
+"ty": -0.331,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244074,
+"lat": 43.6302322,
+"lon": 15.9524494,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šparadići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SPARADICI"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.9605,
+"ty": 0.2782,
+"off": -6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244075,
+"lat": 43.6298754,
+"lon": 15.9533818,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šparadići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SPARADICI"
+},
+"_road": {
+"d": 6.6,
+"tx": -0.9319,
+"ty": 0.3628,
+"off": 6.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244076,
+"lat": 43.5548594,
+"lon": 15.9592294,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zečevo Rogozničko - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZECEVO_ROGOZNICKO_MAGISTRALA_B"
+},
+"_road": {
+"d": 5.9,
+"tx": 0.2388,
+"ty": -0.9711,
+"off": 5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244077,
+"lat": 43.5526191,
+"lon": 15.9598571,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zečevo Rogozničko - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZECEVO_ROGOZNICKO_MAGISTRALA_A"
+},
+"_road": {
+"d": 6.2,
+"tx": 0.5272,
+"ty": -0.8498,
+"off": -6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244078,
+"lat": 43.54056,
+"lon": 15.9683311,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rogoznica - magistrala",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ROGOZNICA_MAGISTRALA_A"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.5071,
+"ty": -0.8619,
+"off": -5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244079,
+"lat": 43.5392658,
+"lon": 15.9940871,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Čelina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CELINA_A"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.9099,
+"ty": -0.4149,
+"off": -5.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244080,
+"lat": 43.538826,
+"lon": 15.9957348,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Čelina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CELINA_B"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.9099,
+"ty": -0.4149,
+"off": 5.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14482244081,
+"lat": 43.5300505,
+"lon": 16.0268828,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Podorljak",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PODORLJAK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.1122,
+"ty": -0.9937,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244082,
+"lat": 43.509873,
+"lon": 15.9797365,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ražanj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RAZANJ"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.919,
+"ty": -0.3942,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14482244091,
+"lat": 43.6132578,
+"lon": 15.9656071,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Tribežić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "TRIBEZIC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7201,
+"ty": -0.6939,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14482244092,
+"lat": 43.5985511,
+"lon": 15.9566011,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Prhovo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PRHOVO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.0575,
+"ty": 0.9983,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14482244093,
+"lat": 43.5924762,
+"lon": 15.9579278,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bilini",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BILINI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.3036,
+"ty": 0.9528,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14482244094,
+"lat": 43.5797592,
+"lon": 15.9626318,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šarića Kapela",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SARICA_KAPELA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0555,
+"ty": 0.9985,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14482244096,
+"lat": 43.5953997,
+"lon": 16.013659,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Široke",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SIROKE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8323,
+"ty": 0.5544,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14482244097,
+"lat": 43.6101589,
+"lon": 15.9949697,
+"timestamp": "2026-12-11T21:11:12Z",
+"version": 1,
+"changeset": 193171596,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gašperovi (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GASPEROVI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.8656,
+"ty": 0.5007,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376330,
+"lat": 43.9250068,
+"lon": 16.1083885,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Razvođe",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RAZVODE_B"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.6181,
+"ty": -0.7861,
+"off": -5.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376331,
+"lat": 43.9244121,
+"lon": 16.1091981,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Razvođe",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RAZVODE_A"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.6181,
+"ty": -0.7861,
+"off": 4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376332,
+"lat": 43.9523197,
+"lon": 16.0820712,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dizdari",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DIZDARI_B"
+},
+"_road": {
+"d": 6.4,
+"tx": -0.3651,
+"ty": -0.931,
+"off": -6.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376333,
+"lat": 43.9517088,
+"lon": 16.082515,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dizdari",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DIZDARI_A"
+},
+"_road": {
+"d": 7.8,
+"tx": 0.1861,
+"ty": -0.9825,
+"off": 7.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376334,
+"lat": 43.9603641,
+"lon": 16.0795679,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oklaj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OKLAJ_A"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.5825,
+"ty": -0.8129,
+"off": 3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376335,
+"lat": 43.9610792,
+"lon": 16.0787446,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Oklaj",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OKLAJ_B"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.557,
+"ty": -0.8305,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376336,
+"lat": 43.8552466,
+"lon": 16.0708755,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kaočine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KAOCINE"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.533,
+"ty": -0.8461,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376337,
+"lat": 43.8490111,
+"lon": 16.0352611,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ključ",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KLJUC_A"
+},
+"_road": {
+"d": 6.0,
+"tx": 0.9809,
+"ty": -0.1945,
+"off": 6.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376338,
+"lat": 43.8490672,
+"lon": 16.034186,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ključ",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KLJUC_B"
+},
+"_road": {
+"d": 3.9,
+"tx": 0.9858,
+"ty": -0.1682,
+"off": -3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376339,
+"lat": 43.8519127,
+"lon": 16.0171392,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Drinovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DRINOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.924,
+"ty": -0.3825,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376340,
+"lat": 43.8700076,
+"lon": 16.011759,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Brištane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRISTANE_B"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.7043,
+"ty": 0.7099,
+"off": 5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376341,
+"lat": 43.8692007,
+"lon": 16.0108163,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Brištane",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRISTANE_A"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.7129,
+"ty": 0.7013,
+"off": -4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376344,
+"lat": 44.0398463,
+"lon": 16.2031538,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - Tvik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_TVIK_A"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.9018,
+"ty": -0.4321,
+"off": -4.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376345,
+"lat": 44.0395554,
+"lon": 16.2042377,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Knin - Tvik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KNIN_TVIK_B"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.8977,
+"ty": -0.4406,
+"off": 5.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376346,
+"lat": 44.0447441,
+"lon": 16.2150514,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Preparandija",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PREPARANDIJA"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.8634,
+"ty": -0.5046,
+"off": -3.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376347,
+"lat": 44.0405722,
+"lon": 16.208096,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "4. gardijske brigade",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "4_GARDIJSKE_BRIGADE"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.1908,
+"ty": 0.9816,
+"off": -4.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376348,
+"lat": 44.0421422,
+"lon": 16.226047,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kovačić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOVACIC_B"
+},
+"_road": {
+"d": 8.3,
+"tx": 0.0783,
+"ty": -0.9969,
+"off": 8.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376349,
+"lat": 44.0414328,
+"lon": 16.2261561,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kovačić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOVACIC_A"
+},
+"_road": {
+"d": 6.0,
+"tx": 0.402,
+"ty": -0.9156,
+"off": -6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376351,
+"lat": 44.0091069,
+"lon": 16.2235042,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Jaramazi",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "JARAMAZI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.0554,
+"ty": -0.9985,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376352,
+"lat": 43.9461841,
+"lon": 16.2475983,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Markovac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MARKOVAC"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5939,
+"ty": -0.8046,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376353,
+"lat": 43.941038,
+"lon": 16.2045458,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Uzdolje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UZDOLJE_B"
+},
+"_road": {
+"d": 5.8,
+"tx": 0.258,
+"ty": 0.9661,
+"off": -5.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376354,
+"lat": 43.9404544,
+"lon": 16.2041635,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Uzdolje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "UZDOLJE_A"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.3244,
+"ty": 0.9459,
+"off": 4.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376356,
+"lat": 44.0510203,
+"lon": 16.18591,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Žagrović",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ZAGROVIC_A"
+},
+"_road": {
+"d": 7.8,
+"tx": 0.0661,
+"ty": 0.9978,
+"off": 7.8,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14493376357,
+"lat": 43.9821986,
+"lon": 15.9673441,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kistanje II",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KISTANJE_II_A"
+},
+"_road": {
+"d": 7.6,
+"tx": 0.9099,
+"ty": 0.4148,
+"off": 7.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376358,
+"lat": 43.9802888,
+"lon": 15.9604172,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kistanje I",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KISTANJE_I_B"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.9042,
+"ty": 0.4272,
+"off": 5.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376359,
+"lat": 43.9861774,
+"lon": 15.8233401,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gošić (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOSIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8651,
+"ty": -0.5015,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376360,
+"lat": 44.0732737,
+"lon": 15.8387529,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Parčić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PARCIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6953,
+"ty": -0.7187,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376361,
+"lat": 44.0288437,
+"lon": 15.906305,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kolašac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOLASAC_A"
+},
+"_road": {
+"d": 4.6,
+"tx": -0.287,
+"ty": -0.9579,
+"off": 4.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376362,
+"lat": 44.0276108,
+"lon": 15.905419,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kolašac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOLASAC_B"
+},
+"_road": {
+"d": 5.0,
+"tx": -0.1815,
+"ty": -0.9834,
+"off": -5.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376363,
+"lat": 44.0614326,
+"lon": 15.9313446,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dobrote",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOBROTE_B"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.6756,
+"ty": -0.7373,
+"off": -4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376364,
+"lat": 44.0607495,
+"lon": 15.9307239,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dobrote",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "DOBROTE_A"
+},
+"_road": {
+"d": 7.7,
+"tx": -0.6482,
+"ty": -0.7615,
+"off": 7.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376365,
+"lat": 44.1076745,
+"lon": 15.9416781,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ervenik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "ERVENIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8669,
+"ty": -0.4984,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376366,
+"lat": 43.8441046,
+"lon": 16.2593862,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Otavice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTAVICE_A"
+},
+"_road": {
+"d": 3.3,
+"tx": 0.5943,
+"ty": -0.8042,
+"off": -3.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376367,
+"lat": 43.8444127,
+"lon": 16.2587234,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Otavice",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OTAVICE_B"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.7869,
+"ty": 0.617,
+"off": -3.8,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14493376368,
+"lat": 43.8233237,
+"lon": 16.276854,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gradac",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GRADAC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5467,
+"ty": -0.8374,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376369,
+"lat": 44.0199544,
+"lon": 16.2097954,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Potkonje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POTKONJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3549,
+"ty": 0.9349,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14493376371,
+"lat": 43.9825035,
+"lon": 16.1168657,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bobodol",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BOBODOL"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.7562,
+"ty": -0.6543,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376372,
+"lat": 43.9703352,
+"lon": 16.0933777,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Suknovci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SUKNOVCI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.9079,
+"ty": -0.4193,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376375,
+"lat": 44.0693679,
+"lon": 16.1996085,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Raškovići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RASKOVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.5076,
+"ty": -0.8616,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376376,
+"lat": 44.086507,
+"lon": 16.2024269,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Opačića vrelo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OPACICA_VRELO"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.245,
+"ty": -0.9695,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14493376378,
+"lat": 44.0595427,
+"lon": 16.1781824,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stara Straža",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STARA_STRAZA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9813,
+"ty": -0.1922,
+"off": 0.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376379,
+"lat": 44.0808474,
+"lon": 16.1109215,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Markoši",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MARKOSI_B"
+},
+"_road": {
+"d": 6.9,
+"tx": 0.8519,
+"ty": -0.5237,
+"off": 6.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376380,
+"lat": 44.0799642,
+"lon": 16.112538,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Markoši",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MARKOSI_A"
+},
+"_road": {
+"d": 7.5,
+"tx": 0.8468,
+"ty": -0.5319,
+"off": -7.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376382,
+"lat": 44.0563679,
+"lon": 16.129692,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Očestovo - Vukojevići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "OCESTOVO_VUKOJEVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.741,
+"ty": -0.6715,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14493376383,
+"lat": 44.0764672,
+"lon": 16.2191758,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šegotino vrelo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SEGOTINO_VRELO_A"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.0533,
+"ty": -0.9986,
+"off": 5.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376384,
+"lat": 44.07611,
+"lon": 16.2190095,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Šegotino vrelo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SEGOTINO_VRELO_B"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.176,
+"ty": -0.9844,
+"off": -5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376385,
+"lat": 44.0917071,
+"lon": 16.2297012,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kesići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KESICI_A"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.16,
+"ty": -0.9871,
+"off": 3.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376386,
+"lat": 44.0912015,
+"lon": 16.228978,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kesići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KESICI_B"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.8226,
+"ty": -0.5687,
+"off": -6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376389,
+"lat": 44.1057285,
+"lon": 16.2102106,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rončevići (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "RONCEVICI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.3602,
+"ty": 0.9329,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14493376390,
+"lat": 44.1028401,
+"lon": 16.2164516,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Golubić",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOLUBIC"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9045,
+"ty": -0.4265,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14493376394,
+"lat": 44.0971463,
+"lon": 16.2172878,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Golubić - Novo naselje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOLUBIC_NOVO_NASELJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6278,
+"ty": 0.7784,
+"off": 0.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14493376395,
+"lat": 44.0538592,
+"lon": 16.0615985,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Groblje Ervenik",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GROBLJE_ERVENIK"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.5896,
+"ty": -0.8077,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493376396,
+"lat": 44.0811965,
+"lon": 16.0455571,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mokro Polje",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MOKRO_POLJE"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9289,
+"ty": -0.3702,
+"off": 0.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14493376397,
+"lat": 44.0852089,
+"lon": 15.9594029,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kovačević - mjesto",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KOVACEVIC_MJESTO"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.6335,
+"ty": -0.7737,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14493376398,
+"lat": 44.1105545,
+"lon": 16.2290121,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Golubić Kapela",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOLUBIC_KAPELA_A"
+},
+"_road": {
+"d": 7.4,
+"tx": 0.1015,
+"ty": -0.9948,
+"off": 7.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376399,
+"lat": 44.1119673,
+"lon": 16.2289237,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Golubić Kapela",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "GOLUBIC_KAPELA_B"
+},
+"_road": {
+"d": 7.2,
+"tx": -0.5568,
+"ty": -0.8307,
+"off": -7.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493376400,
+"lat": 44.1492736,
+"lon": 16.2577598,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Surdup",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SURDUP_B"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.5923,
+"ty": -0.8057,
+"off": -6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493403501,
+"lat": 44.1484309,
+"lon": 16.2570819,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Surdup",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "SURDUP_A"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.5923,
+"ty": -0.8057,
+"off": 5.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493403502,
+"lat": 44.1672313,
+"lon": 16.2597204,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Strmica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STRMICA_B"
+},
+"_road": {
+"d": 4.5,
+"tx": -0.0398,
+"ty": -0.9992,
+"off": -4.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493403503,
+"lat": 44.1678266,
+"lon": 16.2600325,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 1,
+"changeset": 193346494,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Strmica",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STRMICA_A"
+},
+"_road": {
+"d": 6.5,
+"tx": -0.3357,
+"ty": -0.942,
+"off": 6.5,
+"highway": "primary"
+}
+}
+]
+}
