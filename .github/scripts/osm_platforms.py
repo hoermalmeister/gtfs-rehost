@@ -111,11 +111,20 @@ class Platforms:
         for n in nodes.values():
             byref[n["tags"]["ref"]].append(n)
         ndup = 0
+        # feed.json "osm_twin_m": max. distance of such copies; default: 200 m when one of them was
+        # edited since (a higher version), else 30 m.  Feeds whose platform pairs share one ref
+        # (ŠIKBus) set a few metres, so that the pairs stay two platforms.
+        try:
+            with open(os.path.join(feed, "feed.json"), encoding="utf-8") as f:
+                twin_m = json.load(f).get("osm_twin_m")
+        except (OSError, ValueError):
+            twin_m = None
         for ref, ns in byref.items():
             ns.sort(key=lambda n: (-n.get("version", 1), n["id"]))
             for n in ns[1:]:
                 d = dist(xy(ns[0]), xy(n))
-                if d <= (200 if ns[0].get("version", 1) > n.get("version", 1) else 30):
+                lim = twin_m if twin_m is not None else (200 if ns[0].get("version", 1) > n.get("version", 1) else 30)
+                if d <= lim:
                     self.twin[n["id"]] = ns[0]["id"]
                     ndup += 1
         for t in self.twin:

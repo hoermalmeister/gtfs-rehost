@@ -1,0 +1,413 @@
+route_id,service_id,trip_id,trip_headsign,direction_id
+51,RG,51-0-0530,Murter,0
+51,RG,51-0-0625,Sovlje,0
+51,RG,51-0-0720,Vodice AK,0
+51,SG,51-0-0810,Vodice AK,0
+51,NG,51-0-0830,Vodice AK,0
+51,RG,51-0-0900,Murter,0
+51,RG,51-0-0930,Vodice AK,0
+51,SG,51-0-0930-2,Sovlje,0
+51,NG,51-0-1050,Murter,0
+51,RG,51-0-1050-2,Murter,0
+51,SG,51-0-1050-3,Murter,0
+51,RG,51-0-1225,Sovlje,0
+51,RG,51-0-1415,Sovlje,0
+51,NG,51-0-1510,Sovlje,0
+51,RG,51-0-1510-2,Murter,0
+51,SG,51-0-1510-3,Sovlje,0
+51,RG,51-0-1830,Murter,0
+51,NG,51-0-2000,Murter,0
+51,SG,51-0-2000-2,Murter,0
+51,RG,51-0-2015,Sovlje,0
+51,RG,51-1-0520,Šibenik,1
+51,SG,51-1-0640,Šibenik,1
+51,RG,51-1-0700,Šibenik,1
+51,RG,51-1-0800,Šibenik,1
+51,NG,51-1-0840,Šibenik,1
+51,SG,51-1-0840-2,Šibenik,1
+51,NG,51-1-0900,Šibenik,1
+51,RG,51-1-1000,Šibenik,1
+51,SG,51-1-1010,Šibenik,1
+51,RG,51-1-1020,Šibenik,1
+51,NG,51-1-1230,Šibenik,1
+51,SG,51-1-1230-2,Šibenik,1
+51,RG,51-1-1300,Šibenik,1
+51,RG,51-1-1645,Šibenik,1
+51,NG,51-1-1840,Šibenik,1
+51,RG,51-1-1900,Šibenik,1
+51,SG,51-1-1910,Šibenik,1
+51,RG,51-1-2050,Šibenik,1
+51,SG,51-1-2110,Šibenik,1
+51A,RG,51A-0-1415,Murter,0
+51A,RG,51A-0-1610,Murter,0
+51A,RG,51A-0-2025,Murter,0
+51A,RG,51A-1-0640,Šibenik,1
+51A,RG,51A-1-1220,Šibenik,1
+51A,RG,51A-1-1505,Šibenik,1
+51A,RG,51A-1-1710,Šibenik,1
+51A,RG,51A-1-2125,Šibenik,1
+52,RG,52-0-0530,Dubrava kod Tisna,0
+52,RG,52-0-1130,Dubrava kod Tisna,0
+52,NG,52-0-1200,Dubrava kod Tisna,0
+52,RG,52-0-1415,Dubrava kod Tisna,0
+52,RG,52-0-1510,Dubrava kod Tisna,0
+52,SG,52-0-1515,Dubrava kod Tisna,0
+52,RG,52-0-2015,Dubrava kod Tisna,0
+52,RG,52-1-0540,Šibenik,1
+52,SG,52-1-0540-2,Šibenik,1
+52,RG,52-1-0640,Šibenik,1
+52,NG,52-1-0715,Šibenik,1
+52,RG,52-1-1240,Šibenik,1
+52,RG,52-1-1515,Šibenik,1
+52,RG,52-1-1700,Šibenik,1
+53,RG,53-0-1050,Bribirske Mostine,0
+53,SG,53-0-1410,Bribirske Mostine,0
+53,RG,53-0-1450,Bribirske Mostine,0
+53,RG,53-0-1600,Bribirske Mostine,0
+53,NG,53-0-1730,Bribirske Mostine,0
+53,RG,53-0-2050,Bribirske Mostine,0
+53,RG,53-1-0450,Skradin,1
+53,RG,53-1-0603,Skradin,1
+53,SG,53-1-1127,Skradin,1
+53,NG,53-1-1200,Skradin,1
+53,RG,53-1-1203,Skradin,1
+53,RG,53-1-1403,Skradin,1
+53,RG,53-1-1738,Skradin,1
+54,NG,54-0-0900,Skradin,0
+54,RG,54-0-0900-2,Skradin,0
+54,SG,54-0-0900-3,Skradin,0
+54,RG,54-0-1000,Roški slap,0
+54,SG,54-0-1000-2,Varivode,0
+54,NG,54-0-1100,Skradin,0
+54,RG,54-0-1100-2,Skradin,0
+54,SG,54-0-1100-3,Skradin,0
+54,NG,54-0-1300,Skradin,0
+54,RG,54-0-1300-2,Skradin,0
+54,SG,54-0-1300-3,Skradin,0
+54,NG,54-0-1400,Skradin,0
+54,RG,54-0-1415,Roški slap,0
+54,NG,54-0-1510,Varivode,0
+54,SG,54-0-1510-2,Varivode,0
+54,RG,54-0-1520,Varivode,0
+54,SG,54-0-1600,Skradin,0
+54,NG,54-0-1800,Skradin,0
+54,SG,54-0-1800-2,Skradin,0
+54,RG,54-0-2015,Roški slap,0
+54,RG,54-1-0510,Šibenik,1
+54,RG,54-1-0550,Šibenik,1
+54,RG,54-1-1000,Šibenik,1
+54,NG,54-1-1010,Šibenik,1
+54,SG,54-1-1010-2,Šibenik,1
+54,RG,54-1-1150,Šibenik,1
+54,RG,54-1-1200,Šibenik,1
+54,NG,54-1-1210,Šibenik,1
+54,NG,54-1-1210-2,Šibenik,1
+54,SG,54-1-1210-3,Šibenik,1
+54,SG,54-1-1210-4,Šibenik,1
+54,RG,54-1-1400,Šibenik,1
+54,NG,54-1-1410,Šibenik,1
+54,SG,54-1-1410-2,Šibenik,1
+54,NG,54-1-1510,Šibenik,1
+54,SG,54-1-1710,Šibenik,1
+54,SG,54-1-1750,Šibenik,1
+54,RG,54-1-1830,Šibenik,1
+54,NG,54-1-1930,Šibenik,1
+54,SG,54-1-1930-2,Šibenik,1
+55,RG,55-0-1055,Kistanje I,0
+55,RG,55-0-1415,Kistanje I,0
+55,RG,55-0-1520,Kistanje I,0
+55,SG,55-0-1520-2,Kistanje I,0
+55,RG,55-0-2015,Kistanje I,0
+55,RG,55-1-0540,Šibenik,1
+55,RG,55-1-0640,Šibenik,1
+55,SG,55-1-0835,Šibenik,1
+55,RG,55-1-1230,Šibenik,1
+55,RG,55-1-1723,Šibenik,1
+56,RG,56-0-0636,Drniš,0
+56,SG,56-0-0815,Drniš,0
+56,RG,56-0-1225,Drniš,0
+56,SG,56-0-1345,Drniš,0
+56,RG,56-0-1407,Drniš,0
+56,RG,56-0-2002,Drniš,0
+56,RG,56-1-0612,Drniš,1
+56,SG,56-1-1000,Drniš,1
+56,RG,56-1-1212,Drniš,1
+56,RG,56-1-1409,Drniš,1
+56,SG,56-1-1510,Drniš,1
+56,RG,56-1-2009,Drniš,1
+57,RG,57-0-0540,Šibenik,0
+57,RG,57-0-0640,Šibenik,0
+57,NG,57-0-0900,Šibenik,0
+57,RG,57-0-0954,Šibenik,0
+57,SG,57-0-1000,Šibenik,0
+57,RG,57-0-1240,Šibenik,0
+57,NG,57-0-1315,Šibenik,0
+57,RG,57-0-1415,Šibenik,0
+57,SG,57-0-1515,Šibenik,0
+57,RG,57-0-1520,Šibenik,0
+57,SG,57-0-2010,Šibenik,0
+57,RG,57-0-2015,Šibenik,0
+58,RG,58-0-0515,Knin,0
+58,RG,58-0-0630,Knin - SSŠ,0
+58,SG,58-0-0800,Knin,0
+58,RG,58-0-0830,Knin,0
+58,NG,58-0-1030,Knin,0
+58,RG,58-0-1030-2,Knin,0
+58,SG,58-0-1220,Knin,0
+58,RG,58-0-1230,Knin,0
+58,RG,58-0-1415,Knin,0
+58,RG,58-0-1415-2,Knin,0
+58,RG,58-0-1520,Knin,0
+58,SG,58-0-1520-2,Knin,0
+58,NG,58-0-1720,Knin,0
+58,SG,58-0-1720-2,Knin,0
+58,SG,58-0-2010,Knin,0
+58,RG,58-0-2015,Knin,0
+58,NG,58-0-2030,Knin,0
+58,RG,58-0-2130,Knin,0
+58,RG,58-1-0530,Šibenik,1
+58,SG,58-1-0530-2,Šibenik,1
+58,RG,58-1-0635,Šibenik,1
+58,RG,58-1-1020,Šibenik,1
+58,RG,58-1-1110,Drniš,1
+58,SG,58-1-1130,Šibenik,1
+58,NG,58-1-1230,Šibenik,1
+58,RG,58-1-1230-2,Šibenik,1
+58,RG,58-1-1425,Šibenik,1
+58,RG,58-1-1500,Drniš,1
+58,SG,58-1-1530,Šibenik,1
+58,RG,58-1-1540,Šibenik,1
+58,RG,58-1-1630,Šibenik,1
+58,NG,58-1-1710,Šibenik,1
+58,SG,58-1-1730,Šibenik,1
+58,SG,58-1-1930,Šibenik,1
+58,NG,58-1-2030,Šibenik,1
+58,RG,58-1-2030-2,Šibenik,1
+59,RG,59-0-0537,Gornje Utore,0
+59,SG,59-0-1000,Sedramić,0
+59,RG,59-0-1137,Gornje Utore,0
+59,RG,59-0-1420,Gornje Utore,0
+59,RG,59-0-2015,Gornje Utore,0
+59,RG,59-1-0625,Šibenik,1
+59,RG,59-1-1226,Šibenik,1
+59,SG,59-1-1230,Šibenik,1
+59,RG,59-1-1530,Šibenik,1
+59,RG,59-1-2121,Šibenik,1
+60,RG,60-0-0610,Rogoznica,0
+60,NG,60-0-1000,Rogoznica,0
+60,SG,60-0-1000-2,Rogoznica,0
+60,RG,60-0-1030,Rogoznica,0
+60,RG,60-0-1240,Rogoznica,0
+60,RG,60-0-1420,Rogoznica,0
+60,RG,60-0-1520,Rogoznica,0
+60,SG,60-0-1520-2,Rogoznica,0
+60,NG,60-0-1545,Rogoznica,0
+60,NG,60-0-1910,Rogoznica,0
+60,RG,60-0-2015,Rogoznica,0
+60,SG,60-0-2220,Rogoznica,0
+60,RG,60-1-0530,Šibenik,1
+60,SG,60-1-0600,Šibenik,1
+60,RG,60-1-0650,Šibenik,1
+60,NG,60-1-0900,Šibenik,1
+60,SG,60-1-1100,Šibenik,1
+60,RG,60-1-1250,Šibenik,1
+60,RG,60-1-1430,Šibenik,1
+60,NG,60-1-1450,Šibenik,1
+60,RG,60-1-1610,Šibenik,1
+60,SG,60-1-1910,Šibenik,1
+60,NG,60-1-1950,Šibenik,1
+60,RG,60-1-2100,Šibenik,1
+61,SG,61-0-0525,Grebaštica - centar,0
+61,RG,61-0-0625,Grebaštica - centar,0
+61,RG,61-0-1055,Grebaštica - centar,0
+61,RG,61-0-1205,Grebaštica - centar,0
+61,RG,61-0-1440,Grebaštica - centar,0
+61,RG,61-0-1550,Grebaštica - centar,0
+61,SG,61-0-1550-2,Grebaštica - centar,0
+61,RG,61-0-2035,Grebaštica - centar,0
+62,RG,62-0-0440,Rogoznica,0
+62,SG,62-0-0500,Rogoznica,0
+62,RG,62-0-0600,Rogoznica,0
+62,RG,62-0-1200,Rogoznica,0
+62,RG,62-0-1700,Rogoznica,0
+62,RG,62-1-1107,Ložnice,1
+62,RG,62-1-1500,Ložnice,1
+62,SG,62-1-1600,Ložnice,1
+62,RG,62-1-1605,Ložnice,1
+62,RG,62-1-2100,Ložnice,1
+63,RG,63-0-0610,Oklaj,0
+63,SG,63-0-1145,Puljane,0
+63,RG,63-0-1210,Puljane,0
+63,RG,63-0-1410,Puljane,0
+63,RG,63-0-1510,Puljane,0
+63,RG,63-0-2010,Puljane,0
+63,RG,63-1-0610,Drniš,1
+63,RG,63-1-0715,Drniš,1
+63,SG,63-1-0715-2,Drniš,1
+63,RG,63-1-1210,Drniš,1
+63,RG,63-1-1300,Drniš,1
+63,RG,63-1-1500,Drniš,1
+63,RG,63-1-1640,Drniš,1
+64,RG,64-0-1015,Oklaj,0
+64,RG,64-0-1415,Razvođe,0
+64,1G,64-0-1515,Zelići,0
+64,2345G,64-0-1515-2,Oklaj,0
+64,SG,64-0-1515-3,Oklaj,0
+64,RG,64-0-2015,Razvođe,0
+64,1G,64-1-0455,Šibenik,1
+64,2345G,64-1-0525,Šibenik,1
+64,SG,64-1-0525-2,Šibenik,1
+64,RG,64-1-0631,Šibenik,1
+64,RG,64-1-1226,Šibenik,1
+64,RG,64-1-1610,Šibenik,1
+65,RG,65-0-0630,Uzdolje,0
+65,RG,65-0-0800,Uzdolje - skretanje Biočić,0
+65,RG,65-0-1110,Uzdolje,0
+65,RG,65-0-1230,Uzdolje,0
+65,SG,65-0-1245,Uzdolje - skretanje Biočić,0
+65,RG,65-0-1415,Uzdolje,0
+65,RG,65-0-1545,Uzdolje,0
+65,RG,65-0-2000,Uzdolje,0
+65,RG,65-1-0540,Knin,1
+65,SG,65-1-0640,Knin,1
+65,RG,65-1-0715,Knin,1
+65,RG,65-1-0845,Knin,1
+65,RG,65-1-1150,Knin,1
+65,RG,65-1-1310,Knin,1
+65,RG,65-1-1500,Knin,1
+65,RG,65-1-1630,Knin,1
+65,SG,65-1-2045,Knin,1
+67,RG,67-0-0620,Gošić,0
+67,RG,67-0-0720,Kistanje I,0
+67,RG,67-0-0920,Gošić,0
+67,RG,67-0-1120,Gošić,0
+67,SG,67-0-1230,Gošić,0
+67,RG,67-0-1410,Gošić,0
+67,RG,67-0-1550,Gošić,0
+67,RG,67-0-1650,Gošić,0
+67,RG,67-0-2020,Kistanje I,0
+67,RG,67-0-2100,Gošić,0
+67,RG,67-0-2140,Gošić,0
+67,RG,67-1-0510,Knin,1
+67,RG,67-1-0615,Knin,1
+67,SG,67-1-0630,Knin,1
+67,RG,67-1-0645,Knin,1
+67,RG,67-1-0800,Knin,1
+67,RG,67-1-1240,Knin,1
+67,RG,67-1-1530,Knin,1
+67,RG,67-1-1710,Knin,1
+67,RG,67-1-1910,Kistanje I,1
+67,RG,67-1-2100,Knin,1
+68,RG,68-0-0530,Ervenik,0
+68,RG,68-0-1215,Ervenik,0
+68,RG,68-0-1520,Ervenik,0
+68,RG,68-0-2120,Ervenik,0
+68,RG,68-1-0622,Kistanje I,1
+68,RG,68-1-1132,Kistanje I,1
+68,RG,68-1-1622,Kistanje I,1
+69,RG,69-0-0635,Bilostanovi,0
+69,RG,69-0-1120,Bilostanovi,0
+69,SG,69-0-1230,Bilostanovi,0
+69,RG,69-0-1410,Bilostanovi,0
+69,RG,69-0-1500,Bilostanovi,0
+69,RG,69-0-1550,Bilostanovi,0
+69,RG,69-0-2035,Bilostanovi,0
+69,RG,69-1-0535,Vodice AK,1
+69,RG,69-1-0635,Vodice AK,1
+69,SG,69-1-0705,Vodice AK,1
+69,RG,69-1-1215,Vodice AK,1
+69,RG,69-1-1500,Vodice AK,1
+69,RG,69-1-1700,Vodice AK,1
+70,RG,70-0-0610,Drniš,0
+70,RG,70-0-0710,Drniš,0
+70,SG,70-0-0710-2,Drniš,0
+70,RG,70-0-1000,Drniš,0
+70,RG,70-0-1210,Drniš,0
+70,SG,70-0-1310,Drniš,0
+70,RG,70-0-1415,Drniš,0
+70,RG,70-0-1610,Drniš,0
+70,RG,70-0-2010,Drniš,0
+70,RG,70-0-2110,Drniš,0
+71,RG,71-0-0515,Oklaj,0
+71,RG,71-0-0615,Oklaj,0
+71,RG,71-0-1135,Oklaj,0
+71,SG,71-0-1230,Oklaj,0
+71,RG,71-0-1420,Oklaj,0
+71,RG,71-0-1540,Oklaj,0
+71,RG,71-0-2020,Oklaj,0
+71,RG,71-1-0545,Knin,1
+71,RG,71-1-0715,Knin - SSŠ,1
+71,SG,71-1-0805,Knin,1
+71,RG,71-1-1350,Knin,1
+71,RG,71-1-1505,Knin,1
+71,RG,71-1-1610,Knin,1
+71,RG,71-1-2145,Knin,1
+72,RG,72-0-0515,Plavno,0
+72,RG,72-0-0630,Plavno,0
+72,RG,72-0-1020,Plavno,0
+72,RG,72-0-1205,Zorići,0
+72,RG,72-0-1405,Plavno,0
+72,SG,72-0-1450,Plavno,0
+72,RG,72-0-1530,Zorići,0
+72,RG,72-0-2010,Plavno,0
+72,RG,72-1-0555,Knin,1
+72,RG,72-1-0713,Knin,1
+72,SG,72-1-0920,Knin,1
+72,RG,72-1-1125,Knin,1
+72,RG,72-1-1357,Knin,1
+72,RG,72-1-1445,Knin,1
+72,RG,72-1-1615,Knin,1
+72,RG,72-1-2100,Knin,1
+73,RG,73-0-0645,Knin - SSŠ,0
+73,RG,73-0-1110,Knin,0
+73,RG,73-0-1245,Knin,0
+73,RG,73-0-1415,Knin,0
+73,RG,73-0-1545,Knin,0
+73,RG,73-0-2135,Knin,0
+74,RG,74-0-0515,Knin,0
+74,RG,74-0-0605,Knin,0
+74,SG,74-0-0625,Knin,0
+74,RG,74-0-0700,Knin - SSŠ,0
+74,RG,74-0-0920,Knin,0
+74,RG,74-0-1110,Knin,0
+74,RG,74-0-1200,Knin,0
+74,RG,74-0-1300,Knin,0
+74,SG,74-0-1350,Knin,0
+74,RG,74-0-1410,Knin,0
+74,RG,74-0-1540,Knin,0
+74,RG,74-0-2015,Knin,0
+75,RG,75-0-0614,Radučić,0
+75,RG,75-0-1039,Radučić,0
+75,RG,75-0-1445,Radučić,0
+76,RG,76-0-0645,Strmica,0
+76,RG,76-0-1100,Strmica,0
+76,SG,76-0-1230,Strmica,0
+76,RG,76-0-1410,Strmica,0
+76,RG,76-0-1530,Strmica,0
+76,RG,76-1-0615,Knin,1
+76,RG,76-1-0715,Knin,1
+76,SG,76-1-0820,Knin,1
+76,RG,76-1-1140,Knin,1
+76,RG,76-1-1445,Knin,1
+76,RG,76-1-1610,Knin,1
+77,RG,77-0-0645,Drniš,0
+77,SG,77-0-0645-2,Drniš,0
+77,RG,77-0-1045,Drniš,0
+77,SG,77-0-1045-2,Drniš,0
+77,RG,77-0-1415,Drniš,0
+77,RG,77-0-1645,Drniš,0
+81,1G,81-0-0600,"Zadar, Autobusni kolodvor",0
+81,2345G,81-0-0635,"Zadar, Autobusni kolodvor",0
+81,SG,81-0-0750,"Zadar, Autobusni kolodvor",0
+81,RG,81-0-1215,"Zadar, Autobusni kolodvor",0
+81,SG,81-0-1750,"Zadar, Autobusni kolodvor",0
+81,SG,81-1-1000,Knin,1
+81,RG,81-1-1100,Knin,1
+81,RG,81-1-1455,Knin,1
+81,SG,81-1-2030,Knin,1
+82,RG,82-0-1000,Šibenik,0
+82,RG,82-0-1515,Šibenik,0
+82,RG,82-0-2005,Šibenik,0
+82,RG,82-1-0535,"Zadar, Autobusni kolodvor",1
+82,RG,82-1-1210,"Zadar, Autobusni kolodvor",1
+82,RG,82-1-1715,"Zadar, Autobusni kolodvor",1

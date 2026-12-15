@@ -1,0 +1,23 @@
+# Linija 81 – Knin – Zadar
+# zdroj: sikbus.hr (81.png) + poznámka na webu: každé pondělí odjezd z AK Knin v 6:00 místo 6:35,
+# ostatní spoje podle JŘ (pondělní spoj posunut o 35 min celý)
+
+[Knin - Zadar dir=0]
+days | 2345G | 1G | RG | SG | SG
+Knin                               | 6:35  | 6:00  | 12:15 | 7:50  | 17:50
+Radučić                            | 6:50  | 6:15  | 12:30 | 8:05  | 18:05
+Kistanje I                         | 7:02  | 6:27  | 12:42 | 8:17  | 18:17
+Đevrske                            | 7:12  | 6:37  | 12:52 | 8:27  | 18:27
+Žažvić                             | 7:22  | 6:47  | 13:02 | 8:37  | 18:37
+Benkovac                           | 7:42  | 7:07  | 13:22 | 8:57  | 18:57
+Zadar, Autobusni kolodvor          | 8:23  | 7:48  | 14:05 | 9:38  | 19:38
+
+[Zadar - Knin dir=1]
+days | RG | RG | SG | SG
+Zadar, Autobusni kolodvor          | 11:00 | 14:55 | 10:00 | 20:30
+Benkovac                           | 11:45 | 15:40 | 10:45 | 21:15
+Žažvić                             | 12:05 | 16:00 | 11:05 | 21:35
+Đevrske                            | 12:12 | 16:07 | 11:12 | 21:42
+Kistanje I                         | 12:22 | 16:17 | 11:22 | 21:52
+Radučić                            | 12:34 | 16:29 | 11:34 | 22:04
+Knin                               | 12:50 | 16:45 | 11:50 | 22:20
