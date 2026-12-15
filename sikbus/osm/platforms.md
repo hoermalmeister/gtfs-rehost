@@ -4,8 +4,7 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 
 ## Chyby v OSM
 
-- node [1142707547](https://www.openstreetmap.org/node/1142707547) Ostrogašica: `network=bus=yes highway=bus_stop name=Mirlović Zagora I network=hr:Šikbus public_transport=platform ref=MIRLOVIC_ZAGORA_I` (má být `hr:Šikbus`)
-- `ref=PARCIC` je na 2 uzlech: [1166992584](https://www.openstreetmap.org/node/1166992584), [14493376360](https://www.openstreetmap.org/node/14493376360) – v GTFS dostanou přípony _A, _B
+- `ref=BRIBIRSKE_MOSTINE_A` je na 2 uzlech: [812029349](https://www.openstreetmap.org/node/812029349), [11449484098](https://www.openstreetmap.org/node/11449484098) – v GTFS dostanou přípony _A, _B
 - `ref=TROMILJA` je na 2 uzlech: [2407823021](https://www.openstreetmap.org/node/2407823021), [10961429702](https://www.openstreetmap.org/node/10961429702) – v GTFS dostanou přípony _A, _B
 - `ref=TISNO_CENTAR` je na 2 uzlech: [5890368587](https://www.openstreetmap.org/node/5890368587), [14473486410](https://www.openstreetmap.org/node/14473486410) – v GTFS dostanou přípony _A, _B
 - `ref=GREBASTICA_CENTAR` je na 2 uzlech: [11662755664](https://www.openstreetmap.org/node/11662755664), [11662755665](https://www.openstreetmap.org/node/11662755665) – v GTFS dostanou přípony _A, _B
@@ -33,6 +32,7 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 63 | 0 spárováno | – | – |
 | 64 | 0 spárováno | – | – |
 | 65 | 0 spárováno | – | – |
+| 66 | 0 spárováno | – | – |
 | 67 | 0 spárováno | – | – |
 | 68 | 0 spárováno | – | – |
 | 69 | 0 spárováno | – | – |
@@ -65,6 +65,7 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 - linka 63: v OSM není relace
 - linka 64: v OSM není relace
 - linka 65: v OSM není relace
+- linka 66: v OSM není relace
 - linka 67: v OSM není relace
 - linka 68: v OSM není relace
 - linka 69: v OSM není relace
@@ -90,8 +91,8 @@ Označník pro směr se vybírá podle strany silnice, na které stojí (nejbli�
 - linka 58: KONJEVRATE
 - linka 60: ROGOZNICA_MAGISTRALA
 - linka 62: ROGOZNICA_MAGISTRALA
-- linka 64: OKLAJ
 - linka 65: KNIN_MARKOVAC
+- linka 66: CIVLJANE_OPCINA, KNIN_MARKOVAC, POLACA_BOSNICI
 - linka 67: ZAGROVIC
 - linka 68: KOLASAC
 - linka 70: OTAVICE

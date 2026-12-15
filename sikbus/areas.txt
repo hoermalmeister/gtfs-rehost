@@ -24,9 +24,11 @@ BOGATIC_PROMINSKI,Bogatić Prominski
 BOLNICA_KNIN,Bolnica Knin
 BOSUC,Bosuć
 BRATISKOVCI,Bratiškovci
+BRATISKOVCI_KRUZNI_TOK,Bratiškovci - kružni tok
 BRATSKI_DOLAC,Bratski dolac
 BRIBIR,Bribir
-BRIBIRSKE_MOSTINE_A,Bribirske Mostine
+BRIBIRSKE_MOSTINE_A_A,Bribirske Mostine
+BRIBIRSKE_MOSTINE_A_B,Bribirske Mostine
 BRISTANE_A,Brištane
 BRISTANE_B,Brištane
 BRNJICA_RASKRIZJE_A,Brnjica - raskrižje
@@ -37,12 +39,20 @@ CELINA_A,Čelina
 CELINA_B,Čelina
 CERA_A,Cera
 CERA_B,Cera
+CETINA,Cetina
 CICVARE,Cicvare
 CISTA_MALA,Čista Mala
 CISTA_VELIKA,Čista Velika
 CITLUK,Čitluk
+CIVLJANE,Civljane
+CIVLJANE_DUBRAVA_A,Civljane Dubrava
+CIVLJANE_DUBRAVA_B,Civljane Dubrava
+CIVLJANE_OPCINA_A,Civljane - općina
+CIVLJANE_OPCINA_B,Civljane - općina
 CRKVA_SV_MARIJA_A,Crkva Sv. Marija
 CRKVA_SV_MARIJA_B,Crkva Sv. Marija
+CRNOGORCI_A,Crnogorci
+CRNOGORCI_B,Crnogorci
 DANILO_KRALJICE_MISURE,Danilo Kraljice - Mišure
 DAZLINA_A,Dazlina
 DAZLINA_B,Dazlina
@@ -102,6 +112,7 @@ GREBASTICA_CENTAR_A,Grebaštica - centar
 GREBASTICA_CENTAR_B,Grebaštica - centar
 GROBLJE_ERVENIK,Groblje Ervenik
 GROBLJE_PIROVAC,Groblje Pirovac
+HARAMBASINI,Harambašini
 HRGE,Hrge
 ICEVO,Ićevo
 IVOSEVCI,Ivoševci
@@ -124,6 +135,11 @@ KASIC,Kašić
 KASIC_RASKRIZJE,Kašić - raskrižje
 KESICI_A,Kesići
 KESICI_B,Kesići
+KIJEVO_A,Kijevo
+KIJEVO_B,Kijevo
+KIJEVO_BAJANI,Kijevo - Bajani
+KISTANJE_II_A,Kistanje II
+KISTANJE_II_B,Kistanje II
 KISTANJE_I_A,Kistanje I
 KISTANJE_I_B,Kistanje I
 KLJUC_A,Ključ
@@ -166,6 +182,7 @@ LEDENCI,Ledenci
 LJOLJNICA,Ljoljnica
 LJUBICICI,Ljubičići
 LJUBOSTINJE,Ljubostinje
+LJUBOTIC,Ljubotić
 LOZNICE,Ložnice
 LOZOVAC_A,Lozovac
 LOZOVAC_B,Lozovac
@@ -176,15 +193,20 @@ LUGOVICI_A,Lugovići
 LUGOVICI_B,Lugovići
 MACURE,Macure
 MALESI,Maleši
+MARASOVINE,Marasovine
 MARKOSI_A,Markoši
 MARKOVAC,Markovac
 MARTICI,Martići
+MATASE,Matase
 MEDARE,Međare
 MIHALJEVICI_A,Mihaljevići
 MIHALJEVICI_B,Mihaljevići
+MILICI_A,Milići
+MILICI_B,Milići
 MILKOVICI,Milkovići
 MIOCIC,Miočić
 MIRLOVIC_ZAGORA_I,Mirlović Zagora I
+MIRLOVIC_ZAGORA_II,Mirlović Zagora II
 MODRIC,Modrić
 MODRINO_SELO,Modrino Selo
 MOKRO_POLJE,Mokro Polje
@@ -222,8 +244,8 @@ PAKOVO_SELO,Pakovo Selo
 PAKOVO_SELO_BILICI,Pakovo Selo - Bilići
 PAKOVO_SELO_RASKRIZJE_A,Pakovo Selo - raskrižje
 PAKOVO_SELO_RASKRIZJE_B,Pakovo Selo - raskrižje
-PARCIC_A,Parčić
-PARCIC_B,Parčić
+PARCIC,Parčić
+PARCIC_MALESI,Parčić - Maleši
 PERICI_A,Perići
 PERICI_B,Perići
 PETKOVI_A,Petkovi
@@ -243,9 +265,15 @@ PODUMCI_B,Podumci
 POKROVNIK,Pokrovnik
 POKROVNIK_RASKRIZJE_A,Pokrovnik - raskrižje
 POKROVNIK_RASKRIZJE_B,Pokrovnik - raskrižje
+POLACA_A,Polača
+POLACA_B,Polača
+POLACA_BOSNICI_A,Polača - Bosniči
+POLACA_BOSNICI_B,Polača - Bosniči
 POLJE,Polje
 POPOVICI_I,Popovići I
+POPOVICI_II,Popovići II
 POTKONJE,Potkonje
+PREOCANI,Preočani
 PREPARANDIJA,Preparandija
 PRHOVO,Prhovo
 PRIMOSTEN,Primošten
@@ -273,13 +301,13 @@ ROSKI_SLAP,Roški slap
 RUDANI_A,Rudani
 RUDANI_B,Rudani
 RUDELE,Rudele
+RUPE,Rupe
 RUPE_CENTAR,Rupe - centar
 RUPE_CRKVA,Rupe - crkva
 RUPE_POSTA,Rupe - pošta
 RUPE_SPOMENIK,Rupe - spomenik
 RUZIC,Ružić
-Rupe,RUPE
-SAPINA_DOCA,Sapica Doca
+SAPINA_DOCA,Sapina Doca
 SARICA_KAPELA,Šarića Kapela
 SEDRAMIC,Sedramić
 SEGOTINO_VRELO_A,Šegotino vrelo
@@ -312,6 +340,7 @@ SRIMA_I_A,Srima I
 SRIMA_I_B,Srima I
 STANCEVICI,Stančevići
 STARA_STRAZA,Stara Straža
+STARA_STRAZA_CENTAR,Stara Straža - centar
 STAVOR,Stavor
 STOJAKOVICI,Stojakovići
 STRMICA_A,Strmica

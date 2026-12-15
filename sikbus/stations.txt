@@ -22,6 +22,7 @@ BOGATIC_PROMINSKI,Bogatić Prominski,,,113
 BOLNICA_KNIN,Bolnica Knin,,,114
 BOSUC,Bosuć,,,100
 BRATISKOVCI,Bratiškovci,,,109
+BRATISKOVCI_KRUZNI_TOK,Bratiškovci - kružni tok,,,109
 BRATSKI_DOLAC,Bratski dolac,,,105
 BRIBIR,Bribir,,,109
 BRIBIRSKE_MOSTINE,Bribirske Mostine,,,109
@@ -31,11 +32,16 @@ BURE,Bure,,,100
 CALETA_CARI,Ćaleta-Cari,,,100
 CELINA,Čelina,,,106
 CERA,Cera,,,107
+CETINA,Cetina,,,116
 CICVARE,Cicvare,,,109
 CISTA_MALA,Čista Mala,,,109
 CISTA_VELIKA,Čista Velika,,,109
 CITLUK,Čitluk,,,113
+CIVLJANE,Civljane,,,116
+CIVLJANE_DUBRAVA,Civljane Dubrava,,,116
+CIVLJANE_OPCINA,Civljane - općina,,,116
 CRKVA_SV_MARIJA,Crkva Sv. Marija,,,107
+CRNOGORCI,Crnogorci,,,114
 DANILO_KRALJICE_MISURE,Danilo Kraljice - Mišure,,,108
 DAZLINA,Dazlina,,,102
 DEVRSKE,Đevrske,,,110
@@ -85,6 +91,7 @@ GRAOVO,Graovo,,,109
 GREBASTICA_CENTAR,Grebaštica - centar,,,105
 GROBLJE_ERVENIK,Groblje Ervenik,,,113
 GROBLJE_PIROVAC,Groblje Pirovac,,,102
+HARAMBASINI,Harambašini,,,105
 HRGE,Hrge,,,107
 ICEVO,Ićevo,,,109
 IVOSEVCI,Ivoševci,,,113
@@ -106,7 +113,10 @@ KARTELI,Karteli,,,109
 KASIC,Kašić,,,102
 KASIC_RASKRIZJE,Kašić - raskrižje,,,102
 KESICI,Kesići,,,114
+KIJEVO,Kijevo,,,116
+KIJEVO_BAJANI,Kijevo - Bajani,,,116
 KISTANJE_I,Kistanje I,,,113
+KISTANJE_II,Kistanje II,,,113
 KLJUC,Ključ,,,108
 KNIN,Knin,,,114
 KNINSKO_POLJE,Kninsko Polje,,,114
@@ -137,6 +147,7 @@ LEDENCI,Ledenci,,,112
 LJOLJNICA,Ljoljnica,,,106
 LJUBICICI,Ljubičići,,,109
 LJUBOSTINJE,Ljubostinje,,,108
+LJUBOTIC,Ljubotić,,,113
 LOZNICE,Ložnice,,,105
 LOZOVAC,Lozovac,,,104
 LOZOVAC_DRZAVNA_CESTA,Lozovac - Državna cesta,,,104
@@ -144,14 +155,18 @@ LOZOVAC_NACIONALNI_PARK,Lozovac - nacionalni park,,,104
 LUGOVICI,Lugovići,,,100
 MACURE,Macure,,,111
 MALESI,Maleši,,,108
+MARASOVINE,Marasovine,,,113
 MARKOSI,Markoši,,,115
 MARKOVAC,Markovac,,,114
 MARTICI,Martići,,,114
+MATASE,Matase,,,114
 MEDARE,Međare,,,109
 MIHALJEVICI,Mihaljevići,,,100
+MILICI,Milići,,,114
 MILKOVICI,Milkovići,,,104
 MIOCIC,Miočić,,,112
 MIRLOVIC_ZAGORA_I,Mirlović Zagora I,,,108
+MIRLOVIC_ZAGORA_II,Mirlović Zagora II,,,108
 MODRIC,Modrić,,,106
 MODRINO_SELO,Modrino Selo,,,111
 MOKRO_POLJE,Mokro Polje,,,113
@@ -182,8 +197,8 @@ PADENE_D1,Pađene - D1,,,115
 PAKOVO_SELO,Pakovo Selo,,,108
 PAKOVO_SELO_BILICI,Pakovo Selo - Bilići,,,108
 PAKOVO_SELO_RASKRIZJE,Pakovo Selo - raskrižje,,,108
-PARCIC_A,Parčić,,,112
-PARCIC_B,Parčić,,,111
+PARCIC,Parčić,,,111
+PARCIC_MALESI,Parčić - Maleši,,,112
 PERICI,Perići,,,114
 PETKOVI,Petkovi,,,114
 PILICI,Pilići,,,108
@@ -198,9 +213,13 @@ PODORLJAK,Podorljak,,,106
 PODUMCI,Podumci,,,108
 POKROVNIK,Pokrovnik,,,108
 POKROVNIK_RASKRIZJE,Pokrovnik - raskrižje,,,108
+POLACA,Polača,,,114
+POLACA_BOSNICI,Polača - Bosniči,,,116
 POLJE,Polje,,,114
 POPOVICI_I,Popovići I,,,114
+POPOVICI_II,Popovići II,,,114
 POTKONJE,Potkonje,,,114
+PREOCANI,Preočani,,,116
 PREPARANDIJA,Preparandija,,,114
 PRHOVO,Prhovo,,,105
 PRIMOSTEN,Primošten,,,105
@@ -222,13 +241,13 @@ RONCEVICI,Rončevići,,,114
 ROSKI_SLAP,Roški slap,,,110
 RUDANI,Rudani,,,104
 RUDELE,Rudele,,,113
+RUPE,Rupe,,,109
 RUPE_CENTAR,Rupe - centar,,,109
 RUPE_CRKVA,Rupe - crkva,,,109
 RUPE_POSTA,Rupe - pošta,,,109
 RUPE_SPOMENIK,Rupe - spomenik,,,109
 RUZIC,Ružić,,,112
-Rupe,RUPE,,,109
-SAPINA_DOCA,Sapica Doca,,,105
+SAPINA_DOCA,Sapina Doca,,,105
 SARICA_KAPELA,Šarića Kapela,,,105
 SEDRAMIC,Sedramić,,,112
 SEGOTINO_VRELO,Šegotino vrelo,,,114
@@ -253,6 +272,7 @@ SRIMA_II,Srima II,,,101
 SRIMA_III,Srima III,,,101
 STANCEVICI,Stančevići,,,114
 STARA_STRAZA,Stara Straža,,,114
+STARA_STRAZA_CENTAR,Stara Straža - centar,,,114
 STAVOR,Stavor,,,105
 STOJAKOVICI,Stojakovići,,,115
 STRMICA,Strmica,,,115
