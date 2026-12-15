@@ -2,9 +2,6 @@
 
 Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: `osm_match.json`.
 
-## Chyby v OSM
-
-- 161 zastávek je v OSM dvakrát (stejný ref i poloha) – beru jen jednu; opravu pro JOSM vytvoří `osm_stops.py dedup`
 
 ## Párování zastávek jízdního řádu na relace
 
@@ -33,6 +30,6 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 18 | 15 spárováno | – | – |
 | 19 | 5 spárováno | – | – |
 | 20 | 10 spárováno | – | – |
-| 21 | 9 spárováno | – | – |
+| 21 | 7 spárováno | – | – |
 | 22 | 10 spárováno | – | – |
 | 23 | 14 spárováno | – | – |
