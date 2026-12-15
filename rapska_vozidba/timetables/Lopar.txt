@@ -1,0 +1,38 @@
+# Linija Lopar – Rab – Supetarska Draga – Lopar
+# zdroj: source/261212.xlsx (list Rab - Lopar), převod: source/convert_xlsx.py
+# a = staje, čas není uveden (dopočítá se); - = nestaje
+
+[Rab - Lopar dir=0]
+days               | RG+SG | RG   | RG    | SG    | RŠ    | RG    | RŠ    | RG    | RŠ    | RŠ
+Rab                | 5:40  | 6:40 | 10:15 | 10:45 | 12:00 | 13:15 | 14:20 | 15:15 | 18:00 | 19:30
+Barčići            | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Mundanije          | 5:45  | 6:45 | 10:20 | 10:49 | 12:05 | 13:20 | 14:25 | 15:20 | 18:05 | 19:35
+Begovi             | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Spomenik NOB       | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Sup. Draga - škola | -     | -    | a     | a     | a     | a     | a     | a     | -     | a
+Vidasi             | -     | -    | 10:25 | 10:53 | 12:10 | 13:25 | 14:30 | 15:25 | -     | 19:40
+Dumići             | -     | -    | 10:28 | 10:55 | 12:13 | 13:28 | 14:33 | 15:28 | -     | 19:43
+Vidasi             | -     | -    | 10:29 | 10:56 | 12:14 | 13:29 | 14:34 | 15:29 | -     | 19:43
+Sup. Draga 1       | 5:49  | 6:50 | a     | a     | a     | a     | a     | a     | 18:10 | a
+Sup. Draga 2       | 5:52  | 6:53 | 10:32 | 10:58 | 12:17 | 13:32 | 14:37 | 15:32 | 18:13 | 19:47
+Gulići             | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Lopar - Mel        | 5:56  | 6:59 | 10:38 | 11:04 | 12:23 | 13:38 | -     | -     | 18:19 | 19:53
+Lopar - San Marino | 6:00  | 7:03 | 10:42 | 11:08 | 12:27 | 13:42 | 14:43 | 15:38 | 18:24 | 19:57
+
+[Lopar - Rab dir=1]
+days               | RG+SG | RG   | RG    | SG    | RŠ    | RG    | RŠ    | RG    | RŠ    | RŠ
+Lopar - San Marino | 6:00  | 7:03 | 10:45 | 11:10 | 12:27 | 13:45 | 14:45 | 15:45 | 18:30 | 20:00
+Lopar - škola      | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Lopar - Mel        | 6:04  | -    | 10:49 | 11:14 | -     | 13:49 | 14:49 | 15:49 | 18:34 | 20:04
+Gulići             | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Sup. Draga 2       | 6:10  | 7:11 | 10:55 | 11:20 | 12:34 | 13:55 | 14:55 | 15:55 | 18:40 | 20:10
+Sup. Draga 1       | 6:14  | a    | 10:59 | 11:24 | a     | 13:59 | 14:59 | 15:59 | 18:44 | 20:14
+Sup. Draga - škola | -     | a    | -     | -     | a     | -     | -     | -     | -     | -
+Vidasi             | -     | 7:14 | -     | -     | 12:37 | -     | -     | -     | -     | -
+Dumići             | -     | 7:15 | -     | -     | 12:38 | -     | -     | -     | -     | -
+Vidasi             | -     | 7:16 | -     | -     | 12:39 | -     | -     | -     | -     | -
+Spomenik NOB       | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Begovi             | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Mundanije          | 6:20  | 7:21 | 11:05 | 11:30 | 12:44 | 14:05 | 15:05 | 16:05 | 18:50 | 20:20
+Barčići            | a     | a    | a     | a     | a     | a     | a     | a     | a     | a
+Rab                | 6:25  | 7:26 | 11:10 | 11:35 | 12:49 | 14:10 | 15:10 | 16:10 | 18:55 | 20:25

@@ -33,3 +33,9 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 21 | 7 spárováno | – | – |
 | 22 | 10 spárováno | – | – |
 | 23 | 14 spárováno | – | – |
+
+## Zastávky jízdního řádu, které chybí v relaci linky
+
+Feed je bere podle ref z ostatních relací / sítě, ale do relace patří.
+
+- linka 21: BUNICA, NOVI_VINODOLSKI

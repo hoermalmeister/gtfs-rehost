@@ -35,13 +35,22 @@ def base(ref):
     return PLATFORM.sub('', SUFFIX.sub('', ref)).upper()
 
 
+def line_sort(x):
+    m = re.match(r'\d+', x)
+    return (0, int(m.group()), x) if m else (1, 0, x)
+
+
 def networks(n):
     return {x.strip().lower() for x in n.get("tags", {}).get("network", "").split(";")}
 
 
 def label(ref):
+    """direction label of a platform: TAM / ZPET, or the letter of X_A / X_B"""
     m = SUFFIX.search(ref)
-    return m.group(1).upper() if m else None
+    if m:
+        return m.group(1).upper()
+    m = PLATFORM.search(ref)
+    return ref[-1].upper() if m else None
 
 
 def nn(s):
@@ -73,18 +82,29 @@ class Platforms:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         mpath = os.path.join(feed, "osm_match.json")
-        self.manual, self.order = {}, {}
+        self.manual, self.order, self.line_rel = {}, {}, {}
         if os.path.exists(mpath):
             with open(mpath, encoding="utf-8") as f:
                 mj = json.load(f)
                 self.manual = {k: v.upper() for k, v in mj.get("map", {}).items()}
                 self.order = {k.upper(): [g.upper() for g in v] for k, v in mj.get("order", {}).items()}
+                # line -> relation ref or name, for relations without the line's ref
+                self.line_rel = {k: v.upper() for k, v in mj.get("relations", {}).items()}
         self.st_name = {s["stop_id"]: s["stop_name"] for s in stations}
         self.st_zone = {s["stop_id"]: s.get("zone_id", "") for s in stations}
         self.notes = []  # report lines
         self.alias = {}
         self.node_group = {}
         nodes = {e["id"]: e for e in data["elements"] if e["type"] == "node" and e.get("tags", {}).get("ref")}
+        # stops that are not in OSM (yet): <feed>/extra_stops.txt (stop_id,stop_name,stop_lat,stop_lon)
+        xpath = os.path.join(feed, "extra_stops.txt")
+        if os.path.exists(xpath):
+            import csv
+            with open(xpath, encoding="utf-8-sig") as f:
+                for i, r in enumerate(csv.DictReader(f), 1):
+                    nodes[-i] = {"type": "node", "id": -i, "lat": float(r["stop_lat"]), "lon": float(r["stop_lon"]),
+                                 "version": 1, "tags": {"ref": r["stop_id"], "name": r.get("stop_name") or r["stop_id"],
+                                                        "network": net}}
         # the same stop uploaded twice (same ref, same place): keep one copy (as osm_stops.py dedup)
         self.twin = {}
         byref = collections.defaultdict(list)
@@ -150,7 +170,7 @@ class Platforms:
                     if g not in plats:
                         order.append(g)
                     plats[g].append(n)
-                line = e["tags"].get("ref", "").upper()
+                line = (e["tags"].get("ref") or e["tags"].get("name", "")).upper()
                 want = self.order.get(line)
                 if want:  # osm_match.json "order": the real order of the stops of a line
                     order = [g for g in want if g in plats] + [g for g in order if g not in want]
@@ -177,6 +197,7 @@ class Platforms:
         self.stations = {}   # group -> station stop_id
         self.votes = collections.defaultdict(collections.Counter)
         self.unsure = collections.defaultdict(set)
+        self.not_in_rel = {}
         self.how = collections.Counter()
         self.extras_used = collections.defaultdict(set)
         self.skipped = collections.defaultdict(set)
@@ -204,9 +225,12 @@ class Platforms:
                     best = max(best, 0.9)
         return best
 
+    def rk(self, line):
+        return self.line_rel.get(line, line).upper()
+
     def union(self, line):
         out = []
-        for o in self.rel.get(line.upper(), ([], {}))[0]:
+        for o in self.rel.get(self.rk(line), ([], {}))[0]:
             out += [g for g in o if g not in out]
         return out
 
@@ -226,6 +250,8 @@ class Platforms:
                     m[s] = g
                     used.add(g)
         self.match[line] = m
+        if order:
+            self.not_in_rel[line] = [x for x in sids if x not in m]
         for s, g in m.items():
             self.global_match.setdefault(s, g)
         return m
@@ -246,12 +272,12 @@ class Platforms:
 
     # ------------------------------------------------------------ trips
     def candidates(self, line, g):
-        _, plats = self.rel.get(line.upper(), ([], {}))
+        _, plats = self.rel.get(self.rk(line), ([], {}))
         return plats.get(g) or list(self.gall[g].values())
 
     def resolve(self, line, d, seq, alerts):
         """seq: [(arr, dep, timetable_stop_id)] -> [(arr, dep, stop_id, timepoint)]; call collect() first."""
-        orders = self.rel.get(line.upper(), ([], {}))[0]
+        orders = self.rel.get(self.rk(line), ([], {}))[0]
         matched = set(self.match.get(line, {}).values())
 
         def between_of(g1, g2):
@@ -265,10 +291,11 @@ class Platforms:
                     if best is None or len(b) < len(best):
                         best = b
             return best
-        gs = [self.group_of(line, s) for _, _, s in seq]
+        seq = [x if len(x) == 4 else (*x, "1") for x in seq]
+        gs = [self.group_of(line, x[2]) for x in seq]
         # chain of (arr, dep, group, timepoint) with extras between neighbouring timetable stops
         chain = []
-        for k, ((a, b, s), g) in enumerate(zip(seq, gs)):
+        for k, ((a, b, s, tp0), g) in enumerate(zip(seq, gs)):
             between = between_of(gs[k - 1], g) if k and g and gs[k - 1] else None
             if between is not None:
                 if between and not any(x in matched for x in between):
@@ -288,7 +315,24 @@ class Platforms:
                     ex = [x for x in between if x not in matched]
                     if ex:
                         self.skipped[line].add((gs[k - 1], g, tuple(ex)))
-            chain.append((a, b, g if g else "?" + s, "1"))
+            chain.append((a, b, g if g else "?" + s, tp0))
+        # stops without a printed time: by distance between the neighbouring printed times
+        if any(c[3] == "0" for c in chain):
+            pos = [None if c[2].startswith("?") else centroid(self.candidates(line, c[2])) for c in chain]
+            known = [i for i, c in enumerate(chain) if c[3] == "1"]
+            for i0, i1 in zip(known, known[1:]):
+                if i1 - i0 < 2 or any(p is None for p in pos[i0:i1 + 1]):
+                    continue
+                cum = [0.0]
+                for i in range(i0, i1):
+                    cum.append(cum[-1] + dist(pos[i], pos[i + 1]))
+                t0, t1 = chain[i0][1], chain[i1][0]
+                last = t0
+                for i in range(i0 + 1, i1):
+                    t = t0 + (t1 - t0) * cum[i - i0] / cum[-1] if cum[-1] else t0
+                    t = max(last, min(t1, int(round(t / 60.0)) * 60))
+                    chain[i] = (t, t, chain[i][2], "0")
+                    last = t
         # platforms
         out = []
         for k, (a, b, g, tp) in enumerate(chain):
@@ -354,7 +398,7 @@ class Platforms:
                 continue
             cand = self.candidates(line, g)
             labs = {label(n["tags"]["ref"]) for n in cand}
-            if len(cand) > 1 and {"TAM", "ZPET"} <= labs:
+            if len(cand) > 1 and None not in labs and len(labs) == len(cand):
                 r = self.side(chain, k, cand, line, road_only=True)
                 if r is not None:
                     self.votes[(line, d)][label(r["tags"]["ref"])] += 1
@@ -392,7 +436,8 @@ class Platforms:
             # station is in the centre of all of them
             have = {n["id"] for _, n in ps}
             ps = ps + [(self.sid[n["id"]], n) for n in self.gall.get(g, {}).values() if n["id"] not in have]
-            st = inv.get(g)
+            st = inv.get(g) or (g if g in self.st_name else None) or \
+                next((x for x, gg in self.global_match.items() if gg == g), None)
             name = self.st_name.get(st) if st else None
             name = name or ps[0][1]["tags"].get("name", g)
             for sid, n in sorted(ps):
@@ -409,18 +454,24 @@ class Platforms:
             out += self.notes
         out.append("\n## Párování zastávek jízdního řádu na relace\n")
         out.append("| linka | jízdní řád | OSM (ref bez přípony) | zastávky navíc (časy dopočítané) |\n|---|---|---|---|")
-        for line in sorted(self.match, key=lambda x: (int(re.match(r'\d+', x).group()), x)):
+        for line in sorted(self.match, key=line_sort):
             m = self.match[line]
             fuzzy = ", ".join(f"{s} → `{g}`" for s, g in m.items() if g != s.upper())
             out.append(f"| {line} | {len(m)} spárováno | {fuzzy or '–'} | "
                        f"{', '.join(sorted(self.extras_used.get(line, []))) or '–'} |")
         miss = []
         for line, m in self.match.items():
-            if not self.rel.get(line.upper()):
+            if not self.rel.get(self.rk(line)):
                 miss.append(f"- linka {line}: v OSM není relace")
         if miss:
             out.append("\n## Chybějící relace\n")
             out += miss
+        nir = {l: v for l, v in self.not_in_rel.items() if v}
+        if nir:
+            out.append("\n## Zastávky jízdního řádu, které chybí v relaci linky\n")
+            out.append("Feed je bere podle ref z ostatních relací / sítě, ale do relace patří.\n")
+            for line in sorted(nir, key=line_sort):
+                out.append(f"- linka {line}: {', '.join(nir[line])}")
         if self.skipped:
             out.append("\n## Zastávky navíc, které spoj přeskočil (vynechal i spárovanou zastávku mezi nimi)\n")
             for line, items in sorted(self.skipped.items()):
@@ -431,7 +482,7 @@ class Platforms:
             out.append("Označník pro směr se vybírá podle strany silnice, na které stojí (nejbližší silnice do 40 m). "
                        "U těchto zastávek to nešlo (silnice chybí, oba označníky na stejné straně, křižovatka), "
                        "takže rozhodla přípona _TAM/_ZPET podle ostatních zastávek linky nebo poloha dvojice.\n")
-            for line, gs in sorted(self.unsure.items(), key=lambda x: (int(re.match(r'\d+', x[0]).group()), x[0])):
+            for line, gs in sorted(self.unsure.items(), key=lambda x: line_sort(x[0])):
                 out.append(f"- linka {line}: {', '.join(sorted(gs))}")
         os.makedirs(os.path.join(self.feed, "osm"), exist_ok=True)
         with open(os.path.join(self.feed, "osm", "platforms.md"), "w", encoding="utf-8") as f:

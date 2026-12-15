@@ -82,7 +82,7 @@ for f in sorted(glob.glob(os.path.join(feed, "timetables", "*.txt"))):
             seq = []
             for (n, cells), sid in zip(t["stops"], ids):
                 v = B.cell_times(cells[k])
-                if v and sid in coord:
+                if v and v != "a" and sid in coord:
                     seq.append((sid, n, v[0], v[1]))
             if len(seq) < 3:
                 continue
