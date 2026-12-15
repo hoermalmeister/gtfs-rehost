@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-15T20:57:08Z",
+"timestamp_osm_base": "2026-12-15T22:22:50Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -682,21 +682,73 @@
 },
 {
 "type": "node",
-"id": 812029349,
-"lat": 43.9289503,
-"lon": 15.813285,
-"timestamp": "2026-12-11T21:11:12Z",
-"version": 6,
-"changeset": 193171596,
+"id": 769593872,
+"lat": 43.9539349,
+"lon": 16.4063724,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Birbirske Mostine",
+"name": "Civljane",
 "network": "hr:Šikbus",
 "public_transport": "platform",
-"ref": "BIRBIRSKE_MOSTINE_A"
+"ref": "CIVLJANE"
+},
+"_road": {
+"d": 0.0,
+"tx": -0.2445,
+"ty": 0.9696,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 769593894,
+"lat": 43.9767112,
+"lon": 16.4291522,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 4,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Cetina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CETINA"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.2987,
+"ty": -0.9544,
+"off": 0.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 812029349,
+"lat": 43.9289503,
+"lon": 15.813285,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 7,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bribirske Mostine",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRIBIRSKE_MOSTINE_A"
 },
 "_road": {
 "d": 0.0,
@@ -1254,6 +1306,32 @@
 },
 {
 "type": "node",
+"id": 1077121720,
+"lat": 44.0640559,
+"lon": 16.1679954,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 4,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stara Straža - centar",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "STARA_STRAZA_CENTAR"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9646,
+"ty": -0.2636,
+"off": 0.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
 "id": 1077121859,
 "lat": 44.0842869,
 "lon": 16.1669024,
@@ -1439,15 +1517,15 @@
 "id": 1077657414,
 "lat": 43.5600946,
 "lon": 16.0250951,
-"timestamp": "2026-12-11T21:11:12Z",
-"version": 4,
-"changeset": 193171596,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 5,
+"changeset": 193350735,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Sapica Doca",
+"name": "Sapina Doca",
 "network": "hr:Šikbus",
 "public_transport": "platform",
 "ref": "SAPINA_DOCA"
@@ -1751,18 +1829,18 @@
 "id": 1097900731,
 "lat": 43.8845417,
 "lon": 15.9478201,
-"timestamp": "2026-12-11T21:11:12Z",
-"version": 3,
-"changeset": 193171596,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 4,
+"changeset": 193350735,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "RUPE",
+"name": "Rupe",
 "network": "hr:Šikbus",
 "public_transport": "platform",
-"ref": "Rupe"
+"ref": "RUPE"
 },
 "_road": {
 "d": 0.0,
@@ -2556,16 +2634,16 @@
 "id": 1142707547,
 "lat": 43.7676543,
 "lon": 16.1293971,
-"timestamp": "2026-12-11T21:11:12Z",
-"version": 3,
-"changeset": 193171596,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 4,
+"changeset": 193350735,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
 "name": "Ostrogašica",
-"network": "bus=yes highway=bus_stop name=Mirlović Zagora I network=hr:Šikbus public_transport=platform ref=MIRLOVIC_ZAGORA_I",
+"network": "hr:Šikbus",
 "public_transport": "platform",
 "ref": "OSTROGASICA"
 },
@@ -2738,18 +2816,18 @@
 "id": 1166992584,
 "lat": 43.8713375,
 "lon": 16.2368102,
-"timestamp": "2026-12-15T20:08:14Z",
-"version": 3,
-"changeset": 193346494,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 4,
+"changeset": 193350735,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
 "bus": "yes",
 "highway": "bus_stop",
-"name": "Parčić",
+"name": "Parčić - Maleši",
 "network": "hr:Šikbus",
 "public_transport": "platform",
-"ref": "PARCIC"
+"ref": "PARCIC_MALESI"
 },
 "_road": {
 "d": 0.0,
@@ -2939,6 +3017,32 @@
 "ty": 0.1284,
 "off": 0.0,
 "highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1186252673,
+"lat": 43.5925521,
+"lon": 16.0149984,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Harambašini (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "HARAMBASINI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.9977,
+"ty": 0.0681,
+"off": 0.0,
+"highway": "service"
 }
 },
 {
@@ -4959,6 +5063,58 @@
 },
 {
 "type": "node",
+"id": 7056865834,
+"lat": 43.9364149,
+"lon": 16.3946365,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Civljane - općina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CIVLJANE_OPCINA_B"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.305,
+"ty": 0.9524,
+"off": 5.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7056865836,
+"lat": 43.9357516,
+"lon": 16.3951513,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Civljane - općina",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CIVLJANE_OPCINA_A"
+},
+"_road": {
+"d": 5.7,
+"tx": -0.4301,
+"ty": 0.9028,
+"off": -5.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
 "id": 7110600052,
 "lat": 44.038601,
 "lon": 16.0695614,
@@ -5822,6 +5978,84 @@
 },
 {
 "type": "node",
+"id": 11745849583,
+"lat": 43.9785692,
+"lon": 16.3567559,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kijevo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KIJEVO_A"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.7827,
+"ty": 0.6224,
+"off": 5.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11745849584,
+"lat": 43.9792591,
+"lon": 16.3557749,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kijevo",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KIJEVO_B"
+},
+"_road": {
+"d": 4.0,
+"tx": -0.7747,
+"ty": 0.6324,
+"off": -4.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 11745849636,
+"lat": 43.9673881,
+"lon": 16.3645663,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kijevo - Bajani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "KIJEVO_BAJANI"
+},
+"_road": {
+"d": 7.6,
+"tx": -0.4548,
+"ty": 0.8906,
+"off": -7.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
 "id": 11939311965,
 "lat": 43.8528156,
 "lon": 15.8843805,
@@ -6381,6 +6615,32 @@
 "ty": 0.948,
 "off": -6.7,
 "highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 13333421119,
+"lat": 43.966505,
+"lon": 16.4317759,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 2,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Preočani",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "PREOCANI"
+},
+"_road": {
+"d": 0.0,
+"tx": 0.8201,
+"ty": 0.5722,
+"off": 0.0,
+"highway": "residential"
 }
 },
 {
@@ -10648,6 +10908,292 @@
 "tx": -0.3357,
 "ty": -0.942,
 "off": 6.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614012,
+"lat": 43.8930964,
+"lon": 15.9078376,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bratiškovci - kružni tok (?)",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "BRATISKOVCI_KRUZNI_TOK"
+},
+"_road": {
+"d": 14.2,
+"tx": 0.9585,
+"ty": -0.2852,
+"off": 14.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14493614013,
+"lat": 44.0117101,
+"lon": 16.2445387,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Milići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MILICI_B"
+},
+"_road": {
+"d": 9.2,
+"tx": 0.9994,
+"ty": 0.0348,
+"off": 9.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614014,
+"lat": 44.0116628,
+"lon": 16.2464052,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Milići",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "MILICI_A"
+},
+"_road": {
+"d": 7.4,
+"tx": 0.9769,
+"ty": 0.2139,
+"off": -7.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614015,
+"lat": 44.0129881,
+"lon": 16.2737623,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Crnogorci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CRNOGORCI_A"
+},
+"_road": {
+"d": 7.0,
+"tx": 0.6315,
+"ty": -0.7754,
+"off": -7.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614016,
+"lat": 44.012486,
+"lon": 16.2744858,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Crnogorci",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CRNOGORCI_B"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.605,
+"ty": -0.7962,
+"off": 4.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614017,
+"lat": 43.9947792,
+"lon": 16.2967299,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Polača",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POLACA_A"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.8713,
+"ty": -0.4907,
+"off": -5.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614018,
+"lat": 43.9954309,
+"lon": 16.2956497,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Polača",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POLACA_B"
+},
+"_road": {
+"d": 7.5,
+"tx": 0.8165,
+"ty": -0.5773,
+"off": 7.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614019,
+"lat": 44.00383,
+"lon": 16.3196449,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Polača - Bosniči",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POLACA_BOSNICI_A"
+},
+"_road": {
+"d": 7.9,
+"tx": 0.497,
+"ty": 0.8677,
+"off": -7.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614020,
+"lat": 44.0029632,
+"lon": 16.3188269,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Polača - Bosniči",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "POLACA_BOSNICI_B"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.4025,
+"ty": 0.9154,
+"off": 6.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614021,
+"lat": 43.9464547,
+"lon": 16.3876361,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Civljane Dubrava",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CIVLJANE_DUBRAVA_B"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.5611,
+"ty": 0.8278,
+"off": -6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 14493614022,
+"lat": 43.9456584,
+"lon": 16.3881607,
+"timestamp": "2026-12-15T22:20:01Z",
+"version": 1,
+"changeset": 193350735,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Civljane Dubrava",
+"network": "hr:Šikbus",
+"public_transport": "platform",
+"ref": "CIVLJANE_DUBRAVA_A"
+},
+"_road": {
+"d": 8.3,
+"tx": -0.5589,
+"ty": 0.8292,
+"off": 8.3,
 "highway": "primary"
 }
 }
