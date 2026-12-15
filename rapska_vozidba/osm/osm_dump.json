@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-15T14:05:36Z",
+"timestamp_osm_base": "2026-12-15T20:10:51Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -1973,9 +1973,9 @@
 {
 "type": "relation",
 "id": 23093605,
-"timestamp": "2026-12-12T09:44:51Z",
-"version": 1,
-"changeset": 193185882,
+"timestamp": "2026-12-15T20:08:14Z",
+"version": 2,
+"changeset": 193346494,
 "user": "Eith",
 "uid": 10304669,
 "members": [
@@ -2067,6 +2067,21 @@
 {
 "type": "node",
 "ref": 293204307,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14182239302,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14182239303,
+"role": ""
+},
+{
+"type": "node",
+"ref": 14182242701,
 "role": ""
 }
 ],

@@ -9,18 +9,12 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 |---|---|---|---|
 | Barbat | 7 spárováno | – | – |
 | Kampor | 7 spárováno | – | – |
-| Lopar | 11 spárováno | – | – |
+| Lopar | 14 spárováno | – | – |
 | Rijeka | 1 spárováno | SMRIKA → `ŠMRIKA` | – |
 
 ## Chybějící relace
 
 - linka Rijeka: v OSM není relace
-
-## Zastávky jízdního řádu, které chybí v relaci linky
-
-Feed je bere podle ref z ostatních relací / sítě, ale do relace patří.
-
-- linka Lopar: SUP_DRAGA_SKOLA, VIDASI, DUMICI
 
 ## Označník vybraný bez silnice
 
