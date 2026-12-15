@@ -44,20 +44,34 @@ def dist_m(a, b):
 def overpass(query):
     import time
     import requests
-    last = None
+    import datetime
+    last, stale = None, None
     for attempt in range(4):  # Overpass servers are often busy: retry with a pause
         for url in OVERPASS:
             try:
                 r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
                 r.raise_for_status()
                 try:
-                    return r.json()
+                    data = r.json()
                 except ValueError:
                     raise RuntimeError(f"not JSON: {r.text[:300]!r}")
+                # some mirrors lag behind by weeks or months: take them only when nothing else works
+                ts = data.get("osm3s", {}).get("timestamp_osm_base", "")
+                age = (datetime.datetime.now(datetime.timezone.utc) -
+                       datetime.datetime.fromisoformat(ts.replace("Z", "+00:00"))) if ts else None
+                if age is not None and age > datetime.timedelta(hours=6):
+                    print(f"overpass {url}: data from {ts}, too old", flush=True)
+                    if stale is None or ts > stale[0]:
+                        stale = (ts, data)
+                    continue
+                return data
             except Exception as e:  # noqa: BLE001
                 last = e
                 print(f"overpass {url}: {e}", flush=True)
         time.sleep(30 * (attempt + 1))
+    if stale:
+        print(f"overpass: only old data ({stale[0]}) available", flush=True)
+        return stale[1]
     raise SystemExit(f"Overpass failed: {last}")
 
 
@@ -503,7 +517,7 @@ out tags;""")
     os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
     with open(os.path.join(feed, "osm", "busstops.json"), "w", encoding="utf-8") as f:
         json.dump(data["elements"], f, ensure_ascii=False, indent=0)
-    print(f"busstops: {len(data['elements'])} elements")
+    print(f"busstops: {len(data['elements'])} elements, OSM data from {data.get('osm3s', {}).get('timestamp_osm_base')}")
 
 
 # -------------------------------------------------------------------- sync
