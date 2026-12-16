@@ -39,7 +39,10 @@ import time
 import zipfile
 from datetime import date, timedelta
 
-URL = "http://cfm.md/widgets/schedule/?v=1&from={a}&to={b}"
+# the widget moved under /transport/ when cfm.md was split (Dec 2026); the old path is a fallback
+URLS = ["http://cfm.md/transport/widgets/schedule/?v=1&from={a}&to={b}",
+        "http://cfm.md/widgets/schedule/?v=1&from={a}&to={b}"]
+URL = URLS[0]
 SEED = ("2300000", "2300145")
 VALID_DAYS = 120
 BROUTER = "https://brouter.de/brouter"
@@ -52,9 +55,20 @@ def get(session, a, b, cache):
     path = os.path.join(cache, f"{a}_{b}.html") if cache else None
     if path and os.path.exists(path):
         return open(path, encoding="utf-8").read()
+    global URL
     for attempt in range(4):
         try:
             r = session.get(URL.format(a=a, b=b), timeout=30)
+            if r.status_code == 404:
+                for u in URLS:
+                    if u != URL:
+                        r2 = session.get(u.format(a=a, b=b), timeout=30)
+                        if r2.ok:
+                            URL, r = u, r2
+                            print("widget URL:", u, flush=True)
+                            break
+                else:
+                    raise SystemExit("CFM widget not found (404) at any known URL: " + ", ".join(URLS))
             r.raise_for_status()
             r.encoding = "utf-8"
             if path:
