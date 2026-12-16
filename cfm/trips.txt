@@ -1,11 +1,9 @@
 route_id,service_id,trip_id,direction_id,block_id,shape_id
 6826,daily,trip_6826,,,UnCh
 821Ь,weekend,trip_821Ь,,,2300000-2301600
-353Ф,daily,trip_353Ф_351Ф,,351Ф,2200001-2200280
-351Ф,daily,trip_351Ф,,351Ф,2200280-2301582
+X_KIEV_PAS_CHISINAU,daily,trip_X_KIEV_PAS_CHISINAU,,,2200001-2300000
 105Ь,daily,trip_105Ь,,,ChUn
-824Ь,weekend,trip_824Ь,,,2301600-2300000
+822Ь,daily,trip_822Ь,,,2301600-2300000
+X_CHISINAU_KIEV_PAS,daily,trip_X_CHISINAU_KIEV_PAS,,,ChKy
 6831,daily,trip_6831,,,ChUn
 106Ь,daily,trip_106Ь,,,UnCh
-351Щ,daily,trip_351Щ,,351Щ,ChKy
-353Щ,daily,trip_353Щ_351Щ,,351Щ,2200280-2200001
