@@ -44,5 +44,3 @@ the source's terms apply, not CC BY-NC-SA 4.0.
 | `idsjmk/` | KORDIS JMK – https://kordis-jmk.cz/gtfs/gtfs.zip |
 | `idzk/` | IDZK – https://dataportal-files.bileto.net/id-zk-all.zip |
 
-Tato licence se týká jen dat feedů, ne skriptů v `.github/`.
-This license covers the feed data only, not the scripts in `.github/`.
