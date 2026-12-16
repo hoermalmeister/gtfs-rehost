@@ -82,7 +82,7 @@ class Platforms:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
         mpath = os.path.join(feed, "osm_match.json")
-        self.manual, self.order, self.line_rel = {}, {}, {}
+        self.manual, self.order, self.line_rel, self.join, self.force = {}, {}, {}, {}, {}
         if os.path.exists(mpath):
             with open(mpath, encoding="utf-8") as f:
                 mj = json.load(f)
@@ -90,6 +90,13 @@ class Platforms:
                 self.order = {k.upper(): [g.upper() for g in v] for k, v in mj.get("order", {}).items()}
                 # line -> relation ref or name, for relations without the line's ref
                 self.line_rel = {k: v.upper() for k, v in mj.get("relations", {}).items()}
+                # "join": [["A", "B"], ...] – refs (without suffix) that are one stop: the platforms of the
+                # two directions carry different names/numbers (Kolodvorska 63 / Kolodvorska 76); the
+                # platform for a trip is then chosen by the side of the road like for X_A / X_B
+                self.join = {b.upper(): grp[0].upper() for grp in mj.get("join", []) for b in grp[1:]}
+                # "platform": {"LINE|GROUP": "REF"} – the platform a line always uses (a stop with a
+                # platform on a side road, e.g. Kušanec - Okujski put _C for the buses to Okuje)
+                self.force = {k.upper(): v.upper() for k, v in mj.get("platform", {}).items()}
         self.st_name = {s["stop_id"]: s["stop_name"] for s in stations}
         self.st_zone = {s["stop_id"]: s.get("zone_id", "") for s in stations}
         self.notes = []  # report lines
@@ -138,7 +145,7 @@ class Platforms:
             self.notes.append(f"- node [{n['id']}](https://www.openstreetmap.org/node/{n['id']}) "
                               f"{n['tags'].get('name', '')}: `network={n['tags'].get('network', '')}` (má být `{net}`)")
         # the same stop under two refs (typo in one of the pair, e.g. KAPTO_TAM / KAPTOL_ZPET)
-        self.alias = {}
+        self.alias = dict(self.join)
         lab = [n for n in nodes.values() if label(n["tags"]["ref"])]
         for a in lab:
             for b in lab:
@@ -328,7 +335,7 @@ class Platforms:
         # stops without a printed time: by distance between the neighbouring printed times
         if any(c[3] == "0" for c in chain):
             pos = [None if c[2].startswith("?") else centroid(self.candidates(line, c[2])) for c in chain]
-            known = [i for i, c in enumerate(chain) if c[3] == "1"]
+            known = [i for i, c in enumerate(chain) if c[3] in ("1", "~")]
             for i0, i1 in zip(known, known[1:]):
                 if i1 - i0 < 2 or any(p is None for p in pos[i0:i1 + 1]):
                     continue
@@ -352,7 +359,8 @@ class Platforms:
                 out.append((a, b, g[1:], tp))
                 continue
             cand = self.candidates(line, g)
-            n = cand[0] if len(cand) == 1 else self.pick(line, d, chain, k, cand)
+            forced = [c for c in cand if c["tags"]["ref"].upper() == self.force.get(f"{line}|{g}".upper())]
+            n = forced[0] if forced else cand[0] if len(cand) == 1 else self.pick(line, d, chain, k, cand)
             out.append((a, b, self.sid[n["id"]], tp))
             self.used[self.sid[n["id"]]] = (n, g)
         return out
@@ -449,8 +457,11 @@ class Platforms:
                 next((x for x, gg in self.global_match.items() if gg == g), None)
             name = self.st_name.get(st) if st else None
             name = name or ps[0][1]["tags"].get("name", g)
+            joined = g in self.join.values()
             for sid, n in sorted(ps):
-                rows.append({"stop_id": sid, "stop_name": name, "stop_lat": f"{n['lat']:.7f}",
+                # joined pairs ("join"): every platform keeps its own name, the station gets the joint one
+                pname = n["tags"].get("name", name) if joined else name
+                rows.append({"stop_id": sid, "stop_name": pname, "stop_lat": f"{n['lat']:.7f}",
                              "stop_lon": f"{n['lon']:.7f}", "zone_id": self.st_zone.get(st, "") if zones else sid,
                              "location_type": "0", "parent_station": "", "_group": st or g, "_gname": name})
         return rows

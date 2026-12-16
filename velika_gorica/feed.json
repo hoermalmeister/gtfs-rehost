@@ -1,0 +1,30 @@
+{
+ "name": "Velika Gorica",
+ "base": "",
+ "agency_id": "ARRIVA_VG",
+ "zip": "velika_gorica.zip",
+ "route_color": "00B1C1",
+ "route_text_color": "FFFFFF",
+ "bbox": [
+  45.5,
+  45.85,
+  15.8,
+  16.35
+ ],
+ "mhd_bbox": [
+  45.5,
+  45.85,
+  15.8,
+  16.35
+ ],
+ "osm_platforms": true,
+ "osm_network": "hr:CB_Velika_Gorica",
+ "lang": "hr",
+ "parent_merge_m": 120,
+ "parent_names": {
+  "VELIKA_GORICA_10": "Velika Gorica - autobusni terminal"
+ },
+ "web": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-velika-gorica",
+ "osm_twin_m": 3,
+ "generate": "source/generate.py"
+}

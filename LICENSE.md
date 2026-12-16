@@ -19,6 +19,7 @@ CC BY-NC-SA 4.0. Each folder and each zip contains a `LICENSE.txt`.
 | `likaline/` | Lika Line (Ličko-senjska županija) |
 | `rapska_vozidba/` | Rapska vožidba (Rab – Senj – Rijeka – Zagreb) |
 | `sikbus/` | ŠIKBus (Šibensko-kninska županija) |
+| `velika_gorica/` | Gradski prijevoz Velika Gorica (Arriva) |
 | `manikar/` | Manikar (Stronie Śląskie) |
 | `opatija/` | Opatija |
 | `porec/` | Poreč |

@@ -1,0 +1,8441 @@
+{
+"osm3s": {
+"timestamp_osm_base": "2026-12-16T21:40:44Z",
+"copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+},
+"elements": [
+{
+"type": "node",
+"id": 21285189,
+"lat": 45.7290366,
+"lon": 16.0287326,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 11,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1194_21",
+"highway": "bus_stop",
+"name": "Velika Mlaka - nadvožnjak",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Mlaka",
+"public_transport": "platform",
+"ref": "VELIKA_MLAKA_NADVOZNJAK_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.4,
+"tx": 0.9431,
+"ty": -0.3326,
+"off": -6.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 319624176,
+"lat": 45.7319606,
+"lon": 16.1011952,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 14,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "946_24",
+"highway": "bus_stop",
+"name": "Kobilić",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kobilić",
+"public_transport": "platform",
+"ref": "KOBILIC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.2468,
+"ty": 0.9691,
+"off": 3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 319687260,
+"lat": 45.7007761,
+"lon": 16.0603547,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 20,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1324_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Bana Josipa Jelačića 76",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Bana J. Jelačića 62",
+"public_transport": "platform",
+"ref": "BANA_JOSIPA_JELACICA_76_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 2.0,
+"tx": -0.9642,
+"ty": 0.265,
+"off": 2.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 323166562,
+"lat": 45.6870035,
+"lon": 16.1153119,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 28,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"fixme": "ZET je nekonzistentno upisao stanice za rute 304 i 325",
+"gtfs:stop_id": "875_23;875_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Vukovina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Vukovina",
+"public_transport": "platform",
+"ref": "VUKOVINA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 8.5,
+"tx": -0.6882,
+"ty": 0.7255,
+"off": 8.5,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 341810203,
+"lat": 45.7200553,
+"lon": 16.0541958,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 18,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1196_21",
+"highway": "bus_stop",
+"name": "Zagrebačka",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Zagrebačka",
+"public_transport": "platform",
+"ref": "ZAGREBACKA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.5,
+"tx": -0.2284,
+"ty": -0.9736,
+"off": -9.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 467980220,
+"lat": 45.7034763,
+"lon": 16.1271459,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "888_22",
+"highway": "bus_stop",
+"local_ref": "324, 323",
+"name": "Novo Čiče, Croatia",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče, Croatia",
+"public_transport": "platform",
+"ref": "NOVO_CICE_CROATIA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.8857,
+"ty": -0.4642,
+"off": -4.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 638458837,
+"lat": 45.7050895,
+"lon": 16.1341232,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "889_22",
+"highway": "bus_stop",
+"name": "Jagodno, Oaza",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jagodno, Oaza",
+"public_transport": "platform",
+"ref": "JAGODNO_OAZA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.9739,
+"ty": -0.227,
+"off": -4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 638459071,
+"lat": 45.7054341,
+"lon": 16.1121777,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "886_22",
+"highway": "bus_stop",
+"name": "Novo Čiče Jezero",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče Jezero",
+"public_transport": "platform",
+"ref": "NOVO_CICE_JEZERO_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.9968,
+"ty": 0.0803,
+"off": -5.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 638459290,
+"lat": 45.7053883,
+"lon": 16.1186757,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1328_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Novo Čiče - škola",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče - škola",
+"public_transport": "platform",
+"ref": "NOVO_CICE_SKOLA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.225,
+"ty": -0.9743,
+"off": -4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 653593198,
+"lat": 45.7084785,
+"lon": 16.1545443,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "892_22",
+"highway": "bus_stop",
+"name": "Ribnica 166",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica 82",
+"public_transport": "platform",
+"ref": "RIBNICA_166_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.8648,
+"ty": 0.5022,
+"off": 5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 653593428,
+"lat": 45.7066558,
+"lon": 16.1490419,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "891_22",
+"highway": "bus_stop",
+"name": "Jagodno, put za Čelake",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jag. Put za Čelake",
+"public_transport": "platform",
+"ref": "JAGODNO_PUT_ZA_CELAKE_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.9818,
+"ty": 0.1897,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 653593433,
+"lat": 45.7060017,
+"lon": 16.1412147,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "890_22",
+"highway": "bus_stop",
+"name": "Jagodno, kapelica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jagodno, kapelica",
+"public_transport": "platform",
+"ref": "JAGODNO_KAPELICA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.5,
+"tx": -0.9937,
+"ty": 0.1124,
+"off": -6.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 670650982,
+"lat": 45.7286663,
+"lon": 16.0267393,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1194_24",
+"highway": "bus_stop",
+"name": "Velika Mlaka - nadvožnjak",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Mlaka",
+"public_transport": "platform",
+"ref": "VELIKA_MLAKA_NADVOZNJAK_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.5,
+"tx": -0.6585,
+"ty": -0.7526,
+"off": -7.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 670650993,
+"lat": 45.7192341,
+"lon": 16.0136841,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1253",
+"highway": "bus_stop",
+"name": "Lomnica, šljunčara",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "LOMNICA_SLJUNCARA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.4,
+"tx": -0.5939,
+"ty": -0.8046,
+"off": -7.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 672894359,
+"lat": 45.7091823,
+"lon": 16.06688,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 11,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1719_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kneza Porina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kneza Porina",
+"public_transport": "platform",
+"ref": "KNEZA_PORINA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.0,
+"tx": -0.4535,
+"ty": -0.8913,
+"off": -7.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 672894496,
+"lat": 45.7127425,
+"lon": 16.0674154,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 12,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1199_21",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Galženica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Galženica",
+"public_transport": "platform",
+"ref": "GALZENICA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "yes"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.9013,
+"ty": -0.4333,
+"off": -5.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 674107817,
+"lat": 45.7192037,
+"lon": 16.1425332,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1307_23",
+"highway": "bus_stop",
+"name": "Ribnica - Kišov Breg",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica - Kišov Breg",
+"public_transport": "platform",
+"ref": "RIBNICA_KISOV_BREG_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.8741,
+"ty": 0.4858,
+"off": -3.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 748334718,
+"lat": 45.7480591,
+"lon": 16.1384121,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "937_22",
+"highway": "bus_stop",
+"name": "Lekneno II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lekneno II",
+"public_transport": "platform",
+"ref": "LEKNENO_II_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.8009,
+"ty": -0.5987,
+"off": 5.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 748334725,
+"lat": 45.7504782,
+"lon": 16.1564027,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 8,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "938_22",
+"highway": "bus_stop",
+"name": "Strmec Bukevski",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Strmec Bukevski",
+"public_transport": "platform",
+"ref": "STRMEC_BUKEVSKI_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.4,
+"tx": 0.6559,
+"ty": -0.7549,
+"off": 2.4,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 771697791,
+"lat": 45.6228769,
+"lon": 16.0521242,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "819",
+"highway": "bus_stop",
+"name": "Velika Buna",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Buna",
+"public_transport": "platform",
+"ref": "VELIKA_BUNA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.6,
+"tx": -0.2307,
+"ty": 0.973,
+"off": -9.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 771697907,
+"lat": 45.6304058,
+"lon": 16.0504176,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "818_24",
+"highway": "bus_stop",
+"name": "Put za Ključić Brdo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Ključić Brdo",
+"public_transport": "platform",
+"ref": "PUT_ZA_KLJUCIC_BRDO_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.0781,
+"ty": 0.9969,
+"off": 5.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 771698424,
+"lat": 45.6362874,
+"lon": 16.053902,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "817",
+"highway": "bus_stop",
+"name": "Pešinski breg",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Pešinski Breg",
+"public_transport": "platform",
+"ref": "PESINSKI_BREG_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.506,
+"ty": 0.8625,
+"off": -4.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 771698676,
+"lat": 45.6808848,
+"lon": 16.0560495,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "814_23",
+"highway": "bus_stop",
+"local_ref": "302, 303, 304",
+"name": "Kušanec - Okujski put",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kušanec-Okujski put",
+"public_transport": "platform",
+"ref": "KUSANEC_OKUJSKI_PUT_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.2827,
+"ty": 0.9592,
+"off": -6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1142102469,
+"lat": 45.7161226,
+"lon": 15.9962265,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1252_23",
+"highway": "bus_stop",
+"name": "Put za Gornju Lomnicu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za G. Lomnicu",
+"public_transport": "platform",
+"ref": "PUT_ZA_GORNJU_LOMNICU_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.3,
+"tx": -0.0834,
+"ty": -0.9965,
+"off": 7.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1240225251,
+"lat": 45.6926598,
+"lon": 16.0311956,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1264_23;1264_24",
+"highway": "bus_stop",
+"name": "Petrovina, društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "PETROVINA_DRUZSTEVNI_DOM",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 11.1,
+"tx": 0.9933,
+"ty": 0.1157,
+"off": -11.1,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1240225272,
+"lat": 45.696194,
+"lon": 16.035534,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1263_24",
+"highway": "bus_stop",
+"name": "Petrovina 6",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Petrovina 6",
+"public_transport": "platform",
+"ref": "PETROVINA_6_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.7166,
+"ty": 0.6975,
+"off": 5.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1240225298,
+"lat": 45.6964851,
+"lon": 16.0361245,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1263_23",
+"highway": "bus_stop",
+"name": "Petrovina 6",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Petrovina 6",
+"public_transport": "platform",
+"ref": "PETROVINA_6_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.2,
+"tx": 0.7301,
+"ty": 0.6834,
+"off": -3.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1249665950,
+"lat": 45.7120778,
+"lon": 16.0290816,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"gtfs:stop_id": "1258_21",
+"highway": "bus_stop",
+"name": "Lomnica, Odranska 6",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lomnica - Odranska 6",
+"public_transport": "platform",
+"ref": "LOMNICA_ODRANSKA_6_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.8685,
+"ty": -0.4957,
+"off": -3.6,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1249665957,
+"lat": 45.7080224,
+"lon": 16.0403315,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1743_21",
+"highway": "bus_stop",
+"name": "Gradići, Kralja Tomislava 57",
+"network": "ZET;hr:CB_Velika_Gorica",
+"network:wikidata": "Q136060",
+"operator": "ZET",
+"public_transport": "platform",
+"ref": "GRADICI_KRALJA_TOMISLAVA_57_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.2,
+"tx": 0.9526,
+"ty": -0.3043,
+"off": -2.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1249665963,
+"lat": 45.712213,
+"lon": 16.0203005,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 11,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1256_22",
+"highway": "bus_stop",
+"name": "Lomnica, Stepanska 6, okretište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "LOMNICA_STEPANSKA_6_OKRETISTE_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.5,
+"tx": -0.5795,
+"ty": 0.815,
+"off": -4.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1249665964,
+"lat": 45.7081705,
+"lon": 16.0398816,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1742_22",
+"highway": "bus_stop",
+"name": "Gradići, Kralja Tomislava 46",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "GRADICI_KRALJA_TOMISLAVA_46_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.8,
+"tx": 0.9553,
+"ty": -0.2958,
+"off": 2.8,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1268080555,
+"lat": 45.6236898,
+"lon": 16.1246097,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1316_23",
+"highway": "bus_stop",
+"name": "Ogulinec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ogulinec",
+"public_transport": "platform",
+"ref": "OGULINEC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.2,
+"tx": 0.7084,
+"ty": -0.7058,
+"off": 7.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1268080660,
+"lat": 45.6215475,
+"lon": 16.1329452,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1721_23",
+"highway": "bus_stop",
+"name": "Ogulinec - Sepska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ogulinec-Sepska",
+"public_transport": "platform",
+"ref": "OGULINEC_SEPSKA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.6,
+"tx": 0.9399,
+"ty": -0.3413,
+"off": 6.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1286209114,
+"lat": 45.7518747,
+"lon": 16.1095866,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "933_28",
+"highway": "bus_stop",
+"name": "Črnkovec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnkovec",
+"public_transport": "platform",
+"ref": "CRNKOVEC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.7961,
+"ty": -0.6051,
+"off": -5.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1286213405,
+"lat": 45.7220967,
+"lon": 16.0500481,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1195_21",
+"highway": "bus_stop",
+"name": "Ulica Rudolfa Fizira",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ulica Rudolfa Fizira",
+"public_transport": "platform",
+"ref": "ULICA_RUDOLFA_FIZIRA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 12.0,
+"tx": 0.8199,
+"ty": -0.5725,
+"off": -12.0,
+"highway": "secondary_link"
+}
+},
+{
+"type": "node",
+"id": 1286213409,
+"lat": 45.7226145,
+"lon": 16.0495474,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1195_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Ulica Rudolfa Fizira",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ulica Rudolfa Fizira",
+"public_transport": "platform",
+"ref": "ULICA_RUDOLFA_FIZIRA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "yes"
+},
+"_road": {
+"d": 11.7,
+"tx": -0.9144,
+"ty": 0.4048,
+"off": -11.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1291553984,
+"lat": 45.714754,
+"lon": 16.0614819,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1198_21",
+"highway": "bus_stop",
+"name": "Kolodvorska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kolodvorska",
+"public_transport": "platform",
+"ref": "KOLODVORSKA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.9044,
+"ty": -0.4266,
+"off": -5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1300585446,
+"lat": 45.6991097,
+"lon": 16.0737213,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Fabijančića Jape 141",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STJEPANA_FABIJANCICA_JAPE_141",
+"source": "Arriva"
+},
+"_road": {
+"d": 5.4,
+"tx": 0.2462,
+"ty": 0.9692,
+"off": -5.4,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1408681115,
+"lat": 45.7256721,
+"lon": 16.0862668,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 8,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "945_23",
+"highway": "bus_stop",
+"name": "Rakarje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakarje",
+"public_transport": "platform",
+"ref": "RAKARJE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.5,
+"tx": 0.8646,
+"ty": 0.5024,
+"off": -5.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1512578093,
+"lat": 45.6265244,
+"lon": 16.0700096,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "839_23;839_27",
+"highway": "bus_stop",
+"name": "Velika Buna - društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_BUNA_DRUZSTEVNI_DOM",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.3,
+"tx": -0.9585,
+"ty": 0.2851,
+"off": -4.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1588952626,
+"lat": 45.6324199,
+"lon": 16.0228727,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "861_21",
+"highway": "bus_stop",
+"name": "Šiljakovina III - veterinarska stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šilj.III-vet.stanica",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_III_VETER_STANICA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.6051,
+"ty": 0.7962,
+"off": -5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1588952627,
+"lat": 45.6385636,
+"lon": 16.0323772,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "859_21",
+"highway": "bus_stop",
+"name": "Šiljakovina I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šiljakovina I",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_I_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.0153,
+"ty": 0.9999,
+"off": -5.1,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1609074220,
+"lat": 45.7041192,
+"lon": 16.1197373,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "887_21",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Novo Čiče 69",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče 69",
+"public_transport": "platform",
+"ref": "NOVO_CICE_69_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.8486,
+"ty": 0.529,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1627080797,
+"lat": 45.6270425,
+"lon": 15.9587323,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 8,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1270_23",
+"highway": "bus_stop",
+"name": "Dubranec, spomenik",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Dubranec, spomenik",
+"public_transport": "platform",
+"ref": "DUBRANEC_SPOMENIK_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.3,
+"tx": -0.5749,
+"ty": -0.8182,
+"off": 2.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1755803618,
+"lat": 45.7198933,
+"lon": 16.0148404,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1253",
+"highway": "bus_stop",
+"name": "Lomnica, šljunčara",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "LOMNICA_SLJUNCARA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.6,
+"tx": -0.7091,
+"ty": -0.7051,
+"off": 7.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1819787225,
+"lat": 45.6438205,
+"lon": 16.0553223,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "816_23",
+"highway": "bus_stop",
+"mapillary": "385086359290965",
+"name": "Mala Buna - Put za Šiljakovinu",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "MALA_BUNA_PUT_ZA_SILJAKOVINU_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": -0.0434,
+"ty": 0.9991,
+"off": -4.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1865939045,
+"lat": 45.7803935,
+"lon": 16.1053677,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 8,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "943_23;943_24",
+"highway": "bus_stop",
+"name": "Sasi, okretište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "SASI_OKRETISTE",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": -0.6834,
+"ty": -0.7301,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1912622911,
+"lat": 45.6367846,
+"lon": 16.0596712,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "836_23",
+"highway": "bus_stop",
+"name": "Brkići",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Brkići",
+"public_transport": "platform",
+"ref": "BRKICI",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.1,
+"tx": 0.7693,
+"ty": -0.6388,
+"off": 7.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1912624484,
+"lat": 45.6275122,
+"lon": 16.0649592,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "838_22",
+"highway": "bus_stop",
+"name": "Filipovići",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Filipovići",
+"public_transport": "platform",
+"ref": "FILIPOVICI",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.5,
+"tx": 0.1446,
+"ty": -0.9895,
+"off": 6.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 1912645859,
+"lat": 45.7030691,
+"lon": 16.0629835,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 16,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1494_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Slavka Kolara - Nikole Tesle",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Slavk.Kolara Teslina",
+"public_transport": "platform",
+"ref": "S_KOLARA_TESLINA",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 7.4,
+"tx": -0.1794,
+"ty": -0.9838,
+"off": -7.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1912645861,
+"lat": 45.6844068,
+"lon": 16.0557813,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "813_23",
+"highway": "bus_stop",
+"name": "Kušanec",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KUSANEC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.8,
+"tx": 0.0588,
+"ty": 0.9983,
+"off": -6.8,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 1912645862,
+"lat": 45.7008096,
+"lon": 16.0626704,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 15,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1497_23",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Slavka Kolara - Josipa Jelačića",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "S.Kolara-J.Jelačića",
+"public_transport": "platform",
+"ref": "S_KOLARA_J_JELACICA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 7.9,
+"tx": -0.1132,
+"ty": -0.9936,
+"off": 7.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1921817219,
+"lat": 45.5874737,
+"lon": 15.9629343,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1275_23;1275_24",
+"highway": "bus_stop",
+"name": "Jerebić",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jerebić",
+"public_transport": "platform",
+"ref": "JEREBIC",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.7313,
+"ty": -0.6821,
+"off": 5.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1921817224,
+"lat": 45.6062742,
+"lon": 15.9673659,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 10,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1273_23",
+"highway": "bus_stop",
+"name": "Dubranec, put za Gustelnicu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Dubranec,put za Gust",
+"public_transport": "platform",
+"ref": "DUBRANEC_PUT_ZA_GUSTELNICU_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.0,
+"tx": -0.182,
+"ty": -0.9833,
+"off": 3.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1921817227,
+"lat": 45.5985861,
+"lon": 15.9646965,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1274_23;1274_24",
+"highway": "bus_stop",
+"name": "Prvonožina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Prvonožina",
+"public_transport": "platform",
+"ref": "PRVONOZINA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.6665,
+"ty": -0.7455,
+"off": 5.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1921817229,
+"lat": 45.6201389,
+"lon": 15.9603298,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1271_23",
+"highway": "bus_stop",
+"name": "Dubranec Vikend naselje",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "DUBRANEC_VIKEND_NASELJE_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.9,
+"tx": -0.0091,
+"ty": -1.0,
+"off": 6.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 1921817230,
+"lat": 45.6117979,
+"lon": 15.9654518,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 9,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1272_23;1272_24",
+"highway": "bus_stop",
+"name": "Dubranec centar",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "DUBRANEC_CENTAR",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.3,
+"tx": -0.1385,
+"ty": 0.9904,
+"off": -2.3,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1921820734,
+"lat": 45.5831716,
+"lon": 15.9534202,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 8,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1276_23;1276_24",
+"highway": "bus_stop",
+"name": "Cerovski - škola",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Cerovski - škola",
+"public_transport": "platform",
+"ref": "CEROVSKI_SKOLA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.0,
+"tx": 0.0127,
+"ty": -0.9999,
+"off": 3.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 1921823595,
+"lat": 45.5753381,
+"lon": 15.943553,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1277_23;1277_24",
+"highway": "bus_stop",
+"name": "Cerovski selo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Cerovski - selo",
+"public_transport": "platform",
+"ref": "CEROVSKI_SELO",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.0779,
+"ty": -0.997,
+"off": -4.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310279249,
+"lat": 45.7301266,
+"lon": 16.0673882,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1320_23;1320_24",
+"highway": "bus_stop",
+"name": "Pleso - društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Pleso-društveni dom",
+"public_transport": "platform",
+"ref": "PLESO_DRUZSTEVNI_DOM",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.9515,
+"ty": 0.3077,
+"off": -6.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2310298747,
+"lat": 45.726548,
+"lon": 16.0699531,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1321_24",
+"highway": "bus_stop",
+"name": "Pleška - Petra Zrinskog",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Pleška - P.Zrinskog",
+"public_transport": "platform",
+"ref": "PLESKA_P_ZRINSKOG",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": -0.4862,
+"ty": 0.8738,
+"off": 5.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2310334729,
+"lat": 45.7175488,
+"lon": 16.0655506,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1202_22",
+"highway": "bus_stop",
+"name": "Hrvatske bratske zajednice",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "HBZ-Centar-škola",
+"public_transport": "platform",
+"ref": "HRVATSKE_BRATSKE_ZAJEDNICE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.7,
+"tx": -0.9145,
+"ty": 0.4047,
+"off": -2.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310341121,
+"lat": 45.7159462,
+"lon": 16.0708255,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1201_22",
+"highway": "bus_stop",
+"name": "Zagrebačka 42",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Zagrebačka 42",
+"public_transport": "platform",
+"ref": "ZAGREBACKA_42_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.8,
+"tx": -0.9141,
+"ty": 0.4054,
+"off": -6.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310374623,
+"lat": 45.7025673,
+"lon": 16.0745401,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Fabijančića Jape 105",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STJEPANA_FABIJANCICA_JAPE_105",
+"source": "Arriva"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.2704,
+"ty": 0.9627,
+"off": -4.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2310387693,
+"lat": 45.7060987,
+"lon": 16.0758522,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 12,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Stjepana Fabijančića Jape 61",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STJEPANA_FABIJANCICA_JAPE_61",
+"shelter": "no",
+"source": "Arriva",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.3,
+"tx": 0.3275,
+"ty": 0.9448,
+"off": -4.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310413907,
+"lat": 45.7073042,
+"lon": 16.0507107,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kolodvorska 141",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_141_B",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.7,
+"tx": -0.5927,
+"ty": -0.8054,
+"off": 5.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2310413914,
+"lat": 45.7081465,
+"lon": 16.0513972,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 13,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1299_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kolodvorska 120",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kolodvorska 120",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_120_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.5817,
+"ty": -0.8134,
+"off": -5.4,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2310413920,
+"lat": 45.7107664,
+"lon": 16.0553444,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1298_22",
+"highway": "bus_stop",
+"name": "Kolodvorska 76",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kolodvorska 76",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_76_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.7,
+"tx": -0.7779,
+"ty": -0.6284,
+"off": -6.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2310413921,
+"lat": 45.7134714,
+"lon": 16.0603667,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 12,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1297_21",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kolodvorska 48",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kolodvorska 48",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_48_B",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.7692,
+"ty": -0.6391,
+"off": 6.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2310413931,
+"lat": 45.7131333,
+"lon": 16.0580978,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1740_23",
+"highway": "bus_stop",
+"name": "Kačićeva - Kolodvorska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Kolodvorska",
+"public_transport": "platform",
+"ref": "KACICEVA_KOLODVORSKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.1,
+"tx": 0.6568,
+"ty": -0.7541,
+"off": 10.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310424652,
+"lat": 45.6997807,
+"lon": 16.0667148,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 12,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Josipovićeva ulica 2A",
+"network": "hr:CB_Velika_Gorica",
+"old_name": "Josipov.-Kurilovečka",
+"public_transport": "platform",
+"ref": "JOSIPOVICEVA_ULICA_2A_A",
+"shelter": "yes",
+"source": "Arriva",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.9467,
+"ty": 0.3222,
+"off": 5.9,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2310447155,
+"lat": 45.7190562,
+"lon": 16.0608999,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1203_22",
+"highway": "bus_stop",
+"name": "Velika Gorica - groblje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "VG - groblje",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_GROBLJE_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 8.9,
+"tx": -0.915,
+"ty": 0.4034,
+"off": -8.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310450845,
+"lat": 45.7211601,
+"lon": 16.0540751,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1204_22",
+"highway": "bus_stop",
+"name": "Podbrežnica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Podbrežnica",
+"public_transport": "platform",
+"ref": "PODBREZNICA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.9,
+"tx": -0.9142,
+"ty": 0.4054,
+"off": -7.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310450849,
+"lat": 45.716956,
+"lon": 16.057338,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1197_21",
+"highway": "bus_stop",
+"name": "Goričanka",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Goričanka",
+"public_transport": "platform",
+"ref": "GORICANKA",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.6,
+"tx": 0.7361,
+"ty": -0.6769,
+"off": -7.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310462711,
+"lat": 45.7171203,
+"lon": 16.0483623,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1887_21",
+"highway": "bus_stop",
+"name": "Kačićeva - Poštanska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Željeznička",
+"public_transport": "platform",
+"ref": "KACICEVA_POSTANSKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.6,
+"tx": 0.881,
+"ty": -0.4731,
+"off": -6.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310462714,
+"lat": 45.7135535,
+"lon": 16.0445736,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1741_22",
+"highway": "bus_stop",
+"name": "Poštanska - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Željezn.-Vukomerička",
+"public_transport": "platform",
+"ref": "POSTANSKA_VUKOMERICKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.6,
+"tx": -0.3753,
+"ty": -0.9269,
+"off": -7.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310462718,
+"lat": 45.7169111,
+"lon": 16.047005,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1887_24",
+"highway": "bus_stop",
+"name": "Kačićeva - Poštanska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Željeznička",
+"public_transport": "platform",
+"ref": "KACICEVA_POSTANSKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.8,
+"tx": -0.4453,
+"ty": -0.8954,
+"off": -7.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310462725,
+"lat": 45.714451,
+"lon": 16.0454449,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1741_21",
+"highway": "bus_stop",
+"name": "Poštanska - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Željezn.-Vukomerička",
+"public_transport": "platform",
+"ref": "POSTANSKA_VUKOMERICKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 8.7,
+"tx": -0.4793,
+"ty": -0.8776,
+"off": 8.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310465229,
+"lat": 45.7156529,
+"lon": 16.0522575,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1888_21",
+"highway": "bus_stop",
+"name": "Kačićeva - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Vukomerička",
+"public_transport": "platform",
+"ref": "KACICEVA_VUKOMERICKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.4,
+"tx": 0.9058,
+"ty": -0.4238,
+"off": -10.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310465231,
+"lat": 45.7164694,
+"lon": 16.050523,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1888_22",
+"highway": "bus_stop",
+"name": "Kačićeva - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Vukomerička",
+"public_transport": "platform",
+"ref": "KACICEVA_VUKOMERICKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.5,
+"tx": 0.881,
+"ty": -0.4731,
+"off": 9.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2311046026,
+"lat": 45.7139001,
+"lon": 16.0608825,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 11,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1297_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kolodvorska 48",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kolodvorska 48",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_48_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.7,
+"tx": -0.7797,
+"ty": -0.6262,
+"off": -5.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2311050465,
+"lat": 45.711299,
+"lon": 16.0565444,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Kolodvorska 63",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KOLODVORSKA_63_B"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.7814,
+"ty": -0.6241,
+"off": 5.9,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2311057698,
+"lat": 45.7063935,
+"lon": 16.0501172,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 12,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1323_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Bana Josipa Jelačića - Kolodvor",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Bana J.Jel.-Kolodvor",
+"public_transport": "platform",
+"ref": "BANA_JOSIPA_JELACICA_KOLODVOR_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.6997,
+"ty": 0.7145,
+"off": 3.5,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2312065390,
+"lat": 45.7147705,
+"lon": 16.0230993,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1257_24",
+"highway": "bus_stop",
+"name": "Lomnica, dom zdravlja",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lomnica-dom zdravlja",
+"public_transport": "platform",
+"ref": "LOMNICA_DOM_ZDRAVLJA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.0,
+"tx": -0.2477,
+"ty": -0.9688,
+"off": -5.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 2314351971,
+"lat": 45.7099118,
+"lon": 16.0617297,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Crkva Sv. Petra i Pavla",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "CRKVA_SV_PETRA_I_PAVLA_A",
+"shelter": "no",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.7202,
+"ty": -0.6938,
+"off": 5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2314412525,
+"lat": 45.7046003,
+"lon": 15.9892769,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 12,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1266_23",
+"highway": "bus_stop",
+"name": "Lukavec - Dolenska, društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec-Dolens. d.d.",
+"public_transport": "platform",
+"ref": "LUKAVEC_DOLENS_DD_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.4,
+"tx": 0.8484,
+"ty": 0.5293,
+"off": -3.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2314642318,
+"lat": 45.7073509,
+"lon": 15.9928261,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1411_24",
+"highway": "bus_stop",
+"name": "Lukavec - kanal",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec - Kanal",
+"public_transport": "platform",
+"ref": "LUKAVEC_KANAL_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": -0.7227,
+"ty": -0.6911,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2315326592,
+"lat": 45.7176889,
+"lon": 16.0742611,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "948_24",
+"highway": "bus_stop",
+"name": "Kralja Zvonimira 9",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kralja Zvonimira 9",
+"public_transport": "platform",
+"ref": "KRALJA_ZVONIMIRA_9_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": -0.9809,
+"ty": -0.1945,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2315331034,
+"lat": 45.7172125,
+"lon": 16.0763845,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 12,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "944_23",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Šetalište F. Lučića 16",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šetal. F.Lucića 16",
+"public_transport": "platform",
+"ref": "SETALISTE_F_LUCICA_16_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.0046,
+"ty": 1.0,
+"off": -4.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 2315335771,
+"lat": 45.7255416,
+"lon": 16.0856665,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "945_24",
+"highway": "bus_stop",
+"name": "Rakarje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakarje",
+"public_transport": "platform",
+"ref": "RAKARJE_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.8788,
+"ty": 0.4772,
+"off": 5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2315337580,
+"lat": 45.7317614,
+"lon": 16.101242,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 7,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "946_23",
+"highway": "bus_stop",
+"name": "Kobilić",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kobilić",
+"public_transport": "platform",
+"ref": "KOBILIC_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.2331,
+"ty": 0.9725,
+"off": -5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2430363205,
+"lat": 45.6338437,
+"lon": 16.0253183,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "860_21",
+"highway": "bus_stop",
+"name": "Šiljakovina II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šiljakovina II",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_II_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.8,
+"tx": 0.9338,
+"ty": 0.3579,
+"off": -5.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2430363211,
+"lat": 45.6251086,
+"lon": 16.0198641,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "862_21",
+"highway": "bus_stop",
+"name": "Put za Fikete",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Fikete",
+"public_transport": "platform",
+"ref": "PUT_ZA_FIKETE_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.6,
+"tx": 0.4325,
+"ty": 0.9017,
+"off": -4.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2598668791,
+"lat": 45.6096585,
+"lon": 16.1464034,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ogulinec, okretište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "OGULINEC_OKRETISTE_TERMINAL",
+"source": "Arriva"
+},
+"_road": {
+"d": 9.5,
+"tx": -0.825,
+"ty": -0.5651,
+"off": 9.5,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 2598668800,
+"lat": 45.6419589,
+"lon": 16.1156,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1314_23",
+"highway": "bus_stop",
+"name": "Buševec, igralište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "BUSEVEC_IGRALISTE_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.4,
+"tx": -0.1961,
+"ty": -0.9806,
+"off": 7.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 2604741750,
+"lat": 45.6524174,
+"lon": 16.142073,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "883_22",
+"highway": "bus_stop",
+"name": "Rakitovec III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec III",
+"public_transport": "platform",
+"ref": "RAKITOVEC_III_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.6874,
+"ty": 0.7263,
+"off": -5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2604752664,
+"lat": 45.647639,
+"lon": 16.1389415,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "884_21",
+"highway": "bus_stop",
+"name": "Turopolje I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Turopolje I",
+"public_transport": "platform",
+"ref": "TUROPOLJE_I_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.4,
+"tx": 0.765,
+"ty": 0.644,
+"off": 2.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 3412509717,
+"lat": 45.689215,
+"lon": 16.0594811,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "812_24",
+"highway": "bus_stop",
+"name": "Kušanec - most",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KUSANEC_MOST_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 12.5,
+"tx": 0.6914,
+"ty": 0.7225,
+"off": 12.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 3803557930,
+"lat": 45.6574749,
+"lon": 15.973852,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"gtfs:stop_id": "1267_23",
+"highway": "bus_stop",
+"name": "Peršinovec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Peršinovec",
+"public_transport": "platform",
+"ref": "PERSINOVEC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.2,
+"tx": -0.1784,
+"ty": -0.984,
+"off": 2.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 3881447969,
+"lat": 45.6668385,
+"lon": 16.0965759,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "872_23;872_24",
+"highway": "bus_stop",
+"name": "Mraclin - crkva",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Mraclin-crkva",
+"public_transport": "platform",
+"ref": "MRACLIN_CRKVA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.9977,
+"ty": -0.0685,
+"off": -3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 4013155938,
+"lat": 45.6664327,
+"lon": 16.1178972,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 9,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "874_23",
+"highway": "bus_stop",
+"mapillary": "821631325437851",
+"name": "Sisačka - Mraclinska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Sisačka - Mraclinska",
+"public_transport": "platform",
+"ref": "SISACKA_MRACLINSKA_D",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.3,
+"tx": -0.0623,
+"ty": 0.9981,
+"off": -7.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 4587498168,
+"lat": 45.7406979,
+"lon": 16.1068075,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "947_24",
+"highway": "bus_stop",
+"name": "Put za Bapče",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Bapče",
+"public_transport": "platform",
+"ref": "PUT_ZA_BAPCE_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.8417,
+"ty": 0.5399,
+"off": 4.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 5385884948,
+"lat": 45.7085393,
+"lon": 16.0665876,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 10,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1719_23",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kneza Porina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kneza Porina",
+"public_transport": "platform",
+"ref": "KNEZA_PORINA_B",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 8.5,
+"tx": -0.5171,
+"ty": -0.8559,
+"off": 8.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6226774429,
+"lat": 45.7236383,
+"lon": 16.0828254,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1796_23",
+"highway": "bus_stop",
+"name": "Rakarska 40",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakarska 40",
+"public_transport": "platform",
+"ref": "RAKARSKA_40_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.8089,
+"ty": 0.588,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6289234049,
+"lat": 45.6347805,
+"lon": 16.1153103,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1315_23",
+"highway": "bus_stop",
+"name": "Buševec, put za Podvornicu",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "BUSEVEC_PUT_ZA_PODVORNICU_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.1,
+"tx": 0.3494,
+"ty": -0.937,
+"off": 4.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 6291031746,
+"lat": 45.619723,
+"lon": 16.0387465,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1839_22",
+"highway": "bus_stop",
+"name": "Ključić Brdo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ključić Brdo",
+"public_transport": "platform",
+"ref": "KLJUCIC_BRDO",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.6,
+"tx": -0.9924,
+"ty": -0.1229,
+"off": -2.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 6556570151,
+"lat": 45.7071552,
+"lon": 16.165016,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "894_22",
+"highway": "bus_stop",
+"name": "Poljana Želin",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Poljana Želin",
+"public_transport": "platform",
+"ref": "POLJANA_ZELIN_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.9,
+"tx": 0.826,
+"ty": -0.5637,
+"off": 4.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6556570152,
+"lat": 45.7081696,
+"lon": 16.1540609,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "892_21",
+"highway": "bus_stop",
+"name": "Ribnica 165",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica 82",
+"public_transport": "platform",
+"ref": "RIBNICA_165_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.8651,
+"ty": 0.5016,
+"off": -5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6603724160,
+"lat": 45.7451653,
+"lon": 16.1629164,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 9,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "939_21;939_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Strmec Bukevski, okretište",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "S. Bukevski, okret.",
+"public_transport": "platform",
+"ref": "STRMEC_BUKEVSKI_OKRETISTE",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.1,
+"tx": 0.6431,
+"ty": -0.7658,
+"off": 4.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6939060936,
+"lat": 45.7007695,
+"lon": 16.037269,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1262_23;1262_24",
+"highway": "bus_stop",
+"name": "Gradići, novo naselje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Gradići novo naselje",
+"public_transport": "platform",
+"ref": "GRADICI_NOVO_NASELJE",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.024,
+"ty": 0.9997,
+"off": -6.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060938,
+"lat": 45.7046199,
+"lon": 16.0378772,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1261_23;1261_24",
+"highway": "bus_stop",
+"name": "Gradići, društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Gradići društveni d.",
+"public_transport": "platform",
+"ref": "GRADICI_DRUZSTEVNI_DOM",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.3,
+"tx": 0.5387,
+"ty": 0.8425,
+"off": -7.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060939,
+"lat": 45.7065708,
+"lon": 16.0401584,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1846_23",
+"highway": "bus_stop",
+"name": "Gradićka 5",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Gradićka 5",
+"public_transport": "platform",
+"ref": "GRADICKA_5",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.4265,
+"ty": 0.9045,
+"off": -4.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060940,
+"lat": 45.7065333,
+"lon": 16.040023,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1744_24",
+"highway": "bus_stop",
+"name": "Gradićka 4",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Gradićka 4",
+"public_transport": "platform",
+"ref": "GRADICKA_4",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.1,
+"tx": 0.4265,
+"ty": 0.9045,
+"off": 3.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060949,
+"lat": 45.7092796,
+"lon": 16.0360473,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1259_21",
+"highway": "bus_stop",
+"name": "Gradići, Kralja Tomislava 85",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "GRADICI_KRALJA_TOMISLAVA_85_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.2,
+"tx": 0.9409,
+"ty": -0.3387,
+"off": -4.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060950,
+"lat": 45.7094927,
+"lon": 16.0355289,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1259_22",
+"highway": "bus_stop",
+"name": "Gradići, Kralja Tomislava 85",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "GRADICI_KRALJA_TOMISLAVA_85_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.3,
+"tx": 0.9424,
+"ty": -0.3345,
+"off": 4.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6939060951,
+"lat": 45.712193,
+"lon": 16.0290138,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1258_22",
+"highway": "bus_stop",
+"name": "Lomnica, Odranska 6",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lomnica - Odranska 6",
+"public_transport": "platform",
+"ref": "LOMNICA_ODRANSKA_6_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.8615,
+"ty": -0.5078,
+"off": 4.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 6943804516,
+"lat": 45.6524881,
+"lon": 15.9668013,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 7,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"covered": "no",
+"departures_board": "no",
+"gtfs:stop_id": "1268_24",
+"highway": "bus_stop",
+"name": "Peršinovec 72",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Peršinovec 72",
+"panoramax": "ae07bf18-94e3-45bd-a33e-721b139b8ee0",
+"public_transport": "platform",
+"ref": "PERSINOVEC_72_A",
+"shelter": "no",
+"sign": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.3,
+"tx": -0.9125,
+"ty": -0.4092,
+"off": -2.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804517,
+"lat": 45.6527126,
+"lon": 15.9676677,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"covered": "yes",
+"departures_board": "no",
+"gtfs:stop_id": "1847_23",
+"highway": "bus_stop",
+"name": "Peršinovec 68",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Peršinovec 68",
+"panoramax": "70aa3754-c6c4-44f3-be7a-7d5ac04f70e3",
+"public_transport": "platform",
+"ref": "PERSINOVEC_68_B",
+"shelter": "yes",
+"sign": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 1.7,
+"tx": -0.9272,
+"ty": -0.3746,
+"off": 1.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804518,
+"lat": 45.6572872,
+"lon": 15.9736463,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"gtfs:stop_id": "1267_24",
+"highway": "bus_stop",
+"name": "Peršinovec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Peršinovec",
+"public_transport": "platform",
+"ref": "PERSINOVEC_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.5,
+"tx": -0.3338,
+"ty": -0.9427,
+"off": -7.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804524,
+"lat": 45.6972191,
+"lon": 15.9845663,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1966_24",
+"highway": "bus_stop",
+"name": "Lukavec - Buverke",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec-Buverke",
+"public_transport": "platform",
+"ref": "LUKAVEC_BUVERKE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": -0.304,
+"ty": -0.9527,
+"off": -4.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804525,
+"lat": 45.6978125,
+"lon": 15.9849954,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1966_23",
+"highway": "bus_stop",
+"name": "Lukavec - Buverke",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec-Buverke",
+"public_transport": "platform",
+"ref": "LUKAVEC_BUVERKE_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.1,
+"tx": -0.3077,
+"ty": -0.9515,
+"off": 7.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804532,
+"lat": 45.7046237,
+"lon": 15.9891173,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1266_24",
+"highway": "bus_stop",
+"name": "Lukavec - Dolenska, društveni dom",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec-Dolens. d.d.",
+"public_transport": "platform",
+"ref": "LUKAVEC_DOLENS_DD_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": 0.874,
+"ty": 0.486,
+"off": 5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804538,
+"lat": 45.707202,
+"lon": 15.9927631,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1411_23",
+"highway": "bus_stop",
+"name": "Lukavec - kanal",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukavec - Kanal",
+"public_transport": "platform",
+"ref": "LUKAVEC_KANAL_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.8,
+"tx": -0.7227,
+"ty": -0.6911,
+"off": 3.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6943804541,
+"lat": 45.7160931,
+"lon": 15.996071,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1252_24",
+"highway": "bus_stop",
+"name": "Put za Gornju Lomnicu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za G. Lomnicu",
+"public_transport": "platform",
+"ref": "PUT_ZA_GORNJU_LOMNICU_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.0834,
+"ty": -0.9965,
+"off": -4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 6947766389,
+"lat": 45.5671168,
+"lon": 15.9454642,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1278_23;1278_24",
+"highway": "bus_stop",
+"name": "Žužić brdo",
+"network": "ZET;hr:CB_Velika_Gorica",
+"official_name": "Žužić Brdo",
+"public_transport": "platform",
+"ref": "OKRETISTE_CEROVSKI_VRH",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": -0.5492,
+"ty": -0.8357,
+"off": 5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037168422,
+"lat": 45.7628734,
+"lon": 16.1139685,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "940_23",
+"highway": "bus_stop",
+"name": "Šćitarjevo I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo I",
+"public_transport": "platform",
+"ref": "SCITARJEVO_I_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.1266,
+"ty": -0.992,
+"off": 3.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037168423,
+"lat": 45.7631247,
+"lon": 16.1139151,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "940_24",
+"highway": "bus_stop",
+"name": "Šćitarjevo I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo I",
+"public_transport": "platform",
+"ref": "SCITARJEVO_I_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.1,
+"tx": -0.1266,
+"ty": -0.992,
+"off": -4.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037183364,
+"lat": 45.7685996,
+"lon": 16.1165658,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "941_24",
+"highway": "bus_stop",
+"name": "Šćitarjevo II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo II",
+"public_transport": "platform",
+"ref": "SCITARJEVO_II_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.544,
+"ty": -0.8391,
+"off": -5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037183365,
+"lat": 45.7685483,
+"lon": 16.116671,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "941_23",
+"highway": "bus_stop",
+"name": "Šćitarjevo II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo II",
+"public_transport": "platform",
+"ref": "SCITARJEVO_II_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.544,
+"ty": -0.8391,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037185645,
+"lat": 45.752832,
+"lon": 16.0531105,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 3,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Mičevec",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "MICEVEC"
+},
+"_road": {
+"d": 9.0,
+"tx": 0.6002,
+"ty": -0.7999,
+"off": -9.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 7037189914,
+"lat": 45.7726124,
+"lon": 16.1173898,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 6,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1331_23",
+"highway": "bus_stop",
+"name": "Šćitarjevo III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo III",
+"public_transport": "platform",
+"ref": "SCITARJEVO_III_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.4,
+"tx": 0.2996,
+"ty": -0.9541,
+"off": 3.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7037189915,
+"lat": 45.7729614,
+"lon": 16.11711,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1331_24",
+"highway": "bus_stop",
+"name": "Šćitarjevo III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ščitarjevo III",
+"public_transport": "platform",
+"ref": "SCITARJEVO_III_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.8,
+"tx": 0.2996,
+"ty": -0.9541,
+"off": -5.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7038174254,
+"lat": 45.7115874,
+"lon": 16.0772693,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_21;1200_23",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 9",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORIZA_9",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.4,
+"tx": -0.058,
+"ty": 0.9983,
+"off": -3.4,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7039301066,
+"lat": 45.7276455,
+"lon": 16.077624,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1797_22",
+"highway": "bus_stop",
+"name": "Klarići 48",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Klarići 48",
+"public_transport": "platform",
+"ref": "KLARICI_48",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.6,
+"tx": 0.9457,
+"ty": 0.3251,
+"off": 2.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 7039324672,
+"lat": 45.7284695,
+"lon": 16.0841251,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1795_22",
+"highway": "bus_stop",
+"name": "Klarići 4",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Klarići 4",
+"public_transport": "platform",
+"ref": "KLARICI_4",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.1,
+"tx": 0.9987,
+"ty": -0.0504,
+"off": 4.1,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 7039561324,
+"lat": 45.7175077,
+"lon": 16.0670007,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1322_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Hrvatske bratske zajednice - Zagrebačka",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "H. B. Z.- Zagrebačka",
+"public_transport": "platform",
+"ref": "HRVATSKE_BRATSKE_ZAJEDNICE_ZAGREBACKA_UL",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.4296,
+"ty": -0.903,
+"off": -3.9,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 7039610699,
+"lat": 45.7283597,
+"lon": 16.0724455,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1798_23",
+"highway": "bus_stop",
+"name": "Ulica Šime Brešćenskog 43",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ul.Š.Brešćenskog 43",
+"public_transport": "platform",
+"ref": "ULICA_SIME_BRESCENSKOG_43",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.0581,
+"ty": 0.9983,
+"off": -4.4,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 7039617943,
+"lat": 45.7222897,
+"lon": 16.070224,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hrvatske Bratske Zajednice 41",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "HRVATSKE_BRATSKE_ZAJEDNICE_41"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.4175,
+"ty": -0.9087,
+"off": -5.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 7287847033,
+"lat": 45.711399,
+"lon": 16.0775599,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_63;1200_64;1200_73;1200_74",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 3",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_3",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.7,
+"tx": -0.6786,
+"ty": 0.7346,
+"off": -9.7,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7287847034,
+"lat": 45.7114318,
+"lon": 16.0775091,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_43;1200_44;1200_64;1200_83;1200_84",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 4",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_4",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.0,
+"tx": -0.766,
+"ty": 0.6429,
+"off": -10.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7287847035,
+"lat": 45.7114657,
+"lon": 16.0774585,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_53;1200_54;1200_73;1200_74;1200_93;1200_94",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 5",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_5",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.3,
+"tx": -0.766,
+"ty": 0.6429,
+"off": -10.3,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7287847036,
+"lat": 45.7114952,
+"lon": 16.077415,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_43;1200_44;1200_53;1200_54",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 6",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_6",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.6,
+"tx": -0.7654,
+"ty": 0.6435,
+"off": -10.6,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7287847037,
+"lat": 45.7115237,
+"lon": 16.0773697,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_53;1200_54;1200_73;1200_74;1200_84;1200_93;1200_94",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 7",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_7",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.8,
+"tx": -0.7658,
+"ty": 0.6431,
+"off": -10.8,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7287847038,
+"lat": 45.7115574,
+"lon": 16.0773157,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1200_33;1200_34;1200_93;1200_94",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 8",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_8",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.8,
+"tx": -0.058,
+"ty": 0.9983,
+"off": -6.8,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 7438994853,
+"lat": 45.6750306,
+"lon": 16.069077,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "868_23;868_24",
+"highway": "bus_stop",
+"internet_access": "no",
+"name": "Okuje - centar",
+"network": "ZET;hr:CB_Velika_Gorica",
+"network:wikidata": "Q136060",
+"official_name": "Okuje - centar",
+"operator": "ZET",
+"public_transport": "platform",
+"ref": "OKUJE_CENTAR",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.8,
+"tx": -0.5832,
+"ty": 0.8123,
+"off": 5.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7438994854,
+"lat": 45.6759219,
+"lon": 16.0653702,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "867_23;867_24",
+"highway": "bus_stop",
+"internet_access": "no",
+"name": "Okuje 20",
+"network": "ZET;hr:CB_Velika_Gorica",
+"network:wikidata": "Q136060",
+"official_name": "Okuje 20",
+"operator": "ZET",
+"public_transport": "platform",
+"ref": "OKUJE_20",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.8259,
+"ty": -0.5638,
+"off": 5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7438994855,
+"lat": 45.6714644,
+"lon": 16.072995,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "869_23;869_24",
+"highway": "bus_stop",
+"internet_access": "no",
+"name": "Okuje 143",
+"network": "ZET;hr:CB_Velika_Gorica",
+"network:wikidata": "Q136060",
+"official_name": "Okuje 143",
+"operator": "ZET",
+"public_transport": "platform",
+"ref": "OKUJE_143",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.3462,
+"ty": 0.9382,
+"off": -4.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 7442872143,
+"lat": 45.6797119,
+"lon": 16.0563397,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "814_24",
+"highway": "bus_stop",
+"local_ref": "302, 303, 304",
+"name": "Kušanec - Okujski put",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kušanec-Okujski put",
+"public_transport": "platform",
+"ref": "KUSANEC_OKUJSKI_PUT_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 8.2,
+"tx": -0.2522,
+"ty": 0.9677,
+"off": 8.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 7890418712,
+"lat": 45.699905,
+"lon": 15.9970171,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1296_21;1296_25",
+"highway": "bus_stop",
+"name": "Lukavec - Školska, Lužec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukav.-Školska-Lužec",
+"public_transport": "platform",
+"ref": "LUKAVEC",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.6,
+"tx": -0.869,
+"ty": 0.4948,
+"off": 4.6,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 7890418713,
+"lat": 45.7023576,
+"lon": 15.990101,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1295_21;1295_24",
+"highway": "bus_stop",
+"name": "Lukavec - put za Dubranec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lukav.-put za Dubra.",
+"public_transport": "platform",
+"ref": "LUKAVEC_DOLENSKA_SKOLSKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.2413,
+"ty": -0.9704,
+"off": -3.5,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8041374835,
+"lat": 45.7163858,
+"lon": 16.1206475,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1302_24",
+"highway": "bus_stop",
+"name": "Malci",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Malci",
+"public_transport": "platform",
+"ref": "MALCI_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": -0.3127,
+"ty": -0.9499,
+"off": -4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8041374836,
+"lat": 45.7259359,
+"lon": 16.1251791,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1304_22",
+"highway": "bus_stop",
+"name": "Lazina Gornja - Filipovići",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina G.-Filipovići",
+"public_transport": "platform",
+"ref": "LAZINA_G_FILIPOVICI_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.2851,
+"ty": -0.9585,
+"off": -4.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8041374837,
+"lat": 45.7241843,
+"lon": 16.1367421,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1305_22",
+"highway": "bus_stop",
+"name": "Lazina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina",
+"public_transport": "platform",
+"ref": "LAZINA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.8994,
+"ty": 0.4372,
+"off": -3.6,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8042739854,
+"lat": 45.668844,
+"lon": 16.101744,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 9,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"departures_board": "yes",
+"gtfs:stop_id": "873_23;873_24;873_28;873_29",
+"highway": "bus_stop",
+"name": "Mraclin - željeznička stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Mraclin-želj.stanica",
+"public_transport": "platform",
+"ref": "MRACLIN_ZELJEZ_STANICA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.2,
+"tx": -0.8876,
+"ty": -0.4606,
+"off": -2.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8042958383,
+"lat": 45.666003,
+"lon": 16.0905987,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "871_23;871_24",
+"highway": "bus_stop",
+"name": "Radićeva 165a",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Radićeva 165a",
+"public_transport": "platform",
+"ref": "RADICEVA_165A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.8,
+"tx": -0.9712,
+"ty": -0.2384,
+"off": 6.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8042958384,
+"lat": 45.665331,
+"lon": 16.0869147,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "870_23;870_24",
+"highway": "bus_stop",
+"name": "Mraclin - raspelo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Mraclin-raspelo",
+"public_transport": "platform",
+"ref": "MRACLIN_RASPELO",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.6,
+"tx": -0.408,
+"ty": -0.913,
+"off": 6.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8042973350,
+"lat": 45.6921265,
+"lon": 16.0612339,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 7,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "812_23",
+"highway": "bus_stop",
+"name": "Kušanec - most",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KUSANEC_MOST_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.1,
+"tx": -0.2422,
+"ty": -0.9702,
+"off": 9.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8042973360,
+"lat": 45.6801467,
+"lon": 16.0575083,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "814_21",
+"highway": "bus_stop",
+"name": "Kušanec - Okujski put",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kušanec-Okujski put",
+"public_transport": "platform",
+"ref": "KUSANEC_OKUJSKI_PUT_C",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.3,
+"tx": -0.9714,
+"ty": 0.2373,
+"off": 6.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8043039703,
+"lat": 45.6846845,
+"lon": 16.1160997,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"fixme": "ZET je nekonzistentno upisao stanice za rute 304 i 325",
+"gtfs:stop_id": "875_23;875_24",
+"highway": "bus_stop",
+"name": "Vukovina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Vukovina",
+"public_transport": "platform",
+"ref": "VUKOVINA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.0733,
+"ty": 0.9973,
+"off": 6.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8043039705,
+"lat": 45.6670496,
+"lon": 16.1171599,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "874_22",
+"highway": "bus_stop",
+"name": "Sisačka - Mraclinska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Sisačka - Mraclinska",
+"public_transport": "platform",
+"ref": "SISACKA_MRACLINSKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.9015,
+"ty": 0.4328,
+"off": 5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8043074753,
+"lat": 45.6411836,
+"lon": 16.115218,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1314_24",
+"highway": "bus_stop",
+"name": "Buševec, igralište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "BUSEVEC_IGRALISTE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.0,
+"tx": -0.1815,
+"ty": -0.9834,
+"off": -6.0,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8043128695,
+"lat": 45.6231495,
+"lon": 16.125124,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1316_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Ogulinec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ogulinec",
+"public_transport": "platform",
+"ref": "OGULINEC_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.7014,
+"ty": -0.7128,
+"off": -6.1,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8043134091,
+"lat": 45.6190191,
+"lon": 16.1367113,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1720_24",
+"highway": "bus_stop",
+"name": "Ogulinec - benzinska stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ogulinec-benzin. st.",
+"public_transport": "platform",
+"ref": "OGULINEC_BENZINSKA_STANICA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.3,
+"tx": 0.5986,
+"ty": -0.801,
+"off": -7.3,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8077592511,
+"lat": 45.6306977,
+"lon": 16.0500443,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "818_22",
+"highway": "bus_stop",
+"name": "Put za Ključić Brdo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Ključić Brdo",
+"public_transport": "platform",
+"ref": "PUT_ZA_KLJUCIC_BRDO_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.2,
+"tx": -0.977,
+"ty": -0.2133,
+"off": -4.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8077592512,
+"lat": 45.63117,
+"lon": 16.0506399,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "818",
+"highway": "bus_stop",
+"name": "Put za Ključić Brdo",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Ključić Brdo",
+"public_transport": "platform",
+"ref": "PUT_ZA_KLJUCIC_BRDO_C",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.0896,
+"ty": 0.996,
+"off": -5.6,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8077592513,
+"lat": 45.6248984,
+"lon": 16.0432037,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1986_23",
+"highway": "bus_stop",
+"name": "Ključićka 36",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ključićka 3",
+"public_transport": "platform",
+"ref": "KLJUCICKA_36_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": -0.0654,
+"ty": -0.9979,
+"off": 5.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8077592514,
+"lat": 45.624482,
+"lon": 16.042995,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1987_24",
+"highway": "bus_stop",
+"name": "Ključićka 36",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ključićka 36",
+"public_transport": "platform",
+"ref": "KLJUCICKA_36_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.7,
+"tx": -0.2661,
+"ty": -0.9639,
+"off": -3.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8077612667,
+"lat": 45.6236699,
+"lon": 16.0516815,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "819_24",
+"highway": "bus_stop",
+"name": "Velika Buna",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Velika Buna",
+"public_transport": "platform",
+"ref": "VELIKA_BUNA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.2,
+"tx": -0.2029,
+"ty": 0.9792,
+"off": 7.2,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8077612706,
+"lat": 45.6188692,
+"lon": 16.0717544,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "840_23",
+"highway": "bus_stop",
+"name": "Grđani",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Grđani",
+"public_transport": "platform",
+"ref": "GRDANI",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.4,
+"tx": -0.1589,
+"ty": 0.9873,
+"off": -3.4,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8077620630,
+"lat": 45.6015884,
+"lon": 16.0626232,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "821_23",
+"highway": "bus_stop",
+"name": "Podvornica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Podvornica",
+"public_transport": "platform",
+"ref": "PODVORNICA",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.0,
+"tx": -0.6328,
+"ty": -0.7743,
+"off": 5.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8077620632,
+"lat": 45.6096432,
+"lon": 16.054972,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "820_24",
+"highway": "bus_stop",
+"mapillary": "813712472856904",
+"name": "Krušak - kapelica",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KRUSAK_KAPELICA",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.7,
+"tx": -0.7994,
+"ty": 0.6008,
+"off": 7.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8077628149,
+"lat": 45.606624,
+"lon": 16.065691,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "842_21",
+"highway": "bus_stop",
+"name": "Podvornički Vijenac",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "PODVORNICKI_VIJENAC",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.7035,
+"ty": 0.7107,
+"off": 5.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8077636388,
+"lat": 45.6321137,
+"lon": 16.06364,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "837_22",
+"highway": "bus_stop",
+"name": "Kojci",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kojci",
+"public_transport": "platform",
+"ref": "KOJCI",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.4329,
+"ty": -0.9014,
+"off": 3.6,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8077637070,
+"lat": 45.6128857,
+"lon": 16.0732004,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "841_23",
+"highway": "bus_stop",
+"name": "Podvornica - put za Veliku Bunu",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "PODVORNICA_PUT_ZA_VELIKU_BUNU",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.7,
+"tx": -0.8181,
+"ty": -0.575,
+"off": 2.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8077663779,
+"lat": 45.6446808,
+"lon": 16.0550264,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "816_24",
+"highway": "bus_stop",
+"name": "Mala Buna - Put za Šiljakovinu",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "MALA_BUNA_PUT_ZA_SILJAKOVINU_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.7,
+"tx": -0.1944,
+"ty": 0.9809,
+"off": 7.7,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8077663787,
+"lat": 45.6691382,
+"lon": 16.0587286,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "815_23",
+"highway": "bus_stop",
+"mapillary": "242100531015846",
+"name": "Okuje - lugarnica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Okuje - lugarnica",
+"public_transport": "platform",
+"ref": "OKUJE_LUGARNICA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.9,
+"tx": 0.137,
+"ty": 0.9906,
+"off": -5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8246039596,
+"lat": 45.6160233,
+"lon": 16.0146949,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "863_22",
+"highway": "bus_stop",
+"name": "Kozjača I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača I",
+"public_transport": "platform",
+"ref": "KOZJACA_I_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.1,
+"tx": 0.9963,
+"ty": -0.0863,
+"off": 3.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246039597,
+"lat": 45.6159651,
+"lon": 16.0148183,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "863_21",
+"highway": "bus_stop",
+"name": "Kozjača I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača I",
+"public_transport": "platform",
+"ref": "KOZJACA_I_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.9648,
+"ty": 0.2628,
+"off": -4.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246039602,
+"lat": 45.6251123,
+"lon": 16.0197669,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "862_22",
+"highway": "bus_stop",
+"name": "Put za Fikete",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Fikete",
+"public_transport": "platform",
+"ref": "PUT_ZA_FIKETE_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.0,
+"tx": -0.6244,
+"ty": -0.7811,
+"off": -2.0,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8246039603,
+"lat": 45.632427,
+"lon": 16.0227107,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "861_22",
+"highway": "bus_stop",
+"name": "Šiljakovina III - veterinarska stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šilj.III-vet.stanica",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_III_VETER_STANICA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.9133,
+"ty": 0.4073,
+"off": 5.1,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8246039604,
+"lat": 45.633927,
+"lon": 16.0252453,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "860_22",
+"highway": "bus_stop",
+"name": "Šiljakovina II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šiljakovina II",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_II_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.0,
+"tx": 0.4436,
+"ty": -0.8962,
+"off": -2.0,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 8246039605,
+"lat": 45.6386313,
+"lon": 16.0322208,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "859_22",
+"highway": "bus_stop",
+"name": "Šiljakovina I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Šiljakovina I",
+"public_transport": "platform",
+"ref": "SILJAKOVINA_I_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.2,
+"tx": 0.9066,
+"ty": 0.4219,
+"off": 6.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246152246,
+"lat": 45.6070248,
+"lon": 16.0056169,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"departures_board": "yes",
+"gtfs:stop_id": "866_21;866_22",
+"highway": "bus_stop",
+"name": "Kozjača okretište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KOZJACA",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.0958,
+"ty": 0.9954,
+"off": -4.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8246152247,
+"lat": 45.611437,
+"lon": 16.0028804,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "865_21",
+"highway": "bus_stop",
+"name": "Kozjača III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača III",
+"public_transport": "platform",
+"ref": "KOZJACA_III_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 1.9,
+"tx": 0.5897,
+"ty": 0.8076,
+"off": -1.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246152248,
+"lat": 45.6114525,
+"lon": 16.0028268,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "865_22",
+"highway": "bus_stop",
+"name": "Kozjača III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača III",
+"public_transport": "platform",
+"ref": "KOZJACA_III_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.5,
+"tx": 0.5897,
+"ty": 0.8076,
+"off": 2.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246152249,
+"lat": 45.6154084,
+"lon": 16.0089395,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "864_22",
+"highway": "bus_stop",
+"name": "Kozjača II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača II",
+"public_transport": "platform",
+"ref": "KOZJACA_II_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.9084,
+"ty": 0.418,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8246152250,
+"lat": 45.6153737,
+"lon": 16.0090528,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "864_21",
+"highway": "bus_stop",
+"name": "Kozjača II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kozjača II",
+"public_transport": "platform",
+"ref": "KOZJACA_II_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.7,
+"tx": 0.9084,
+"ty": 0.418,
+"off": -2.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8434438433,
+"lat": 45.6843342,
+"lon": 16.0556047,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"gtfs:stop_id": "813_24",
+"highway": "bus_stop",
+"name": "Kušanec",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KUSANEC_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.4,
+"tx": 0.0588,
+"ty": 0.9983,
+"off": 6.4,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8436041381,
+"lat": 45.6199245,
+"lon": 15.9601729,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1271_24",
+"highway": "bus_stop",
+"name": "Dubranec Vikend naselje",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "DUBRANEC_VIKEND_NASELJE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.8,
+"tx": -0.0407,
+"ty": -0.9992,
+"off": -4.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8436158223,
+"lat": 45.6361803,
+"lon": 16.053658,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "817_24",
+"highway": "bus_stop",
+"name": "Pešinski breg",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Pešinski Breg",
+"public_transport": "platform",
+"ref": "PESINSKI_BREG_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.6357,
+"ty": 0.772,
+"off": 4.5,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 8437178315,
+"lat": 45.6759876,
+"lon": 16.1423898,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "879_21",
+"highway": "bus_stop",
+"name": "Kuče - Put za Čičku poljanu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kuče-put za Č.Poljan",
+"public_transport": "platform",
+"ref": "KUCE_PUT_ZA_CICKU_POLJANU",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.2271,
+"ty": 0.9739,
+"off": -3.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8437182718,
+"lat": 45.6787385,
+"lon": 16.1372747,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "878_21",
+"highway": "bus_stop",
+"name": "Kuče 42",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kuče 42",
+"public_transport": "platform",
+"ref": "KUCE_42_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.7,
+"tx": -0.888,
+"ty": 0.4599,
+"off": 2.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8437182719,
+"lat": 45.6784699,
+"lon": 16.1380699,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "878_22",
+"highway": "bus_stop",
+"name": "Kuče 42",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kuče 42",
+"public_transport": "platform",
+"ref": "KUCE_42_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.8481,
+"ty": 0.5299,
+"off": -3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8437182720,
+"lat": 45.6816093,
+"lon": 16.1317277,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "877_21",
+"highway": "bus_stop",
+"name": "Podotočje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Podotočje",
+"public_transport": "platform",
+"ref": "PODOTOCIJE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.5,
+"tx": -0.8784,
+"ty": 0.4779,
+"off": 5.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8437182721,
+"lat": 45.6820159,
+"lon": 16.1310759,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "877_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Podotočje",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Podotočje",
+"public_transport": "platform",
+"ref": "PODOTOCIJE_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.7588,
+"ty": 0.6513,
+"off": -5.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8437182722,
+"lat": 45.6858221,
+"lon": 16.1174241,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "875_21",
+"highway": "bus_stop",
+"name": "Vukovina",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Vukovina",
+"public_transport": "platform",
+"ref": "VUKOVINA_C",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 7.2,
+"tx": 0.8002,
+"ty": 0.5997,
+"off": -7.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8438611660,
+"lat": 45.6528121,
+"lon": 16.1413038,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 14,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "883_21",
+"highway": "bus_stop",
+"lit": "no",
+"name": "Rakitovec III",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec III",
+"panoramax": "49febd3e-764b-4175-88ff-40c88e57bab4",
+"public_transport": "platform",
+"ref": "RAKITOVEC_III_A",
+"shelter": "yes",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 10.7,
+"tx": -0.6719,
+"ty": 0.7407,
+"off": 10.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611661,
+"lat": 45.6721124,
+"lon": 16.1430976,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "880_21",
+"highway": "bus_stop",
+"name": "Kuče - veterinarska stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kuče - vet. Stanica",
+"public_transport": "platform",
+"ref": "KUCE_VETER_STANICA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.6182,
+"ty": 0.786,
+"off": 5.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611664,
+"lat": 45.6475565,
+"lon": 16.1389603,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "884_22",
+"highway": "bus_stop",
+"name": "Turopolje I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Turopolje I",
+"public_transport": "platform",
+"ref": "TUROPOLJE_I_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.765,
+"ty": 0.644,
+"off": -5.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8438611667,
+"lat": 45.6578102,
+"lon": 16.1409183,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "882_21",
+"highway": "bus_stop",
+"name": "Rakitovec II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec II",
+"public_transport": "platform",
+"ref": "RAKITOVEC_II_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.8,
+"tx": -0.4243,
+"ty": 0.9055,
+"off": 4.8,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611673,
+"lat": 45.6652767,
+"lon": 16.1418859,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "881_21",
+"highway": "bus_stop",
+"name": "Rakitovec I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec I",
+"public_transport": "platform",
+"ref": "RAKITOVEC_I_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.7,
+"tx": 0.4511,
+"ty": 0.8925,
+"off": 3.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611674,
+"lat": 45.6652954,
+"lon": 16.1419999,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "881_22",
+"highway": "bus_stop",
+"name": "Rakitovec I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec I",
+"public_transport": "platform",
+"ref": "RAKITOVEC_I_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.3,
+"tx": 0.4511,
+"ty": 0.8925,
+"off": -3.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611683,
+"lat": 45.6722577,
+"lon": 16.1431365,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "880_22",
+"highway": "bus_stop",
+"name": "Kuče - veterinarska stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kuče - vet. Stanica",
+"public_transport": "platform",
+"ref": "KUCE_VETER_STANICA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.4346,
+"ty": 0.9006,
+"off": -5.2,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8438611688,
+"lat": 45.6849925,
+"lon": 16.1197456,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 6,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "876_22",
+"highway": "bus_stop",
+"name": "Vukovina - škola",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Vukovina - škola",
+"public_transport": "platform",
+"ref": "VUKOVINA_SKOLA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": 0.8312,
+"ty": -0.556,
+"off": 5.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8438637617,
+"lat": 45.657844,
+"lon": 16.1410189,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "882_22",
+"highway": "bus_stop",
+"name": "Rakitovec II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Rakitovec II",
+"public_transport": "platform",
+"ref": "RAKITOVEC_II_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.4243,
+"ty": 0.9055,
+"off": -3.9,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8441738541,
+"lat": 45.7502675,
+"lon": 16.1564925,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"gtfs:stop_id": "938_21",
+"highway": "bus_stop",
+"name": "Strmec Bukevski",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Strmec Bukevski",
+"public_transport": "platform",
+"ref": "STRMEC_BUKEVSKI_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.8011,
+"ty": -0.5985,
+"off": -5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738542,
+"lat": 45.7479705,
+"lon": 16.1383595,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "937_21",
+"highway": "bus_stop",
+"name": "Lekneno II",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lekneno II",
+"public_transport": "platform",
+"ref": "LEKNENO_II_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.8,
+"tx": 0.8009,
+"ty": -0.5987,
+"off": -4.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738543,
+"lat": 45.7529027,
+"lon": 16.1279351,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "936_21",
+"highway": "bus_stop",
+"name": "Lekneno I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lekneno I",
+"public_transport": "platform",
+"ref": "LEKNENO_I_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.8244,
+"ty": -0.566,
+"off": -4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738544,
+"lat": 45.7529822,
+"lon": 16.1279686,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "936_22",
+"highway": "bus_stop",
+"name": "Lekneno I",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lekneno I",
+"public_transport": "platform",
+"ref": "LEKNENO_I_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.8244,
+"ty": -0.566,
+"off": 4.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738545,
+"lat": 45.7505394,
+"lon": 16.1199629,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 3,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "935_21",
+"highway": "bus_stop",
+"name": "Črnkovec, centar",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnkovec, centar",
+"public_transport": "platform",
+"ref": "CRNKOVEC_CENTAR_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": 0.9789,
+"ty": -0.2044,
+"off": -4.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738546,
+"lat": 45.7506699,
+"lon": 16.1198683,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "935_22",
+"highway": "bus_stop",
+"name": "Črnkovec, centar",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnkovec, centar",
+"public_transport": "platform",
+"ref": "CRNKOVEC_CENTAR_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 8.1,
+"tx": 0.9789,
+"ty": -0.2044,
+"off": 8.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738547,
+"lat": 45.7501739,
+"lon": 16.1122857,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "934_21",
+"highway": "bus_stop",
+"name": "Črnkovec - Put za Strmec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnko. put za Strmec",
+"public_transport": "platform",
+"ref": "CRNKOVEC_PUT_ZA_STRMEC_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.0,
+"tx": 0.9127,
+"ty": 0.4087,
+"off": -4.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8441738548,
+"lat": 45.7501566,
+"lon": 16.1119544,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 4,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "934_22",
+"highway": "bus_stop",
+"name": "Črnkovec - Put za Strmec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnko. put za Strmec",
+"public_transport": "platform",
+"ref": "CRNKOVEC_PUT_ZA_STRMEC_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.3,
+"tx": 0.8922,
+"ty": 0.4517,
+"off": 5.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442340344,
+"lat": 45.7147537,
+"lon": 16.0232318,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1257_23",
+"highway": "bus_stop",
+"name": "Lomnica, dom zdravlja",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lomnica-dom zdravlja",
+"public_transport": "platform",
+"ref": "LOMNICA_DOM_ZDRAVLJA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.2477,
+"ty": -0.9688,
+"off": 5.4,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8442403322,
+"lat": 45.6829384,
+"lon": 16.1801779,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1312_24",
+"highway": "bus_stop",
+"name": "Čička Poljana - Braco",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana-Braco",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_BRACO_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.6,
+"tx": 0.2093,
+"ty": -0.9779,
+"off": -5.6,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8442403323,
+"lat": 45.6834224,
+"lon": 16.1802886,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 5,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1312_23",
+"highway": "bus_stop",
+"name": "Čička Poljana - Braco",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana-Braco",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_BRACO_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": -0.06,
+"ty": -0.9982,
+"off": 4.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442408357,
+"lat": 45.6947728,
+"lon": 16.1816362,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1310_23",
+"highway": "bus_stop",
+"name": "Čička Poljana 67",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana 67",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 1.8,
+"tx": 0.482,
+"ty": -0.8762,
+"off": 1.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442408358,
+"lat": 45.6947504,
+"lon": 16.1815771,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1310_24",
+"highway": "bus_stop",
+"name": "Čička Poljana 67",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana 67",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.4,
+"tx": 0.482,
+"ty": -0.8762,
+"off": -3.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442408398,
+"lat": 45.700681,
+"lon": 16.1785215,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1838_24",
+"highway": "bus_stop",
+"name": "Čička Poljana 57",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana 57",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_57_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.1079,
+"ty": -0.9942,
+"off": -3.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442408399,
+"lat": 45.7000135,
+"lon": 16.1787429,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1838_23",
+"highway": "bus_stop",
+"name": "Čička Poljana 57",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana 57",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_57_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.2,
+"tx": 0.1613,
+"ty": -0.9869,
+"off": 3.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442416542,
+"lat": 45.6744191,
+"lon": 16.1829848,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1313_23;1313_24",
+"highway": "bus_stop",
+"name": "Čička Poljana - okretište",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana-okret.",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_OKRETISTE",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.0,
+"tx": 0.1979,
+"ty": -0.9802,
+"off": 3.0,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8442416555,
+"lat": 45.6878724,
+"lon": 16.181254,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1311_24",
+"highway": "bus_stop",
+"name": "Čička Poljana - zadruga",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana-zadr.",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_ZADRUZNI_DOM_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.2316,
+"ty": -0.9728,
+"off": -3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442416556,
+"lat": 45.6873173,
+"lon": 16.1811473,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1311_23",
+"highway": "bus_stop",
+"name": "Čička Poljana - zadruga",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Čička Poljana-zadr.",
+"public_transport": "platform",
+"ref": "CICKA_POLJANA_ZADRUZNI_DOM_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 1.9,
+"tx": -0.2188,
+"ty": -0.9758,
+"off": 1.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442422001,
+"lat": 45.7083565,
+"lon": 16.1757356,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "895_22",
+"highway": "bus_stop",
+"name": "P. Donja, za Čičku Poljanu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "P. Donja, za Č.Polj.",
+"public_transport": "platform",
+"ref": "POLJANA_DONJA_PUT_ZA_CICKU_POLJANU_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.972,
+"ty": 0.2349,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442422002,
+"lat": 45.7081344,
+"lon": 16.1757918,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "895_24",
+"highway": "bus_stop",
+"name": "P. Donja, za Čičku Poljanu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "P. Donja, za Č.Polj.",
+"public_transport": "platform",
+"ref": "POLJANA_DONJA_PUT_ZA_CICKU_POLJANU_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.3,
+"tx": 0.2834,
+"ty": -0.959,
+"off": -3.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442437812,
+"lat": 45.7070243,
+"lon": 16.1650538,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 7,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "894_21",
+"highway": "bus_stop",
+"name": "Poljana Želin",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Poljana Želin",
+"public_transport": "platform",
+"ref": "POLJANA_ZELIN_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.2,
+"tx": -0.1866,
+"ty": -0.9824,
+"off": 5.2,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8442437814,
+"lat": 45.7100596,
+"lon": 16.1604414,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "893_22",
+"highway": "bus_stop",
+"name": "Ribnica bb",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica bb",
+"public_transport": "platform",
+"ref": "RIBNICA_BB_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.7,
+"tx": 0.9481,
+"ty": -0.3179,
+"off": 4.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442437815,
+"lat": 45.7099629,
+"lon": 16.160515,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "893_21",
+"highway": "bus_stop",
+"name": "Ribnica bb",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica bb",
+"public_transport": "platform",
+"ref": "RIBNICA_BB_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.6,
+"tx": 0.9481,
+"ty": -0.3179,
+"off": -3.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987878,
+"lat": 45.7065978,
+"lon": 16.1491535,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "891_21",
+"highway": "bus_stop",
+"name": "Jagodno, put za Čelake",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jag. Put za Čelake",
+"public_transport": "platform",
+"ref": "JAGODNO_PUT_ZA_CELAKE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.5,
+"tx": 0.9818,
+"ty": 0.1897,
+"off": -3.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987879,
+"lat": 45.7059318,
+"lon": 16.1409867,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "890_21",
+"highway": "bus_stop",
+"name": "Jagodno, kapelica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jagodno, kapelica",
+"public_transport": "platform",
+"ref": "JAGODNO_KAPELICA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.2,
+"tx": -0.9937,
+"ty": 0.1124,
+"off": 3.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987882,
+"lat": 45.705038,
+"lon": 16.1342678,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "889_21",
+"highway": "bus_stop",
+"name": "Jagodno, Oaza",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Jagodno, Oaza",
+"public_transport": "platform",
+"ref": "JAGODNO_OAZA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.97,
+"ty": -0.243,
+"off": 3.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987883,
+"lat": 45.7029025,
+"lon": 16.1259616,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "888_21",
+"highway": "bus_stop",
+"local_ref": "324, 323",
+"name": "Novo Čiče, Croatia",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče, Croatia",
+"public_transport": "platform",
+"ref": "NOVO_CICE_CROATIA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.6,
+"tx": -0.8738,
+"ty": -0.4864,
+"off": 6.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987885,
+"lat": 45.7042087,
+"lon": 16.1197906,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "887_22",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Novo Čiče 69",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče 69",
+"public_transport": "platform",
+"ref": "NOVO_CICE_69_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 6.2,
+"tx": -0.8486,
+"ty": 0.529,
+"off": -6.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8442987886,
+"lat": 45.7053431,
+"lon": 16.112159,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "886_21",
+"highway": "bus_stop",
+"name": "Novo Čiče Jezero",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče Jezero",
+"public_transport": "platform",
+"ref": "NOVO_CICE_JEZERO_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.8,
+"tx": -0.9968,
+"ty": 0.0803,
+"off": 4.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8443382167,
+"lat": 45.7517554,
+"lon": 16.1098824,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 5,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "933_23;933_27",
+"highway": "bus_stop",
+"name": "Črnkovec",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Črnkovec",
+"public_transport": "platform",
+"ref": "CRNKOVEC_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.1,
+"tx": -0.5951,
+"ty": 0.8036,
+"off": -5.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8443382168,
+"lat": 45.7403457,
+"lon": 16.1062152,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 3,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "947_23",
+"highway": "bus_stop",
+"name": "Put za Bapče",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Put za Bapče",
+"public_transport": "platform",
+"ref": "PUT_ZA_BAPCE_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.8,
+"tx": 0.8411,
+"ty": 0.5408,
+"off": -3.8,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8443589264,
+"lat": 45.7121507,
+"lon": 16.0202138,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1256_21",
+"highway": "bus_stop",
+"name": "Lomnica, Stepanska 6, okretište",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "LOMNICA_STEPANSKA_6_OKRETISTE_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 4.9,
+"tx": -0.5795,
+"ty": 0.815,
+"off": 4.9,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8447223594,
+"lat": 45.7053774,
+"lon": 16.1187569,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 5,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1328_23",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Novo Čiče - škola",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Novo Čiče - škola",
+"public_transport": "platform",
+"ref": "NOVO_CICE_SKOLA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 2.0,
+"tx": -0.225,
+"ty": -0.9743,
+"off": 2.0,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8447223595,
+"lat": 45.7160936,
+"lon": 16.1206086,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1302_23",
+"highway": "bus_stop",
+"name": "Malci",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Malci",
+"public_transport": "platform",
+"ref": "MALCI_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.6,
+"tx": -0.2966,
+"ty": -0.955,
+"off": 2.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8447223596,
+"lat": 45.7201954,
+"lon": 16.1213514,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1303_21",
+"highway": "bus_stop",
+"name": "Lazina - kapelica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina - kapelica",
+"public_transport": "platform",
+"ref": "LAZINA_KAPELICA_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.3,
+"tx": -0.4073,
+"ty": -0.9133,
+"off": 2.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8447223597,
+"lat": 45.7204513,
+"lon": 16.1214294,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1303_22",
+"highway": "bus_stop",
+"name": "Lazina - kapelica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina - kapelica",
+"public_transport": "platform",
+"ref": "LAZINA_KAPELICA_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.1,
+"tx": -0.4257,
+"ty": -0.9049,
+"off": -4.1,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8447223598,
+"lat": 45.7255418,
+"lon": 16.125057,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1304_21",
+"highway": "bus_stop",
+"name": "Lazina Gornja - Filipovići",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina G.-Filipovići",
+"public_transport": "platform",
+"ref": "LAZINA_G_FILIPOVICI_B",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.5,
+"tx": -0.4565,
+"ty": -0.8897,
+"off": 4.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 8447223599,
+"lat": 45.7230874,
+"lon": 16.1397576,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"gtfs:stop_id": "1306_22",
+"highway": "bus_stop",
+"name": "Lazina Donja",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Lazina Donja",
+"public_transport": "platform",
+"ref": "LAZINA_DONJA",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.3,
+"tx": -0.8858,
+"ty": 0.464,
+"off": -2.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8447223600,
+"lat": 45.7188353,
+"lon": 16.1431485,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1307_24",
+"highway": "bus_stop",
+"name": "Ribnica - Kišov Breg",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica - Kišov Breg",
+"public_transport": "platform",
+"ref": "RIBNICA_KISOV_BREG_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.8163,
+"ty": 0.5776,
+"off": 3.9,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8447223601,
+"lat": 45.7168865,
+"lon": 16.1511943,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1308_23;1308_24",
+"highway": "bus_stop",
+"name": "Brodec - mljekara",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Brodec - mljekara",
+"public_transport": "platform",
+"ref": "BRODEC_MLJEKARA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 4.3,
+"tx": 0.3801,
+"ty": 0.9249,
+"off": -4.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8447223602,
+"lat": 45.7175103,
+"lon": 16.1514661,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 4,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Brodec - mljekara",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Brodec - mljekara",
+"public_transport": "platform",
+"ref": "BRODEC_MLJEKARA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.1,
+"tx": 0.3803,
+"ty": 0.9248,
+"off": 3.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8447223603,
+"lat": 45.7119642,
+"lon": 16.1516217,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 2,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ribnica 152",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica 153",
+"public_transport": "platform",
+"ref": "RIBNICA_152_B"
+},
+"_road": {
+"d": 3.4,
+"tx": -0.4782,
+"ty": 0.8783,
+"off": 3.4,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 8454377596,
+"lat": 45.6652709,
+"lon": 16.1178296,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 5,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "874_24",
+"highway": "bus_stop",
+"name": "Sisačka - Mraclinska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Sisačka - Mraclinska",
+"public_transport": "platform",
+"ref": "SISACKA_MRACLINSKA_C",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.9,
+"tx": -0.0608,
+"ty": 0.9981,
+"off": 5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10003737432,
+"lat": 45.6467996,
+"lon": 16.1331063,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 8,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"gtfs:stop_id": "885_21;885_22",
+"highway": "bus_stop",
+"name": "Turopolje - okretište",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Turopolje-okretište",
+"public_transport": "platform",
+"ref": "TUROPOLJE",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.6497,
+"ty": -0.7602,
+"off": -5.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10090245837,
+"lat": 45.627064,
+"lon": 15.958632,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 3,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1270_24",
+"highway": "bus_stop",
+"name": "Dubranec, spomenik",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Dubranec, spomenik",
+"public_transport": "platform",
+"ref": "DUBRANEC_SPOMENIK_A",
+"shelter": "yes",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.4,
+"tx": -0.9951,
+"ty": 0.0993,
+"off": 5.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10107254932,
+"lat": 45.6700838,
+"lon": 16.0587385,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 3,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "815_24",
+"highway": "bus_stop",
+"name": "Okuje - lugarnica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Okuje - lugarnica",
+"public_transport": "platform",
+"ref": "OKUJE_LUGARNICA_A",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 5.9,
+"tx": 0.1174,
+"ty": 0.9931,
+"off": 5.9,
+"highway": "primary"
+}
+},
+{
+"type": "node",
+"id": 10279869623,
+"lat": 45.6063747,
+"lon": 15.9672686,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 3,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1273_24",
+"highway": "bus_stop",
+"name": "Dubranec, put za Gustelnicu",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Dubranec,put za Gust",
+"public_transport": "platform",
+"ref": "DUBRANEC_PUT_ZA_GUSTELNICU_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 6.6,
+"tx": -0.1357,
+"ty": -0.9907,
+"off": -6.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 10934344700,
+"lat": 45.6583752,
+"lon": 15.9845909,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gudci 71",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "GUDCI_71_B"
+},
+"_road": {
+"d": 2.8,
+"tx": -0.1344,
+"ty": -0.9909,
+"off": 2.8,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 12033656230,
+"lat": 45.7182731,
+"lon": 16.0915189,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zrakoplovno tehnički centar",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "ZRAKOPLOVNO_TEHNICKI_CENTAR"
+},
+"_road": {
+"d": 2.1,
+"tx": -0.8952,
+"ty": 0.4456,
+"off": 2.1,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 12033736442,
+"lat": 45.7304832,
+"lon": 16.0279197,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nikole Kramarića 2/1",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "NIKOLE_KRAMARICA_2_1_A"
+},
+"_road": {
+"d": 4.2,
+"tx": 0.3105,
+"ty": 0.9506,
+"off": -4.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12033736443,
+"lat": 45.7332012,
+"lon": 16.0284292,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nikole Kramarića 32",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "NIKOLE_KRAMARICA_32_A"
+},
+"_road": {
+"d": 2.7,
+"tx": 0.2536,
+"ty": 0.9673,
+"off": -2.7,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12033736444,
+"lat": 45.7364329,
+"lon": 16.0296698,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Trg majke Hrvatice 14",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "TRG_MAJKE_HRVATICE_14_A"
+},
+"_road": {
+"d": 5.7,
+"tx": 0.711,
+"ty": -0.7031,
+"off": 5.7,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 12033736445,
+"lat": 45.739887,
+"lon": 16.0306804,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zamlačka ulica 22",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "ZAMLACKA_ULICA_22_A"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.5129,
+"ty": -0.8584,
+"off": 3.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 12033736446,
+"lat": 45.7392977,
+"lon": 16.0300914,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Zamlačka ulica 23",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "ZAMLACKA_ULICA_23_B"
+},
+"_road": {
+"d": 3.3,
+"tx": -0.5046,
+"ty": -0.8633,
+"off": -3.3,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 12033736447,
+"lat": 45.7366328,
+"lon": 16.0291709,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Trg majke Hrvatice 5",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "TRG_MAJKE_HRVATICE_5_B"
+},
+"_road": {
+"d": 3.1,
+"tx": 0.7942,
+"ty": -0.6077,
+"off": -3.1,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 12033736448,
+"lat": 45.7338531,
+"lon": 16.0286766,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 2,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Nikole Kramarića 15",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "NIKOLE_KRAMARICA_15_B"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.4033,
+"ty": 0.9151,
+"off": 4.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 12042332700,
+"lat": 45.7044659,
+"lon": 16.0549804,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 2,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bana Josipa Jelačića 32",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "BANA_JOSIPA_JELACICA_32_A"
+},
+"_road": {
+"d": 2.5,
+"tx": -0.854,
+"ty": 0.5203,
+"off": 2.5,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 13021411287,
+"lat": 45.7080475,
+"lon": 16.0479033,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 2,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Željeznički kolodvor",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "ZELJEZNICKI_KOLODVOR",
+"source": "Arriva"
+},
+"_road": {
+"d": 4.4,
+"tx": 0.7106,
+"ty": -0.7036,
+"off": -4.4,
+"highway": "service"
+}
+},
+{
+"type": "node",
+"id": 14497389080,
+"lat": 45.7121818,
+"lon": 16.0775259,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Velika Gorica peron 10",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VELIKA_GORICA_10"
+},
+"_road": {
+"d": 5.4,
+"tx": 0.4908,
+"ty": 0.8713,
+"off": -5.4,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389083,
+"lat": 45.7048104,
+"lon": 16.0544536,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Bana Josipa Jelačića 21",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "BANA_JOSIPA_JELACICA_21_B"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.7691,
+"ty": 0.6391,
+"off": -3.6,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14497389084,
+"lat": 45.7005814,
+"lon": 16.0617047,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"gtfs:stop_id": "1324_24",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Bana Josipa Jelačića 79",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Bana J. Jelačića 62",
+"public_transport": "platform",
+"ref": "BANA_JOSIPA_JELACICA_79_B",
+"shelter": "no",
+"source": "Zagrebački električni tramvaj",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 1.8,
+"tx": -0.9722,
+"ty": 0.2341,
+"off": -1.8,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14497389085,
+"lat": 45.6991374,
+"lon": 16.0696208,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Josipovićeva ulica 25",
+"network": "hr:CB_Velika_Gorica",
+"old_name": "Josipov.-Kurilovečka",
+"public_transport": "platform",
+"ref": "JOSIPOVICEVA_ULICA_25_B",
+"shelter": "yes",
+"source": "Arriva",
+"tactile_paving": "no"
+},
+"_road": {
+"d": 2.5,
+"tx": -0.9356,
+"ty": 0.3531,
+"off": -2.5,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14497389086,
+"lat": 45.6976084,
+"lon": 16.074072,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Fabijančića Jape 157",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STJEPANA_FABIJANCICA_JAPE_157_B",
+"source": "Arriva"
+},
+"_road": {
+"d": 3.2,
+"tx": -0.7284,
+"ty": 0.6852,
+"off": -3.2,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14497389087,
+"lat": 45.6972692,
+"lon": 16.0744356,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stjepana Fabijančića Jape 142",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STJEPANA_FABIJANCICA_JAPE_142_A",
+"source": "Arriva"
+},
+"_road": {
+"d": 2.5,
+"tx": -0.6697,
+"ty": 0.7426,
+"off": 2.5,
+"highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 14497389088,
+"lat": 45.6916623,
+"lon": 16.0763262,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stajalište Meridian I",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STAJALISTE_MERIDIAN_I_A",
+"source": "Arriva"
+},
+"_road": {
+"d": 6.1,
+"tx": 0.6897,
+"ty": -0.7241,
+"off": -6.1,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389089,
+"lat": 45.6910945,
+"lon": 16.0775728,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stajalište Meridian I",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STAJALISTE_MERIDIAN_I_B",
+"source": "Arriva"
+},
+"_road": {
+"d": 5.0,
+"tx": 0.7389,
+"ty": -0.6738,
+"off": 5.0,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389090,
+"lat": 45.6841103,
+"lon": 16.0869366,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stajalište Meridian II",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STAJALISTE_MERIDIAN_II_B",
+"source": "Arriva"
+},
+"_road": {
+"d": 3.5,
+"tx": 0.6857,
+"ty": -0.7279,
+"off": 3.5,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389091,
+"lat": 45.6827412,
+"lon": 16.0886845,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stajalište Meridian II",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STAJALISTE_MERIDIAN_II_A",
+"source": "Arriva"
+},
+"_road": {
+"d": 5.6,
+"tx": -0.6936,
+"ty": 0.7204,
+"off": 5.6,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389092,
+"lat": 45.6797739,
+"lon": 16.0929841,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Stajalište Meridian 16 III",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "STAJALISTE_MERIDIAN_16_III",
+"source": "Arriva"
+},
+"_road": {
+"d": 3.6,
+"tx": -0.6947,
+"ty": 0.7193,
+"off": -3.6,
+"highway": "unclassified"
+}
+},
+{
+"type": "node",
+"id": 14497389093,
+"lat": 45.6667877,
+"lon": 16.0969982,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "872_23;872_24",
+"highway": "bus_stop",
+"name": "Mraclin - crkva",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Mraclin-crkva",
+"public_transport": "platform",
+"ref": "MRACLIN_CRKVA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.9,
+"tx": -0.9934,
+"ty": -0.1145,
+"off": 3.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389094,
+"lat": 45.6687022,
+"lon": 16.1015522,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"departures_board": "yes",
+"gtfs:stop_id": "873_23;873_24;873_28;873_29",
+"highway": "bus_stop",
+"name": "Mraclin - željeznička stanica",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Mraclin-želj.stanica",
+"public_transport": "platform",
+"ref": "MRACLIN_ZELJEZ_STANICA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 3.2,
+"tx": -0.8113,
+"ty": -0.5847,
+"off": 3.2,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389095,
+"lat": 45.6675256,
+"lon": 16.1159953,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "874_22",
+"highway": "bus_stop",
+"name": "Sisačka - Mraclinska",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Sisačka - Mraclinska",
+"public_transport": "platform",
+"ref": "SISACKA_MRACLINSKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 2.6,
+"tx": -0.9015,
+"ty": 0.4328,
+"off": -2.6,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389096,
+"lat": 45.7127146,
+"lon": 16.1511441,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ribnica 152",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Ribnica 153",
+"public_transport": "platform",
+"ref": "RIBNICA_152_A"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.4663,
+"ty": 0.8846,
+"off": -3.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14497389097,
+"lat": 45.704923,
+"lon": 16.1182633,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Velikogorička ulica 47",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VELIKOGORICKA_ULICA_47_B"
+},
+"_road": {
+"d": 4.3,
+"tx": -0.8197,
+"ty": 0.5729,
+"off": -4.3,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389098,
+"lat": 45.7045348,
+"lon": 16.1183573,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vukovinska ulica 2",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VUKOVINSKA_ULICA_2_A"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.2178,
+"ty": -0.976,
+"off": -3.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389099,
+"lat": 45.6940669,
+"lon": 16.1156888,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ul. Seljine brigade 54",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "UL_SELJINE_BRIGADE_54_B"
+},
+"_road": {
+"d": 3.5,
+"tx": 0.0208,
+"ty": -0.9998,
+"off": 3.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497389100,
+"lat": 45.6930914,
+"lon": 16.1156384,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Ul. Seljine brigade 54",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "UL_SELJINE_BRIGADE_54_A"
+},
+"_road": {
+"d": 2.9,
+"tx": 0.0219,
+"ty": -0.9998,
+"off": -2.9,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 14497453801,
+"lat": 45.6338918,
+"lon": 16.1150921,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vinogradska",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VINOGRADSKA_A"
+},
+"_road": {
+"d": 2.8,
+"tx": -0.9221,
+"ty": -0.387,
+"off": -2.8,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14497453802,
+"lat": 45.629302,
+"lon": 16.1082368,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vinogradska - ulica Breza",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VINOGRADSKA_ULICA_BREZA_B"
+},
+"_road": {
+"d": 3.5,
+"tx": -0.8291,
+"ty": -0.5591,
+"off": 3.5,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14497453803,
+"lat": 45.6286985,
+"lon": 16.1068483,
+"timestamp": "2026-12-16T20:45:22Z",
+"version": 1,
+"changeset": 193394725,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Vinogradska - ulica Breza",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "VINOGRADSKA_ULICA_BREZA_A"
+},
+"_road": {
+"d": 2.4,
+"tx": -0.8178,
+"ty": -0.5755,
+"off": -2.4,
+"highway": "tertiary"
+}
+},
+{
+"type": "node",
+"id": 14497487701,
+"lat": 45.6580443,
+"lon": 15.9844533,
+"timestamp": "2026-12-16T21:07:32Z",
+"version": 1,
+"changeset": 193395361,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Gudci 46",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "GUDCI_46_A"
+},
+"_road": {
+"d": 3.8,
+"tx": -0.055,
+"ty": -0.9985,
+"off": -3.8,
+"highway": "residential"
+}
+}
+]
+}

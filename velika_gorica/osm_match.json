@@ -1,0 +1,72 @@
+{
+ "_comment": "join: protisměrná nástupiště jedné zastávky s různými ref (generuje source/generate.py)",
+ "join": [
+  [
+   "BANA_JOSIPA_JELACICA_32",
+   "BANA_JOSIPA_JELACICA_21"
+  ],
+  [
+   "BANA_JOSIPA_JELACICA_76",
+   "BANA_JOSIPA_JELACICA_79"
+  ],
+  [
+   "KOLODVORSKA_76",
+   "KOLODVORSKA_63"
+  ],
+  [
+   "KOLODVORSKA_120",
+   "KOLODVORSKA_141"
+  ],
+  [
+   "JOSIPOVICEVA_ULICA_2A",
+   "JOSIPOVICEVA_ULICA_25"
+  ],
+  [
+   "STJEPANA_FABIJANCICA_JAPE_142",
+   "STJEPANA_FABIJANCICA_JAPE_157"
+  ],
+  [
+   "GRADICI_KRALJA_TOMISLAVA_46",
+   "GRADICI_KRALJA_TOMISLAVA_57"
+  ],
+  [
+   "GRADICKA_5",
+   "GRADICKA_4"
+  ],
+  [
+   "GUDCI_46",
+   "GUDCI_71"
+  ],
+  [
+   "PERSINOVEC_72",
+   "PERSINOVEC_68"
+  ],
+  [
+   "NIKOLE_KRAMARICA_32",
+   "NIKOLE_KRAMARICA_15"
+  ],
+  [
+   "TRG_MAJKE_HRVATICE_14",
+   "TRG_MAJKE_HRVATICE_5"
+  ],
+  [
+   "ZAMLACKA_ULICA_22",
+   "ZAMLACKA_ULICA_23"
+  ],
+  [
+   "RIBNICA_165",
+   "RIBNICA_166"
+  ],
+  [
+   "VUKOVINSKA_ULICA_2",
+   "VELIKOGORICKA_ULICA_47"
+  ],
+  [
+   "VINOGRADSKA",
+   "BUSEVEC_PUT_ZA_PODVORNICU"
+  ]
+ ],
+ "platform": {
+  "6|KUSANEC_OKUJSKI_PUT": "KUSANEC_OKUJSKI_PUT_C"
+ }
+}
