@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-16T21:13:07Z",
+"timestamp_osm_base": "2026-12-16T21:40:44Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -2354,6 +2354,64 @@
 },
 {
 "type": "node",
+"id": 2310465229,
+"lat": 45.7156529,
+"lon": 16.0522575,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1888_21",
+"highway": "bus_stop",
+"name": "Kačićeva - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Vukomerička",
+"public_transport": "platform",
+"ref": "KACICEVA_VUKOMERICKA_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 10.4,
+"tx": 0.9058,
+"ty": -0.4238,
+"off": -10.4,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
+"id": 2310465231,
+"lat": 45.7164694,
+"lon": 16.050523,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "1888_22",
+"highway": "bus_stop",
+"name": "Kačićeva - Vukomerička",
+"network": "hr:CB_Velika_Gorica",
+"official_name": "Kačićeva-Vukomerička",
+"public_transport": "platform",
+"ref": "KACICEVA_VUKOMERICKA_A",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.5,
+"tx": 0.881,
+"ty": -0.4731,
+"off": 9.5,
+"highway": "secondary"
+}
+},
+{
+"type": "node",
 "id": 2311046026,
 "lat": 45.7139001,
 "lon": 16.0608825,
@@ -2955,9 +3013,9 @@
 "id": 4013155938,
 "lat": 45.6664327,
 "lon": 16.1178972,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 8,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 9,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -2969,7 +3027,7 @@
 "network": "hr:CB_Velika_Gorica",
 "official_name": "Sisačka - Mraclinska",
 "public_transport": "platform",
-"ref": "SISACKA_MRACLINSKA_B",
+"ref": "SISACKA_MRACLINSKA_D",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -3343,9 +3401,9 @@
 "id": 6939060949,
 "lat": 45.7092796,
 "lon": 16.0360473,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 5,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3355,7 +3413,7 @@
 "name": "Gradići, Kralja Tomislava 85",
 "network": "hr:CB_Velika_Gorica",
 "public_transport": "platform",
-"ref": "GRADICI_KRALJA_TOMSLAVA_85_B",
+"ref": "GRADICI_KRALJA_TOMISLAVA_85_B",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -3371,9 +3429,9 @@
 "id": 6939060950,
 "lat": 45.7094927,
 "lon": 16.0355289,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 5,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3383,7 +3441,7 @@
 "name": "Gradići, Kralja Tomislava 85",
 "network": "hr:CB_Velika_Gorica",
 "public_transport": "platform",
-"ref": "GRADICI_KRALJA_TOMSLAVA_85_A",
+"ref": "GRADICI_KRALJA_TOMISLAVA_85_A",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -3431,9 +3489,9 @@
 "id": 6943804516,
 "lat": 45.6524881,
 "lon": 15.9668013,
-"timestamp": "2026-12-16T21:07:32Z",
-"version": 6,
-"changeset": 193395361,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 7,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -3449,7 +3507,7 @@
 "official_name": "Peršinovec 72",
 "panoramax": "ae07bf18-94e3-45bd-a33e-721b139b8ee0",
 "public_transport": "platform",
-"ref": "PERINOVEC_72_A",
+"ref": "PERSINOVEC_72_A",
 "shelter": "no",
 "sign": "yes",
 "source": "Zagrebački električni tramvaj"
@@ -4621,6 +4679,34 @@
 "ty": -0.913,
 "off": 6.6,
 "highway": "residential"
+}
+},
+{
+"type": "node",
+"id": 8042973350,
+"lat": 45.6921265,
+"lon": 16.0612339,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 7,
+"changeset": 193396278,
+"user": "Eith",
+"uid": 10304669,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "812_23",
+"highway": "bus_stop",
+"name": "Kušanec - most",
+"network": "hr:CB_Velika_Gorica",
+"public_transport": "platform",
+"ref": "KUSANEC_MOST_B",
+"source": "Zagrebački električni tramvaj"
+},
+"_road": {
+"d": 9.1,
+"tx": -0.2422,
+"ty": -0.9702,
+"off": 9.1,
+"highway": "secondary"
 }
 },
 {
@@ -6331,9 +6417,9 @@
 "id": 8442403323,
 "lat": 45.6834224,
 "lon": 16.1802886,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 4,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 5,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -6344,7 +6430,7 @@
 "network": "hr:CB_Velika_Gorica",
 "official_name": "Čička Poljana-Braco",
 "public_transport": "platform",
-"ref": "CICKA_POLJANA_BRACO_A",
+"ref": "CICKA_POLJANA_BRACO_B",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -6505,9 +6591,9 @@
 "id": 8442416555,
 "lat": 45.6878724,
 "lon": 16.181254,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 5,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -6518,7 +6604,7 @@
 "network": "hr:CB_Velika_Gorica",
 "official_name": "Čička Poljana-zadr.",
 "public_transport": "platform",
-"ref": "CCIKA_POLJANA_ZADRUZNI_DOM_A",
+"ref": "CICKA_POLJANA_ZADRUZNI_DOM_A",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -6534,9 +6620,9 @@
 "id": 8442416556,
 "lat": 45.6873173,
 "lon": 16.1811473,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 5,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 6,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -6547,7 +6633,7 @@
 "network": "hr:CB_Velika_Gorica",
 "official_name": "Čička Poljana-zadr.",
 "public_transport": "platform",
-"ref": "CCIKA_POLJANA_ZADRUZNI_DOM_B",
+"ref": "CICKA_POLJANA_ZADRUZNI_DOM_B",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
@@ -7288,9 +7374,9 @@
 "id": 8454377596,
 "lat": 45.6652709,
 "lon": 16.1178296,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 4,
-"changeset": 193394725,
+"timestamp": "2026-12-16T21:39:59Z",
+"version": 5,
+"changeset": 193396278,
 "user": "Eith",
 "uid": 10304669,
 "tags": {
@@ -7301,7 +7387,7 @@
 "network": "hr:CB_Velika_Gorica",
 "official_name": "Sisačka - Mraclinska",
 "public_transport": "platform",
-"ref": "SISACKA_MRACLINSKA_A",
+"ref": "SISACKA_MRACLINSKA_C",
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
