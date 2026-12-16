@@ -435,8 +435,10 @@ def build(feed, cfg, data):
         shapes.setdefault(p["shape_id"], []).append(p)
     shapes = {k: [(float(p["shape_pt_lat"]), float(p["shape_pt_lon"]))
                   for p in sorted(v, key=lambda p: int(p["shape_pt_sequence"]))] for k, v in shapes.items()}
+    operators = cfg.get("operators", {})   # train -> agency_id when ŽRS web shows another operator's train
     keep = {tid for tid, t in old_trips.items()
-            if old_routes.get(t["route_id"], {}).get("agency_id") != AGENCY}
+            if old_routes.get(t["route_id"], {}).get("agency_id") != AGENCY and t["route_id"] not in operators
+            and t["route_id"].split("_")[0] not in operators}
 
     services, trips, st_rows, routes = {}, [], [], []
     for train in sorted(variants, key=lambda t: min(s[0][2] for s in variants[t])):
@@ -451,7 +453,8 @@ def build(feed, cfg, data):
                 services[dates_] = sid
             first, last = sig[0][0], sig[-1][0]
             if not any(r["route_id"] == train for r in routes):
-                routes.append({"route_id": train, "agency_id": AGENCY, "route_short_name": f"{typ} {train}",
+                routes.append({"route_id": train, "agency_id": operators.get(train, AGENCY),
+                               "route_short_name": f"{typ} {train}",
                                "route_long_name": f"{names[first]} – {names[last]}", "route_type": "2"})
             seq = [s for s, _, _ in sig]
             cs = [coord[s] for s in seq]
@@ -500,8 +503,8 @@ def build(feed, cfg, data):
         trips.append(old_trips[tid])
         keep_services.add(old_trips[tid]["service_id"])
         st_rows += sorted(old_st.get(tid, []), key=lambda r: int(r["stop_sequence"]))
-    rid = {t["route_id"] for t in trips}
-    routes += [r for k, r in old_routes.items() if k in rid and r["agency_id"] != AGENCY]
+    rid = {old_trips[tid]["route_id"] for tid in keep}
+    routes += [r for k, r in old_routes.items() if k in rid]
     cal, cd = [], []
     for sid in sorted(keep_services):
         if sid in old_cal:
