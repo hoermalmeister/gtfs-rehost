@@ -4,7 +4,6 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 
 ## Chyby v OSM
 
-- `ref=BRIBIRSKE_MOSTINE_A` je na 2 uzlech: [812029349](https://www.openstreetmap.org/node/812029349), [11449484098](https://www.openstreetmap.org/node/11449484098) – v GTFS dostanou přípony _A, _B
 - `ref=TROMILJA` je na 2 uzlech: [2407823021](https://www.openstreetmap.org/node/2407823021), [10961429702](https://www.openstreetmap.org/node/10961429702) – v GTFS dostanou přípony _A, _B
 - `ref=TISNO_CENTAR` je na 2 uzlech: [5890368587](https://www.openstreetmap.org/node/5890368587), [14473486410](https://www.openstreetmap.org/node/14473486410) – v GTFS dostanou přípony _A, _B
 - `ref=GREBASTICA_CENTAR` je na 2 uzlech: [11662755664](https://www.openstreetmap.org/node/11662755664), [11662755665](https://www.openstreetmap.org/node/11662755665) – v GTFS dostanou přípony _A, _B
