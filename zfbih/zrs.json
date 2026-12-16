@@ -12,21 +12,57 @@
     "extend_days   = na kolik dní od dneška se kalendář protáhne podle dnů v týdnu.",
     "max_minutes   = časový rozpočet procházení; po něm se zbylé dny vynechají a feed se sestaví z toho, co je.",
     "expect        = stanice, kam mají od data from začít jezdit vlaky; když je okno webu obsahuje a žádný vlak",
-    "                tam nejede, skript založí issue."
+    "                tam nejede, skript založí issue.",
+    "operators     = vlaky, které web ŽRS ukazuje, ale jezdí je jiný dopravce: číslo vlaku -> agency_id."
   ],
-  "hubs": ["Banja Luka", "Doboj", "Novi Grad", "Dobrljin", "Petrovo Novo", "Prijedor"],
+  "hubs": [
+    "Banja Luka",
+    "Doboj",
+    "Novi Grad",
+    "Dobrljin",
+    "Petrovo Novo",
+    "Prijedor"
+  ],
   "sweep": true,
   "aliases": {
     "Niševići": "NISE",
     "Suvo Polje": "SUHO",
-    "Snjegotina": "SNJE"
+    "Snjegotina": "SNJE",
+    "Bosanska Otoka": "BOTO",
+    "Bos. Otoka": "BOTO",
+    "Bosanska Krupa": "BKRU",
+    "Bos. Krupa": "BKRU"
   },
-  "holidays": ["01-01", "01-02", "01-07", "01-09", "05-01", "05-02", "05-09", "11-21"],
+  "holidays": [
+    "01-01",
+    "01-02",
+    "01-07",
+    "01-09",
+    "05-01",
+    "05-02",
+    "05-09",
+    "11-21"
+  ],
   "holiday_dates": [],
-  "easter_orthodox": [-2, -1, 0, 1],
+  "easter_orthodox": [
+    -2,
+    -1,
+    0,
+    1
+  ],
   "extend_days": 60,
   "max_minutes": 150,
   "expect": [
-    {"name": "Volinja", "from": "2026-12-13", "note": "některé vlaky z Dobrljinu prodlouženy do Volinje"}
-  ]
+    {
+      "name": "Volinja",
+      "from": "2027-02-08",
+      "note": "přímé vlaky 700X Volinja – Bihać (ŽFBH), posunuto z 13. 12. 2026"
+    }
+  ],
+  "operators": {
+    "7000": "FBH",
+    "7001": "FBH",
+    "7002": "FBH",
+    "7003": "FBH"
+  }
 }

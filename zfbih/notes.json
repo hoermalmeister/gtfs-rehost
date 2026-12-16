@@ -1,64 +1,309 @@
 {
   "_help": [
-    "Význam poznámek (hvězdiček) z https://www.zfbh.ba/en/time-table/ pro skript build_zfbih.py.",
-    "text     = přesné znění poznámky z webu (mezery nehrají roli). Když se na webu objeví text, který tu není,",
-    "           skript založí issue a vlakům s danou hvězdičkou nechá dosavadní kalendář.",
-    "trains   = čísla vlaků, kterých se poznámka týká; vynechat = všechny vlaky se stejným počtem hvězdiček.",
+    "Význam poznámek z https://www.zfbh.ba/en/time-table/ pro skript build_zfbih.py.",
+    "text     = přesné znění poznámky z webu (mezery a interpunkce nehrají roli). Když se na webu objeví text, který tu není,",
+    "           skript založí issue a vlakům s danou značkou nechá dosavadní kalendář.",
+    "           Jedna poznámka může mít víc záznamů se stejným textem (pro různé vlaky).",
+    "trains   = čísla vlaků, kterých se záznam týká – platí bez ohledu na značku u vlaku (i pro vlaky bez značky);",
+    "           vynechat = všechny vlaky se stejnou značkou (*, *x, **, ², ³ …) jako na začátku poznámky.",
     "periods  = období v pořadí; pozdější období přepíše dřívější v rozsahu svých dat.",
     "           days = Po..Ne jako 7 číslic, from / until = RRRR-MM-DD (vynechat = od začátku / do konce feedu),",
     "           holidays = false → nejede ve svátky (seznam holidays níže).",
     "           Mimo všechna období vlak nejede.",
-    "Vlak bez hvězdičky jede denně včetně svátků.",
+    "add / remove = jednotlivé dny (RRRR-MM-DD), kdy vlak navíc jede / nejede.",
+    "not_with = vlak nejede ve dny, kdy jede některý z uvedených vlaků (např. 720 ve dny, kdy ho nahrazuje 392 z Ploče).",
+    "Vlak bez značky a bez záznamu jede denně včetně svátků.",
     "holidays      = svátky každý rok (MM-DD); holiday_dates = další jednotlivé dny (RRRR-MM-DD).",
-    "easter_orthodox / easter_catholic = dny kolem Velikonoc jako posun od Velikonoční neděle, např. [-2, 0, 1];",
-    "                počítá se automaticky pro každý rok (zatím nevyplněno, ŽFBH je v poznámkách nezmiňuje)."
+    "easter_orthodox / easter_catholic = dny kolem Velikonoc jako posun od Velikonoční neděle, např. [-2, 0, 1]."
   ],
-  "holidays": ["01-01", "01-02", "03-01", "05-01", "05-02", "11-25"],
+  "holidays": [
+    "01-01",
+    "01-02",
+    "03-01",
+    "05-01",
+    "05-02",
+    "11-25"
+  ],
   "holiday_dates": [],
   "notes": [
     {
-      "text": "* Trains 390 and 391 operate on Sundays until 25.06.2025.",
-      "trains": ["390", "391"],
-      "periods": [{"days": "0000001", "until": "2026-06-25"}],
-      "comment": "rok 2025 je na webu nejspíš překlep (u 392/393 je 2026)"
+      "text": "* Trains do not operate on weekends",
+      "periods": [
+        {
+          "days": "1111100"
+        }
+      ]
     },
     {
-      "text": "Train 392 operates on Saturdays until 25.06.2026.",
-      "trains": ["392"],
-      "periods": [{"days": "0000010", "until": "2026-06-25"}]
+      "text": "*x Does not operate on weekends, except in the period from 25.06. to 26.09.2027.",
+      "periods": [
+        {
+          "days": "1111100"
+        },
+        {
+          "days": "1111111",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ]
     },
     {
-      "text": "Train 393 operates on Fridays until 25.06.2026.",
-      "trains": ["393"],
-      "periods": [{"days": "0000100", "until": "2026-06-25"}]
+      "text": "** Train 2158 operates from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in the same period trains 2170 and 2171 operate on the other days.",
+      "trains": [
+        "2158"
+      ],
+      "periods": [
+        {
+          "days": "0000111",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ]
     },
     {
-      "text": "** Trains operate from 26.06. to 27.09.2026. on Fridays, Saturdays and Sundays.",
-      "periods": [{"days": "0000111", "from": "2026-06-26", "until": "2026-09-27"}]
+      "text": "** Train 2158 operates from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in the same period trains 2170 and 2171 operate on the other days.",
+      "trains": [
+        "2170",
+        "2171"
+      ],
+      "periods": [
+        {
+          "days": "1111111"
+        },
+        {
+          "days": "1111000",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ]
     },
     {
       "text": "*** Trains do not operate on weekends and public holidays.",
-      "periods": [{"days": "1111100", "holidays": false}]
+      "periods": [
+        {
+          "days": "1111100",
+          "holidays": false
+        }
+      ]
     },
     {
-      "text": "**** Train number 2158 operates from 26.06.2026. to 27.09.2026. on Fridays, Saturdays and Sundays.",
-      "trains": ["2158"],
-      "periods": [{"days": "0000111", "from": "2026-06-26", "until": "2026-09-27"}]
+      "text": "Trains 390 and 391 operate to Ploče on Sundays until 20.06.2027. and on Sundays from 03.10.2027. (except 28.03. and 31.10.2027., when they operate on 29.03. and 01.11.2027.)",
+      "trains": [
+        "390",
+        "391"
+      ],
+      "periods": [
+        {
+          "days": "0000001",
+          "until": "2027-06-20"
+        },
+        {
+          "days": "0000001",
+          "from": "2027-10-03"
+        }
+      ],
+      "remove": [
+        "2027-03-28",
+        "2027-10-31"
+      ],
+      "add": [
+        "2027-03-29",
+        "2027-11-01"
+      ]
     },
     {
-      "text": "***** Trains 2170 and 2171 operate every day, except from 26.06.2026. until 27.09.2026., when they do not operate on Friday, Saturday and Sunday.",
-      "trains": ["2170", "2171"],
-      "periods": [{"days": "1111111"}, {"days": "1111000", "from": "2026-06-26", "until": "2026-09-27"}]
+      "text": "Train 392 operates on Saturdays until 19.06.2027. and on Saturdays from 02.10.2027. (except 26.12.2026. and 02.01.2027., when it operates on 25.12.2026. and 01.01.2027.)",
+      "trains": [
+        "392"
+      ],
+      "periods": [
+        {
+          "days": "0000010",
+          "until": "2027-06-19"
+        },
+        {
+          "days": "0000010",
+          "from": "2027-10-02"
+        }
+      ],
+      "remove": [
+        "2026-12-26",
+        "2027-01-02"
+      ],
+      "add": [
+        "2026-12-25",
+        "2027-01-01"
+      ]
     },
     {
-      "text": "****** Train 710 does not operate on Saturdays.",
-      "trains": ["710"],
-      "periods": [{"days": "1111101"}]
+      "text": "Train 393 operates on Fridays until 18.06.2027. and from 01.10.2027. (except 25.12.2026. and 01.01.2027., when it operates on 24.12.2026. and 31.12.2026.)",
+      "trains": [
+        "393"
+      ],
+      "periods": [
+        {
+          "days": "0000100",
+          "until": "2027-06-18"
+        },
+        {
+          "days": "0000100",
+          "from": "2027-10-01"
+        }
+      ],
+      "remove": [
+        "2026-12-25",
+        "2027-01-01"
+      ],
+      "add": [
+        "2026-12-24",
+        "2026-12-31"
+      ]
     },
     {
-      "text": "******* Train 711 does not operate on Sundays.",
-      "trains": ["711"],
-      "periods": [{"days": "1111110"}]
+      "text": "Trains 1390 and 1391 operate to Ploče from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in that period trains 720, 721, 722 and 723 operate on the other days of the week.",
+      "trains": [
+        "1390",
+        "1391"
+      ],
+      "periods": [
+        {
+          "days": "0000111",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ]
+    },
+    {
+      "text": "Trains 1390 and 1391 operate to Ploče from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in that period trains 720, 721, 722 and 723 operate on the other days of the week.",
+      "trains": [
+        "720"
+      ],
+      "periods": [
+        {
+          "days": "1111111"
+        },
+        {
+          "days": "1111000",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ],
+      "not_with": [
+        "392"
+      ],
+      "comment": "mimo léto denně, ale ne ve dny, kdy jede 392 z/do Ploče se stejnými časy (předpoklad)"
+    },
+    {
+      "text": "Trains 1390 and 1391 operate to Ploče from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in that period trains 720, 721, 722 and 723 operate on the other days of the week.",
+      "trains": [
+        "721"
+      ],
+      "periods": [
+        {
+          "days": "1111111"
+        },
+        {
+          "days": "1111000",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ],
+      "not_with": [
+        "393"
+      ],
+      "comment": "mimo léto denně, ale ne ve dny, kdy jede 393 z/do Ploče se stejnými časy (předpoklad)"
+    },
+    {
+      "text": "Trains 1390 and 1391 operate to Ploče from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in that period trains 720, 721, 722 and 723 operate on the other days of the week.",
+      "trains": [
+        "722"
+      ],
+      "periods": [
+        {
+          "days": "1111111"
+        },
+        {
+          "days": "1111000",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ],
+      "not_with": [
+        "390"
+      ],
+      "comment": "mimo léto denně, ale ne ve dny, kdy jede 390 z/do Ploče se stejnými časy (předpoklad)"
+    },
+    {
+      "text": "Trains 1390 and 1391 operate to Ploče from 25.06.2027. to 26.09.2027. on Fridays, Saturdays and Sundays, and in that period trains 720, 721, 722 and 723 operate on the other days of the week.",
+      "trains": [
+        "723"
+      ],
+      "periods": [
+        {
+          "days": "1111111"
+        },
+        {
+          "days": "1111000",
+          "from": "2027-06-25",
+          "until": "2027-09-26"
+        }
+      ],
+      "not_with": [
+        "391"
+      ],
+      "comment": "mimo léto denně, ale ne ve dny, kdy jede 391 z/do Ploče se stejnými časy (předpoklad)"
+    },
+    {
+      "text": "**** Train 710 does not operate on Saturdays",
+      "trains": [
+        "710"
+      ],
+      "periods": [
+        {
+          "days": "1111101"
+        }
+      ]
+    },
+    {
+      "text": "***** Train 711 does not operate on Sundays",
+      "trains": [
+        "711"
+      ],
+      "periods": [
+        {
+          "days": "1111110"
+        }
+      ]
+    },
+    {
+      "text": "² Trains 8040 and 8041 operate from Monday to Friday.",
+      "periods": [
+        {
+          "days": "1111100"
+        }
+      ]
+    },
+    {
+      "text": "³ Train 8044 operates on Mondays. Train 8045 operates on Fridays.",
+      "trains": [
+        "8044"
+      ],
+      "periods": [
+        {
+          "days": "1000000"
+        }
+      ]
+    },
+    {
+      "text": "³ Train 8044 operates on Mondays. Train 8045 operates on Fridays.",
+      "trains": [
+        "8045"
+      ],
+      "periods": [
+        {
+          "days": "0000100"
+        }
+      ]
     }
   ]
 }

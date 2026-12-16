@@ -73,25 +73,24 @@ def parse_overview(page):
             tds = [clean(t) for t in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
             if len(tds) < 5:
                 continue
-            m = re.match(r"(\d+)\s*(\**)", tds[0])
+            m = re.match(r"(\d+)\s*(\S*)", tds[0])
             if not m:
                 continue
             parts = re.split(r"\s+[-–]\s+", tds[2], maxsplit=1)
-            overview[m.group(1)] = {"stars": len(m.group(2)), "type": tds[1],
+            overview[m.group(1)] = {"marker": m.group(2), "type": tds[1],
                                     "origin": parts[0], "dest": parts[-1],
                                     "dep": parse_time(tds[3]), "arr": parse_time(tds[4])}
 
-    notes, marker = [], 0
+    notes = []
     box = re.search(r'<div class="alert alert-warning[^"]*">(.*?)</div>', page, re.S)
     if box:
         for a in re.findall(r"<a[^>]*>(.*?)</a>", box.group(1), re.S):
             text = clean(a)
             if not text:
                 continue
-            m = re.match(r"(\*+)", text)
-            if m:
-                marker = len(m.group(1))
-            notes.append((marker, text))
+            # marker: "*", "*x", "**", "²", ... ; notes without one name their trains
+            m = re.match(r"(\*+x?|[¹²³⁴⁵⁶⁷⁸⁹]+)", text)
+            notes.append((m.group(1) if m else "", text))
     return stations, overview, notes
 
 
@@ -270,8 +269,10 @@ def build(feed, stations, overview, notes, rows):
         shapes.setdefault(p["shape_id"], []).append(p)
     shapes = {k: [(float(p["shape_pt_lat"]), float(p["shape_pt_lon"]))
                   for p in sorted(v, key=lambda p: int(p["shape_pt_sequence"]))] for k, v in shapes.items()}
+    zrs_cfg = os.path.join(feed, "zrs.json")
+    zrs_own = set(json.load(open(zrs_cfg, encoding="utf-8")).get("operators", {})) if os.path.exists(zrs_cfg) else set()
     other = {tid for tid, t in old_trips.items()
-             if old_routes.get(t["route_id"], {}).get("agency_id", AGENCY) != AGENCY}
+             if old_routes.get(t["route_id"], {}).get("agency_id", AGENCY) != AGENCY or t["route_id"] in zrs_own}
 
     # ---- trains from the pair answers
     obs = []
@@ -284,7 +285,9 @@ def build(feed, stations, overview, notes, rows):
 
     # ---- notes
     cfg = json.load(open(os.path.join(feed, "notes.json"), encoding="utf-8"))
-    known = {norm(n["text"]): n for n in cfg["notes"]}
+    known = {}
+    for n in cfg["notes"]:
+        known.setdefault(norm(n["text"]), []).append(n)
     rules, unknown_markers = {}, set()
     for marker, text in notes:
         n = known.get(norm(text))
@@ -292,7 +295,7 @@ def build(feed, stations, overview, notes, rows):
             warnings.append(f"Nová / změněná poznámka na webu – doplňte ji do zfbih/notes.json: „{text}“")
             unknown_markers.add(marker)
             continue
-        rules.setdefault(marker, []).append(n)
+        rules.setdefault(marker, []).extend(n)
     web_texts = {norm(t) for _, t in notes}
     for n in cfg["notes"]:
         if norm(n["text"]) not in web_texts:
@@ -307,24 +310,43 @@ def build(feed, stations, overview, notes, rows):
     services = {}          # dates -> service_id
     kept_services = set()  # old service ids reused unchanged
 
+    def note_for(num):
+        ov = overview.get(num)
+        marker = ov["marker"] if ov else ""
+        # a note naming the train wins (whatever its marker), then the train's marker
+        cand = [n for ns in rules.values() for n in ns if num in n.get("trains", [])] or \
+               [n for n in rules.get(marker, []) if not n.get("trains")]
+        return marker, (cand[0] if cand else None)
+
+    def note_dates(n, seen=()):
+        ds = set(dates_for(n["periods"], start, end, hol))
+        win = {d for d in (x.replace("-", "") for x in n.get("add", [])) if start.strftime("%Y%m%d") <= d <= end.strftime("%Y%m%d")}
+        ds |= win
+        ds -= {x.replace("-", "") for x in n.get("remove", [])}
+        for other_train in n.get("not_with", []):   # e.g. 720 does not run when 392 replaces it
+            if other_train in seen:
+                continue
+            _, on = note_for(other_train)
+            if on:
+                ds -= note_dates(on, seen + (other_train,))
+        return frozenset(ds)
+
     def service_of(num):
         ov = overview.get(num)
-        stars = ov["stars"] if ov else 0
         if not ov:
             warnings.append(f"Vlak {num} není v přehledové tabulce – beru jako denní")
-        if stars == 0:
-            return "AL", daily, None
-        cand = [n for n in rules.get(stars, []) if num in n.get("trains", [])] or \
-               [n for n in rules.get(stars, []) if not n.get("trains")]
-        if not cand:
-            if stars not in unknown_markers:
-                warnings.append(f"Vlak {num} ({'*' * stars}): žádná poznámka z notes.json se ho netýká")
+        marker, n = note_for(num)
+        if not n:
+            if not marker:
+                return "AL", daily, None
+            if marker not in unknown_markers:
+                warnings.append(f"Vlak {num} ({marker}): žádná poznámka z notes.json se ho netýká")
             old = old_trips.get(num)
             if old and old["service_id"] in old_cal:
                 return old["service_id"], None, "keep"
             return "AL", daily, None
-        dates = dates_for(cand[0]["periods"], start, end, hol)
-        return f"N{stars}" + ("_" + num if cand[0].get("trains") else ""), dates, None
+        safe = marker.translate(str.maketrans({"*": "S", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5"}))
+        return f"N{safe}" + ("_" + num if n.get("trains") else ""), note_dates(n), None
 
     try:
         hz = hzpp_metkovic.load_events()
@@ -377,7 +399,8 @@ def build(feed, stations, overview, notes, rows):
         kept[0][1] = kept[0][2]
         kept[-1][2] = kept[-1][1]
         via_metk = False
-        if hz:
+        to_croatia = bool(ov) and any(norm(x) in ("ploce", "metkovic") for x in (ov["origin"], ov["dest"]))
+        if hz and to_croatia:
             ends = (kept[0][0], kept[-1][0])
             kept, note = hzpp_metkovic.adjust(kept, hz)
             via_metk = hzpp_metkovic.METK in (kept[0][0], kept[-1][0])
@@ -461,8 +484,8 @@ def build(feed, stations, overview, notes, rows):
         trips.append(old_trips[tid])
         other_services.add(old_trips[tid]["service_id"])
         st_rows += old_st.get(tid, [])
-    rid = {t["route_id"] for t in trips}
-    routes += [r for k, r in old_routes.items() if k in rid and r["agency_id"] != AGENCY]
+    rid = {old_trips[tid]["route_id"] for tid in other}
+    routes += [r for k, r in old_routes.items() if k in rid]
 
     cal, cd = [], []
     for dates, sid in sorted(services.items(), key=lambda x: x[1]):
