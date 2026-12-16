@@ -37,7 +37,8 @@ Timetable format (one file per line, '|' separated, '#' comments):
   [Otočac - Gospić]                 table title (free text), optional "dir=0/1" at the end
   period | | 03.07.-30.08. |        optional, empty = whole year; dd.mm.-dd.mm. joined by '/'
   days   | R | R | S | N            service, see below
-  OTOČAC | 5:55 | 6:45 | ...        stops; '-' or empty = does not stop; "11:50/12:20" = arr/dep
+  OTOČAC | 5:55 | 6:45 | ...        stops; '-' or empty = does not stop; "11:50/12:20" = arr/dep,
+                                    "~12:34" = approximate time (timepoint 0)
                                     name ending in '*' = stops on request (pickup/drop_off_type 3),
                                     '@' = only when booked by phone (type 2)
 
@@ -427,7 +428,7 @@ def gtime(s):
 
 def cell_times(c):
     """None (does not stop), "a" (stops, time not printed – interpolated), or (arrival, departure)"""
-    c = c.strip()
+    c = c.strip().lstrip("~")  # "~12:34": approximate time (timepoint=0)
     if not c or re.fullmatch(r'[-–—]+', c):
         return None
     if c.lower() == "a":
@@ -520,11 +521,13 @@ def build(feed, compute=False):
                 first = ids
             d = t["dir"] if t["dir"] is not None else (0 if ids[0] == first[0] else 1)
             for k in range(len(t["days"])):
-                seq, split = [], False
+                seq, split, approx = [], False, set()
                 for (name, cells), sid in zip(t["stops"], ids):
                     if sid is SKIP:
                         continue
                     v = cell_times(cells[k])
+                    if v and v != "a" and cells[k].strip().startswith("~"):
+                        approx.add((sid, v[0]))
                     if v == "a":
                         seq.append((None, None, sid, name))
                     elif v and v[1] - v[0] > 5 * 60:
@@ -548,8 +551,9 @@ def build(feed, compute=False):
                     continue
                 # "a": stops without a printed time – linear between the neighbours for now
                 # (osm_platforms() redoes it by distance), timepoint=0
-                tps = ["0" if x[0] is None else "1" for x in seq]
-                if "0" in tps:
+                # "~": an approximate printed time – an anchor for interpolation, written as timepoint 0
+                tps = ["0" if x[0] is None else "~" if (x[2], x[0]) in approx else "1" for x in seq]
+                if any(x[0] is None for x in seq):
                     known = [i for i, x in enumerate(seq) if x[0] is not None]
                     if not known or known[0] != 0 or known[-1] != len(seq) - 1:
                         raise ValueError(f"linka {line}, {t['title']!r}, sloupec {k + 1}: "
@@ -584,7 +588,7 @@ def build(feed, compute=False):
                               "trip_headsign": sname.get(fixed[-1][2], ""), "_dep": fixed[0][0]})
                 for n, ((a, b, sid, pk), tp) in enumerate(zip(fixed, tps), 1):
                     st.append({"trip_id": tid, "arrival_time": gtime(a), "departure_time": gtime(b),
-                               "stop_id": sid or "", "stop_sequence": str(n), "timepoint": tp})
+                               "stop_id": sid or "", "stop_sequence": str(n), "timepoint": tp})  # "~" -> "0" below
                     if pk:
                         PICKUP[(tid, sid)] = pk
     if skipped:
@@ -667,12 +671,17 @@ def build(feed, compute=False):
                                     flat=hr_mhd.fare(mhd) if mhd else None)
     elif fares.get("type") == "zone_path":
         fare_files = fares_zone_path(feed, fares, stops, routes, trips, st)
+    elif fares.get("type") == "free":
+        fare_files = fares_free(feed, fares, routes)
     else:
         fare_files = fares_zones(feed, fares, stops, st)
 
     # ---- write
     write_csv(feed, "routes.txt", list(routes[0]), sorted(routes, key=lambda r: route_sort(r["route_id"])))
     write_csv(feed, "trips.txt", ["route_id", "service_id", "trip_id", "trip_headsign", "direction_id"], trips)
+    for r in st:
+        if r["timepoint"] == "~":
+            r["timepoint"] = "0"
     if PICKUP:
         for r in st:
             pk = PICKUP.get((r["trip_id"], r.pop("_station", r["stop_id"])), "")
@@ -758,6 +767,59 @@ def osm_platforms(feed, stations, trips, st):
     return P.gtfs_stops(zones=load_json(feed, "fares.json", {}).get("type", "zones") in ("zones", "zone_path"))
 
 
+def merge_near_groups(groups, limit):
+    """feed.json "parent_merge_m": stops (groups of platforms) closer than limit metres share one
+    parent station even with different names – e.g. "Kolodvorska 63" and "Kolodvorska 76" on the
+    two sides of a street, or the numbered platforms of a terminal.  A cluster never gets wider
+    than 1.5 × limit.  Name: the words the names have in common at the start, else the name of
+    the group with the most platforms."""
+    def xy(p):
+        return (float(p["stop_lon"]) * 111320 * math.cos(math.radians(float(p["stop_lat"]))),
+                float(p["stop_lat"]) * 110540)
+    pts = {g: [xy(p) for p in ps] for g, ps in groups.items()}
+
+    def d(a, b):
+        return min(math.dist(p, q) for p in pts[a] for q in pts[b])
+    keys = sorted(groups)
+    cl = {g: {g} for g in keys}
+    pairs = sorted((d(a, b), a, b) for i, a in enumerate(keys) for b in keys[i + 1:]
+                   if math.dist(pts[a][0], pts[b][0]) < 3 * limit)
+    for dd, a, b in pairs:
+        if dd > limit or cl[a] is cl[b]:
+            continue
+        u = cl[a] | cl[b]
+        if max(math.dist(p, q) for x in u for y in u for p in pts[x] for q in pts[y]) > 1.5 * limit:
+            continue
+        for g in u:
+            cl[g] = u
+    merged, names, seen = {}, {}, set()
+    for g in keys:
+        c = cl[g]
+        if id(c) in seen:
+            continue
+        seen.add(id(c))
+        members = sorted(c)
+        key = members[0]
+        merged[key] = [p for m in members for p in groups[m]]
+        if len(members) > 1:
+            nm = [(groups[m][0].get("_gname") or groups[m][0]["stop_name"]) for m in members]
+            words = [re.split(r"\s+", n) for n in nm]
+            common = []
+            for ws in zip(*words):
+                if len({w.lower() for w in ws}) > 1:
+                    break
+                common.append(ws[0])
+            name = " ".join(common).rstrip(" -,–")
+            rest = [" ".join(w[len(common):]) for w in words]
+            if len(name) >= 4 and all(re.fullmatch(r"\d+\w*(/\d+)?", r) for r in rest):
+                name += " " + " / ".join(sorted(set(rest), key=lambda r: (len(r), r)))  # Kolodvorska 63 / 76
+            if len(name) < 4:
+                name = max(members, key=lambda m: (len(groups[m]), -len(m)))
+                name = groups[name][0].get("_gname") or groups[name][0]["stop_name"]
+            names[key] = name
+    return merged, names
+
+
 def add_parent_stations(stops):
     """every platform gets a parent station (location_type=1) in the centre of the platforms of
     its stop – also a stop with one platform for all directions.  Groups come from "_group"."""
@@ -765,6 +827,11 @@ def add_parent_stations(stops):
     for s in stops:
         if s.get("location_type", "0") in ("", "0") and s.get("_group"):
             groups.setdefault(s["_group"], []).append(s)
+    names = {}
+    merge_m = CFG.get("parent_merge_m")
+    if merge_m:
+        groups, names = merge_near_groups(groups, merge_m)
+    names.update(CFG.get("parent_names", {}))
     ids = {s["stop_id"] for s in stops}
     out = []
     for g, ps in sorted(groups.items()):
@@ -774,7 +841,7 @@ def add_parent_stations(stops):
         lat = sum(float(p["stop_lat"]) for p in ps) / len(ps)
         lon = sum(float(p["stop_lon"]) for p in ps) / len(ps)
         row = {k: "" for k in ps[0]}
-        row.update({"stop_id": pid, "stop_name": ps[0].get("_gname") or ps[0]["stop_name"],
+        row.update({"stop_id": pid, "stop_name": names.get(g) or ps[0].get("_gname") or ps[0]["stop_name"],
                     "stop_lat": f"{lat:.7f}", "stop_lon": f"{lon:.7f}", "location_type": "1"})
         out.append(row)
         for p in ps:
@@ -1017,6 +1084,26 @@ def fares_distance(feed, fares, stops, routes, trips, st, flat=None):
     log(f"fares: {len(pairs)} stop pairs priced, {len(missing)} segments without distance")
     return ["areas.txt", "stop_areas.txt", "networks.txt", "route_networks.txt", "fare_media.txt",
             "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt", "fare_rules.txt"]
+
+
+def fares_free(feed, fares, routes):
+    """Free travel (Velika Gorica: paid by the town): one product for 0.00 on every route."""
+    cur = fares.get("currency", "EUR")
+    rids = [r["route_id"] for r in routes]
+    write_csv(feed, "networks.txt", ["network_id", "network_name"],
+              [{"network_id": "sve", "network_name": fares.get("name", CFG.get("name", ""))}])
+    write_csv(feed, "route_networks.txt", ["network_id", "route_id"], [{"network_id": "sve", "route_id": r} for r in rids])
+    write_csv(feed, "fare_products.txt", ["fare_product_id", "fare_product_name", "amount", "currency"],
+              [{"fare_product_id": "besplatno", "fare_product_name": fares.get("product", "Besplatna vožnja"),
+                "amount": "0.00", "currency": cur}])
+    write_csv(feed, "fare_leg_rules.txt", ["leg_group_id", "network_id", "fare_product_id"],
+              [{"leg_group_id": "sve", "network_id": "sve", "fare_product_id": "besplatno"}])
+    write_csv(feed, "fare_attributes.txt", ["fare_id", "price", "currency_type", "payment_method", "transfers", "agency_id"],
+              [{"fare_id": "besplatno", "price": "0.00", "currency_type": cur, "payment_method": "0", "transfers": "",
+                "agency_id": CFG["agency_id"]}])
+    write_csv(feed, "fare_rules.txt", ["fare_id", "route_id"], [{"fare_id": "besplatno", "route_id": r} for r in rids])
+    return ["networks.txt", "route_networks.txt", "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt",
+            "fare_rules.txt"]
 
 
 def fares_zone_path(feed, fares, stops, routes, trips, st):
@@ -1315,6 +1402,13 @@ def main():
             if CFG.get("mhd"):
                 import hr_mhd
                 hr_mhd.check_source(feed, log, alerts)
+            if CFG.get("generate"):  # timetables generated from data in the feed folder (Velika Gorica)
+                import subprocess
+                r = subprocess.run([sys.executable, os.path.join(feed, CFG["generate"])], capture_output=True, text=True)
+                if r.stdout.strip():
+                    alerts.append(f"{CFG['generate']}: {r.stdout.strip()}")
+                if r.returncode:
+                    raise SystemExit(f"{CFG['generate']} failed: {r.stderr[-2000:]}")
         build(feed, compute=cmd in ("update", "distances"))
     finally:
         if cmd != "draft":

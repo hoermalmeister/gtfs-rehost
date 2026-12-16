@@ -1,0 +1,65 @@
+# Linija 9 – Velika Gorica – Lazina – Ribnica
+# generováno: source/generate.py (z PDF jízdních řádů na arriva.com.hr)
+# ~ = odhad / přibližný průjezdní čas, a = dopočítáno podle vzdálenosti
+
+[Velika Gorica peron 5 - Lazina dir=0]
+days | R | R | R | R | R
+Velika Gorica peron 5                      | 4:00   | 5:25   | 6:45   | 8:00   | 10:00 
+Novo Čiče Jezero                           | a      | a      | a      | a      | a     
+Novo Čiče - škola                          | a      | a      | a      | a      | a     
+Malci                                      | a      | a      | a      | a      | a     
+Lazina - kapelica                          | a      | a      | a      | a      | a     
+Lazina Gornja - Filipovići                 | a      | a      | a      | a      | a     
+Lazina                                     | ~4:10  | ~5:35  | ~6:55  | ~8:10  | ~10:10
+
+[Lazina - Velika Gorica peron 5 (přes Jagodno) dir=1]
+days | R | R | R | R | R
+Lazina                                     | 4:10   | 5:40   | 7:00   | 8:15   | 10:15 
+Lazina Donja                               | a      | a      | a      | a      | a     
+Ribnica - Kišov Breg                       | a      | a      | a      | a      | a     
+Brodec - mljekara                          | a      | a      | a      | a      | a     
+Brodec - mljekara                          | a      | a      | a      | a      | a     
+Ribnica 152                                | a      | a      | a      | a      | a     
+Ribnica 165                                | a      | a      | a      | a      | a     
+Jagodno, put za Čelake                     | a      | a      | a      | a      | a     
+Jagodno, kapelica                          | a      | a      | a      | a      | a     
+Jagodno, Oaza                              | a      | a      | a      | a      | a     
+Novo Čiče, Croatia                         | a      | a      | a      | a      | a     
+Novo Čiče 69                               | a      | a      | a      | a      | a     
+Novo Čiče - škola                          | a      | a      | a      | a      | a     
+Novo Čiče Jezero                           | a      | a      | a      | a      | a     
+Velika Gorica peron 5                      | ~4:32  | ~6:02  | ~7:22  | ~8:37  | ~10:37
+
+[Velika Gorica peron 5 - Brodec - mljekara (přes Jagodno) dir=0]
+days | R | R | R | R | R | R | R
+Velika Gorica peron 5                      | 12:20  | 13:40  | 15:20  | 16:45  | 19:45  | 21:20  | 22:35 
+Novo Čiče Jezero                           | a      | a      | a      | a      | a      | a      | a     
+Novo Čiče - škola                          | a      | a      | a      | a      | a      | a      | a     
+Novo Čiče 69                               | a      | a      | a      | a      | a      | a      | a     
+Novo Čiče, Croatia                         | a      | a      | a      | a      | a      | a      | a     
+Jagodno, Oaza                              | a      | a      | a      | a      | a      | a      | a     
+Jagodno, kapelica                          | a      | a      | a      | a      | a      | a      | a     
+Jagodno, put za Čelake                     | a      | a      | a      | a      | a      | a      | a     
+Ribnica 165                                | a      | a      | a      | a      | a      | a      | a     
+Ribnica 152                                | a      | a      | a      | a      | a      | a      | a     
+Brodec - mljekara                          | ~12:35 | ~13:55 | ~15:35 | ~17:00 | ~20:00 | ~21:35 | ~22:50
+
+[Brodec - mljekara - Velika Gorica peron 5 dir=1]
+days | R | R | R | R | R | R | R
+Brodec - mljekara                          | 12:35  | 13:55  | 15:35  | 17:05  | 20:05  | 21:35  | 22:50 
+Ribnica - Kišov Breg                       | a      | a      | a      | a      | a      | a      | a     
+Lazina Donja                               | a      | a      | a      | a      | a      | a      | a     
+Lazina                                     | a      | a      | a      | a      | a      | a      | a     
+Lazina                                     | a      | a      | a      | a      | a      | a      | a     
+Lazina Gornja - Filipovići                 | a      | a      | a      | a      | a      | a      | a     
+Lazina - kapelica                          | a      | a      | a      | a      | a      | a      | a     
+Malci                                      | a      | a      | a      | a      | a      | a      | a     
+Novo Čiče - škola                          | a      | a      | a      | a      | a      | a      | a     
+Novo Čiče Jezero                           | a      | a      | a      | a      | a      | a      | a     
+Velika Gorica peron 5                      | ~12:52 | ~14:12 | ~15:52 | ~17:22 | ~20:22 | ~21:52 | ~23:07
+
+[Velika Gorica peron 5 - Kralja Zvonimira 9 (školní dny) dir=0]
+days | RŠ
+Velika Gorica peron 5                      | 7:22  
+Šetalište F. Lučića 16                     | a     
+Kralja Zvonimira 9                         | ~7:27 

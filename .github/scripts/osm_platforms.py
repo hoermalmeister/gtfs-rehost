@@ -328,7 +328,7 @@ class Platforms:
         # stops without a printed time: by distance between the neighbouring printed times
         if any(c[3] == "0" for c in chain):
             pos = [None if c[2].startswith("?") else centroid(self.candidates(line, c[2])) for c in chain]
-            known = [i for i, c in enumerate(chain) if c[3] == "1"]
+            known = [i for i, c in enumerate(chain) if c[3] in ("1", "~")]
             for i0, i1 in zip(known, known[1:]):
                 if i1 - i0 < 2 or any(p is None for p in pos[i0:i1 + 1]):
                     continue

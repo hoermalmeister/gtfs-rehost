@@ -1,0 +1,93 @@
+name: GTFS Build - Velika Gorica
+
+# Every Monday + manual run. Departures are kept in velika_gorica/source/generate.py (from the
+# Arriva PDFs); this refreshes the stops from OpenStreetMap (network=hr:CB_Velika_Gorica),
+# regenerates timetables/*.txt and rebuilds the feed (calendar rolls forward).
+on:
+  push:
+    branches: [main]
+    paths: ['velika_gorica/source/**', 'velika_gorica/*.json']
+  schedule:
+    - cron: '41 7 * * 1'
+  workflow_dispatch:
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    env:
+      FEED_FOLDER: velika_gorica
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Refresh stops from OSM and build feed
+        id: build
+        continue-on-error: true
+        run: |
+          python .github/scripts/build_hr_pdf.py update ${{ env.FEED_FOLDER }}
+
+      - name: Notify via GitHub Issue (changes / problems)
+        if: steps.build.outcome != 'success' || hashFiles('velika_gorica_alert.txt') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Automated Alert: ${{ env.FEED_FOLDER }} GTFS needs attention"
+          if [ -f velika_gorica_alert.txt ]; then BODY=$(cat velika_gorica_alert.txt); else BODY=""; fi
+          if [ "${{ steps.build.outcome }}" != "success" ]; then
+            BODY="$BODY
+
+          Build script failed – see run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
+          EXISTING=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number -q '.[0].number')
+          if [ -z "$EXISTING" ]; then
+            gh issue create --title "$TITLE" --body "$BODY"
+          else
+            gh issue comment $EXISTING --body "$BODY"
+          fi
+          rm -f velika_gorica_alert.txt
+
+      - name: Check feed expiry
+        run: |
+          cd ${{ env.FEED_FOLDER }}
+          python $GITHUB_WORKSPACE/.github/scripts/check_expiry.py ${{ env.FEED_FOLDER }}
+
+      - name: Notify via GitHub Issue (GTFS Expiry)
+        if: hashFiles('expiry_alert.txt') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Automated Alert: ${{ env.FEED_FOLDER }} GTFS Feed Expiring"
+          BODY=$(cat expiry_alert.txt)
+          EXISTING=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number -q '.[0].number')
+          if [ -z "$EXISTING" ]; then
+            gh issue create --title "$TITLE" --body "$BODY"
+          fi
+          rm expiry_alert.txt
+
+      - name: Commit updated feed
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add ${{ env.FEED_FOLDER }}
+          if git diff --staged --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update ${{ env.FEED_FOLDER }} GTFS" -m "$(cat velika_gorica_report.txt 2>/dev/null)"
+            for i in 1 2 3 4 5; do
+              git pull --rebase --quiet && git push && break
+              sleep $((i * 10))
+            done
+          fi
