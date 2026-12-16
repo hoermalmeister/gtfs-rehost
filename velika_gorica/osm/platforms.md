@@ -2,11 +2,6 @@
 
 Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: `osm_match.json`.
 
-## Chyby v OSM
-
-- `ref=SISACKA_MRACLINSKA_B` je na 2 uzlech: [4013155938](https://www.openstreetmap.org/node/4013155938), [8043039705](https://www.openstreetmap.org/node/8043039705) – v GTFS dostanou přípony _A, _B
-- `ref=CICKA_POLJANA_BRACO_A` je na 2 uzlech: [8442403322](https://www.openstreetmap.org/node/8442403322), [8442403323](https://www.openstreetmap.org/node/8442403323) – v GTFS dostanou přípony _A, _B
-- `ref=SISACKA_MRACLINSKA_A` je na 2 uzlech: [8454377596](https://www.openstreetmap.org/node/8454377596), [14497389095](https://www.openstreetmap.org/node/14497389095) – v GTFS dostanou přípony _A, _B
 
 ## Párování zastávek jízdního řádu na relace
 
@@ -54,9 +49,9 @@ Označník pro směr se vybírá podle strany silnice, na které stojí (nejbli�
 
 - linka 4: KUSANEC_OKUJSKI_PUT, PUT_ZA_KLJUCIC_BRDO
 - linka 5: KUSANEC_OKUJSKI_PUT, SILJAKOVINA_II, SILJAKOVINA_III_VETER_STANICA
-- linka 6: KUSANEC_OKUJSKI_PUT, VUKOVINA
+- linka 6: VUKOVINA
 - linka 7: VUKOVINA
-- linka 8: LOMNICA_DOM_ZDRAVLJA, LOMNICA_STEPANSKA_6_OKRETISTE
+- linka 8: GRADICI_KRALJA_TOMISLAVA_46, LOMNICA_DOM_ZDRAVLJA, LOMNICA_STEPANSKA_6_OKRETISTE
 - linka 9: BRODEC_MLJEKARA, NOVO_CICE_SKOLA
 - linka 10: POLJANA_ZELIN
 - linka 11: SISACKA_MRACLINSKA, VINOGRADSKA_ULICA_BREZA, VUKOVINA
