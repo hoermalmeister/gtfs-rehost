@@ -1,19 +1,25 @@
 route_id,agency_id,route_short_name,route_long_name,route_type
 6400,RSR,P 6400,Doboj – Banja Luka,2
 6601,RSR,P 6601,Doboj – Petrovo Novo,2
+7000,RSR,P 7000,Novi Grad – Dobrljin,2
 6401,RSR,P 6401,Banja Luka – Doboj,2
-6421,RSR,P 6421,Novi Grad – Banja Luka,2
+6421,RSR,P 6421,Prijedor – Banja Luka,2
 6600,RSR,P 6600,Petrovo Novo – Doboj,2
+7001,RSR,P 7001,Dobrljin – Novi Grad,2
 6420,RSR,P 6420,Banja Luka – Dobrljin,2
 6423,RSR,P 6423,Dobrljin – Banja Luka,2
-6603,RSR,P 6603,Doboj – Petrovo Novo,2
+6425,RSR,P 6425,Dobrljin – Banja Luka,2
 6422,RSR,P 6422,Banja Luka – Novi Grad,2
+6603,RSR,P 6603,Doboj – Petrovo Novo,2
 6402,RSR,P 6402,Doboj – Banja Luka,2
 6403,RSR,P 6403,Banja Luka – Doboj,2
 6602,RSR,P 6602,Petrovo Novo – Doboj,2
-2150,FBH,P 2150,Sarajevo – Zenica,2
-2101,FBH,P 2101,Maglaj – Zenica,2
+7002,RSR,P 7002,Novi Grad – Dobrljin,2
+7003,RSR,P 7003,Dobrljin – Novi Grad,2
+6427,RSR,P 6427,Novi Grad – Prijedor,2
 2151,FBH,P 2151,Zenica – Sarajevo,2
+2101,FBH,P 2101,Maglaj – Zenica,2
+2150,FBH,P 2150,Sarajevo – Zenica,2
 2160,FBH,P 2160,Sarajevo – Visoko,2
 720,FBH,B 720,Metković – Sarajevo,2
 711,FBH,B 711,Maglaj – Sarajevo,2
@@ -43,5 +49,4 @@ route_id,agency_id,route_short_name,route_long_name,route_type
 2413,FBH,P 2413,Sarajevo – Pazarić,2
 2170,FBH,P 2170,Sarajevo – Visoko,2
 2171,FBH,P 2171,Visoko – Sarajevo,2
-2172,FBH,P 2172,Sarajevo – Visoko,2
-2173,FBH,P 2173,Visoko – Sarajevo,2
+2158,FBH,P 2158,Sarajevo – Zenica,2
