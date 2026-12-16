@@ -38,6 +38,8 @@ Timetable format (one file per line, '|' separated, '#' comments):
   period | | 03.07.-30.08. |        optional, empty = whole year; dd.mm.-dd.mm. joined by '/'
   days   | R | R | S | N            service, see below
   OTOČAC | 5:55 | 6:45 | ...        stops; '-' or empty = does not stop; "11:50/12:20" = arr/dep
+                                    name ending in '*' = stops on request (pickup/drop_off_type 3),
+                                    '@' = only when booked by phone (type 2)
 
 Day codes: R workdays (Mon–Fri except holidays), S Saturday, N Sunday and holidays,
 digits 1–7 = weekdays (holidays excluded except Sunday), letters + digits = digits
@@ -459,12 +461,27 @@ def build(feed, compute=False):
     fixes = load_json(feed, "fixes.json", {})
 
     def stop_id(line, name):
-        n = norm_name(name)
-        return smap.get(f"{line}|{n}") or smap.get(n)
+        for n in (norm_name(name), norm_name(name.rstrip("*@ "))):
+            for k in (f"{line}|{n}", n):
+                if k in smap and smap[k] is None:  # null: stop not mapped yet (not in OSM) – left out
+                    skipped.add(n)
+                    return SKIP
+            sid = smap.get(f"{line}|{n}") or smap.get(n)
+            if sid:
+                return sid
+
+    def pickup_of(name):  # "Verovići*" on request, "Zelići@" booked by phone
+        name = name.rstrip()
+        return "2" if name.endswith("@") else "3" if name.endswith("*") else ""
+
+    PICKUP.clear()
 
     routes, trips, st, codes = [], [], [], {}
-    missing, bad = set(), set()
+    missing, bad, skipped = set(), set(), set()
     for line, info in lines.items():
+        if info.get("disabled"):  # e.g. its stops are not in OSM yet
+            log(f"linka {line} vynechána: {info['disabled']}")
+            continue
         path = os.path.join(feed, "timetables", f"{line}.txt")
         if not os.path.exists(path):
             alerts.append(f"Linka {line}: chybí timetables/{line}.txt")
@@ -494,6 +511,8 @@ def build(feed, compute=False):
                     sid = stop_id(line, name)
                 if not sid:
                     missing.add(norm_name(name))
+                elif sid is SKIP:
+                    pass
                 elif sid not in sname:
                     bad.add(sid)
                 ids.append(sid)
@@ -503,6 +522,8 @@ def build(feed, compute=False):
             for k in range(len(t["days"])):
                 seq, split = [], False
                 for (name, cells), sid in zip(t["stops"], ids):
+                    if sid is SKIP:
+                        continue
                     v = cell_times(cells[k])
                     if v == "a":
                         seq.append((None, None, sid, name))
@@ -551,7 +572,7 @@ def build(feed, compute=False):
                     if a < last:
                         raise ValueError(f"linka {line}, {t['title']!r}, sloupec {k + 1}: čas {gtime(a)} "
                                          f"({name}) je dřív než předchozí")
-                    fixed.append((a, b, sid))
+                    fixed.append((a, b, sid, pickup_of(name)))
                     last = b
                 code, period = t["days"][k], t["period"][k]
                 parse_period(period)
@@ -561,9 +582,13 @@ def build(feed, compute=False):
                 tid = f"{line}-{d}-{tcount}"
                 trips.append({"route_id": rid, "service_id": svc, "trip_id": tid, "direction_id": str(d),
                               "trip_headsign": sname.get(fixed[-1][2], ""), "_dep": fixed[0][0]})
-                for n, ((a, b, sid), tp) in enumerate(zip(fixed, tps), 1):
+                for n, ((a, b, sid, pk), tp) in enumerate(zip(fixed, tps), 1):
                     st.append({"trip_id": tid, "arrival_time": gtime(a), "departure_time": gtime(b),
                                "stop_id": sid or "", "stop_sequence": str(n), "timepoint": tp})
+                    if pk:
+                        PICKUP[(tid, sid)] = pk
+    if skipped:
+        log("vynechané zastávky (ve stops_map.json null, chybí v OSM): " + ", ".join(sorted(skipped)))
     if missing or bad:
         if missing:
             alerts.append(f"Neznámé zastávky – doplň do {feed}/stops_map.json (a stops.txt):\n" +
@@ -593,6 +618,9 @@ def build(feed, compute=False):
         t["trip_id"] = rename[t["trip_id"]]
     for r in st:
         r["trip_id"] = rename[r["trip_id"]]
+    for (tid, sid), pk in list(PICKUP.items()):
+        del PICKUP[(tid, sid)]
+        PICKUP[(rename.get(tid, tid), sid)] = pk
     trips.sort(key=lambda t: (t["route_id"], t["trip_id"]))
 
     # ---- calendar
@@ -637,12 +665,21 @@ def build(feed, compute=False):
             compute_distances(feed, stops, st)
         fare_files = fares_distance(feed, fares, stops, routes, trips, st,
                                     flat=hr_mhd.fare(mhd) if mhd else None)
+    elif fares.get("type") == "zone_path":
+        fare_files = fares_zone_path(feed, fares, stops, routes, trips, st)
     else:
         fare_files = fares_zones(feed, fares, stops, st)
 
     # ---- write
     write_csv(feed, "routes.txt", list(routes[0]), sorted(routes, key=lambda r: route_sort(r["route_id"])))
     write_csv(feed, "trips.txt", ["route_id", "service_id", "trip_id", "trip_headsign", "direction_id"], trips)
+    if PICKUP:
+        for r in st:
+            pk = PICKUP.get((r["trip_id"], r.pop("_station", r["stop_id"])), "")
+            r["pickup_type"] = r["drop_off_type"] = pk
+    else:
+        for r in st:
+            r.pop("_station", None)
     write_csv(feed, "stop_times.txt", list(st[0]), st)
     write_csv(feed, "calendar.txt", list(calendar[0]), calendar)
     write_csv(feed, "calendar_dates.txt", ["service_id", "date", "exception_type"], cdates)
@@ -671,6 +708,8 @@ def build(feed, compute=False):
 
 
 PLATFORMS = None
+PICKUP = {}  # (trip_id, timetable stop id) -> pickup/drop_off_type
+SKIP = object()  # stops_map.json null: a stop that is left out
 
 
 def route_sort(rid):
@@ -700,18 +739,23 @@ def osm_platforms(feed, stations, trips, st):
         seqs[tid] = [(secs(r["arrival_time"][:5]), secs(r["departure_time"][:5]), r["stop_id"], r.get("timepoint", "1"))
                      for r in rows]
         P.collect(line, d, [P.group_of(line, x[2]) or "?" + x[2] for x in seqs[tid]])
+        for x in seqs[tid]:  # pickup flags: timetable stop -> OSM stop group
+            g = P.group_of(line, x[2])
+            if g and (tid, x[2]) in PICKUP:
+                PICKUP[(tid, g)] = PICKUP[(tid, x[2])]
     st.clear()
     for tid, seq in seqs.items():
         line, d = tinfo[tid]
         for n, (a, b, sid, tp) in enumerate(P.resolve(line, d, seq, alerts), 1):
             st.append({"trip_id": tid, "arrival_time": gtime(a), "departure_time": gtime(b),
-                       "stop_id": sid, "stop_sequence": str(n), "timepoint": tp})
+                       "stop_id": sid, "stop_sequence": str(n), "timepoint": tp,
+                       "_station": P.used[sid][1] if sid in P.used else sid})
     P.write_report()
     log(f"osm: {len(P.used)} platforms used, {sum(len(v) for v in P.extras_used.values())} extra stops "
         f"from relations, see {feed}/osm/platforms.md")
     global PLATFORMS
     PLATFORMS = P
-    return P.gtfs_stops(zones=load_json(feed, "fares.json", {}).get("type", "zones") == "zones")
+    return P.gtfs_stops(zones=load_json(feed, "fares.json", {}).get("type", "zones") in ("zones", "zone_path"))
 
 
 def add_parent_stations(stops):
@@ -971,6 +1015,84 @@ def fares_distance(feed, fares, stops, routes, trips, st, flat=None):
                  "transfers": "0", "agency_id": flat["agency_id"]}] if flat else []))
     write_csv(feed, "fare_rules.txt", ["fare_id", "route_id", "origin_id", "destination_id"], fr)
     log(f"fares: {len(pairs)} stop pairs priced, {len(missing)} segments without distance")
+    return ["areas.txt", "stop_areas.txt", "networks.txt", "route_networks.txt", "fare_media.txt",
+            "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt", "fare_rules.txt"]
+
+
+def fares_zone_path(feed, fares, stops, routes, trips, st):
+    """Zone fares counted along the route (ŠIKBus): the price is by the number of zones the bus goes
+    through between boarding and alighting, the zones it only passes through included (fares.json
+    "via": zones between two neighbouring stops).  As with distance fares, the table is per pair of
+    stops and route (every stop its own area / v1 zone, each route its own network)."""
+    zone = {s["stop_id"].upper(): s.get("zone_id", "") for s in read_csv(os.path.join(feed, "stations.txt"))}
+    via = {}
+    for k, v in fares.get("via", {}).items():
+        a, b = k.split(">")
+        via[(a.upper(), b.upper())] = [str(x) for x in v]
+        via[(b.upper(), a.upper())] = [str(x) for x in reversed(v)]
+    prices = {int(k): v for k, v in fares["single_ticket"].items()}
+    top = max(prices)
+    route_of = {t["trip_id"]: t["route_id"] for t in trips}
+    rows = {}
+    for r in st:
+        rows.setdefault(r["trip_id"], []).append(r)
+    pairs, nozone = {}, set()
+    for tid, rs in rows.items():
+        stn = [r.get("_station", r["stop_id"]) for r in rs]
+        path, pos = [], []  # zones in travel order; index of each stop's zone in it
+        for i, s in enumerate(stn):
+            if i:
+                path += via.get((stn[i - 1].upper(), s.upper()), [])
+            z = zone.get(s.upper(), "")
+            if not z:
+                nozone.add(s)
+            path.append(z)
+            pos.append(len(path) - 1)
+        rid = route_of[tid]
+        for i in range(len(rs)):
+            for j in range(i + 1, len(rs)):
+                a, b = rs[i]["stop_id"], rs[j]["stop_id"]
+                if a == b:
+                    continue
+                n = len({z for z in path[pos[i]:pos[j] + 1] if z})
+                k = (rid, a, b)
+                pairs[k] = min(n, pairs.get(k, n))
+    if nozone:
+        alerts.append(f"Zastávky bez zóny (zone_id v {feed}/stations.txt): " + ", ".join(sorted(nozone)))
+
+    def product(n):
+        return f"zona_{min(max(n, 1), top)}"
+    used = sorted({x for _, a, b in pairs for x in (a, b)})
+    name = {s["stop_id"]: s["stop_name"] for s in stops}
+    for s in stops:  # fares v1: every stop is its own zone (tariff zones: stations.txt)
+        if s.get("location_type", "0") in ("", "0"):
+            s["zone_id"] = s["stop_id"]
+    write_csv(feed, "stops.txt", list(stops[0].keys()), stops)
+    write_csv(feed, "areas.txt", ["area_id", "area_name"], [{"area_id": x, "area_name": name.get(x, x)} for x in used])
+    write_csv(feed, "stop_areas.txt", ["area_id", "stop_id"], [{"area_id": x, "stop_id": x} for x in used])
+    rids = sorted({r for r, _, _ in pairs}, key=route_sort)
+    write_csv(feed, "networks.txt", ["network_id", "network_name"],
+              [{"network_id": f"L{r}", "network_name": f"Linija {r}"} for r in rids])
+    write_csv(feed, "route_networks.txt", ["network_id", "route_id"], [{"network_id": f"L{r}", "route_id": r} for r in rids])
+    write_csv(feed, "fare_media.txt", ["fare_media_id", "fare_media_name", "fare_media_type"],
+              [{"fare_media_id": "papirna", "fare_media_name": "Papirnata karta (kod vozača)", "fare_media_type": "1"}])
+    label = lambda n: f"{n}+ zona" if n == top else f"{n} zon{'a' if n == 1 else 'e'}"
+    write_csv(feed, "fare_products.txt", ["fare_product_id", "fare_product_name", "fare_media_id", "amount", "currency"],
+              [{"fare_product_id": product(n), "fare_product_name": f"Pojedinačna karta – {label(n)}",
+                "fare_media_id": "papirna", "amount": f"{p:.2f}", "currency": "EUR"} for n, p in sorted(prices.items())])
+    flr, fr = [], []
+    for (r, a, b), n in sorted(pairs.items()):
+        flr.append({"leg_group_id": f"L{r}:{a}>{b}", "network_id": f"L{r}", "from_area_id": a, "to_area_id": b,
+                    "fare_product_id": product(n)})
+        fr.append({"fare_id": product(n), "route_id": r, "origin_id": a, "destination_id": b})
+    write_csv(feed, "fare_leg_rules.txt", ["leg_group_id", "network_id", "from_area_id", "to_area_id",
+                                           "fare_product_id"], flr)
+    write_csv(feed, "fare_attributes.txt", ["fare_id", "price", "currency_type", "payment_method", "transfers",
+                                            "agency_id"],
+              [{"fare_id": product(n), "price": f"{p:.2f}", "currency_type": "EUR", "payment_method": "0",
+                "transfers": "0", "agency_id": CFG["agency_id"]} for n, p in sorted(prices.items())])
+    write_csv(feed, "fare_rules.txt", ["fare_id", "route_id", "origin_id", "destination_id"], fr)
+    log(f"fares: {len(pairs)} stop pairs priced by zones on the way")
     return ["areas.txt", "stop_areas.txt", "networks.txt", "route_networks.txt", "fare_media.txt",
             "fare_products.txt", "fare_leg_rules.txt", "fare_attributes.txt", "fare_rules.txt"]
 

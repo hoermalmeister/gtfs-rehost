@@ -1,0 +1,89 @@
+{
+ "_comment": "Ceník ŠIKBus od 1.3.2026 (source/cjenik01032026.png): jednosměrná jízdenka podle počtu tarifních zón, počítají se i zóny, kterými autobus jen projíždí. Zóna zastávky = zone_id ve stations.txt (odvozeno z mapy source/SKZ-mapa-linija-2026-10-scaled.jpg). via: zóny projeté mezi dvěma po sobě jdoucími zastávkami (klíč A>B, opačný směr = obrácené pořadí). Jízdenka u řidiče nebo na prodejních místech, platnost 1–3 h podle počtu zón (do GTFS se nepromítá).",
+ "type": "zone_path",
+ "single_ticket": {
+  "1": 1.5,
+  "2": 2.5,
+  "3": 3.5,
+  "4": 4.5,
+  "5": 5.5,
+  "6": 6.5,
+  "7": 7.5,
+  "8": 8.0,
+  "9": 8.5,
+  "10": 9.0
+ },
+ "via": {
+  "BENKOVAC>ZAZVIC": [
+   121
+  ],
+  "PIROVAC_MAGISTRALA>ZADAR": [
+   120,
+   119,
+   118
+  ],
+  "SIBENIK_AK>GREBASTICA_CENTAR": [
+   104
+  ],
+  "SIBENIK_AK>KOVCA": [
+   101
+  ],
+  "SEDRAMIC>GORNJE_PLANJANE": [
+   108
+  ],
+  "SEDRAMIC>UNESIC": [
+   108
+  ]
+ },
+ "passes_info": {
+  "_comment": "Pouze informativně (měsíční karty podle počtu zón 1..10+).",
+  "opca": [
+   50,
+   60,
+   70,
+   75,
+   85,
+   100,
+   105,
+   115,
+   125,
+   135
+  ],
+  "ucenicka": [
+   25,
+   30,
+   40,
+   50,
+   60,
+   65,
+   75,
+   80,
+   85,
+   90
+  ],
+  "studentska": [
+   30,
+   35,
+   45,
+   50,
+   60,
+   70,
+   75,
+   85,
+   90,
+   95
+  ],
+  "umirovljenicka_braniteljska": [
+   15,
+   20,
+   25,
+   35,
+   40,
+   45,
+   55,
+   65,
+   70,
+   75
+  ]
+ }
+}
