@@ -519,7 +519,8 @@ def build(feed, st_names, obs):
             k[1] -= shift
             k[2] -= shift
 
-        service = service_for(num, t["mask"], warnings)
+        # days from manual_trains.json replace the widget's (no warning about the widget's)
+        service = None if manual.get(num, {}).get("days") else service_for(num, t["mask"], warnings)
         segments = [(num, kept)]
         block = ""
         if num in manual:
@@ -542,11 +543,13 @@ def build(feed, st_names, obs):
                 rname = long_name
             else:
                 rname = f"{names[kept[0][0]]} - {names[kept[-1][0]]}"
+            number = manual.get(num, {}).get("number")
             if not any(r["route_id"] == seg_num for r in routes):
-                routes.append({"route_id": seg_num, "agency_id": "CFM", "route_long_name": rname,
-                               "route_type": "2", "route_short_name": "" if seg_num.startswith("X_") else seg_num})
-                if seg_num.startswith("X_"):
-                    warnings.append(f"Vlak {rname}: widget neuvádí číslo vlaku – v GTFS bez čísla (route_id {seg_num})")
+                routes.append({"route_id": seg_num, "agency_id": "CFM", "route_long_name": rname, "route_type": "2",
+                               "route_short_name": number or ("" if seg_num.startswith("X_") else seg_num)})
+                if seg_num.startswith("X_") and not number:
+                    warnings.append(f"Vlak {rname}: widget neuvádí číslo vlaku – v GTFS bez čísla (route_id {seg_num}); "
+                                    "číslo jde doplnit přes \"number\" v manual_trains.json")
             old = old_st.get(tid, [])
             seq = [k[0] for k in kept]
             cs = [coord[s] for s in seq]
