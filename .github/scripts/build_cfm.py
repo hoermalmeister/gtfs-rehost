@@ -256,13 +256,31 @@ def fit_shape(points, coords, tol=0.006):
     return idx
 
 
-def brouter(coords):
+def _brouter(coords):
     import requests
     lonlats = "|".join(f"{lon:.6f},{lat:.6f}" for lat, lon in coords)
     r = requests.get(BROUTER, params={"lonlats": lonlats, "profile": "rail",
                                       "alternativeidx": 0, "format": "geojson"}, timeout=120)
     r.raise_for_status()
     return [(round(p[1], 6), round(p[0], 6)) for p in r.json()["features"][0]["geometry"]["coordinates"]]
+
+
+def brouter(coords):
+    """Rail route through the stops. When brouter.de refuses the whole route (e.g. a stop
+    too far from any track), route stop by stop and use a straight line where that fails."""
+    try:
+        return _brouter(coords)
+    except Exception as e:  # noqa: BLE001
+        print(f"brouter.de: whole route failed ({e.__class__.__name__}), routing stop by stop", flush=True)
+    out = []
+    for a, b in zip(coords, coords[1:]):
+        try:
+            seg = _brouter([a, b])
+        except Exception as e:  # noqa: BLE001
+            print(f"brouter.de: {a} -> {b} failed ({e.__class__.__name__}), straight line", flush=True)
+            seg = [tuple(a), tuple(b)]
+        out += seg if not out else seg[1:]
+    return out
 
 
 # ---------------------------------------------------------------- gtfs io
