@@ -116,6 +116,8 @@ def parse_pair(page):
         b = head.find("b")
         train = b.get_text(strip=True)
         route = re.sub(r"\s+", " ", head.get_text(" ", strip=True)[len(train):]).strip()
+        if not train:   # the widget sometimes shows no number (e.g. Chișinău – Kyiv since Dec 2026)
+            train = "X_" + re.sub(r"\W+", "_", route).strip("_")
         cells = [td for td in body.find_all("td") if td.find_parent("tr") is body]
         times = [x.get_text(strip=True) for x in cells[0].find_all("b")]
         dur = parse_duration(cells[1].decode_contents()) if len(cells) > 1 else None
@@ -542,7 +544,9 @@ def build(feed, st_names, obs):
                 rname = f"{names[kept[0][0]]} - {names[kept[-1][0]]}"
             if not any(r["route_id"] == seg_num for r in routes):
                 routes.append({"route_id": seg_num, "agency_id": "CFM", "route_long_name": rname,
-                               "route_type": "2", "route_short_name": seg_num})
+                               "route_type": "2", "route_short_name": "" if seg_num.startswith("X_") else seg_num})
+                if seg_num.startswith("X_"):
+                    warnings.append(f"Vlak {rname}: widget neuvádí číslo vlaku – v GTFS bez čísla (route_id {seg_num})")
             old = old_st.get(tid, [])
             seq = [k[0] for k in kept]
             cs = [coord[s] for s in seq]
@@ -564,7 +568,11 @@ def build(feed, st_names, obs):
                         break
             if not shape_id:
                 shape_id = f"{seq[0]}-{seq[-1]}"
-                shapes[shape_id] = brouter(cs)
+                try:
+                    shapes[shape_id] = brouter(cs)
+                except Exception as e:  # noqa: BLE001
+                    shapes[shape_id] = list(cs)
+                    warnings.append(f"Shape {shape_id}: brouter.de selhal ({e.__class__.__name__}: {str(e)[:80]}) – rovné úseky mezi stanicemi")
                 report.append(f"  shape {shape_id} z brouter.de")
 
             if tid not in old_trips:
