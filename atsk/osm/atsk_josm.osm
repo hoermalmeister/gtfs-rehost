@@ -1,0 +1,3697 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' generator='gtfs-rehost atsk' upload='true'>
+  <node id='60293979' version='13' action='modify' lat='45.5937823' lon='15.5980672'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Draganić dom" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_DOM_B" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='84812144' version='6' action='modify' lat='45.5085540' lon='15.4147281'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Netretić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NETRETIC_A" />
+  </node>
+  <node id='84812303' version='5' action='modify' lat='45.4844876' lon='15.3916402'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ladišići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LADISICI" />
+  </node>
+  <node id='84812351' version='5' action='modify' lat='45.4751281' lon='15.3686752'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Prilišće" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJE_PRILISCE" />
+  </node>
+  <node id='84812457' version='2' action='modify' lat='45.4612855' lon='15.3562144'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Prilišće (?)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_PRILISCE" />
+  </node>
+  <node id='342917774' version='5' action='modify' lat='45.5642113' lon='15.4814704'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jaškovo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JASKOVO" />
+  </node>
+  <node id='479507839' version='3' action='modify' lat='45.4931097' lon='15.5228070'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrad" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="14" />
+  </node>
+  <node id='479508016' version='5' action='modify' lat='45.4836112' lon='15.4856586'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Zagradci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="388" />
+  </node>
+  <node id='479508166' version='3' action='modify' lat='45.4750277' lon='15.4590226'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rešetarvo (?)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RESETARVO" />
+  </node>
+  <node id='582585482' version='5' action='modify' lat='45.4629948' lon='15.5681661'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Turanj (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="27" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='582591033' version='10' action='modify' lat='45.3813862' lon='15.6120159'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Tušilović (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="208" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='582591034' version='7' action='modify' lat='45.4035198' lon='15.6127789'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="211" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='582591035' version='7' action='modify' lat='45.4049171' lon='15.6133529'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="210" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='582591036' version='5' action='modify' lat='45.4269069' lon='15.6057475'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanićki (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="159" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='621923180' version='2' action='modify' lat='45.4775572' lon='15.5401378'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Švarča (Bolnica)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="47" />
+  </node>
+  <node id='626909997' version='3' action='modify' lat='45.4725810' lon='15.5495020'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bašćinska (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="147" />
+  </node>
+  <node id='629613688' version='10' action='modify' lat='45.3825480' lon='15.6127009'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="209" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='629613691' version='3' action='modify' lat='45.3785800' lon='15.6374082'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezova Glava II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="324" />
+  </node>
+  <node id='629613695' version='9' action='modify' lat='45.4278212' lon='15.6054623'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanićki (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="158" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='629613761' version='5' action='modify' lat='45.4440312' lon='15.5846064'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jelaši (Benzinska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="174" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='629613764' version='10' action='modify' lat='45.4641851' lon='15.5628958'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Logorište (Kružni tok)" />
+    <tag k="name:signed" v="no" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="43" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='629613767' version='6' action='modify' lat='45.4826470' lon='15.5572253'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rakovac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="15" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='629613770' version='4' action='modify' lat='45.3694906' lon='15.6613269'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Okić II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="322" />
+  </node>
+  <node id='661786954' version='6' action='modify' lat='45.4829708' lon='15.5568767'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rakovac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="28" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='666063275' version='3' action='modify' lat='45.6072177' lon='15.4810948'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ozalj Karlovačka cesta" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OZALJ_KARLOVACKA_CESTA" />
+  </node>
+  <node id='666475726' version='9' action='modify' lat='45.6546982' lon='15.5192071'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krašić II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASIC_II_A" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='666475727' version='7' action='modify' lat='45.6540568' lon='15.5193212'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krašić II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASIC_II_B" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='666475848' version='6' action='modify' lat='45.6200916' lon='15.5711921'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukšin Šipak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VUKSIN_SIPAK_A" />
+  </node>
+  <node id='666930956' version='7' action='modify' lat='45.4721809' lon='15.5406389'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2026-12-16" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Švarča DC3" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="107" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='666930960' version='7' action='modify' lat='45.4729475' lon='15.5411187'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2026-12-16" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Švarča DC3" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="108" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='717442121' version='6' action='modify' lat='45.5589588' lon='15.5220267'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mahično (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="54" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='717442141' version='10' action='modify' lat='45.5515476' lon='15.5359367'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Mahično (Crkva)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="97" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='717442267' version='7' action='modify' lat='45.5427144' lon='15.5368996'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="covered" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Donje Pokupje (Kanal Kupa)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="95" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='717543148' version='2' action='modify' lat='45.5186923' lon='15.5225973'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa (škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="102" />
+  </node>
+  <node id='726391644' version='6' action='modify' lat='45.6210978' lon='15.4874604'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zajačko selo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAJACKO_SELO" />
+  </node>
+  <node id='726391727' version='5' action='modify' lat='45.6284191' lon='15.4989380'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podbrežje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODBREZJE_B" />
+  </node>
+  <node id='736715164' version='3' action='modify' lat='45.6348225' lon='15.3713807'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orljakovo Galez" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ORLJAKOVO_GALEZ" />
+  </node>
+  <node id='826706271' version='3' action='modify' lat='45.5193773' lon='15.7593656'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Šišljavić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="55" />
+  </node>
+  <node id='981409589' version='3' action='modify' lat='45.4811381' lon='15.5462467'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Senjska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="48" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='1164169922' version='10' action='modify' lat='45.4884122' lon='15.5470239'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Tržnica" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1254433110' version='3' action='modify' lat='45.5641196' lon='15.5501225'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Tuškani I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="TUSKANI_I" />
+  </node>
+  <node id='1269604426' version='4' action='modify' lat='45.6630790' lon='15.5316379'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Pribić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRIBIC" />
+  </node>
+  <node id='1430036172' version='3' action='modify' lat='45.6123585' lon='15.4642128'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ozalj Groblje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OZALJ_GROBLJE" />
+  </node>
+  <node id='1430036399' version='2' action='modify' lat='45.6171465' lon='15.4308305'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dvorišće Ozaljsko" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DVORISCE_OZALJSKO" />
+  </node>
+  <node id='1430038052' version='4' action='modify' lat='45.5844900' lon='15.3001541'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Paka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MALA_PAKA" />
+  </node>
+  <node id='1430038131' version='3' action='modify' lat='45.5726093' lon='15.3085834'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ertić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ERTIC" />
+  </node>
+  <node id='1430855416' version='2' action='modify' lat='45.4824685' lon='15.4464568'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novigrad na Dobri restoran" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVIGRAD_NA_DOBRI_RESTORAN" />
+  </node>
+  <node id='1446410383' version='5' action='modify' lat='45.6297987' lon='15.3215269'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jurovski Brod" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JUROVSKI_BROD" />
+  </node>
+  <node id='1609464126' version='11' action='modify' lat='45.6583645' lon='15.6392407'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cvetkovići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CVETKOVICI_B" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609464129' version='14' action='modify' lat='45.6597082' lon='15.6402051'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Cvetkovići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CVETKOVICI_A" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609490009' version='11' action='modify' lat='45.6243951' lon='15.6032422'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Čeglje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CEGLJE_A" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609490030' version='10' action='modify' lat='45.6246559' lon='15.6032674'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Čeglje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="CEGLJE_B" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609490039' version='10' action='modify' lat='45.6321717' lon='15.6084506'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Izimje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="IZIMJE_A" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609490050' version='10' action='modify' lat='45.6327940' lon='15.6086148'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Izimje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="IZIMJE_B" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1609490086' version='6' action='modify' lat='45.6437945' lon='15.6170182'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novaki Petrovinski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVAKI_B" />
+  </node>
+  <node id='1609490113' version='7' action='modify' lat='45.6440384' lon='15.6176351'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novaki Petrovinski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVAKI_A" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='1609526531' version='6' action='modify' lat='45.6663522' lon='15.6461696'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jastrebarsko" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="JASTREBARSKO" />
+  </node>
+  <node id='1611030192' version='10' action='modify' lat='45.6129251' lon='15.5972944'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Lulić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LULIC_B" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1611032136' version='10' action='modify' lat='45.6123689' lon='15.5974574'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Lulić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LULIC_A" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1611039229' version='5' action='modify' lat='45.6033075' lon='15.5983484'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Draganić škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_SKOLA_A" />
+  </node>
+  <node id='1611067799' version='12' action='modify' lat='45.5874209' lon='15.5964092'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Draganić crkva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_CRKVA_A" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1611090838' version='6' action='modify' lat='45.5720225' lon='15.5928003'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mrzljaki" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MRZLJAKI_B" />
+  </node>
+  <node id='1611090848' version='11' action='modify' lat='45.5725636' lon='15.5929944'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Mrzljaki" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MRZLJAKI_A" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='1868845278' version='6' action='modify' lat='45.4938610' lon='15.5514523'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-06-24" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Korzo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="21" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2008246111' version='3' action='modify' lat='45.4929150' lon='15.5312940'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Groblje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="12" />
+  </node>
+  <node id='2085738320' version='3' action='modify' lat='45.4833768' lon='15.5755518'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Mekušje (Klanac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="2" />
+  </node>
+  <node id='2085744828' version='3' action='modify' lat='45.4829555' lon='15.5646378'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="13. Srpnja (ŠRC)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="142" />
+  </node>
+  <node id='2223265559' version='3' action='modify' lat='45.6313342' lon='15.3376437'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donji Bukovac Žakanjski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJI_BUKOVAC_ZAKANJSKI" />
+  </node>
+  <node id='2255823225' version='5' action='modify' lat='45.5074959' lon='15.4154204'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Netretić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NETRETIC_B" />
+  </node>
+  <node id='2255823490' version='3' action='modify' lat='45.5110457' lon='15.4390101'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brajakovo Brdo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRAJAKOVO_BRDO" />
+  </node>
+  <node id='2261991475' version='4' action='modify' lat='45.6027408' lon='15.5982930'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Draganić škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_SKOLA_B" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2262042775' version='5' action='modify' lat='45.6005353' lon='15.4853107'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ozalj veterinarska stanica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OZALJ_VETERINARSKA_STANICA_A" />
+  </node>
+  <node id='2262042888' version='4' action='modify' lat='45.6142252' lon='15.5844290'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Guci Draganački" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GUCI" />
+  </node>
+  <node id='2262043043' version='2' action='modify' lat='45.6330583' lon='15.3564904'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bubnjarci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BUBNJARCI" />
+  </node>
+  <node id='2265856063' version='2' action='modify' lat='45.5700847' lon='15.3532632'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipnik II (?)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPNIK_II" />
+  </node>
+  <node id='2268460742' version='5' action='modify' lat='45.4945968' lon='15.5527365'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-06-24" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Korzo (Pošta)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="38" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2284986877' version='3' action='modify' lat='45.4833642' lon='15.5575952'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rakovac (most)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="112" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2284986883' version='5' action='modify' lat='45.4834328' lon='15.5562386'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-06-24" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Izidora Kršnjavoga" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="111" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='2362830295' version='5' action='modify' lat='45.5121803' lon='15.5470839'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Naplatne)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="46" />
+  </node>
+  <node id='2362832149' version='6' action='modify' lat='45.4965011' lon='15.5411755'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='2398361225' version='2' action='modify' lat='45.4982201' lon='15.7175678'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjska Selnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="133" />
+  </node>
+  <node id='2398431688' version='4' action='modify' lat='45.4580649' lon='15.6950641'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Brežani)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="8" />
+  </node>
+  <node id='2398436005' version='6' action='modify' lat='45.4542488' lon='15.6934599'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Slunjski Moravci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="140" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='2399102381' version='4' action='modify' lat='45.5196099' lon='15.7417688'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Koritinja" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="195" />
+  </node>
+  <node id='2405676924' version='3' action='modify' lat='45.5561330' lon='15.5294674'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Mahićno pruga (?)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="MAHICNO_PRUGA" />
+  </node>
+  <node id='2647918551' version='2' action='modify' lat='45.4854101' lon='15.4944108'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Mejaški Pogačići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="MEJASKI_POGACICI" />
+  </node>
+  <node id='2647918677' version='3' action='modify' lat='45.4888151' lon='15.4998766'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Furači" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="FURACI" />
+  </node>
+  <node id='2647918929' version='2' action='modify' lat='45.4930968' lon='15.5037129'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Vučjak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="VUCJAK" />
+  </node>
+  <node id='2716376858' version='2' action='modify' lat='45.5903787' lon='15.5385878'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zorkovac (?)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZORKOVAC" />
+  </node>
+  <node id='2720039323' version='7' action='modify' lat='45.6480072' lon='15.5234187'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezarići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BREZARICI_A" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='2728490682' version='4' action='modify' lat='45.6278561' lon='15.4241319'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Police Pirišće" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="POLICE_PIRISCE" />
+  </node>
+  <node id='2785721235' version='3' action='modify' lat='45.6098147' lon='15.3178468'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brihovo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRIHOVO" />
+  </node>
+  <node id='2785721287' version='3' action='modify' lat='45.6044534' lon='15.3032228'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zaluka Lipnička" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZALUKA_LIPNICKA" />
+  </node>
+  <node id='3381129176' version='4' action='modify' lat='45.6201323' lon='15.5705317'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukšin Šipak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VUKSIN_SIPAK_B" />
+  </node>
+  <node id='3381139960' version='4' action='modify' lat='45.6249723' lon='15.5559089'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornja Kupčina" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJA_KUPCINA_A" />
+  </node>
+  <node id='3381139962' version='5' action='modify' lat='45.6243404' lon='15.5566516'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornja Kupčina" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJA_KUPCINA_B" />
+  </node>
+  <node id='3381140677' version='4' action='modify' lat='45.6350149' lon='15.5424102'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlenići II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLENICI_II_A" />
+  </node>
+  <node id='3381140679' version='4' action='modify' lat='45.6347278' lon='15.5428077'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlenići II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLENICI_II_B" />
+  </node>
+  <node id='3561942216' version='3' action='modify' lat='45.4748022' lon='15.4753810'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagradci Crkva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAGRADCI_CRKVA" />
+  </node>
+  <node id='4128148580' version='7' action='modify' lat='45.4916719' lon='15.5416579'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-06-24" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Dom zdravlja)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="72" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='4128148581' version='8' action='modify' lat='45.4919573' lon='15.5407633'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Dom zdravlja)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="82" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='4427700379' version='3' action='modify' lat='45.3937525' lon='15.6151694'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="296" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='4660639373' version='2' action='modify' lat='45.5013950' lon='15.5239840'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žumberačka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="100" />
+  </node>
+  <node id='4660639374' version='2' action='modify' lat='45.5010924' lon='15.5240166'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žumberačka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="99" />
+  </node>
+  <node id='4856383977' version='2' action='modify' lat='45.6402326' lon='15.4821307'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrhovac crkva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRHOVAC_CRKVA" />
+  </node>
+  <node id='4963929628' version='7' action='modify' lat='45.5127317' lon='15.5019453'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="departures_board" v="timetable" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Jelsa (Raskrižje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="56" />
+    <tag k="shelter" v="yes" />
+    <tag k="survey:date" v="2025-11-18" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='4963929629' version='7' action='modify' lat='45.5083523' lon='15.5117160'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Gornja Jelsa)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="176" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='4963929630' version='3' action='modify' lat='45.5034279' lon='15.5172083'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Tičarnica)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="175" />
+  </node>
+  <node id='4963929631' version='3' action='modify' lat='45.5006163' lon='15.5228663'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Žumberačka)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="132" />
+  </node>
+  <node id='4963929632' version='6' action='modify' lat='45.4966204' lon='15.5314357'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Pivovara)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="118" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='4963929634' version='5' action='modify' lat='45.4999206' lon='15.5249025'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Žumberačka)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="151" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='5455233759' version='6' action='modify' lat='45.4126684' lon='15.6101954'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanićki (Kod mosta)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="160" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5455247349' version='7' action='modify' lat='45.4514011' lon='15.5752833'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2023-04-21" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Jelaši (Goljaki Turanski)" />
+    <tag k="name:signed" v="no" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="113" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5475023004' version='2' action='modify' lat='45.4685687' lon='15.5351503'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Riječka (Mokrice)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="106" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='5480966224' version='7' action='modify' lat='45.4878719' lon='15.5467230'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2024-05-29" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Sud" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="81" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5489642334' version='4' action='modify' lat='45.4873726' lon='15.5551321'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Domobranska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="26" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='5489642335' version='3' action='modify' lat='45.4877068' lon='15.5550197'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Domobranska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="24" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='5493675113' version='5' action='modify' lat='45.4824534' lon='15.5494477'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-11-02" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krešimirova (Kružni tok)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="75" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5493675114' version='10' action='modify' lat='45.4835329' lon='15.5492161'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Bartola Kašića" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5807534453' version='2' action='modify' lat='45.4723188' lon='15.5499706'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bašćinska (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="146" />
+  </node>
+  <node id='5914738819' version='2' action='modify' lat='45.5610053' lon='15.5163459'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Gornje Pokupje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="passenger_information_display" v="yes" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_POKUPJE_B" />
+    <tag k="shelter" v="yes" />
+    <tag k="surface" v="asphalt" />
+  </node>
+  <node id='5914739311' version='3' action='modify' lat='45.5621943' lon='15.5141424'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Gornje Pokupje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_POKUPJE_A" />
+    <tag k="shelter" v="yes" />
+    <tag k="surface" v="asphalt" />
+  </node>
+  <node id='5914746797' version='6' action='modify' lat='45.5513025' lon='15.5360359'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="no" />
+    <tag k="name" v="Mahično (Crkva)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="passenger_information_display" v="yes" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="98" />
+    <tag k="shelter" v="yes" />
+    <tag k="surface" v="asphalt" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='5967042990' version='2' action='modify' lat='45.4795606' lon='15.5487284'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Branimirova" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="154" />
+  </node>
+  <node id='6446572495' version='3' action='modify' lat='45.5205766' lon='15.5308254'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Hrnetić (Groblje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="248" />
+  </node>
+  <node id='6446572498' version='3' action='modify' lat='45.5079587' lon='15.5665539'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gradac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="104" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='6446572499' version='3' action='modify' lat='45.5080608' lon='15.5659986'>
+    <tag k="bench" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gradac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="105" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='6446572501' version='3' action='modify' lat='45.4854271' lon='15.5337437'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jamadol (Groblje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="85" />
+  </node>
+  <node id='6561625619' version='3' action='modify' lat='45.4884013' lon='15.5497429'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Karlovac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="KARLOVAC" />
+    <tag k="tram" v="no" />
+  </node>
+  <node id='6709608207' version='3' action='modify' lat='45.4796971' lon='15.4773410'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagradci škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAGRADCI_SKOLA" />
+  </node>
+  <node id='6735532636' version='5' action='modify' lat='45.4682614' lon='15.5341171'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="check_date:shelter" v="2025-07-05" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Riječka (Mokrice)" />
+    <tag k="name:signed" v="no" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="148" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='8482313215' version='5' action='modify' lat='45.4854470' lon='15.5629103'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="yes" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Aquatika" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="143" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='8780687958' version='2' action='modify' lat='45.6162691' lon='15.3242307'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žakanje škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAKANJE_SKOLA_A" />
+  </node>
+  <node id='8780687959' version='2' action='modify' lat='45.6156417' lon='15.3243834'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žakanje škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAKANJE_SKOLA_B" />
+  </node>
+  <node id='9143284582' version='1' action='modify' lat='45.5017408' lon='15.5770622'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vodostaj" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="114" />
+  </node>
+  <node id='9760115759' version='2' action='modify' lat='45.6215356' lon='15.4316575'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Fratrovci Ozaljski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="FRATROVCI_OZALJSKI" />
+  </node>
+  <node id='9773514693' version='2' action='modify' lat='45.5028793' lon='15.4223964'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vinski Vrh" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VINSKI_VRH" />
+  </node>
+  <node id='9773515686' version='2' action='modify' lat='45.5757672' lon='15.3068632'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Velika Paka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VELIKA_PAKA" />
+  </node>
+  <node id='9795618278' version='2' action='modify' lat='45.6299707' lon='15.4092345'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrh Kamanjski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRH_KAMANJSKI" />
+  </node>
+  <node id='9876933712' version='2' action='modify' lat='45.5984824' lon='15.2914951'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Pravutina II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRAVUTINA_II" />
+  </node>
+  <node id='9892294255' version='2' action='modify' lat='45.6420140' lon='15.4695202'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrhovac križanje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="VRHOVAC_KRIZANJE" />
+  </node>
+  <node id='10047491979' version='7' action='modify' lat='45.6125571' lon='15.5969841'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Lulić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LULIC_C" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='10304526097' version='1' action='modify' lat='45.4756953' lon='15.6063280'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamensko" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="35" />
+  </node>
+  <node id='11403651184' version='1' action='modify' lat='45.4826184' lon='15.5635391'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="13. Srpnja (ŠRC)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="141" />
+  </node>
+  <node id='12072104486' version='3' action='modify' lat='45.5180776' lon='15.5016960'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="departures_board" v="no" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Jelsa" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="221" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='12072104487' version='3' action='modify' lat='45.5185962' lon='15.5017534'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="departures_board" v="no" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Jelsa" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="222" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='12088269667' version='3' action='modify' lat='45.4261010' lon='15.6201158'>
+    <tag k="bench" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanički" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="282" />
+    <tag k="shelter" v="no" />
+  </node>
+  <node id='12205684163' version='2' action='modify' lat='45.5780109' lon='15.5433964'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Vukoder" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="VUKODER" />
+  </node>
+  <node id='12222222730' version='5' action='modify' lat='45.3869060' lon='15.6140255'>
+    <tag k="bench" v="yes" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="163" />
+    <tag k="shelter" v="yes" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='12284810160' version='2' action='modify' lat='45.5749123' lon='15.4866599'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mali Erjavec" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="MALI_ERJAVEC" />
+  </node>
+  <node id='12301990072' version='2' action='modify' lat='45.5682986' lon='15.5595214'>
+    <tag k="bus" v="yes" />
+    <tag k="name" v="Tuškani DVD" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="stop_position" />
+    <tag k="ref" v="TUSKANI_DVD" />
+  </node>
+  <node id='12523184460' version='2' action='modify' lat='45.5996539' lon='15.4855756'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ozalj veterinarska stanica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OZALJ_VETERINARSKA_STANICA_B" />
+  </node>
+  <node id='12579438780' version='4' action='modify' lat='45.4977576' lon='15.5296083'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Pivovara)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="235" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='12876327468' version='3' action='modify' lat='45.5262586' lon='15.5595669'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Orlovačka)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="93" />
+    <tag k="shelter" v="yes" />
+  </node>
+  <node id='12964959481' version='1' action='modify' lat='45.5001803' lon='15.5455118'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Željeznički" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="170" />
+  </node>
+  <node id='13234010276' version='7' action='modify' lat='45.4901654' lon='15.5493188'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Nazorova" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="167" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='13276591889' version='7' action='modify' lat='45.4872330' lon='15.5425294'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="lit" v="yes" />
+    <tag k="name" v="Šestićeva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="153" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='13276598667' version='6' action='modify' lat='45.4875009' lon='15.5428270'>
+    <tag k="bench" v="no" />
+    <tag k="bin" v="no" />
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Šestićeva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="152" />
+    <tag k="shelter" v="no" />
+    <tag k="tactile_paving" v="no" />
+  </node>
+  <node id='13484099516' version='2' action='modify' lat='45.5105734' lon='15.5050724'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Ožujska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="299" />
+  </node>
+  <node id='13885204591' version='2' action='modify' lat='45.5130020' lon='15.5465067'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Naplatne)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="18" />
+  </node>
+  <node id='13888502053' version='2' action='modify' lat='45.5043221' lon='15.5499511'>
+    <tag k="bus" v="yes" />
+    <tag k="departures_board" v="timetable" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Žitoproizvod)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="169" />
+  </node>
+  <node id='14211703405' version='2' action='modify' lat='45.5759166' lon='15.3494171'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ribnik" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RIBNIK_B" />
+  </node>
+  <node id='14211703436' version='2' action='modify' lat='45.5755836' lon='15.3500366'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ribnik" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="RIBNIK_A" />
+  </node>
+  <node id='14498793259' version='1' action='modify' lat='45.4992652' lon='15.5496997'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="39" />
+  </node>
+  <node id='14498793260' version='1' action='modify' lat='45.5002495' lon='15.5498474'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="44" />
+  </node>
+  <node id='14498793261' version='1' action='modify' lat='45.5039477' lon='15.5496713'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Žitoproizvod)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="168" />
+  </node>
+  <node id='14498793262' version='1' action='modify' lat='45.5089030' lon='15.5482520'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Selce)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="45" />
+  </node>
+  <node id='14498793263' version='1' action='modify' lat='45.5088556' lon='15.5480349'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banija (Selce)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="20" />
+  </node>
+  <node id='14498793264' version='1' action='modify' lat='45.5201333' lon='15.5468023'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Ilovac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="91" />
+  </node>
+  <node id='14498793265' version='1' action='modify' lat='45.5191464' lon='15.5452898'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Ilovac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="90" />
+  </node>
+  <node id='14498793266' version='1' action='modify' lat='45.5200987' lon='15.5450636'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ilovac (Tehnički)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="241" />
+  </node>
+  <node id='14498793269' version='1' action='modify' lat='45.5344423' lon='15.5681966'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Pojatno)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="171" />
+  </node>
+  <node id='14498793270' version='1' action='modify' lat='45.5457892' lon='15.5700324'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 1" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_1_A" />
+  </node>
+  <node id='14498793271' version='1' action='modify' lat='45.5446308' lon='15.5697171'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 1" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_1_B" />
+  </node>
+  <node id='14498793272' version='1' action='modify' lat='45.5526982' lon='15.5748505'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 2" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_2_A" />
+  </node>
+  <node id='14498793273' version='1' action='modify' lat='45.5521385' lon='15.5743610'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 2" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_2_B" />
+  </node>
+  <node id='14498793274' version='1' action='modify' lat='45.5587078' lon='15.5780894'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 3" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_3_B" />
+  </node>
+  <node id='14498793275' version='1' action='modify' lat='45.5577395' lon='15.5776247'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lug 3" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LUG_3_A" />
+  </node>
+  <node id='14498793276' version='1' action='modify' lat='45.5641950' lon='15.5842668'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Bencetić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BENCETIC" />
+  </node>
+  <node id='14498793279' version='1' action='modify' lat='45.5792329' lon='15.5933283'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Darići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DARICI_A" />
+  </node>
+  <node id='14498793280' version='1' action='modify' lat='45.5796031' lon='15.5932364'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Darići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DARICI_B" />
+  </node>
+  <node id='14498793282' version='1' action='modify' lat='45.5873076' lon='15.5961547'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Draganić crkva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_CRKVA_B" />
+  </node>
+  <node id='14498793284' version='1' action='modify' lat='45.5943713' lon='15.5983059'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Draganić dom" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DRAGANIC_DOM_A" />
+  </node>
+  <node id='14498793290' version='1' action='modify' lat='45.6307530' lon='15.5486488'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlenići I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLENICI_I" />
+  </node>
+  <node id='14498793293' version='1' action='modify' lat='45.6373205' lon='15.5373831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brlenići III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BRLENICI_III" />
+  </node>
+  <node id='14498793295' version='1' action='modify' lat='45.6474516' lon='15.5246295'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezarići" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BREZARICI_B" />
+  </node>
+  <node id='14498793296' version='1' action='modify' lat='45.6516169' lon='15.5179907'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krašić I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASIC_I" />
+  </node>
+  <node id='14498793297' version='1' action='modify' lat='45.6625505' lon='15.5173560'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Krašić škola" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KRASIC_SKOLA" />
+  </node>
+  <node id='14498793298' version='1' action='modify' lat='45.5331051' lon='15.5418218'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Pokupje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="94" />
+  </node>
+  <node id='14498793299' version='1' action='modify' lat='45.5323720' lon='15.5421862'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Pokupje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="240" />
+  </node>
+  <node id='14498793300' version='1' action='modify' lat='45.5431436' lon='15.5370015'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Pokupje (Kanal Kupa)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="53" />
+  </node>
+  <node id='14498803901' version='1' action='modify' lat='45.5834780' lon='15.4831213'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slapno I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SLAPNO_I_A" />
+  </node>
+  <node id='14498803902' version='1' action='modify' lat='45.5825711' lon='15.4831011'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slapno I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SLAPNO_I_B" />
+  </node>
+  <node id='14498803903' version='1' action='modify' lat='45.5933458' lon='15.4843886'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slapno II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SLAPNO_II_B" />
+  </node>
+  <node id='14498803904' version='1' action='modify' lat='45.5919612' lon='15.4840043'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slapno II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SLAPNO_II_A" />
+  </node>
+  <node id='14498803906' version='1' action='modify' lat='45.6131323' lon='15.4762056'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ozalj" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="OZALJ" />
+  </node>
+  <node id='14498803907' version='1' action='modify' lat='45.6134225' lon='15.4686050'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Stari Grad Ozalj" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="STARI_GRAD_OZALJ" />
+  </node>
+  <node id='14498803909' version='1' action='modify' lat='45.6282065' lon='15.4998117'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podbrežje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODBREZJE_A" />
+  </node>
+  <node id='14498803910' version='1' action='modify' lat='45.6288996' lon='15.5080212'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Podbrežje Raspelo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PODBREZJE_RASPELO" />
+  </node>
+  <node id='14498803911' version='1' action='modify' lat='45.5727896' lon='15.5471402'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Goršćaki (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="125" />
+  </node>
+  <node id='14498803912' version='1' action='modify' lat='45.5718235' lon='15.5577528'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="280" />
+  </node>
+  <node id='14498803913' version='1' action='modify' lat='45.6163793' lon='15.4452034'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Boševci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="BOSEVCI" />
+  </node>
+  <node id='14498803914' version='1' action='modify' lat='45.6333380' lon='15.3923014'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamanjski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KAMANJSKI_A" />
+  </node>
+  <node id='14498803915' version='1' action='modify' lat='45.6331441' lon='15.3910450'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamanjski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KAMANJSKI_B" />
+  </node>
+  <node id='14498803916' version='1' action='modify' lat='45.6367843' lon='15.3820427'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orljakovo Brlog Grad" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ORLJAKOVO_BRLOG_GRAD" />
+  </node>
+  <node id='14498803917' version='1' action='modify' lat='45.5675928' lon='15.3134677'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sračak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="SRACAK" />
+  </node>
+  <node id='14498803918' version='1' action='modify' lat='45.5937272' lon='15.2918248'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Pravutina I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="PRAVUTINA_I" />
+  </node>
+  <node id='14498803919' version='1' action='modify' lat='45.6095405' lon='15.3293308'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žakanje raspelo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAKANJE_RASPELO_B" />
+  </node>
+  <node id='14498803920' version='1' action='modify' lat='45.6089039' lon='15.3301108'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Žakanje raspelo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="ZAKANJE_RASPELO_A" />
+  </node>
+  <node id='14498803921' version='1' action='modify' lat='45.5964985' lon='15.3413868'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kohanjac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOHANJAC_A" />
+  </node>
+  <node id='14498803922' version='1' action='modify' lat='45.5958984' lon='15.3411412'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kohanjac" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOHANJAC_B" />
+  </node>
+  <node id='14498803923' version='1' action='modify' lat='45.5558868' lon='15.3596806'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipnik I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPNIK_I_A" />
+  </node>
+  <node id='14498803924' version='1' action='modify' lat='45.5553224' lon='15.3605770'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipnik I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="LIPNIK_I_B" />
+  </node>
+  <node id='14498803925' version='1' action='modify' lat='45.5380429' lon='15.3799157'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Griče" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRICE_A" />
+  </node>
+  <node id='14498803926' version='1' action='modify' lat='45.5377428' lon='15.3804533'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Griče" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GRICE_B" />
+  </node>
+  <node id='14498803927' version='1' action='modify' lat='45.5233805' lon='15.3904603'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Griče" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_GRICE_B" />
+  </node>
+  <node id='14498803928' version='1' action='modify' lat='45.5232331' lon='15.3909776'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Griče" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="GORNJE_GRICE_A" />
+  </node>
+  <node id='14498803929' version='1' action='modify' lat='45.5143163' lon='15.4004627'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kobilji Breg" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOBILJI_BREG_A" />
+  </node>
+  <node id='14498803930' version='1' action='modify' lat='45.5142930' lon='15.4014889'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kobilji Breg" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KOBILJI_BREG_B" />
+  </node>
+  <node id='14498803933' version='1' action='modify' lat='45.5145391' lon='15.4567633'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Stative" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJE_STATIVE_A" />
+  </node>
+  <node id='14498803934' version='1' action='modify' lat='45.5142880' lon='15.4569736'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Stative" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="DONJE_STATIVE_B" />
+  </node>
+  <node id='14498803935' version='1' action='modify' lat='45.5155850' lon='15.4745995'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Stative (Most)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="62" />
+  </node>
+  <node id='14498803936' version='1' action='modify' lat='45.5150493' lon='15.4749132'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Stative (Most)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="131" />
+  </node>
+  <node id='14498803937' version='1' action='modify' lat='45.5112093' lon='15.4916379'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Stative" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="178" />
+  </node>
+  <node id='14498803938' version='1' action='modify' lat='45.5113769' lon='15.4907886'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Stative" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="179" />
+  </node>
+  <node id='14498803939' version='1' action='modify' lat='45.5030914' lon='15.5170920'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Tičarnica)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="214" />
+  </node>
+  <node id='14498803940' version='1' action='modify' lat='45.5078521' lon='15.4146795'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Netretić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NETRETIC_C" />
+  </node>
+  <node id='14498803941' version='1' action='modify' lat='45.4775207' lon='15.4487893'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novigrad na Dobri most" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVIGRAD_NA_DOBRI_MOST" />
+  </node>
+  <node id='14498803942' version='1' action='modify' lat='45.4691783' lon='15.4421498'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Novigrad na Dobri vrtić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="NOVIGRAD_NA_DOBRI_VRTIC" />
+  </node>
+  <node id='14498803943' version='1' action='modify' lat='45.4948314' lon='15.5087269'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kalvarija" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="KALVARIJA_A" />
+  </node>
+  <node id='14498803945' version='1' action='modify' lat='45.4928199' lon='15.5317363'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Dubovac (Groblje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="166" />
+  </node>
+  <node id='14498803947' version='1' action='modify' lat='45.4949413' lon='15.5093801'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Kalvarija)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="4" />
+  </node>
+  <node id='14498803949' version='1' action='modify' lat='45.4926192' lon='15.5169455'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrad" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="3" />
+  </node>
+  <node id='-1' action='modify' lat='45.5021471' lon='15.5595415'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gaza škola (Prirodoslovna)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="239" />
+  </node>
+  <node id='-2' action='modify' lat='45.4994880' lon='15.5601306'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Hrvatske bratske zajednice" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="237" />
+  </node>
+  <node id='-3' action='modify' lat='45.4968706' lon='15.5575514'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gažanski Trg" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="236" />
+  </node>
+  <node id='-4' action='modify' lat='45.4884960' lon='15.5469512'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tržnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="74" />
+  </node>
+  <node id='-5' action='modify' lat='45.4962292' lon='15.5578581'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gažanski Trg" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="223" />
+  </node>
+  <node id='-6' action='modify' lat='45.4999939' lon='15.5607588'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Hrvatske bratske zajednice" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="238" />
+  </node>
+  <node id='-7' action='modify' lat='45.4749546' lon='15.5595320'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mostanje I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="30" />
+  </node>
+  <node id='-8' action='modify' lat='45.4699848' lon='15.5588122'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mostanje II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="31" />
+  </node>
+  <node id='-9' action='modify' lat='45.4651337' lon='15.5611835'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Logorište (Kružni tok)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="40" />
+  </node>
+  <node id='-10' action='modify' lat='45.4704082' lon='15.5591727'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mostanje II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="23" />
+  </node>
+  <node id='-11' action='modify' lat='45.4743751' lon='15.5598798'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mostanje I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="275" />
+  </node>
+  <node id='-12' action='modify' lat='45.4796580' lon='15.5505545'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Branimirova" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="231" />
+  </node>
+  <node id='-13' action='modify' lat='45.4808154' lon='15.5540281'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zvonimirova" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="129" />
+  </node>
+  <node id='-14' action='modify' lat='45.4834406' lon='15.5491840'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vrtić Grabrik" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="128" />
+  </node>
+  <node id='-15' action='modify' lat='45.5039476' lon='15.5461839'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mihanovićeva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="232" />
+  </node>
+  <node id='-16' action='modify' lat='45.5263545' lon='15.5357113'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kaštel" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="121" />
+  </node>
+  <node id='-17' action='modify' lat='45.5239850' lon='15.5326162'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Hrnetić (DVD)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="247" />
+  </node>
+  <node id='-18' action='modify' lat='45.5072883' lon='15.5310558'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Drežnik (Bokeljska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="52" />
+  </node>
+  <node id='-19' action='modify' lat='45.5009224' lon='15.5341763'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Drežnik" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="370" />
+  </node>
+  <node id='-20' action='modify' lat='45.4964927' lon='15.5410717'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Drežnik (Most grada Alesandrije)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="126" />
+  </node>
+  <node id='-21' action='modify' lat='45.4811823' lon='15.5537526'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zvonimirova" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="76" />
+  </node>
+  <node id='-22' action='modify' lat='45.4817943' lon='15.5467063'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Senjska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="110" />
+  </node>
+  <node id='-23' action='modify' lat='45.4832112' lon='15.5463210'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Luščić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="79" />
+  </node>
+  <node id='-24' action='modify' lat='45.4899476' lon='15.5392523'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kranjčevićeva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="230" />
+  </node>
+  <node id='-25' action='modify' lat='45.4867030' lon='15.5371479'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jamadolska (Streljana)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="84" />
+  </node>
+  <node id='-26' action='modify' lat='45.4878828' lon='15.5374252'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jamadolska (Streljana)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="70" />
+  </node>
+  <node id='-27' action='modify' lat='45.4895798' lon='15.5394574'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kranjčevićeva" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="71" />
+  </node>
+  <node id='-28' action='modify' lat='45.4829368' lon='15.5809893'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Mekušje (Spomenik)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="1" />
+  </node>
+  <node id='-29' action='modify' lat='45.4833911' lon='15.5758426'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornje Mekušje (Klanac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="136" />
+  </node>
+  <node id='-30' action='modify' lat='45.4723765' lon='15.6014006'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamensko vojarna" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="377" />
+  </node>
+  <node id='-31' action='modify' lat='45.4666562' lon='15.5875429'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sajevac II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="17" />
+  </node>
+  <node id='-32' action='modify' lat='45.4639533' lon='15.5801532'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sajevac I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="34" />
+  </node>
+  <node id='-33' action='modify' lat='45.4715517' lon='15.6179703'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lemić brdo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="22" />
+  </node>
+  <node id='-34' action='modify' lat='45.4640452' lon='15.5808213'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sajevac I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="33" />
+  </node>
+  <node id='-35' action='modify' lat='45.4667645' lon='15.5880725'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sajevac II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="19" />
+  </node>
+  <node id='-36' action='modify' lat='45.4750152' lon='15.6056403'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamensko" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="36" />
+  </node>
+  <node id='-37' action='modify' lat='45.4710627' lon='15.6187267'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lemić brdo" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="16" />
+  </node>
+  <node id='-38' action='modify' lat='45.4883587' lon='15.5505569'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Autobusni kolodvor" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="313" />
+  </node>
+  <node id='-39' action='modify' lat='45.4613035' lon='15.5692905'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Turanj (škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="274" />
+  </node>
+  <node id='-40' action='modify' lat='45.4511211' lon='15.5756454'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jelaši (Goljaki Turanski)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="212" />
+  </node>
+  <node id='-41' action='modify' lat='45.4453413' lon='15.5830301'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Jelaši (Benzinska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="173" />
+  </node>
+  <node id='-42' action='modify' lat='45.4384293' lon='15.5873673'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjska Brda" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="156" />
+  </node>
+  <node id='-43' action='modify' lat='45.4117921' lon='15.6106931'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanićki (Kod mosta)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="161" />
+  </node>
+  <node id='-44' action='modify' lat='45.3769720' lon='15.6247250'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezova Glava I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="207" />
+  </node>
+  <node id='-45' action='modify' lat='45.3784378' lon='15.6375852'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezova Glava II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="323" />
+  </node>
+  <node id='-46' action='modify' lat='45.3748179' lon='15.6515637'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Okić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="204" />
+  </node>
+  <node id='-47' action='modify' lat='45.3690069' lon='15.6615525'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Okić II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="325" />
+  </node>
+  <node id='-48' action='modify' lat='45.3748425' lon='15.6517808'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Okić" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="205" />
+  </node>
+  <node id='-49' action='modify' lat='45.3770921' lon='15.6253563'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brezova Glava I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="206" />
+  </node>
+  <node id='-50' action='modify' lat='45.3883700' lon='15.6146495'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="162" />
+  </node>
+  <node id='-51' action='modify' lat='45.3953559' lon='15.6149600'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tušilović II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="295" />
+  </node>
+  <node id='-52' action='modify' lat='45.4377657' lon='15.5883086'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjska Brda" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="157" />
+  </node>
+  <node id='-53' action='modify' lat='45.4592460' lon='15.5606790'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Logorište" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="245" />
+  </node>
+  <node id='-54' action='modify' lat='45.4544476' lon='15.5615572'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Logorište (Zona)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="234" />
+  </node>
+  <node id='-55' action='modify' lat='45.4179095' lon='15.5891703'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ladvenjak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="297" />
+  </node>
+  <node id='-56' action='modify' lat='45.4101503' lon='15.5968458'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Selište (Ladvenjak)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="198" />
+  </node>
+  <node id='-57' action='modify' lat='45.4181618' lon='15.5885855'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ladvenjak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="145" />
+  </node>
+  <node id='-58' action='modify' lat='45.4536335' lon='15.5613198'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Logorište (Zona)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="389" />
+  </node>
+  <node id='-59' action='modify' lat='45.4600335' lon='15.5605417'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Logorište" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="246" />
+  </node>
+  <node id='-60' action='modify' lat='45.4457279' lon='15.5699841'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Goljaki Turanski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="273" />
+  </node>
+  <node id='-61' action='modify' lat='45.4299287' lon='15.5699673'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zastinje (Bunar)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="86" />
+  </node>
+  <node id='-62' action='modify' lat='45.4344328' lon='15.5709846'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zastinje (Grič)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="278" />
+  </node>
+  <node id='-63' action='modify' lat='45.4460876' lon='15.5701816'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Goljaki Turanski" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="135" />
+  </node>
+  <node id='-64' action='modify' lat='45.4233219' lon='15.6462139'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukmanić 1" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="270" />
+  </node>
+  <node id='-65' action='modify' lat='45.4243777' lon='15.6554263'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukmanić 2" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="272" />
+  </node>
+  <node id='-66' action='modify' lat='45.4308739' lon='15.6589795'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Knez Gorica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="61" />
+  </node>
+  <node id='-67' action='modify' lat='45.4232787' lon='15.6545217'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukmanić 2" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="271" />
+  </node>
+  <node id='-68' action='modify' lat='45.4234542' lon='15.6458355'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukmanić 1" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="164" />
+  </node>
+  <node id='-69' action='modify' lat='45.4260738' lon='15.6196060'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Cerovac Vukmanički" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="283" />
+  </node>
+  <node id='-70' action='modify' lat='45.4724333' lon='15.6017419'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kamensko vojarna" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="378" />
+  </node>
+  <node id='-71' action='modify' lat='45.4665834' lon='15.6360680'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="263" />
+  </node>
+  <node id='-72' action='modify' lat='45.4624215' lon='15.6434601'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="42" />
+  </node>
+  <node id='-73' action='modify' lat='45.4569666' lon='15.6616424'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo (Brođani)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="294" />
+  </node>
+  <node id='-74' action='modify' lat='45.4491042' lon='15.6816308'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Vojska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="32" />
+  </node>
+  <node id='-75' action='modify' lat='45.4505886' lon='15.6879151'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Trgovina)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="138" />
+  </node>
+  <node id='-76' action='modify' lat='45.4542693' lon='15.6936110'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Slunjski Moravci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="139" />
+  </node>
+  <node id='-77' action='modify' lat='45.4587941' lon='15.6962042'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Brežani)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="264" />
+  </node>
+  <node id='-78' action='modify' lat='45.4629355' lon='15.7150045'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="7" />
+  </node>
+  <node id='-79' action='modify' lat='45.4630005' lon='15.7142675'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="6" />
+  </node>
+  <node id='-80' action='modify' lat='45.4703624' lon='15.6985725'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brežani" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="266" />
+  </node>
+  <node id='-81' action='modify' lat='45.4853008' lon='15.6958447'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="298" />
+  </node>
+  <node id='-82' action='modify' lat='45.4880890' lon='15.6975809'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ribari" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="267" />
+  </node>
+  <node id='-83' action='modify' lat='45.4983077' lon='15.7181847'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjska Selnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="286" />
+  </node>
+  <node id='-84' action='modify' lat='45.5025309' lon='15.7287651'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banska Selnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="366" />
+  </node>
+  <node id='-85' action='modify' lat='45.4893693' lon='15.7408127'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kablar I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="182" />
+  </node>
+  <node id='-86' action='modify' lat='45.4809217' lon='15.7521927'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kablar II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="183" />
+  </node>
+  <node id='-87' action='modify' lat='45.4808364' lon='15.7715607'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kablar (Dom)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="87" />
+  </node>
+  <node id='-88' action='modify' lat='45.4810793' lon='15.7519612'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kablar II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="326" />
+  </node>
+  <node id='-89' action='modify' lat='45.4894010' lon='15.7409639'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kablar I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="315" />
+  </node>
+  <node id='-90' action='modify' lat='45.5024756' lon='15.7296267'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banska Selnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="181" />
+  </node>
+  <node id='-91' action='modify' lat='45.4886730' lon='15.6978617'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Ribari" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="134" />
+  </node>
+  <node id='-92' action='modify' lat='45.4850498' lon='15.6955878'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Lipje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="379" />
+  </node>
+  <node id='-93' action='modify' lat='45.4698893' lon='15.6986784'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brežani" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="265" />
+  </node>
+  <node id='-94' action='modify' lat='45.4504195' lon='15.6869506'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Trgovina)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="137" />
+  </node>
+  <node id='-95' action='modify' lat='45.4489746' lon='15.6824233'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Vojska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="37" />
+  </node>
+  <node id='-96' action='modify' lat='45.4580231' lon='15.6600654'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo (Brođani)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="180" />
+  </node>
+  <node id='-97' action='modify' lat='45.4627870' lon='15.6431368'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="41" />
+  </node>
+  <node id='-98' action='modify' lat='45.4669122' lon='15.6359150'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Popović Brdo I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="144" />
+  </node>
+  <node id='-99' action='modify' lat='45.4315480' lon='15.7377329'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Udbinja (Cikuši)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="269" />
+  </node>
+  <node id='-100' action='modify' lat='45.4507834' lon='15.7067070'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjski Moravci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="67" />
+  </node>
+  <node id='-101' action='modify' lat='45.4513075' lon='15.7064513'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Slunjski Moravci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="268" />
+  </node>
+  <node id='-102' action='modify' lat='45.4312521' lon='15.7382998'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Udbinja (Cikuši)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="293" />
+  </node>
+  <node id='-103' action='modify' lat='45.4199490' lon='15.7343383'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Utinja (Dakići)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="66" />
+  </node>
+  <node id='-104' action='modify' lat='45.4106242' lon='15.7252212'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Utinja (Ivanković selo)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="317" />
+  </node>
+  <node id='-105' action='modify' lat='45.4035839' lon='15.7231162'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Utinja (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="309" />
+  </node>
+  <node id='-106' action='modify' lat='45.4104728' lon='15.7242521'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Utinja (Ivanković selo)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="318" />
+  </node>
+  <node id='-107' action='modify' lat='45.4196875' lon='15.7341968'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Utinja (Dakići)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="316" />
+  </node>
+  <node id='-108' action='modify' lat='45.4116789' lon='15.8029147'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Gornji Sjeničak (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="65" />
+  </node>
+  <node id='-109' action='modify' lat='45.4194184' lon='15.7979392'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="288" />
+  </node>
+  <node id='-110' action='modify' lat='45.4276956' lon='15.8018779'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="289" />
+  </node>
+  <node id='-111' action='modify' lat='45.4396245' lon='15.8010416'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="291" />
+  </node>
+  <node id='-112' action='modify' lat='45.4621586' lon='15.7527129'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banski Moravci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="184" />
+  </node>
+  <node id='-113' action='modify' lat='45.4647043' lon='15.7406017'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Banski Moravci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="9" />
+  </node>
+  <node id='-114' action='modify' lat='45.4647486' lon='15.7409419'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Skakavac (Banski Moravci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="285" />
+  </node>
+  <node id='-115' action='modify' lat='45.4618314' lon='15.7535155'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Banski Moravci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="287" />
+  </node>
+  <node id='-116' action='modify' lat='45.4394467' lon='15.8016363'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="292" />
+  </node>
+  <node id='-117' action='modify' lat='45.4271958' lon='15.8011217'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="290" />
+  </node>
+  <node id='-118' action='modify' lat='45.4198769' lon='15.7981737'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sjeničak III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="327" />
+  </node>
+  <node id='-119' action='modify' lat='45.4927378' lon='15.5035027'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="215" />
+  </node>
+  <node id='-120' action='modify' lat='45.4888944' lon='15.4999489'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Furači)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="10" />
+  </node>
+  <node id='-121' action='modify' lat='45.4858318' lon='15.4945961'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Mejaški-Pogačići)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="13" />
+  </node>
+  <node id='-122' action='modify' lat='45.4835591' lon='15.4857626'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Zagradci)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="312" />
+  </node>
+  <node id='-123' action='modify' lat='45.4854018' lon='15.4944804'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Mejaški-Pogačići)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="217" />
+  </node>
+  <node id='-124' action='modify' lat='45.4887266' lon='15.4998249'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Furači)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="216" />
+  </node>
+  <node id='-125' action='modify' lat='45.4932701' lon='15.5038670'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="5" />
+  </node>
+  <node id='-126' action='modify' lat='45.4945209' lon='15.5103339'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vučjak (Kalvarija)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="262" />
+  </node>
+  <node id='-127' action='modify' lat='45.5779657' lon='15.5434261'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukoder" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="279" />
+  </node>
+  <node id='-128' action='modify' lat='45.5683206' lon='15.5593389'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani (DVD)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="58" />
+  </node>
+  <node id='-129' action='modify' lat='45.5641194' lon='15.5500518'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="281" />
+  </node>
+  <node id='-130' action='modify' lat='45.5568658' lon='15.5276107'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mahično-pruga" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="123" />
+  </node>
+  <node id='-131' action='modify' lat='45.5560389' lon='15.5297228'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mahično-pruga" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="276" />
+  </node>
+  <node id='-132' action='modify' lat='45.5265553' lon='15.5601853'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Orlovačka)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="92" />
+  </node>
+  <node id='-133' action='modify' lat='45.5337370' lon='15.5676840'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zagrebačka (Pojatno)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="302" />
+  </node>
+  <node id='-134' action='modify' lat='45.5728319' lon='15.5470245'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Goršćaki (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="386" />
+  </node>
+  <node id='-135' action='modify' lat='45.5640551' lon='15.5501190'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="385" />
+  </node>
+  <node id='-136' action='modify' lat='45.5682274' lon='15.5593718'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani (DVD)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="384" />
+  </node>
+  <node id='-137' action='modify' lat='45.5718594' lon='15.5578071'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Tuškani I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="383" />
+  </node>
+  <node id='-138' action='modify' lat='45.5780190' lon='15.5434403'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vukoder" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="380" />
+  </node>
+  <node id='-139' action='modify' lat='45.4941098' lon='15.5868669'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Mekušje (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="304" />
+  </node>
+  <node id='-140' action='modify' lat='45.4842113' lon='15.5982255'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Husje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="117" />
+  </node>
+  <node id='-141' action='modify' lat='45.4809802' lon='15.6249538'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Kobilić (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="59" />
+  </node>
+  <node id='-142' action='modify' lat='45.4838427' lon='15.5987023'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Husje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="259" />
+  </node>
+  <node id='-143' action='modify' lat='45.4913580' lon='15.5935659'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Mekušje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="116" />
+  </node>
+  <node id='-144' action='modify' lat='45.4938232' lon='15.5877950'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donje Mekušje (Škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="303" />
+  </node>
+  <node id='-145' action='modify' lat='45.5024783' lon='15.5768831'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Vodostaj" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="277" />
+  </node>
+  <node id='-146' action='modify' lat='45.5113475' lon='15.5591596'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Selce (Gradac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="199" />
+  </node>
+  <node id='-147' action='modify' lat='45.5108793' lon='15.5608254'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Selce (Gradac)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="213" />
+  </node>
+  <node id='-148' action='modify' lat='45.5137105' lon='15.5663927'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sisačka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="201" />
+  </node>
+  <node id='-149' action='modify' lat='45.5229732' lon='15.5754953'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orlovac I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="203" />
+  </node>
+  <node id='-150' action='modify' lat='45.5257318' lon='15.5855431'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orlovac II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="130" />
+  </node>
+  <node id='-151' action='modify' lat='45.5103360' lon='15.6642328'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica (D36)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="186" />
+  </node>
+  <node id='-152' action='modify' lat='45.5145241' lon='15.6753198'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Luka Pokupska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="188" />
+  </node>
+  <node id='-153' action='modify' lat='45.5111757' lon='15.6953259'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zamršje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="190" />
+  </node>
+  <node id='-154' action='modify' lat='45.5137267' lon='15.7103075'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Karasi" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="192" />
+  </node>
+  <node id='-155' action='modify' lat='45.5141765' lon='15.7271379'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Blatnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="193" />
+  </node>
+  <node id='-156' action='modify' lat='45.5194829' lon='15.7403597'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Koritinja" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="196" />
+  </node>
+  <node id='-157' action='modify' lat='45.5305102' lon='15.7677701'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rožan-Breg" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="321" />
+  </node>
+  <node id='-158' action='modify' lat='45.5138619' lon='15.7259013'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Blatnica" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="194" />
+  </node>
+  <node id='-159' action='modify' lat='45.5139644' lon='15.7094764'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Karasi" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="191" />
+  </node>
+  <node id='-160' action='modify' lat='45.5113896' lon='15.6957546'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zamršje" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="189" />
+  </node>
+  <node id='-161' action='modify' lat='45.5149263' lon='15.6749229'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Luka Pokupska" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="187" />
+  </node>
+  <node id='-162' action='modify' lat='45.5104425' lon='15.6630271'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica (D36)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="185" />
+  </node>
+  <node id='-163' action='modify' lat='45.5262856' lon='15.5864958'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orlovac II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="60" />
+  </node>
+  <node id='-164' action='modify' lat='45.5222627' lon='15.5745744'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Orlovac I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="202" />
+  </node>
+  <node id='-165' action='modify' lat='45.5134267' lon='15.5659151'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Sisačka" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="200" />
+  </node>
+  <node id='-166' action='modify' lat='45.5044220' lon='15.6634301'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="89" />
+  </node>
+  <node id='-167' action='modify' lat='45.4971047' lon='15.6625316'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="253" />
+  </node>
+  <node id='-168' action='modify' lat='45.4917001' lon='15.6645066'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="197" />
+  </node>
+  <node id='-169' action='modify' lat='45.4834350' lon='15.6686958'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica Donja (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="88" />
+  </node>
+  <node id='-170' action='modify' lat='45.4911213' lon='15.6647121'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica III" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="251" />
+  </node>
+  <node id='-171' action='modify' lat='45.4975559' lon='15.6624731'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="252" />
+  </node>
+  <node id='-172' action='modify' lat='45.5050233' lon='15.6632450'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rečica I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="250" />
+  </node>
+  <node id='-173' action='modify' lat='45.5080363' lon='15.5129064'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Gornja Jelsa)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="301" />
+  </node>
+  <node id='-174' action='modify' lat='45.5107685' lon='15.5047878'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Borlin (Ožujska)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="300" />
+  </node>
+  <node id='-175' action='modify' lat='45.5125468' lon='15.5021673'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Jelsa (Raskrižje)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="310" />
+  </node>
+  <node id='-176' action='modify' lat='45.5245342' lon='15.5008296'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zadobarje I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="177" />
+  </node>
+  <node id='-177' action='modify' lat='45.5290018' lon='15.4911471'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zadobarje II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="218" />
+  </node>
+  <node id='-178' action='modify' lat='45.5303493' lon='15.4844812'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zadobarje (Okretište)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="63" />
+  </node>
+  <node id='-179' action='modify' lat='45.5286220' lon='15.4936530'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zadobarje II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="219" />
+  </node>
+  <node id='-180' action='modify' lat='45.5248646' lon='15.4999840'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Zadobarje I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="242" />
+  </node>
+  <node id='-181' action='modify' lat='45.5083708' lon='15.5188797'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="243" />
+  </node>
+  <node id='-182' action='modify' lat='45.5127650' lon='15.5205890'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="372" />
+  </node>
+  <node id='-183' action='modify' lat='45.5180023' lon='15.5223963'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa (škola)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="101" />
+  </node>
+  <node id='-184' action='modify' lat='45.5243271' lon='15.5240721'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa (Trgovina)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="228" />
+  </node>
+  <node id='-185' action='modify' lat='45.5332965' lon='15.5282145'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Velika Jelsa (Brdo)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="25" />
+  </node>
+  <node id='-186' action='modify' lat='45.5324150' lon='15.5357981'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Brodarci" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="367" />
+  </node>
+  <node id='-187' action='modify' lat='45.5233081' lon='15.5238591'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa (Trgovina)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="229" />
+  </node>
+  <node id='-188' action='modify' lat='45.5121537' lon='15.5200578'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="371" />
+  </node>
+  <node id='-189' action='modify' lat='45.5079157' lon='15.5189472'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Donja Jelsa" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="244" />
+  </node>
+  <node id='-190' action='modify' lat='45.4626197' lon='15.5328431'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča (Zona)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="150" />
+  </node>
+  <node id='-191' action='modify' lat='45.4613445' lon='15.5391107'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča (Spomenik)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="51" />
+  </node>
+  <node id='-192' action='modify' lat='45.4610154' lon='15.5482988'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="255" />
+  </node>
+  <node id='-193' action='modify' lat='45.4617229' lon='15.5563611'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="257" />
+  </node>
+  <node id='-194' action='modify' lat='45.4617703' lon='15.5555331'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča II" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="256" />
+  </node>
+  <node id='-195' action='modify' lat='45.4608097' lon='15.5474711'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča I" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="254" />
+  </node>
+  <node id='-196' action='modify' lat='45.4630655' lon='15.5333006'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Mala Švarča (Zona)" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="149" />
+  </node>
+  <node id='-197' action='modify' lat='45.4760959' lon='15.5445963'>
+    <tag k="bus" v="yes" />
+    <tag k="highway" v="bus_stop" />
+    <tag k="name" v="Rotor Švarča" />
+    <tag k="network" v="hr:ATSK" />
+    <tag k="public_transport" v="platform" />
+    <tag k="ref" v="109" />
+  </node>
+</osm>
