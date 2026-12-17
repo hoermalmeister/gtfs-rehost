@@ -510,8 +510,10 @@ def busstops(feed):
   node["highway"="bus_stop"]({la0},{lo0},{la1},{lo1});
   node["public_transport"="platform"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
   node["public_transport"="stop_position"]["bus"="yes"]({la0},{lo0},{la1},{lo1});
-);
-out meta;
+)->.s;
+.s out meta;
+way(bn.s);
+out skel;
 relation["route"="bus"]({la0},{lo0},{la1},{lo1});
 out tags;""")
     os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
