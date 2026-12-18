@@ -10,7 +10,7 @@ L110D99,99,S5,"Kunovice - Uherské Hradiště - Staré Město u Uherského Hradi
 L120D99,99,S2,"Vyškov - Holubice - Křenovice - Sokolnice - Brno - Blansko - Skalice nad Svitavou - Letovice",2,800000,FFFFFF
 L121D99,99,S21,"Boskovice - Skalice nad Svitavou",2,800000,FFFFFF
 L122D99,99,S22,"Letovice - Březová nad Svitavou",2,800000,FFFFFF
-L123D99,99,R9,"Tišnov - Kuřim - Brno",2,800000,FFFFFF
+L123D99,99,R9,"Tišnov - Brno",2,800000,B7BC76
 L124D99,99,R11,"Náměšť nad Oslavou - Brno",2,800000,FFFFFF
 L125D99,99,R19,"Brno - Blansko - Letovice - Březová nad Svitavou",2,800000,FFFFFF
 L127D99,99,S71,"Vyškov - Ivanovice na Hané - Nezamyslice",2,800000,FFFFFF
@@ -24,7 +24,7 @@ L135D99,99,R13,"Brno - Břeclav - Hodonín - Moravský Písek - Staré Město u 
 L136D99,99,R50,"Brno - Břeclav",2,800000,E1CB31
 L137D99,99,S82,"Znojmo - Šatov - Retz",2,800000,FFFFFF
 L138D99,99,S81,"Moravské Budějovice - Znojmo",2,800000,FFFFFF
-L139D99,99,S9,"Břeclav - Staré Město u U. Hradiště",2,800000,FFFFFF
+L139D99,99,139,"Břeclav - Staré Město u U. Hradiště",2,,
 L140D99,99,S4,"Zastávka - Rosice - Střelice - Brno",2,800000,FFFFFF
 L141D99,99,S41,"Hrušovany n.J.-Šanov - Bohutice - Moravský Krumlov - Moravské Bránice - Střelice - BrnoIvančice - Moravské Bránice - Střelice - Brno",2,800000,FFFFFF
 L142D99,99,S42,"Náměšť nad Oslavou - Rapotice - Zastávka",2,800000,FFFFFF
@@ -201,7 +201,7 @@ L570D99,99,570,"Mikulov - Perná - Horní Věstonice - Milovice - Lednice - Bře
 L571D99,99,571,"Břeclav - Valtice",3,7FFFAA,
 L572D99,99,572,"Břeclav - Lanžhot - Tvrdonice - Moravská Nová Ves - Hodonín",3,7FFFAA,
 L573D99,99,573,"Břeclav - Hrušky - Moravská Nová Ves - Prušánky",3,7FFFAA,
-L574D99,99,574,"Břeclav - Ladná - Podivín",3,7FFFAA,
+L574D99,99,574,"Břeclav - Ladná - Podivín - Rakvice",3,7FFFAA,
 L57D99,99,57,"Maloměřický most - Útěchov - Vranov",3,2C82C8,FFFFFF
 L585D99,99,585,"Valtice - Mikulov",3,7FFFAA,
 L58D99,99,58,"Líšeň, hřbitov - Židenice, nádraží",3,2C82C8,FFFFFF
@@ -212,7 +212,6 @@ L610D99,99,610,"Sokolnice - Otnice - Dambořice",3,7FFFAA,
 L611D99,99,611,"Sokolnice - Šaratice - Milešovice - Otnice - Lovčičky",3,7FFFAA,
 L612D99,99,612,"Sokolnice - Boleradice",3,7FFFAA,
 L620D99,99,620,"Slavkov u Brna - Vážany nad Litavou - Křenovice",3,7FFFAA,
-L62D99,99,62,"Mendlovo náměstí - Červený kopec",3,2C82C8,FFFFFF
 L630D99,99,630,"Hodějice - Němčany - Slavkov u Brna - Otnice - Lovčičky",3,7FFFAA,
 L631D99,99,631,"Kobeřice - Nížkovice - Heršpice - Slavkov u Brna - Rousínov - Vyškov",3,7FFFAA,
 L632D99,99,632,"Bučovice - Slavkov u Brna",3,7FFFAA,
@@ -250,6 +249,7 @@ L702D99,99,702,"Brno - Pozořice - Viničné Šumice",3,7FFFAA,
 L70D99,99,70,"Ořešín - Královo Pole, nádraží",3,2C82C8,FFFFFF
 L710D99,99,710,"Šlapanice - Jiříkovice - Blažovice",3,7FFFAA,
 L720D99,99,720,"Holubice - Pozořice",3,7FFFAA,
+L721D99,99,xS21,"NÁHRADNÍ DOPRAVA ZA VLAK S21",3,7FFFAA,
 L72D99,99,72,"Technologický park - Obřany, sídliště",3,2C82C8,FFFFFF
 L730D99,99,730,"Vyškov - Luleč - Nemojany - Tučapy - Komořany - Rousínov",3,7FFFAA,
 L731D99,99,731,"Olšany - Habrovany - Rousínov",3,7FFFAA,
@@ -273,14 +273,14 @@ L790D99,99,E50,"Kamechy - Areál Slatina",3,C1193A,FFFFFF
 L795D99,99,E75,"Židenice, nádraží - Slatina, závod",3,C1193A,FFFFFF
 L796D99,99,E56,"Nemocnice Bohunice - Technologický park",3,C1193A,FFFFFF
 L7D99,99,7,"Lesná - Starý Lískovec, smyčka",0,939DAC,FFFFFF
-L801D99,99,801,"Znojmo: Hradiště – Železniční stanice – Suchohrdly – Kuchařovice - Nemocnice",3,0000FF,FFFFFF
-L802D99,99,802,"Znojmo: Nemocnice - Železniční stanice - Nový Šaldorf - Oblekovice",3,FFA500,FFFFFF
-L803D99,99,803,"Znojmo: Nemocnice - Pražská - Železniční stanice - Dobšice",3,00FFFF,
-L804D99,99,804,"Znojmo: Oblekovice – Železniční stanice – Nemocnice – Přímětice",3,FF0000,FFFFFF
+L801D99,99,801,"Znojmo: Hradiště – Nádraží – Suchohrdly – Kuchařovice - Nemocnice",3,0000FF,FFFFFF
+L802D99,99,802,"Znojmo: Nemocnice - Nádraží - Nový Šaldorf - Oblekovice",3,FFA500,FFFFFF
+L803D99,99,803,"Znojmo: Nemocnice - Pražská - Nádraží - Dobšice",3,00FFFF,
+L804D99,99,804,"Znojmo: Oblekovice – Nádraží – Nemocnice – Přímětice",3,FF0000,FFFFFF
 L806D99,99,806,"Znojmo: Cínová hora - Horní náměstí - Vančurova, DPS",3,FF00FF,FFFFFF
 L807D99,99,807,"Znojmo: Přímětice - Horní náměstí - Koželužská",3,008080,FFFFFF
-L808D99,99,808,"Znojmo: Železniční stanice - Přímětice - Mramotice - Kasárna - Hradiště",3,800080,FFFFFF
-L809D99,99,809,"Znojmo: Železniční stanice - Konice - Popice",3,FFFF00,
+L808D99,99,808,"Znojmo: Nádraží - Přímětice - Mramotice - Kasárna - Hradiště",3,800080,FFFFFF
+L809D99,99,809,"Znojmo: Nádraží - Konice - Popice",3,FFFF00,
 L810D99,99,810,"Znojmo - Bantice - Oleksovice - Hostěradice - Miroslav",3,7FFFAA,
 L811D99,99,811,"Znojmo - Tvořihráz - Žerotice - Horní Dunajovice - Višňové - Trstěnice",3,7FFFAA,
 L812D99,99,812,"Znojmo - Plaveč - Běhařovice - Tavíkovice - Rouchovany - Dukovany",3,7FFFAA,
