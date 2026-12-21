@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-16T22:30:21Z",
+"timestamp_osm_base": "2026-12-21T17:14:38Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -735,13 +735,13 @@
 {
 "type": "node",
 "id": 1240225251,
-"lat": 45.6926598,
-"lon": 16.0311956,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 8,
-"changeset": 193394725,
-"user": "Eith",
-"uid": 10304669,
+"lat": 45.6926972,
+"lon": 16.0312093,
+"timestamp": "2026-12-19T17:01:33Z",
+"version": 9,
+"changeset": 193512095,
+"user": "Ivan Habunek",
+"uid": 6733298,
 "tags": {
 "bus": "yes",
 "gtfs:stop_id": "1264_23;1264_24",
@@ -753,10 +753,10 @@
 "source": "Zagrebački električni tramvaj"
 },
 "_road": {
-"d": 11.1,
-"tx": 0.9933,
-"ty": 0.1157,
-"off": -11.1,
+"d": 6.5,
+"tx": 0.9994,
+"ty": 0.0359,
+"off": -6.5,
 "highway": "residential"
 }
 },
@@ -7811,13 +7811,14 @@
 "id": 14497389080,
 "lat": 45.7121818,
 "lon": 16.0775259,
-"timestamp": "2026-12-16T20:45:22Z",
-"version": 1,
-"changeset": 193394725,
-"user": "Eith",
-"uid": 10304669,
+"timestamp": "2026-12-19T17:01:33Z",
+"version": 2,
+"changeset": 193512095,
+"user": "Ivan Habunek",
+"uid": 6733298,
 "tags": {
 "bus": "yes",
+"gtfs:stop_id": "1200_22",
 "highway": "bus_stop",
 "name": "Velika Gorica peron 10",
 "network": "hr:CB_Velika_Gorica",
