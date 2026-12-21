@@ -1,6 +1,6 @@
 {
 "osm3s": {
-"timestamp_osm_base": "2026-12-16T09:11:38Z",
+"timestamp_osm_base": "2026-12-21T16:56:18Z",
 "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
 },
 "elements": [
@@ -6646,13 +6646,13 @@
 {
 "type": "node",
 "id": 13428081430,
-"lat": 43.8228794,
-"lon": 15.6036301,
-"timestamp": "2026-12-09T22:44:40Z",
-"version": 7,
-"changeset": 193081672,
-"user": "Eith",
-"uid": 10304669,
+"lat": 43.8228924,
+"lon": 15.6036058,
+"timestamp": "2026-12-17T19:54:48Z",
+"version": 8,
+"changeset": 193436108,
+"user": "AntonioToni",
+"uid": 24257842,
 "tags": {
 "bench": "yes",
 "bin": "yes",
@@ -6674,8 +6674,8 @@
 },
 "_road": {
 "d": 0.0,
-"tx": -0.6642,
-"ty": -0.7476,
+"tx": -0.6393,
+"ty": -0.7689,
 "off": 0.0,
 "highway": "secondary"
 }
