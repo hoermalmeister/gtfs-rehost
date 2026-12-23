@@ -1,5 +1,6 @@
 import requests
 import os
+import time
 import re
 import sys
 import difflib
@@ -35,8 +36,17 @@ def check_website(site_name, website_url):
     html_file = os.path.join(site_name, "page.html") # <-- NEW: Define the HTML file path
 
     try:
-        response = requests.get(website_url)
-        response.raise_for_status()
+        # a single network hiccup (e.g. "Network is unreachable" on the runner) is not worth an alert:
+        # try three times before reporting an error
+        for attempt in range(3):
+            try:
+                response = requests.get(website_url, timeout=60)
+                response.raise_for_status()
+                break
+            except requests.exceptions.RequestException:
+                if attempt == 2:
+                    raise
+                time.sleep(30 * (attempt + 1))
 
         soup = BeautifulSoup(response.text, 'html.parser')
         stabilize(soup)
