@@ -42,6 +42,15 @@ Generuje build (`osm_platforms.py`) z `osm/osm_dump.json`. Ruční párování: 
 | 29 | 6 spárováno | – | ANTUNOVAC_1 |
 | 30 | 7 spárováno | LIPIK_CENTAR → `LIPIK`, DOBROVAC → `DOBROVAC_I` | PAKRAC_BOLNICA |
 
+## Zastávky jízdního řádu, které chybí v relaci linky
+
+Feed je bere podle ref z ostatních relací / sítě, ale do relace patří.
+
+- linka 23: JAKSIC_I, TRAPARI, NOVOSELCI
+- linka 24: JAKSIC_I, TRAPARI, NOVOSELCI
+- linka 25: JAKSIC_I, TRAPARI, NOVOSELCI
+- linka 27: JAKSIC_I
+
 ## Zastávky navíc, které spoj přeskočil (vynechal i spárovanou zastávku mezi nimi)
 
 - linka 1: BATINJANI → MALI_BANOVAC, nevložené: TOKANJ_2
