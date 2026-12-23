@@ -1,0 +1,2310 @@
+[
+{
+"type": "node",
+"id": 27437825,
+"lat": 45.1584637,
+"lon": 14.7235841,
+"timestamp": "2026-11-07T15:20:52Z",
+"version": 11,
+"changeset": 191609620,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 443892818,
+"lat": 45.1701288,
+"lon": 14.7014945,
+"timestamp": "2025-06-08T14:45:03Z",
+"version": 6,
+"changeset": 167354985,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 447263243,
+"lat": 45.1850308,
+"lon": 14.6823522,
+"timestamp": "2019-08-23T13:50:46Z",
+"version": 6,
+"changeset": 73668804,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 494880282,
+"lat": 45.2244091,
+"lon": 14.6354142,
+"timestamp": "2024-04-16T21:22:58Z",
+"version": 8,
+"changeset": 150103530,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 884051848,
+"lat": 45.2026556,
+"lon": 14.6517845,
+"timestamp": "2019-08-23T13:23:01Z",
+"version": 4,
+"changeset": 73667334,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 1628262006,
+"lat": 45.1468414,
+"lon": 14.6639473,
+"timestamp": "2025-08-20T14:59:01Z",
+"version": 3,
+"changeset": 170731932,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 2372014162,
+"lat": 45.155943,
+"lon": 14.5972147,
+"timestamp": "2024-09-08T19:14:52Z",
+"version": 6,
+"changeset": 156366122,
+"user": "Maatkaruyn",
+"uid": 21865312,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "yes",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 2982713965,
+"lat": 45.1858086,
+"lon": 14.7295647,
+"timestamp": "2023-07-04T17:33:40Z",
+"version": 3,
+"changeset": 138117114,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 3010814087,
+"lat": 45.1943741,
+"lon": 14.6737544,
+"timestamp": "2023-08-05T12:18:54Z",
+"version": 7,
+"changeset": 139476903,
+"user": "surpass",
+"uid": 132303,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"check_date:shelter": "2023-08-05",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "yes",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 3541566714,
+"lat": 45.2407413,
+"lon": 14.6496533,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 7,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2901",
+"highway": "bus_stop",
+"name": "Drivenik 3 Centar",
+"official_name": "Drivenik 3 Centar",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3541570194,
+"lat": 45.2368815,
+"lon": 14.6565783,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 4,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "yes",
+"gtfs:stop_id": "2902",
+"highway": "bus_stop",
+"name": "Drivenik 4 Plišići",
+"official_name": "Drivenik 4 Plišići",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3541575436,
+"lat": 45.2487802,
+"lon": 14.6279482,
+"timestamp": "2022-09-03T12:22:42Z",
+"version": 8,
+"changeset": 125735417,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"covered": "yes",
+"gtfs:stop_id": "2866",
+"highway": "bus_stop",
+"name": "Ožlak",
+"official_name": "Ožlak",
+"operator": "Autotrolej",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3584999802,
+"lat": 45.2106393,
+"lon": 14.6529183,
+"timestamp": "2023-10-01T19:31:26Z",
+"version": 3,
+"changeset": 142002112,
+"user": "Mark Martinec",
+"uid": 58976,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 3743434444,
+"lat": 45.2304496,
+"lon": 14.6653034,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 3,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"covered": "yes",
+"gtfs:stop_id": "2905",
+"highway": "bus_stop",
+"name": "Tribalj 1 Ropci",
+"official_name": "Tribalj 1 Ropci",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3743434445,
+"lat": 45.2304622,
+"lon": 14.6650986,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 3,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "no",
+"gtfs:stop_id": "2904",
+"highway": "bus_stop",
+"name": "Tribalj 1 Ropci",
+"official_name": "Tribalj 1 Ropci",
+"public_transport": "platform",
+"shelter": "no",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3743434446,
+"lat": 45.2369226,
+"lon": 14.6567618,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 3,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "no",
+"gtfs:stop_id": "2903",
+"highway": "bus_stop",
+"name": "Drivenik 4 Plišići",
+"official_name": "Drivenik 4 Plišići",
+"public_transport": "platform",
+"shelter": "no",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3769083506,
+"lat": 45.2463163,
+"lon": 14.6337294,
+"timestamp": "2022-09-07T09:56:15Z",
+"version": 6,
+"changeset": 125893395,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"covered": "yes",
+"gtfs:stop_id": "2896",
+"highway": "bus_stop",
+"name": "Drivenik 1 Klarići",
+"official_name": "Drivenik 1 Klarići",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3769083507,
+"lat": 45.2433902,
+"lon": 14.6397749,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 4,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "yes",
+"gtfs:stop_id": "2898",
+"highway": "bus_stop",
+"name": "Drivenik 2 Goričine",
+"official_name": "Drivenik 2 Goričine",
+"public_transport": "platform",
+"shelter": "yes",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 3769083508,
+"lat": 45.2434209,
+"lon": 14.6395118,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 4,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "no",
+"gtfs:stop_id": "2899",
+"highway": "bus_stop",
+"name": "Drivenik 2 Goričine",
+"official_name": "Drivenik 2 Goričine",
+"public_transport": "platform",
+"shelter": "no",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 4213681222,
+"lat": 45.2463557,
+"lon": 14.6338079,
+"timestamp": "2022-09-07T09:56:15Z",
+"version": 4,
+"changeset": 125893395,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"covered": "no",
+"gtfs:stop_id": "2897",
+"highway": "bus_stop",
+"name": "Drivenik 1 Klarići",
+"official_name": "Drivenik 1 Klarići",
+"public_transport": "platform",
+"shelter": "no",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 4328465411,
+"lat": 45.1743054,
+"lon": 14.6988758,
+"timestamp": "2021-08-03T19:14:58Z",
+"version": 2,
+"changeset": 109110292,
+"user": "Jens Kubieziel",
+"uid": 3111585,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"covered": "no",
+"highway": "bus_stop",
+"network": "city bus",
+"public_transport": "platform",
+"shelter": "no"
+}
+},
+{
+"type": "node",
+"id": 5710867765,
+"lat": 45.190471,
+"lon": 14.6721736,
+"timestamp": "2023-07-27T16:13:47Z",
+"version": 4,
+"changeset": 139095631,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"name": "Hotel Riviera",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 5720439233,
+"lat": 45.1878692,
+"lon": 14.6811225,
+"timestamp": "2025-07-17T10:00:30Z",
+"version": 7,
+"changeset": 169052863,
+"user": "MarcinMound",
+"uid": 20068374,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Lidl",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 5842416732,
+"lat": 45.1901706,
+"lon": 14.7217447,
+"timestamp": "2022-04-28T17:39:45Z",
+"version": 3,
+"changeset": 120316625,
+"user": "osm-sputnik",
+"uid": 167417,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 6449934741,
+"lat": 45.1724524,
+"lon": 14.6922544,
+"timestamp": "2025-07-17T14:15:59Z",
+"version": 4,
+"changeset": 169063929,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"bus_routes": "Flixbus 908, 941, 944, 958",
+"name": "Autobusni kolodvor Crikvenica",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6712399270,
+"lat": 45.1826251,
+"lon": 14.6827608,
+"timestamp": "2019-08-23T13:23:01Z",
+"version": 2,
+"changeset": 73667334,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6712399271,
+"lat": 45.1827647,
+"lon": 14.6820298,
+"timestamp": "2019-08-23T13:25:13Z",
+"version": 2,
+"changeset": 73667455,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738669183,
+"lat": 45.1724868,
+"lon": 14.691175,
+"timestamp": "2019-08-23T12:32:20Z",
+"version": 1,
+"changeset": 73664728,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738669184,
+"lat": 45.1724443,
+"lon": 14.6911363,
+"timestamp": "2023-04-19T11:12:01Z",
+"version": 6,
+"changeset": 135097872,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738774224,
+"lat": 45.1827959,
+"lon": 14.6820324,
+"timestamp": "2024-08-02T17:07:09Z",
+"version": 5,
+"changeset": 154745767,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738789282,
+"lat": 45.2026648,
+"lon": 14.6517488,
+"timestamp": "2024-08-01T07:23:26Z",
+"version": 8,
+"changeset": 154679530,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"departures_board": "timetable",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Kačjak",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738789283,
+"lat": 45.1928263,
+"lon": 14.6680109,
+"timestamp": "2025-04-22T14:49:46Z",
+"version": 3,
+"changeset": 165290147,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"name": "Dramalj Konzum",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738789284,
+"lat": 45.1927938,
+"lon": 14.6679717,
+"timestamp": "2025-04-22T14:49:46Z",
+"version": 7,
+"changeset": 165290147,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Dramalj Konzum",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738795591,
+"lat": 45.1904478,
+"lon": 14.6721583,
+"timestamp": "2023-07-27T16:13:47Z",
+"version": 3,
+"changeset": 139095631,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hotel Riviera",
+"public_transport": "platform",
+"shelter": "no"
+}
+},
+{
+"type": "node",
+"id": 6738795592,
+"lat": 45.1879207,
+"lon": 14.6750398,
+"timestamp": "2019-08-23T13:23:01Z",
+"version": 1,
+"changeset": 73667334,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"name": "Hotel Omorika",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738795593,
+"lat": 45.1879062,
+"lon": 14.6750073,
+"timestamp": "2026-04-05T11:47:41Z",
+"version": 7,
+"changeset": 180893209,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"check_date:shelter": "2026-04-05",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Hotel Omorika",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738795594,
+"lat": 45.1855977,
+"lon": 14.6786569,
+"timestamp": "2019-08-23T13:23:01Z",
+"version": 1,
+"changeset": 73667334,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"name": "Hotel Mediteran",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738795595,
+"lat": 45.1855689,
+"lon": 14.6786037,
+"timestamp": "2024-08-02T17:06:59Z",
+"version": 6,
+"changeset": 154745768,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Hotel Mediteran",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738795596,
+"lat": 45.1850572,
+"lon": 14.6823418,
+"timestamp": "2020-07-17T11:47:19Z",
+"version": 2,
+"changeset": 88141713,
+"user": "Mapair",
+"uid": 11184555,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6738795597,
+"lat": 45.1825913,
+"lon": 14.682739,
+"timestamp": "2023-07-23T21:47:44Z",
+"version": 2,
+"changeset": 138912029,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Hotel Therapia",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6738795598,
+"lat": 45.1837284,
+"lon": 14.6805766,
+"timestamp": "2019-08-23T13:23:01Z",
+"version": 1,
+"changeset": 73667334,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"name": "Moslavina",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738795599,
+"lat": 45.1837142,
+"lon": 14.6805336,
+"timestamp": "2024-08-02T17:07:06Z",
+"version": 6,
+"changeset": 154745768,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Moslavina",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738835110,
+"lat": 45.1781146,
+"lon": 14.6865937,
+"timestamp": "2023-10-01T19:23:07Z",
+"version": 2,
+"changeset": 142001879,
+"user": "Mark Martinec",
+"uid": 58976,
+"tags": {
+"bus": "yes",
+"name": "Policija",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738835111,
+"lat": 45.1780945,
+"lon": 14.6865533,
+"timestamp": "2024-08-02T17:07:11Z",
+"version": 6,
+"changeset": 154745768,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Policija",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6738856590,
+"lat": 45.1861903,
+"lon": 14.6827461,
+"timestamp": "2023-03-07T19:11:15Z",
+"version": 4,
+"changeset": 133415593,
+"user": "Matija Nalis",
+"uid": 52552,
+"tags": {
+"bus": "yes",
+"name": "Rotor",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738856591,
+"lat": 45.1862345,
+"lon": 14.6827985,
+"timestamp": "2019-08-23T20:58:09Z",
+"version": 2,
+"changeset": 73683650,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Rotor",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6738856592,
+"lat": 45.1879362,
+"lon": 14.6812134,
+"timestamp": "2026-10-29T20:55:59Z",
+"version": 4,
+"changeset": 191212207,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738856596,
+"lat": 45.1846718,
+"lon": 14.6825141,
+"timestamp": "2026-10-29T20:55:59Z",
+"version": 2,
+"changeset": 191212207,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738856597,
+"lat": 45.1846708,
+"lon": 14.6825413,
+"timestamp": "2019-08-23T13:50:46Z",
+"version": 1,
+"changeset": 73668804,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6738856598,
+"lat": 45.1897842,
+"lon": 14.6793702,
+"timestamp": "2023-07-27T17:06:49Z",
+"version": 2,
+"changeset": 139098033,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "AD Turres",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6738865168,
+"lat": 45.1735701,
+"lon": 14.6915665,
+"timestamp": "2025-07-17T14:15:59Z",
+"version": 2,
+"changeset": 169063929,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6738865169,
+"lat": 45.1735967,
+"lon": 14.6914924,
+"timestamp": "2019-08-23T14:02:16Z",
+"version": 1,
+"changeset": 73669404,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740222701,
+"lat": 45.1962997,
+"lon": 14.6691924,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222702,
+"lat": 45.1962612,
+"lon": 14.6691778,
+"timestamp": "2026-04-05T11:47:14Z",
+"version": 7,
+"changeset": 180893212,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"check_date:shelter": "2026-04-05",
+"highway": "bus_stop",
+"lit": "yes",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6740222703,
+"lat": 45.1968521,
+"lon": 14.6685425,
+"timestamp": "2025-04-22T14:49:46Z",
+"version": 2,
+"changeset": 165290147,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222704,
+"lat": 45.1968665,
+"lon": 14.6686079,
+"timestamp": "2026-04-05T11:47:16Z",
+"version": 7,
+"changeset": 180893212,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6740222705,
+"lat": 45.1981094,
+"lon": 14.6669923,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222706,
+"lat": 45.1980798,
+"lon": 14.666973,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740222707,
+"lat": 45.1982957,
+"lon": 14.6666925,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222708,
+"lat": 45.1983122,
+"lon": 14.6667171,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740222709,
+"lat": 45.2032115,
+"lon": 14.6609282,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222710,
+"lat": 45.2031816,
+"lon": 14.6608954,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740222711,
+"lat": 45.2040247,
+"lon": 14.6603444,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222712,
+"lat": 45.2040574,
+"lon": 14.6604043,
+"timestamp": "2022-04-28T17:44:05Z",
+"version": 5,
+"changeset": 120316789,
+"user": "osm-sputnik",
+"uid": 167417,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6740222713,
+"lat": 45.2044086,
+"lon": 14.6603079,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222714,
+"lat": 45.2044446,
+"lon": 14.6603829,
+"timestamp": "2024-07-07T13:30:01Z",
+"version": 6,
+"changeset": 153662211,
+"user": "Luamaro",
+"uid": 10530906,
+"tags": {
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "no",
+"public_transport": "platform",
+"shelter": "yes",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6740222715,
+"lat": 45.2051993,
+"lon": 14.6593884,
+"timestamp": "2019-08-23T21:19:55Z",
+"version": 1,
+"changeset": 73684032,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740222716,
+"lat": 45.2051585,
+"lon": 14.6593286,
+"timestamp": "2024-07-07T13:31:54Z",
+"version": 6,
+"changeset": 153662211,
+"user": "Luamaro",
+"uid": 10530906,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 6740248052,
+"lat": 45.2101577,
+"lon": 14.6535989,
+"timestamp": "2023-10-01T19:31:26Z",
+"version": 2,
+"changeset": 142002112,
+"user": "Mark Martinec",
+"uid": 58976,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740248053,
+"lat": 45.2102162,
+"lon": 14.6535843,
+"timestamp": "2026-11-07T15:20:52Z",
+"version": 4,
+"changeset": 191609620,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Klanfari",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 6740248054,
+"lat": 45.2106133,
+"lon": 14.6528633,
+"timestamp": "2025-07-14T13:25:24Z",
+"version": 4,
+"changeset": 168917506,
+"user": "MarcinMound",
+"uid": 20068374,
+"tags": {
+"bench": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Klanfari",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 6740264361,
+"lat": 45.1701794,
+"lon": 14.7014626,
+"timestamp": "2025-06-08T14:45:03Z",
+"version": 3,
+"changeset": 167354985,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srednja škola",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740266105,
+"lat": 45.1700622,
+"lon": 14.701855,
+"timestamp": "2025-06-08T14:45:03Z",
+"version": 2,
+"changeset": 167354985,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740266106,
+"lat": 45.1700157,
+"lon": 14.701905,
+"timestamp": "2025-06-08T14:45:03Z",
+"version": 3,
+"changeset": 167354985,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Srednja škola",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740274212,
+"lat": 45.1942938,
+"lon": 14.6736544,
+"timestamp": "2026-11-07T15:20:52Z",
+"version": 3,
+"changeset": 191609620,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740274213,
+"lat": 45.1762657,
+"lon": 14.6948011,
+"timestamp": "2020-04-04T11:57:14Z",
+"version": 2,
+"changeset": 83068753,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740293377,
+"lat": 45.1712888,
+"lon": 14.7050021,
+"timestamp": "2024-11-12T09:34:01Z",
+"version": 2,
+"changeset": 159042054,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740293378,
+"lat": 45.1712686,
+"lon": 14.7049878,
+"timestamp": "2019-08-23T21:49:56Z",
+"version": 1,
+"changeset": 73684582,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740293379,
+"lat": 45.1731412,
+"lon": 14.7017923,
+"timestamp": "2019-08-23T21:49:56Z",
+"version": 1,
+"changeset": 73684582,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740293380,
+"lat": 45.1731145,
+"lon": 14.7017633,
+"timestamp": "2019-08-23T21:49:56Z",
+"version": 1,
+"changeset": 73684582,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 6740293381,
+"lat": 45.1741321,
+"lon": 14.6998825,
+"timestamp": "2019-08-23T21:49:56Z",
+"version": 1,
+"changeset": 73684582,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"public_transport": "stop_position"
+}
+},
+{
+"type": "node",
+"id": 6740293382,
+"lat": 45.1740991,
+"lon": 14.69989,
+"timestamp": "2019-08-23T21:49:56Z",
+"version": 1,
+"changeset": 73684582,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 7372797444,
+"lat": 45.2498284,
+"lon": 14.6071478,
+"timestamp": "2022-09-24T21:55:03Z",
+"version": 3,
+"changeset": 126598159,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2600",
+"highway": "bus_stop",
+"name": "Šmrika 4 Burići",
+"official_name": "Šmrika 4 Burići",
+"public_transport": "platform",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 9995959538,
+"lat": 45.2406797,
+"lon": 14.649558,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 3,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2900",
+"highway": "bus_stop",
+"name": "Drivenik 3 Centar",
+"official_name": "Drivenik 3 Centar",
+"public_transport": "platform",
+"shelter": "no",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 10049930362,
+"lat": 45.2493478,
+"lon": 14.6077323,
+"timestamp": "2022-09-24T21:55:03Z",
+"version": 1,
+"changeset": 126598159,
+"user": "Janjko",
+"uid": 244754,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2601",
+"highway": "bus_stop",
+"name": "Šmrika 4 Burići",
+"official_name": "Šmrika 4 Burići",
+"public_transport": "platform",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 10080095619,
+"lat": 45.2198992,
+"lon": 14.6781878,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 1,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2908",
+"highway": "bus_stop",
+"name": "Tribalj 3 škola",
+"official_name": "Tribalj 3 škola",
+"public_transport": "platform",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 10080095620,
+"lat": 45.2271113,
+"lon": 14.6720949,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 1,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2907",
+"highway": "bus_stop",
+"name": "Tribalj 2 centrala",
+"official_name": "Tribalj 2 centrala",
+"public_transport": "platform",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 10080095621,
+"lat": 45.2270903,
+"lon": 14.6717959,
+"timestamp": "2022-10-06T13:58:51Z",
+"version": 1,
+"changeset": 127105464,
+"user": "Ivan Habunek",
+"uid": 6733298,
+"tags": {
+"bus": "yes",
+"gtfs:stop_id": "2906",
+"highway": "bus_stop",
+"name": "Tribalj 2 centrala",
+"official_name": "Tribalj 2 centrala",
+"public_transport": "platform",
+"source": "Autotrolej"
+}
+},
+{
+"type": "node",
+"id": 11064466590,
+"lat": 45.1901507,
+"lon": 14.6702129,
+"timestamp": "2024-08-02T17:10:42Z",
+"version": 8,
+"changeset": 154745768,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Riviera",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 11071527047,
+"lat": 45.190658,
+"lon": 14.6714728,
+"timestamp": "2024-08-02T17:06:50Z",
+"version": 5,
+"changeset": 154745767,
+"user": "eumiro",
+"uid": 29717,
+"tags": {
+"bench": "no",
+"bin": "no",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 11071527049,
+"lat": 45.1906486,
+"lon": 14.6718515,
+"timestamp": "2023-07-29T17:14:51Z",
+"version": 5,
+"changeset": 139181932,
+"user": "surpass",
+"uid": 132303,
+"tags": {
+"bench": "no",
+"bin": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 11118931832,
+"lat": 45.1574445,
+"lon": 14.7201117,
+"timestamp": "2023-08-22T14:25:54Z",
+"version": 2,
+"changeset": 140232304,
+"user": "bodaik",
+"uid": 14284226,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Pošta - Selce",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 11136340756,
+"lat": 45.1602732,
+"lon": 14.7155613,
+"timestamp": "2026-04-05T14:15:34Z",
+"version": 6,
+"changeset": 180900038,
+"user": "Đuro Jiří",
+"uid": 14617702,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"lit": "yes",
+"name": "Bazeni - Selce",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 11136340757,
+"lat": 45.1554757,
+"lon": 14.7253549,
+"timestamp": "2023-08-22T14:25:54Z",
+"version": 1,
+"changeset": 140232304,
+"user": "bodaik",
+"uid": 14284226,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Matkino - Selce",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 11136360764,
+"lat": 45.176306,
+"lon": 14.6948125,
+"timestamp": "2023-08-22T14:37:25Z",
+"version": 1,
+"changeset": 140232828,
+"user": "bodaik",
+"uid": 14284226,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"name": "Dom zdravlja",
+"operator": "https://www.arriva.com.hr/hr-hr/city-buses/city-bus-crikvenica",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 12627902819,
+"lat": 45.230426,
+"lon": 14.6198622,
+"timestamp": "2025-07-18T21:11:28Z",
+"version": 2,
+"changeset": 169129062,
+"user": "MarcinMound",
+"uid": 20068374,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no"
+}
+},
+{
+"type": "node",
+"id": 12627902833,
+"lat": 45.2302592,
+"lon": 14.6191166,
+"timestamp": "2025-03-01T06:31:28Z",
+"version": 1,
+"changeset": 163077315,
+"user": "MarcinMound",
+"uid": 20068374,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 12627902878,
+"lat": 45.2280184,
+"lon": 14.6161355,
+"timestamp": "2026-07-25T19:53:37Z",
+"version": 2,
+"changeset": 186365661,
+"user": "Vokoun",
+"uid": 10881771,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "yes"
+}
+},
+{
+"type": "node",
+"id": 12627904214,
+"lat": 45.2257492,
+"lon": 14.6196583,
+"timestamp": "2026-07-25T19:53:40Z",
+"version": 3,
+"changeset": 186365663,
+"user": "Vokoun",
+"uid": 10881771,
+"tags": {
+"bench": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no"
+}
+},
+{
+"type": "node",
+"id": 12627904221,
+"lat": 45.2265297,
+"lon": 14.6289757,
+"timestamp": "2026-07-26T19:30:31Z",
+"version": 5,
+"changeset": 186419491,
+"user": "Vokoun",
+"uid": 10881771,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 12627904222,
+"lat": 45.2263895,
+"lon": 14.6293296,
+"timestamp": "2026-07-26T19:30:30Z",
+"version": 5,
+"changeset": 186419491,
+"user": "Vokoun",
+"uid": 10881771,
+"tags": {
+"bench": "no",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "no"
+}
+},
+{
+"type": "node",
+"id": 12627904242,
+"lat": 45.2237134,
+"lon": 14.6357867,
+"timestamp": "2025-03-01T06:31:28Z",
+"version": 1,
+"changeset": 163077315,
+"user": "MarcinMound",
+"uid": 20068374,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "node",
+"id": 13685557594,
+"lat": 45.1762886,
+"lon": 14.7003687,
+"timestamp": "2026-10-18T12:40:16Z",
+"version": 2,
+"changeset": 190694003,
+"user": "Badojo",
+"uid": 8189075,
+"tags": {
+"bus": "yes",
+"highway": "bus_stop",
+"public_transport": "platform"
+}
+},
+{
+"type": "relation",
+"id": 2032326,
+"tags": {
+"from": "Rijeka",
+"name": "Bus 29: Rijeka => Bakar => Oštro => Ožlak",
+"network": "Autotrolej",
+"network:wikidata": "Q12627396",
+"operator": "Autotrolej",
+"public_transport:version": "2",
+"ref": "29",
+"route": "bus",
+"to": "Ožlak",
+"type": "route",
+"via": "Bakar;Oštro"
+}
+},
+{
+"type": "relation",
+"id": 9555885,
+"tags": {
+"description": "The start, end, and stop locations have not been verified. This route may be out of service for an extended period and may not match the actual route (2026)",
+"from": "Crikvenica, Autobusni kolodvor",
+"name": "Flixbus 944: Crikvenica, Autobusni kolodvor => München ZOB",
+"name:de": "Flixbus 944: Crikvenica, Busbahnhof => München ZOB",
+"name:hr": "Flixbus 944: Crikvenica, Autobusni kolodvor => Minhen, Centralna autobusna stanica",
+"name:it": "Flixbus 944: Crikvenica, stazione degli autobus => Monaco di Baviera, Stazione centrale degli autobus",
+"name:sl": "Flixbus 944: Crikvenica, avtobusna postaja => Münchenska avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Brioni",
+"public_transport:version": "2",
+"ref": "944",
+"route": "bus",
+"to": "München ZOB",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9555930,
+"tags": {
+"description": "The start, end, and stop locations have not been verified. This route may be out of service for an extended period and may not match the actual route (2026)",
+"from": "München ZOB",
+"name": "Flixbus 944: München ZOB => Crikvenica, Autobusni kolodvor",
+"name:de": "Flixbus 944: München ZOB => Crikvenica, Busbahnhof",
+"name:hr": "Flixbus 944: Minhen, Centralna autobusna stanica => Crikvenica, Autobusni kolodvor",
+"name:it": "Flixbus 944: Monaco di Baviera, stazione centrale degli autobus=> Crikvenica, stazione degli autobus",
+"name:sl": "Flixbus 944: Münchenska centralna avtobusna postaja => Crikvenica, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Brioni",
+"public_transport:version": "2",
+"ref": "944",
+"route": "bus",
+"to": "Crikvenica, Autobusni kolodvor",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660388,
+"tags": {
+"from": "Crikvenica, autobusna stanica",
+"name": "Flixbus 958: Crikvenica, autobusna stanica => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 958: Crikvenica, autobusové nádraží => Praha, ÚAN Florenc",
+"name:de": "Flixbus 958: Crikvenica, Busbahnhof => Prag, ÚAN Florenc",
+"name:hr": "Flixbus 958: Crikvenica, autobusna stanica => Prag, FloAN Florenc",
+"name:sl": "Flixbus 958: Crikvenica, avtobusna postaja => Praga, FloAN Florenc",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Velebit Tours",
+"public_transport:version": "2",
+"ref": "958",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660389,
+"tags": {
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 958: Praha, ÚAN Florenc => Crikvenica, autobusna stanica",
+"name:cs": "Flixbus 958: Praha, ÚAN Florenc => Crikvenica, autobusové nádraží",
+"name:de": "Flixbus 958: Prag, ÚAN Florenc => Crikvenica, Busbahnhof",
+"name:hr": "Flixbus 958: Prag, FloAN Florenc => Crikvenica, autobusna stanica",
+"name:sl": "Flixbus 958: Praga, FloAN Florenc => Crikvenica, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Velebit Tours",
+"public_transport:version": "2",
+"ref": "958",
+"route": "bus",
+"to": "Crikvenica, autobusna stanica",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660421,
+"tags": {
+"from": "Wien Erdberg, Busterminal VIB",
+"name": "Flixbus 908: Wien Erdberg, Busterminal VIB => Crikvenica, autobusni kolodvor",
+"name:de": "Flixbus 908: Wien Erdberg, Busterminal VIB => Crikvenica, Busbahnhof",
+"name:hr": "Flixbus 908: Beč Erdberg, autobusni kolodvor VIB => Crikvenica, autobusni kolodvor",
+"name:sl": "Flixbus 908: Dunaj Erdberg, avtobusna postaja VIB => Crikvenica, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "908",
+"route": "bus",
+"to": "Crikvenica, autobusni kolodvor",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660422,
+"tags": {
+"description": "Saisonbus von Mai bis September",
+"description:hr": "Sezona autobusom od svibnja do rujna",
+"description:sl": "Avtobus avtobusov od maja do septembra",
+"from": "Crikvenica, autobusni kolodvor",
+"name": "Flixbus 908: Crikvenica, autobusni kolodvor => Wien Erdberg, Busterminal VIB",
+"name:de": "Flixbus 908: Crikvenica, Busbahnhof => Wien Erdberg, Busterminal VIB",
+"name:hr": "Flixbus 908: Crikvenica, autobusni kolodvor => Beč Erdberg, autobusni kolodvor VIB",
+"name:sl": "Flixbus 908: Crikvenica, avtobusna postaja => Dunaj Erdberg, avtobusna postaja VIB",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "908",
+"route": "bus",
+"to": "Wien Erdberg, Busterminal VIB",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660495,
+"tags": {
+"from": "München ZOB",
+"name": "Flixbus N944: München ZOB => Crikvenica, Autobusni kolodvor",
+"name:de": "Flixbus N944: München ZOB => Crikvenica, Busbahnhof",
+"name:hr": "Flixbus N944: Minhen, Centralna autobusna stanica => Crikvenica, Autobusni kolodvor",
+"name:it": "Flixbus N944: Monaco di Baviera, stazione centrale degli autobus=> Crikvenica, stazione degli autobus",
+"name:sl": "Flixbus N944: Münchenska centralna avtobusna postaja => Crikvenica, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N944",
+"route": "bus",
+"to": "Crikvenica, Autobusni kolodvor",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9660496,
+"tags": {
+"from": "Crikvenica, Autobusni kolodvor",
+"name": "Flixbus N944: Crikvenica, Autobusni kolodvor => München ZOB",
+"name:de": "Flixbus N944: Crikvenica, Busbahnhof => München ZOB",
+"name:hr": "Flixbus N944: Crikvenica, Autobusni kolodvor => Minhen, Centralna autobusna stanica",
+"name:it": "Flixbus N944: Crikvenica, stazione degli autobus => Monaco di Baviera, Stazione centrale degli autobus",
+"name:sl": "Flixbus N944: Crikvenica, avtobusna postaja => Münchenska avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N944",
+"route": "bus",
+"to": "München ZOB",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9691936,
+"tags": {
+"from": "Split, autobusna stanica",
+"name": "Flixbus N948: Split, autobusna stanica => Frankfurt (Main) Hbf",
+"name:de": "Flixbus N948: Split, Busbahnhof => Frankfurt (Main) Hbf",
+"name:hr": "Flixbus N948: Split, Autobusni kolodvor => Glavni kolodvor Frankfurt (Main)",
+"name:sl": "Flixbus N948: Split, avtobusna postaja => Glavna postaja Frankfurt (Main)",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"note": "Bussteig in Frankfurt (Hbf.) fehlt, nur improvisiert getaggt",
+"operator": "Prijevoz Knežević",
+"public_transport:version": "2",
+"ref": "N948",
+"route": "bus",
+"to": "Frankfurt (Main) Hbf",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9691937,
+"tags": {
+"from": "Frankfurt (Main) Hbf",
+"name": "Flixbus N948: Frankfurt (Main) Hbf => Split, autobusna stanica",
+"name:de": "Flixbus N948: Frankfurt (Main) Hbf => Split, Busbahnhof",
+"name:hr": "Flixbus N948: Glavni kolodvor Frankfurt (Main) => Split, autobusna stanica",
+"name:sl": "Flixbus N948: Glavna postaja Frankfurt (Main) => Split, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"note": "Bussteig in Frankfurt (Hbf.) fehlt, nur improvisiert getaggt",
+"operator": "Prijevoz Knežević",
+"public_transport:version": "2",
+"ref": "N948",
+"route": "bus",
+"service": "long_distance",
+"to": "Split, autobusna stanica",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9692178,
+"tags": {
+"description": "Saisonbus von Juni bis Oktober",
+"description:hr": "Autobus od lipnja do listopada",
+"description:sl": "Avtobusni prevoz od junija do oktobra",
+"from": "Split, Autobusni kolodvor",
+"name": "Flixbus 948: Split, Autobusni kolodvor => München ZOB",
+"name:de": "Flixbus 948: Split, Busbahnhof => München ZOB",
+"name:hr": "Flixbus 948: Split, Autobusni kolodvor => Minhen, Centralna autobusna stanica",
+"name:sl": "Flixbus 948: Split, avtobusna postaja => Münchenska avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "948",
+"route": "bus",
+"to": "München ZOB",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9692179,
+"tags": {
+"description": "Saisonbus von Juni bis Oktober",
+"description:hr": "Autobus od lipnja do listopada",
+"description:sl": "Avtobusni prevoz od junija do oktobra",
+"from": "München ZOB",
+"name": "Flixbus 948: München ZOB => Split, Autobusni kolodvor",
+"name:de": "Flixbus 948: München ZOB => Split, Busbahnhof",
+"name:hr": "Flixbus 948: Minhen, Centralna autobusna stanica => Split, Autobusni kolodvor",
+"name:sl": "Flixbus 948: Münchenska centralna avtobusna postaja => Split, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "948",
+"route": "bus",
+"service": "long_distance",
+"to": "Split, Autobusni kolodvor",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9692281,
+"tags": {
+"description": "The start, end, and stop locations have not been verified. This route may be out of service for an extended period and may not match the actual route (2026)",
+"from": "Split, Autobusni kolodvor",
+"name": "Flixbus N947: Split, Autobusni kolodvor => München ZOB",
+"name:de": "Flixbus N947: Split, Busbahnhof => München ZOB",
+"name:hr": "Flixbus N947: Split, Autobusni kolodvor => Minhen, Centralna autobusna stanica",
+"name:sl": "Flixbus N947: Split, avtobusna postaja => Münchenska avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N947",
+"route": "bus",
+"to": "München ZOB",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9692282,
+"tags": {
+"description": "The start, end, and stop locations have not been verified. This route may be out of service for an extended period and may not match the actual route (2026)",
+"from": "München ZOB",
+"name": "Flixbus N947: München ZOB => Split, Autobusni kolodvor",
+"name:de": "Flixbus N947: München ZOB => Split, Busbahnhof",
+"name:hr": "Flixbus N947: Minhen, Centralna autobusna stanica => Split, Autobusni kolodvor",
+"name:sl": "Flixbus N947: Münchenska centralna avtobusna postaja => Split, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N947",
+"route": "bus",
+"service": "long_distance",
+"to": "Split, Autobusni kolodvor",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9883621,
+"tags": {
+"description": "Saisonbus von Juni bis September",
+"description:hr": "Sezonski autobus od lipnja do rujna",
+"description:it": "Autobus stagionale da giugno a settembre",
+"description:sl": "Sezonski avtobus od junija do septembra",
+"from": "Firenze, Villa Costanza",
+"name": "Flixbus N535: Firenze, Villa Costanza => Split, autobusna stanica",
+"name:de": "Flixbus N535: Florenz, Villa Costanza => Split, Busbahnhof",
+"name:hr": "Flixbus N535: Firenca, Villa Costanza => Split, autobusni kolodvor",
+"name:it": "Flixbus N535: Firenze, Villa Costanza => Spalato, stazione degli autobus",
+"name:sl": "Flixbus N535: Firence, Villa Costanza => Split, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N535",
+"route": "bus",
+"to": "Split, autobusna stanica",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 9883622,
+"tags": {
+"description": "Saisonbus von Juni bis September",
+"description:hr": "Sezonski autobus od lipnja do rujna",
+"description:it": "Autobus stagionale da giugno a settembre",
+"description:sl": "Sezonski avtobus od junija do septembra",
+"from": "Split, autobusna stanica",
+"name": "Flixbus N535: Split, autobusna stanica => Firenze, Villa Costanza",
+"name:de": "Flixbus N535: Split, Busbahnhof => Florenz, Villa Costanza",
+"name:hr": "Flixbus N535: Split, autobusna stanica => Firenca, Villa Costanza",
+"name:it": "Flixbus N535: Spalato, stazione degli autobus => Firenze, Villa Costanza",
+"name:sl": "Flixbus N535: Split, avtobusna postaja => Firence, Villa Costanza",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Flixbus",
+"public_transport:version": "2",
+"ref": "N535",
+"route": "bus",
+"to": "Firenze, Villa Costanza",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 14618968,
+"tags": {
+"from": "Ožlak",
+"name": "Bus 29: Ožlak => Oštro => Bakar => Rijeka",
+"network": "Autotrolej",
+"network:wikidata": "Q12627396",
+"operator": "Autotrolej",
+"public_transport:version": "2",
+"ref": "29",
+"route": "bus",
+"to": "Rijeka",
+"type": "route",
+"via": "Oštro;Bakar"
+}
+},
+{
+"type": "relation",
+"id": 14663225,
+"tags": {
+"from": "Tribalj",
+"name": "Bus 29B: Tribalj => Ožlak",
+"network": "Autotrolej",
+"network:wikidata": "Q12627396",
+"operator": "Autotrolej",
+"public_transport:version": "2",
+"ref": "29B",
+"route": "bus",
+"to": "Ožlak",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 14663226,
+"tags": {
+"from": "Ožlak",
+"name": "Bus 29B: Ožlak => Tribalj",
+"network": "Autotrolej",
+"network:wikidata": "Q12627396",
+"operator": "Autotrolej",
+"public_transport:version": "2",
+"ref": "29B",
+"route": "bus",
+"to": "Tribalj",
+"type": "route"
+}
+},
+{
+"type": "relation",
+"id": 16122056,
+"tags": {
+"fee": "yes",
+"from": "Kačjak",
+"name": "Turistički vlakić Felix",
+"public_transport:version": "2",
+"ref": "Crikvenica",
+"route": "bus",
+"to": "Crikvenica",
+"type": "route",
+"via": "Dramalj"
+}
+},
+{
+"type": "relation",
+"id": 16122214,
+"tags": {
+"name": "Turistički vlakić Felix",
+"public_transport:version": "2",
+"ref": "Kačjak",
+"route": "bus",
+"type": "route"
+}
+}
+]
