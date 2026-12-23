@@ -520,6 +520,29 @@ out tags;""")
     print(f"busstops: {len(data['elements'])} elements, OSM data from {data.get('osm3s', {}).get('timestamp_osm_base')}")
 
 
+def streets(feed):
+    """named streets, schools, cemeteries and addresses in feed.json "bbox" (with geometry)
+    -> <feed>/osm/streets.json – for placing new stops by street name"""
+    cfg = B.load_json(feed, "feed.json")
+    la0, la1, lo0, lo1 = cfg.get("mhd_bbox") or cfg["bbox"]
+    bb = f"{la0},{lo0},{la1},{lo1}"
+    data = overpass(f"""[out:json][timeout:240];
+(
+  way["highway"]["name"]({bb});
+  nwr["amenity"~"school|grave_yard|bus_station"]({bb});
+  nwr["landuse"="cemetery"]({bb});
+  nwr["addr:housenumber"]["addr:street"]({bb});
+  nwr["shop"="supermarket"]({bb});
+  nwr["power"="substation"]({bb});
+  nwr["tourism"="hotel"]({bb});
+);
+out tags geom;""")
+    os.makedirs(os.path.join(feed, "osm"), exist_ok=True)
+    with open(os.path.join(feed, "osm", "streets.json"), "w", encoding="utf-8") as f:
+        json.dump(data["elements"], f, ensure_ascii=False)
+    print(f"streets: {len(data['elements'])} elements")
+
+
 # -------------------------------------------------------------------- sync
 
 def sync(feed, log=print):
@@ -573,6 +596,8 @@ if __name__ == "__main__":
         dump(feed)
     elif cmd == "busstops":
         busstops(feed)
+    elif cmd == "streets":
+        streets(feed)
     elif cmd == "dedup":
         dedup(feed)
     else:
