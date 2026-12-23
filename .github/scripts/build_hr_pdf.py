@@ -339,6 +339,10 @@ class Cal:
         self.hol = set().union(*(holidays(y) for y in years))
         self.years = sorted((iso(a), iso(b)) for a, b in cfg["school_years"])
         self.breaks = [(iso(a), iso(b)) for a, b in cfg["breaks"]]
+        # operator's exceptions: "no_service": days without any bus; "as_day": {"2026-12-24": "S"} – the day
+        # runs as a Saturday ("S"), Sunday/holiday ("N") or workday ("R") whatever it is in the calendar
+        self.none = {iso(x) for x in cfg.get("no_service", [])}
+        self.as_day = {iso(k): v for k, v in cfg.get("as_day", {}).items() if not k.startswith("_")}
 
     def term(self, d):  # Š – nastava
         return (any(a <= d <= b for a, b in self.years) and not any(a <= d <= b for a, b in self.breaks))
@@ -362,7 +366,11 @@ class Cal:
     def term_runs(self, term, d):
         letters = re.sub(r'[\d]', '', term)
         digits = {int(x) - 1 for x in re.findall(r'[1-7]', term)}
+        if d in self.none:
+            return False
         wd, hol = d.weekday(), d in self.hol
+        if d in self.as_day:
+            wd, hol = {"R": (0, False), "S": (5, False), "N": (6, True)}[self.as_day[d]]
         base = {"R": wd < 5 and not hol, "S": wd == 5 and not hol, "N": wd == 6 or hol}
         main = [x for x in letters if x in base]
         unknown = [x for x in letters if x not in base and x not in "ŠPLG"]
@@ -1283,12 +1291,15 @@ def fares_zone_path(feed, fares, stops, routes, trips, st):
     write_csv(feed, "networks.txt", ["network_id", "network_name"],
               [{"network_id": f"L{r}", "network_name": f"Linija {r}"} for r in rids])
     write_csv(feed, "route_networks.txt", ["network_id", "route_id"], [{"network_id": f"L{r}", "route_id": r} for r in rids])
+    # fares.json "media": [[id, name, type], ...] – every product can be paid with each of them
+    media = fares.get("media") or [["papirna", "Papirnata karta (kod vozača)", "1"]]
     write_csv(feed, "fare_media.txt", ["fare_media_id", "fare_media_name", "fare_media_type"],
-              [{"fare_media_id": "papirna", "fare_media_name": "Papirnata karta (kod vozača)", "fare_media_type": "1"}])
+              [{"fare_media_id": m[0], "fare_media_name": m[1], "fare_media_type": str(m[2])} for m in media])
     label = lambda n: f"{n}+ zona" if n == top else f"{n} zon{'a' if n == 1 else 'e'}"
     write_csv(feed, "fare_products.txt", ["fare_product_id", "fare_product_name", "fare_media_id", "amount", "currency"],
               [{"fare_product_id": product(n), "fare_product_name": f"Pojedinačna karta – {label(n)}",
-                "fare_media_id": "papirna", "amount": f"{p:.2f}", "currency": "EUR"} for n, p in sorted(prices.items())])
+                "fare_media_id": m[0], "amount": f"{p:.2f}", "currency": "EUR"}
+               for n, p in sorted(prices.items()) for m in media])
     flr, fr = [], []
     for (r, a, b), n in sorted(pairs.items()):
         flr.append({"leg_group_id": f"L{r}:{a}>{b}", "network_id": f"L{r}", "from_area_id": a, "to_area_id": b,
