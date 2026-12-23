@@ -230,15 +230,26 @@ def check_source(feed, log, alerts):
         return
     imgs = sorted(set(re.findall(r'https://slavonija-bus\.hr/wp-content/uploads/[^"\'\s)]+?\.(?:png|jpe?g)', r.text)))
     imgs = [u for u in imgs if not re.search(r'-\d+x\d+\.(png|jpe?g)$', u) and "logotip" not in u.lower()]
-    h = {}
-    for u in imgs:
-        try:
-            b = requests.get(u, headers=B.UA, timeout=60).content
-            h[u] = hashlib.sha256(b).hexdigest()[:16]
-        except Exception:  # noqa: BLE001
-            pass
     path = os.path.join(feed, "mhd", "source_hash.json")
     old = B.load_json(feed, os.path.join("mhd", "source_hash.json"), None) if os.path.exists(path) else None
+    if not imgs:
+        # an error / bot-check page instead of the timetable page – keep the known hashes, no alert
+        log("mhd: source page lists no timetable pictures, check skipped")
+        return
+    h, failed = {}, 0
+    for u in imgs:
+        try:
+            r = requests.get(u, headers=B.UA, timeout=60)
+            r.raise_for_status()
+            h[u] = hashlib.sha256(r.content).hexdigest()[:16]
+        except Exception:  # noqa: BLE001
+            failed += 1
+            if old and u in old:
+                h[u] = old[u]  # not downloaded this time: not a change
+    if failed:
+        log(f"mhd: {failed} pictures could not be downloaded")
+    if not old:
+        old = None  # first run (or an empty file): nothing to compare with
     if old is not None and old != h:
         changed = sorted(set(old) ^ set(h) | {u for u in h if u in old and old[u] != h[u]})
         alerts.append("MHD Požega: na " + url + " se změnily jízdní řády (obrázky): " +
