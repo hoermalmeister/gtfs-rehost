@@ -390,29 +390,149 @@ class Cal:
         return any(self.term_runs(t.strip(), d) for t in code.replace(" ", "").split("+") if t.strip())
 
 
+def apply_detours(tables, detours, line):
+    """detours.json – výluky (temporary diversions), e.g.
+    {"dc38": {"from": "2026-10-26", "to": "2027-05-15", "lines": ["23", "24"],
+              "windows": [["8:00", "12:30"], ["13:30", "17:00"]],
+              "replace": [{"old": ["KUZMICA II", "SREDNJE SELO", "VIŠKOVCI", "BLACKO"],
+                           "new": [["KUZMICA II", 0], ["JAKŠIĆ I", 6], ["BLACKO", 17]]}]}}
+    A column that serves the "old" stops one after another (or in reverse order), with any of their times
+    inside one of the windows, gets a copy for the dates from..to that serves the "new" stops instead
+    (minutes after the first one); the times after the section move by the extra minutes and are marked
+    approximate.  The original column no longer runs on those dates."""
+    def fmt(x, approx=True):
+        x %= 86400
+        return f"{'~' if approx else ''}{x // 3600}:{x % 3600 // 60:02d}"
+
+    def shift(c, dt):
+        v = cell_times(c)
+        if v is None or v == "a" or not dt:
+            return c
+        a, b = v
+        return fmt(a + dt) if a == b else f"~{fmt(a + dt, False)}/{fmt(b + dt, False)}"
+
+    for name, dv in detours.items():
+        if name.startswith("_") or line not in dv.get("lines", []):
+            continue
+        a, b = iso(dv["from"]), iso(dv["to"])
+        rng = f"{a:%d.%m.%Y}-{b:%d.%m.%Y}"
+        wins = [(secs(x), secs(y)) for x, y in dv.get("windows", [["0:00", "23:59"]])]
+        for t in tables:
+            for rep in dv["replace"]:
+                for rev in (False, True):
+                    old = [norm_name(x) for x in rep["old"]]
+                    new = [(norm_name(x), int(m)) for x, m in rep["new"]]
+                    if rev:
+                        old = old[::-1]
+                        tot = new[-1][1]
+                        new = [(x, tot - m) for x, m in new[::-1]]
+                    rows = [norm_name(n) for n, _ in t["stops"]]
+                    n0 = len(t["days"])
+                    for k in range(n0):
+                        served = [i for i, (_, cells) in enumerate(t["stops"]) if cell_times(cells[k]) is not None]
+                        names = [rows[i] for i in served]
+                        pos = next((j for j in range(len(names) - len(old) + 1)
+                                    if names[j:j + len(old)] == old), None)
+                        if pos is None:
+                            continue
+                        idx = served[pos:pos + len(old)]
+                        tv = [cell_times(t["stops"][i][1][k]) for i in idx]
+                        if any(v == "a" for v in (tv[0], tv[-1])):
+                            raise ValueError(f"výluka {name}, linka {line}: první a poslední zastávka úseku musí mít čas")
+                        if not any(w0 <= v[0] % 86400 <= w1 for v in tv if v != "a" for w0, w1 in wins):
+                            continue
+                        # rows for the new stops (inserted after the previous stop of the diversion)
+                        prev = idx[0]
+                        for nm, _ in new[1:-1]:
+                            cand = [i for i in range(idx[0] + 1, idx[-1]) if norm_name(t["stops"][i][0]) == nm]
+                            if cand:
+                                if cand[0] <= prev:
+                                    raise ValueError(f"výluka {name}, linka {line}: {nm} je v řádcích na špatném místě")
+                                prev = cand[0]
+                                continue
+                            disp = next((n for n, _ in t["stops"] if norm_name(n) == nm), None) or nm
+                            t["stops"].insert(prev + 1, (disp, [""] * len(t["days"])))
+                            idx = [i + 1 if i > prev else i for i in idx]
+                            prev += 1
+                        rows = [norm_name(n) for n, _ in t["stops"]]
+                        start, end = tv[0][1], tv[-1][0]
+                        if end < start:
+                            end += 86400
+                        dt = start + new[-1][1] * 60 - end
+                        col = []
+                        for i, (nm, cells) in enumerate(t["stops"]):
+                            c = cells[k]
+                            if i < idx[0]:
+                                col.append(c)
+                            elif i == idx[0]:
+                                col.append(c)
+                            elif i < idx[-1]:
+                                m = dict(new[1:-1]).get(rows[i])
+                                col.append(fmt(start + m * 60) if m is not None else "-")
+                            else:
+                                col.append(shift(c, dt))
+                        for i, (nm, cells) in enumerate(t["stops"]):
+                            cells.append(col[i])
+                        t["days"].append(t["days"][k])
+                        per = t["period"][k]
+                        t["period"].append("/".join(x for x in (per, "&" + rng) if x))
+                        t["period"][k] = "/".join(x for x in (per, "!" + rng) if x)
+                        log(f"výluka {name}: linka {line} {t['title']!r} sloupec {k + 1} "
+                            f"({fmt(tv[0][1], False)}) objížďkou, {dt // 60:+d} min")
+
+
 def parse_period(p):
-    """'01.01.-02.07./31.08.-31.12.' -> [((1,1),(7,2)), ((8,31),(12,31))]"""
+    """'01.01.-02.07./31.08.-31.12.' -> [((1,1),(7,2)), ((8,31),(12,31))]
+    Parts may carry the year ('26.10.2026-15.05.2027' -> (date, date)), and a part starting with '!'
+    excludes the range ('!26.10.2026-15.05.2027' -> ("!", date, date)), '&' requires it (AND)."""
     out = []
     for part in re.split(r'[/,;]', p or ""):
-        m = re.match(r'^\s*(\d{1,2})\.(\d{1,2})\.?\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.?\s*$', part)
+        part = part.strip()
+        neg = part[:1] if part[:1] in "!&" and part else ""
+        part = part.lstrip("!&").strip()
+        m = re.match(r'^(\d{1,2})\.(\d{1,2})\.(\d{4})\.?\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.(\d{4})\.?$', part)
         if m:
+            a, b, c, d, e, f = map(int, m.groups())
+            rng = (date(c, b, a), date(f, e, d))
+            out.append((neg,) + rng if neg else rng)
+            continue
+        m = re.match(r'^(\d{1,2})\.(\d{1,2})\.?\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.?$', part)
+        if m and not neg:
             a, b, c, d = map(int, m.groups())
             out.append(((b, a), (d, c)))
-        elif part.strip():
+        elif part:
             raise ValueError(f"bad period {p!r}")
     return out
 
 
 def in_period(ranges, d):
-    if not ranges:
+    if any(r[0] == "!" and r[1] <= d <= r[2] for r in ranges):
+        return False
+    if any(r[0] == "&" and not r[1] <= d <= r[2] for r in ranges):
+        return False
+    inc = [r for r in ranges if r[0] not in ("!", "&")]
+    if not inc:
         return True
     md = (d.month, d.day)
-    for a, b in ranges:
+    for a, b in inc:
+        if isinstance(a, date):
+            if a <= d <= b:
+                return True
+            continue
         if a <= b and a <= md <= b:
             return True
         if a > b and (md >= a or md <= b):  # over new year (05.11.-09.04.)
             return True
     return False
+
+
+def period_key(r):
+    if r[0] in ("!", "&"):
+        return f"{'X' if r[0] == '!' else 'V'}{r[1]:%Y%m%d}{r[2]:%Y%m%d}"
+    a, b = r
+    if isinstance(a, date):
+        return f"{a:%Y%m%d}{b:%Y%m%d}"
+    return f"{a[1]:02d}{a[0]:02d}{b[1]:02d}{b[0]:02d}"
 
 
 # --------------------------------------------------------------- times
@@ -444,7 +564,7 @@ def cell_times(c):
 def service_id(code, period):
     s = re.sub(r'[^0-9A-Za-zŠ+]', '', code).replace("Š", "SK").replace("+", "_")
     if period:
-        s += "_" + "_".join(f"{a[1]:02d}{a[0]:02d}{b[1]:02d}{b[0]:02d}" for a, b in parse_period(period))
+        s += "_" + "_".join(period_key(r) for r in parse_period(period))
     return s
 
 
@@ -460,6 +580,7 @@ def build(feed, compute=False):
     cfg = load_json(feed, "calendar.json")
     fares = load_json(feed, "fares.json") if os.path.exists(os.path.join(feed, "fares.json")) else None
     fixes = load_json(feed, "fixes.json", {})
+    detours = load_json(feed, "detours.json", {})
 
     def stop_id(line, name):
         for n in (norm_name(name), norm_name(name.rstrip("*@ "))):
@@ -490,6 +611,7 @@ def build(feed, compute=False):
         with open(path, encoding="utf-8") as f:
             tables = parse_timetable(f.read())
         apply_swaps(tables, fixes.get("swap", {}).get(line, []), line)
+        apply_detours(tables, detours, line)
         rid = line
         routes.append({"route_id": rid, "agency_id": CFG["agency_id"], "route_short_name": line,
                        "route_long_name": info.get("name", ""), "route_type": "3",

@@ -1,0 +1,78 @@
+{
+ "dc38": {
+  "_comment": "Radovi na DC38 Kuzmica – Blacko (obavijest AureaBus): polasci kroz zonu radova 8:00–12:30 i 13:30–17:00 voze obilaznim pravcem Kuzmica – Jakšić – Trapari – Novoselci – Blacko. Minute u \"new\" jsou odhad jízdní doby objížďky (od první zastávky úseku).",
+  "from": "2026-10-26",
+  "to": "2027-05-15",
+  "lines": [
+   "23",
+   "24",
+   "25",
+   "27"
+  ],
+  "windows": [
+   [
+    "8:00",
+    "12:30"
+   ],
+   [
+    "13:30",
+    "17:00"
+   ]
+  ],
+  "replace": [
+   {
+    "old": [
+     "KUZMICA II",
+     "SREDNJE SELO",
+     "VIŠKOVCI",
+     "BLACKO"
+    ],
+    "new": [
+     [
+      "KUZMICA II",
+      0
+     ],
+     [
+      "JAKŠIĆ I",
+      6
+     ],
+     [
+      "TRAPARI",
+      12
+     ],
+     [
+      "NVOSELCI",
+      13
+     ],
+     [
+      "BLACKO",
+      17
+     ]
+    ]
+   },
+   {
+    "old": [
+     "KUZMICA II",
+     "SREDNJE SELO",
+     "VIŠKOVCI",
+     "NVOSELCI",
+     "TRAPARI"
+    ],
+    "new": [
+     [
+      "KUZMICA II",
+      0
+     ],
+     [
+      "JAKŠIĆ I",
+      6
+     ],
+     [
+      "TRAPARI",
+      12
+     ]
+    ]
+   }
+  ]
+ }
+}
