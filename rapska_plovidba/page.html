@@ -112,12 +112,12 @@ function clickSwapImg() {}
                     </td>
               </tr>
               <tr> 
-                <td class="txt_bijeli" align="center" id="plovni2025"> 
+                <td class="txt_bijeli" align="center" id="plovni2027"> 
                   <p align="center"> 
-                  <font face="Arial" size="4"><b>TIMETABLE for year 2025.</b></font></p>
+                  <font face="Arial" size="4"><b>TIMETABLE for year 2027.</b></font></p>
 					<p align="center"> 
                   <a onmouseover="var img=document['fpAnimswapImgFP1'];img.imgRolln=img.src;img.src=img.lowsrc?img.lowsrc:img.getAttribute?img.getAttribute('lowsrc'):img.src;" onmouseout="document['fpAnimswapImgFP1'].src=document['fpAnimswapImgFP1'].imgRolln" href="javascript:void(0)">
-					<img border="0" src="img/plovni_red_2025_hr_640.jpg" id="fpAnimswapImgFP1" name="fpAnimswapImgFP1" dynamicanimation="fpAnimswapImgFP1" lowsrc="img/plovni_red_2025_hr_1024.jpg"></a></p>
+					<img border="0" src="img/plovni_red_2027_en_640.png" id="fpAnimswapImgFP1" name="fpAnimswapImgFP1" dynamicanimation="fpAnimswapImgFP1" lowsrc="img/plovni_red_2027_en_1024.png"></a></p>
                     </td>
                 <td class="txt_bijeli" align="center" id="plovni2026"> 
                   <p align="center"> 
@@ -176,17 +176,17 @@ function clickSwapImg() {}
 </table>
 <script>
 	(function() {
-		var datum = new Date("2025-12-31");
+		var datum = new Date("2026-12-31");
 		var danas = new Date();
 		danas.setHours(0,0,0,0);
 		if (datum < danas) {
 			//console.log("koko");
-			document.getElementById("plovni2025").style.display = 'none';
-			document.getElementById("plovni2026").style.display = 'block';
+			document.getElementById("plovni2026").style.display = 'none';
+			document.getElementById("plovni2027").style.display = 'block';
 		} else {
 			//console.log("koko 2"+datum+" "+danas);
-			document.getElementById("plovni2025").style.display = 'block';
-			document.getElementById("plovni2026").style.display = 'none';		
+			document.getElementById("plovni2026").style.display = 'block';
+			document.getElementById("plovni2027").style.display = 'none';		
 		}
 		
 	})();
