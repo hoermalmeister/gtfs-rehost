@@ -19,7 +19,8 @@ Plan of one run (FEED_DIR/zrs.json):
   3. per train, days with the same times form one trip; the weekly pattern seen in the
      window is extended to extend_days (holidays: see zrs.json)
   4. "pairs" in zrs.json: extra station pairs searched every day (lines without a hub,
-     e.g. Zvornik Novi – Beograd)
+     e.g. Zvornik Novi – Beograd); in the sweep their stations act as hubs of their line,
+     so every station on it is searched against them (shorter trains, e.g. Loznica – Beograd)
 Stations the web shows that are not in stops.txt are looked up in OpenStreetMap (railway
 station/halt, by name; "osm_names" in zrs.json gives other names to try) and added to
 stops.txt; every such station is listed in the alert so its position can be checked.
@@ -257,37 +258,38 @@ def crawl(cfg):
         return {(lo[0], hi[0]) for lo, hi in ex.values() if lo[0] != hi[0]}
 
     hub_pairs = [(x, y) for x in hubs for y in hubs if x != y]
+    # extra pairs (lines without a hub, e.g. Zvornik Novi – Beograd): searched every day, and
+    # their stations count as hubs of their line in the sweep, so shorter trains on that line
+    # (e.g. Loznica – Beograd) are found too
+    extra = {tuple(p_) for p_ in cfg.get("pairs", [])}
+    missing = sorted({n for p_ in extra for n in p_ if n not in stations})
+    if missing:
+        print(f"Stanice z \"pairs\" nejsou v seznamu webu: {', '.join(missing)}", flush=True)
+    extra = {p_ for p_ in extra if p_[0] in stations and p_[1] in stations}
+    line_ends = sorted({n for p_ in extra for n in p_} - set(hubs))
     sweep_day = next((d for d in dates if date.fromisoformat(d).weekday() < 5), dates[0])
     if cfg.get("sweep", True):
         t0 = time.time()
         print(f"Fáze 1: hledání vlaků (den {sweep_day})", flush=True)
         state["planned"] = len(hub_pairs) + 6 * len(stations) + len(dates) * 40
-        for a, b_ in hub_pairs:
+        for a, b_ in hub_pairs + sorted(extra):
             run(a, b_, sweep_day)
-        # hubs on the same line as each station (from the trains found between hubs)
+        # hubs on the same line as each station (from the trains found between hubs / extra pairs)
         line_hubs = {}
         for legs in seen.values():
             for leg in legs:
                 names_ = [s_["name"] for s_ in leg["stops"]]
-                hs = [h for h in hubs if h in names_]
+                hs = [h for h in hubs + line_ends if h in names_]
                 for n in names_:
                     line_hubs.setdefault(n, set()).update(hs)
         for s in stations:
-            if s in hubs:
+            if s in hubs or (s in line_ends and s in line_hubs):
                 continue
             for h in sorted(line_hubs.get(s) or hubs):
                 run(s, h, sweep_day)
                 run(h, s, sweep_day)
         print(f"Fáze 1 hotová: {n_search} hledání, {n_expand} rozbalení, {(time.time() - t0) / 60:.1f} min", flush=True)
         save()
-    extra = {tuple(p_) for p_ in cfg.get("pairs", [])}
-    missing = sorted({n for p_ in extra for n in p_ if n not in stations})
-    if missing:
-        print(f"Stanice z \"pairs\" nejsou v seznamu webu: {', '.join(missing)}", flush=True)
-    if cfg.get("sweep", True):
-        for a, b_ in sorted(extra):
-            if a in stations and b_ in stations and not any(o["from"] == a and o["to"] == b_ for o in obs):
-                run(a, b_, sweep_day)
     pairs = sorted((set(hub_pairs) | extents() | extra) & {(x, y) for x in stations for y in stations})
     state["planned"] = n_search + len(pairs) * len(dates)
     print(f"Fáze 2: {len(dates)} dní × {len(pairs)} dvojic", flush=True)
