@@ -18,10 +18,16 @@ Plan of one run (FEED_DIR/zrs.json):
      a result row is expanded only if that row (train, times) has not been seen yet
   3. per train, days with the same times form one trip; the weekly pattern seen in the
      window is extended to extend_days (holidays: see zrs.json)
+  4. "pairs" in zrs.json: extra station pairs searched every day (lines without a hub,
+     e.g. Zvornik Novi – Beograd)
+Stations the web shows that are not in stops.txt are looked up in OpenStreetMap (railway
+station/halt, by name; "osm_names" in zrs.json gives other names to try) and added to
+stops.txt; every such station is listed in the alert so its position can be checked.
 Trips of other agencies in the feed (ŽFBH) are left untouched.
 """
 
 import json
+import math
 import os
 import re
 import sys
@@ -274,7 +280,15 @@ def crawl(cfg):
                 run(h, s, sweep_day)
         print(f"Fáze 1 hotová: {n_search} hledání, {n_expand} rozbalení, {(time.time() - t0) / 60:.1f} min", flush=True)
         save()
-    pairs = sorted((set(hub_pairs) | extents()) & {(x, y) for x in stations for y in stations})
+    extra = {tuple(p_) for p_ in cfg.get("pairs", [])}
+    missing = sorted({n for p_ in extra for n in p_ if n not in stations})
+    if missing:
+        print(f"Stanice z \"pairs\" nejsou v seznamu webu: {', '.join(missing)}", flush=True)
+    if cfg.get("sweep", True):
+        for a, b_ in sorted(extra):
+            if a in stations and b_ in stations and not any(o["from"] == a and o["to"] == b_ for o in obs):
+                run(a, b_, sweep_day)
+    pairs = sorted((set(hub_pairs) | extents() | extra) & {(x, y) for x in stations for y in stations})
     state["planned"] = n_search + len(pairs) * len(dates)
     print(f"Fáze 2: {len(dates)} dní × {len(pairs)} dvojic", flush=True)
     done_dates = []
@@ -322,7 +336,104 @@ def leg_minutes(stops):
     return out
 
 
-def build(feed, cfg, data):
+OVERPASS = "https://overpass-api.de/api/interpreter"
+OSM_BBOX = (42.2, 15.7, 46.2, 23.1)     # Bosna a Hercegovina + Srbie
+
+
+def osm_stations(bbox=OSM_BBOX):
+    """All railway stations and halts in bbox from Overpass: [(names, lat, lon, kind, osm id)]."""
+    import requests
+    q = (f'[out:json][timeout:120];(nwr["railway"~"^(station|halt)$"]({bbox[0]},{bbox[1]},{bbox[2]},{bbox[3]});'
+         f'nwr["public_transport"="station"]["train"="yes"]({bbox[0]},{bbox[1]},{bbox[2]},{bbox[3]}););out center tags;')
+    last = None
+    for attempt in range(3):
+        try:
+            r = requests.post(OVERPASS, data={"data": q}, timeout=180,
+                              headers={"User-Agent": "gtfs-rehost zfbih builder (novakp@wo.cz)"})
+            r.raise_for_status()
+            break
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(20 * (attempt + 1))
+    else:
+        raise last
+    out = []
+    for e in r.json().get("elements", []):
+        t = e.get("tags", {})
+        lat, lon = (e["lat"], e["lon"]) if "lat" in e else (e["center"]["lat"], e["center"]["lon"])
+        names = {t[k] for k in ("name:sr-Latn", "name", "name:bs", "name:hr", "name:en", "alt_name",
+                                "official_name", "old_name", "name:sr-Latn:short") if t.get(k)}
+        out.append((names, lat, lon, t.get("railway", "station"), f"{e['type']}/{e['id']}"))
+    return out
+
+
+def resolve_new_stations(unknown_legs, cfg, coord, existing_ids, lookup=osm_stations):
+    """Find stations missing in stops.txt in OSM.
+
+    unknown_legs: [[(web name, sid or None), …] per leg] in stop order.
+    Returns ({web name: (stop_id, lat, lon, osm id)}, [not found])."""
+    want = {n for leg in unknown_legs for n, s in leg if not s}
+    if not want:
+        return {}, []
+    # osm_names: names to try instead of the web name (list it there too if it should be tried)
+    alts = {n: list(cfg.get("osm_names", {}).get(n, [n])) for n in want}
+    try:
+        osm = lookup()
+    except Exception as e:  # noqa: BLE001
+        print(f"OpenStreetMap (Overpass) nedostupný: {e}", flush=True)
+        return {}, sorted(want)
+    index = {}
+    for names, lat, lon, kind, oid in osm:
+        for nm in names:
+            index.setdefault(norm(nm), []).append((lat, lon, kind, oid))
+    cands = {}
+    for n in want:
+        c = []
+        for a in alts[n]:
+            c += [x for x in index.get(norm(a), []) if x not in c]
+        if c:
+            cands[n] = c
+
+    def km(a, b):
+        return math.hypot((a[0] - b[0]) * 111.2, (a[1] - b[1]) * 111.2 * math.cos(math.radians(a[0])))
+
+    chosen = {}
+    # several candidates (same name elsewhere, station + halt): nearest to neighbours in the leg
+    for _ in range(3):
+        for leg in unknown_legs:
+            for i, (n, s) in enumerate(leg):
+                if s or n not in cands or n in chosen:
+                    continue
+                c = cands[n]
+                near = []
+                for j in (i - 1, i + 1, i - 2, i + 2):
+                    if 0 <= j < len(leg):
+                        m, t = leg[j]
+                        p = coord.get(t) if t else (chosen[m][1:3] if m in chosen else None)
+                        if p:
+                            near.append(p)
+                if len(c) == 1 or near:
+                    best = min(c, key=lambda x: (min((km(x[:2], p) for p in near), default=0),
+                                                 x[2] != "station"))
+                    if near and min(km(best[:2], p) for p in near) > 60:
+                        continue       # far from the rest of the line: not this one
+                    chosen[n] = (None, best[0], best[1], best[3])
+    used = set(existing_ids)
+    out = {}
+    for n, (_, lat, lon, oid) in sorted(chosen.items()):
+        ascii_ = unicodedata.normalize("NFKD", n.replace("Đ", "Dj").replace("đ", "dj")).encode("ascii", "ignore").decode()
+        base = re.sub(r"[^A-Z]", "", ascii_.upper())
+        words = re.findall(r"[A-Z]+", ascii_.upper())
+        # jako ostatní stop_id: jedno slovo = první 4 písmena, víc slov = 2 + 2 (BOTO = Bosanska Otoka)
+        tries = ([words[0][:2] + words[1][:2]] if len(words) > 1 else []) + [base[:4]] \
+            + [base[:3] + c for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"]
+        sid = next(t for t in tries if len(t) == 4 and t not in used)
+        used.add(sid)
+        out[n] = (sid, lat, lon, oid)
+    return out, sorted(want - set(out))
+
+
+def build(feed, cfg, data, lookup=osm_stations):
     warnings, report = [], []
     stops = read(feed, "stops.txt")
     coord = {s["stop_id"]: (float(s["stop_lat"]), float(s["stop_lon"])) for s in stops}
@@ -334,6 +445,27 @@ def build(feed, cfg, data):
         return by_name.get(norm(n))
 
     seen, obs, window = data["seen"], data["obs"], data["dates"]
+
+    # ---- stations the web shows that are not in stops.txt: look them up in OSM
+    legs_named = []
+    for o in obs:
+        for key in o["rows"]:
+            for leg in seen.get(key, []):
+                if leg.get("train") and len(leg["stops"]) >= 2:
+                    legs_named.append([(st_["name"], sid_of(st_["name"])) for st_ in leg["stops"]
+                                       if st_["times"]])
+    added, not_found = resolve_new_stations(legs_named, cfg, coord, [x["stop_id"] for x in stops], lookup)
+    for n, (sid, lat, lon, oid) in added.items():
+        stops.append({"stop_id": sid, "stop_name": n, "stop_lat": f"{lat:.7f}", "stop_lon": f"{lon:.7f}"})
+        coord[sid], names[sid], by_name[norm(n)] = (lat, lon), n, sid
+        msg = (f"Nová stanice „{n}“ (ŽRS) doplněna z OpenStreetMap jako {sid} ({lat:.5f}, {lon:.5f}, "
+               f"https://www.openstreetmap.org/{oid}) – zkontrolujte polohu.")
+        report.append(msg)
+        warnings.append(msg)
+    if added:
+        write(feed, "stops.txt", list(stops[0].keys()), stops)
+    if not_found:
+        print("V OpenStreetMap nenalezeno: " + ", ".join(not_found), flush=True)
     if data.get("incomplete"):
         warnings.append(f"Procházení ŽRS nestihlo celé okno v časovém rozpočtu – zpracováno jen {len(window)} dní "
                         f"({window[0]} … {window[-1]}).")

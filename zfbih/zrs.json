@@ -13,7 +13,10 @@
     "max_minutes   = časový rozpočet procházení; po něm se zbylé dny vynechají a feed se sestaví z toho, co je.",
     "expect        = stanice, kam mají od data from začít jezdit vlaky; když je okno webu obsahuje a žádný vlak",
     "                tam nejede, skript založí issue.",
-    "operators     = vlaky, které web ŽRS ukazuje, ale jezdí je jiný dopravce: číslo vlaku -> agency_id."
+    "operators     = vlaky, které web ŽRS ukazuje, ale jezdí je jiný dopravce: číslo vlaku -> agency_id.",
+    "pairs         = další dvojice stanic hledané každý den (tratě bez uzlu), např. Zvornik Novi – Beograd.",
+    "osm_names     = název na webu ŽRS -> názvy, pod kterými se stanice hledá v OpenStreetMap (místo názvu z webu), když",
+    "                stops.txt (stanice z OSM se doplní do stops.txt a vypíšou do issue ke kontrole)."
   ],
   "hubs": [
     "Banja Luka",
@@ -22,6 +25,16 @@
     "Dobrljin",
     "Petrovo Novo",
     "Prijedor"
+  ],
+  "pairs": [
+    [
+      "Zvornik Novi",
+      "Beograd"
+    ],
+    [
+      "Beograd",
+      "Zvornik Novi"
+    ]
   ],
   "sweep": true,
   "aliases": {
@@ -57,6 +70,11 @@
       "name": "Volinja",
       "from": "2027-02-08",
       "note": "přímé vlaky 700X Volinja – Bihać (ŽFBH), posunuto z 13. 12. 2026"
+    },
+    {
+      "name": "Zvornik Novi",
+      "from": "2027-01-03",
+      "note": "nový vlak ŽRS 420 Zvornik Novi – Beograd (a zpět)"
     }
   ],
   "operators": {
@@ -64,5 +82,28 @@
     "7001": "FBH",
     "7002": "FBH",
     "7003": "FBH"
+  },
+  "osm_names": {
+    "Zvornik Novi": [
+      "Zvornik Novi",
+      "Zvornik",
+      "Karakaj"
+    ],
+    "Koviljača": [
+      "Banja Koviljača",
+      "Koviljača"
+    ],
+    "Prnjavor Mačvanski": [
+      "Prnjavor Mačvanski",
+      "Mačvanski Prnjavor"
+    ],
+    "Beograd": [
+      "Beograd Centar",
+      "Beograd centar"
+    ],
+    "Budjanovci": [
+      "Buđanovci",
+      "Budjanovci"
+    ]
   }
 }
