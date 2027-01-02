@@ -13,6 +13,9 @@ rebuilt like in build_cfm.py (shared helpers are imported from there).
     stations, at the same relative position as in an existing trip
   * Ploče – Metković is in the HŽPP feed: trains to/from Ploče start/end in Metković,
     timed from the HŽPP feed (see hzpp_metkovic.py)
+  * trains that only the overview table lists (390–393, 1390, 1391 to/from Ploče) take the
+    stops of the form train with the same time at the Bosnian terminus (720–723: the form
+    shows the common part under that number) and are extended to Ploče / Metković
   * days of operation come from the notes (* ** *** ...) below the overview table,
     interpreted by FEED_DIR/notes.json; a note that is not in notes.json raises an issue
     and the trains concerned keep their previous calendar
@@ -283,6 +286,40 @@ def build(feed, stations, overview, notes, rows):
                         "mask": "", "a": a, "b": b})
     trains = rebuild(obs, warnings, report)
 
+    # ---- trains only in the overview table (390–393, 1390, 1391 to/from Ploče): the form shows
+    # the Sarajevo – Čapljina part of the same run under the number of the Čapljina train
+    # (720–723), so take that train's stops; Ploče / Metković are added further down
+    capl = sid_of("Čapljina")
+    form_trains = dict(trains)
+    orphans = []      # (train, warning) – warned only if the train runs in the feed period
+    for num, ov in sorted(overview.items()):
+        if num in trains or not any(norm(x) in ("ploce", "metkovic") for x in (ov["origin"], ov["dest"])):
+            continue
+        o, d = sid_of(ov["origin"]), sid_of(ov["dest"])
+        twin, part = None, None
+        for t, tr in sorted(form_trains.items()):
+            st_ = tr["stops"]
+            ids = [x[0] for x in st_]
+            if capl not in ids:
+                continue
+            ci = ids.index(capl)
+            if d in form_ids and d in ids and ov["arr"] is not None:            # from Ploče
+                di = ids.index(d)
+                if di > ci and st_[di][1] % 1440 == ov["arr"] % 1440:
+                    twin, part = t, st_[ci:di + 1]
+                    break
+            if o in form_ids and o in ids and ov["dep"] is not None:            # to Ploče
+                oi = ids.index(o)
+                if oi < ci and st_[oi][2] % 1440 == ov["dep"] % 1440:
+                    twin, part = t, st_[oi:ci + 1]
+                    break
+        if twin:
+            trains[num] = {"stops": [list(x) for x in part], "mask": "", "route": ""}
+            report.append(f"Vlak {num} ({ov['origin']} – {ov['dest']}): trasa do Čapljiny převzata z vlaku {twin}")
+        else:
+            orphans.append((num, f"Vlak {num} ({ov['origin']} – {ov['dest']}) je jen v přehledové tabulce a žádný vlak "
+                                 f"z formuláře nemá stejný čas v {ov['origin'] if o in form_ids else ov['dest']} – vynechán"))
+
     # ---- notes
     cfg = json.load(open(os.path.join(feed, "notes.json"), encoding="utf-8"))
     known = {}
@@ -347,6 +384,13 @@ def build(feed, stations, overview, notes, rows):
             return "AL", daily, None
         safe = marker.translate(str.maketrans({"*": "S", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5"}))
         return f"N{safe}" + ("_" + num if n.get("trains") else ""), note_dates(n), None
+
+    for num, msg in orphans:
+        _, dates_, mode_ = service_of(num)
+        if mode_ == "keep" or dates_:
+            warnings.append(msg)
+        else:
+            report.append(msg.replace(" – vynechán", " – v období feedu nejede"))
 
     try:
         hz = hzpp_metkovic.load_events()
